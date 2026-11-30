@@ -35,7 +35,8 @@ export function actionsFor(item: Place | GoaEvent, { booked, primary, onMap, few
     { key: 'whatsapp', label: 'WhatsApp', sheet: !!place?.links.whatsapp },
     { key: 'directions', label: 'Directions', href: directionsUrl(item), out: true },
     { key: 'call', label: 'Call', href: place?.links.phone && telUrl(place.links.phone) },
-    { key: 'cab', label: 'Cab', href: getGuide('getting-around') && '/goa/guides/getting-around/' },
+    // The guide reads `to` and offers the destination's name to copy into a cab app.
+    { key: 'cab', label: 'Cab', href: getGuide('getting-around') && `/goa/guides/getting-around/?to=${item.id}` },
     { key: 'map', label: 'Map', href: onMap || few ? undefined : mapPath(item.id) },
   ]
   const all = every.filter(a => (a.href || a.sheet) && !(few && booked && (a.books || a.sheet)))

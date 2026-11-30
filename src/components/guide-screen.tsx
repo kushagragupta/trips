@@ -1,11 +1,52 @@
-import { ArrowUpRightIcon } from '@phosphor-icons/react/dist/ssr'
+'use client'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useState } from 'react'
+import { ArrowUpRightIcon, CheckIcon, CopyIcon } from '@phosphor-icons/react'
+import { getArea, getEvent, getPlace } from '@/lib/data'
 import type { Guide } from '@/lib/schema'
 import { fmtDay } from '@/lib/time'
 import { BackButton, Unconfirmed } from './detail-parts'
 import { Notices } from './notices'
 import { PILL } from './pill'
 
-/** One how-to guide: what it covers, its steps in order with their links, and when it was last checked. */
+/**
+ * Where a Cab tap came from (`?to=` a place or event id): the place, or an event's venue, with its area, ready to paste
+ * into a cab app. Nothing when the guide is opened on its own.
+ */
+function Destination() {
+  const id = useSearchParams().get('to')
+  const [said, setSaid] = useState('')
+  const item = id ? (getPlace(id) ?? getEvent(id)) : undefined
+  if (!item) return null
+  const text = ['name' in item ? item.name : item.venueName, getArea(item.area)?.name].filter(Boolean).join(', ')
+  const copy = () =>
+    // The clipboard is missing outside https, and a browser may refuse it: then the name is selected whole by a long press.
+    Promise.resolve()
+      .then(() => navigator.clipboard.writeText(text))
+      .then(
+        () => setSaid('Copied. Paste it into the cab app.'),
+        () => setSaid('Press and hold the name to copy it.'),
+      )
+
+  return (
+    <div className="mx-5 mt-4">
+      <div className="flex items-center gap-3">
+        <p className="min-w-0 flex-1 text-base leading-[1.35] font-semibold">
+          Going to <span className="font-bold select-all">{text}</span>
+        </p>
+        <button type="button" className={`${PILL.sm} ${said.startsWith('Copied') ? PILL.on : PILL.line} gap-1`} onClick={copy}>
+          {said.startsWith('Copied') ? <CheckIcon aria-hidden size={15} weight="bold" /> : <CopyIcon aria-hidden size={15} weight="bold" />}
+          Copy name
+        </button>
+      </div>
+      <p role="status" className="text-[0.8125rem] leading-[1.3] font-bold not-empty:mt-1.5">
+        {said}
+      </p>
+    </div>
+  )
+}
+
+/** One how-to guide: what it covers, the destination a Cab tap brought, its steps in order with their links, and when it was last checked. */
 export function GuideScreen({ guide }: { guide: Guide }) {
   return (
     <article>
@@ -17,6 +58,11 @@ export function GuideScreen({ guide }: { guide: Guide }) {
         <h1 className="font-display text-[2.25rem] leading-none font-extrabold text-balance">{guide.title}</h1>
         <p className="mt-2 text-base leading-normal font-semibold">{guide.summary}</p>
       </header>
+
+      {/* The destination is read from the address, so the exported page is drawn without it and the browser adds it. */}
+      <Suspense fallback={null}>
+        <Destination />
+      </Suspense>
 
       {guide.steps.length ? (
         <ol role="list" className="mx-5 mt-5 divide-y-[1.5px] divide-line border-y-[1.5px] border-line">

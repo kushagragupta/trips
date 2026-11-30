@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { getEvent } from '@/lib/data'
+import { getEvent, getPlace } from '@/lib/data'
 import type { GoaEvent } from '@/lib/schema'
 import { actionsFor } from './action-bar'
 
@@ -16,5 +16,13 @@ describe('the actions an event offers', () => {
     expect(actionsFor(gig, { primary: 'tickets', onMap: true }).lead?.key).toBe('tickets')
     expect(actionsFor({ ...gig, status: 'sold-out' }, { primary: 'tickets', onMap: true }).lead?.key).not.toBe('tickets')
     expect(actionsFor({ ...gig, status: 'cancelled' }, { primary: 'tickets', few: true }).lead?.key).not.toBe('tickets')
+  })
+})
+
+describe('Cab', () => {
+  it('carries the item to the getting-around guide, so its destination can be copied there', () => {
+    const sunset = getPlace('sample-sunset-point-vagator')!
+    expect(actionsFor(sunset, {}).actions.find(a => a.key === 'cab')?.href).toBe('/goa/guides/getting-around/?to=sample-sunset-point-vagator')
+    expect(actionsFor(gig, {}).actions.find(a => a.key === 'cab')?.href).toBe('/goa/guides/getting-around/?to=sample-gig-anjuna-dec-26')
   })
 })
