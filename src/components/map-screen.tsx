@@ -16,6 +16,7 @@ import { MapView } from './map-view'
 import { Mark, markOf, type MarkState } from './mark'
 import { Segmented } from './mode-switch'
 import { PILL } from './pill'
+import { BookedPrompt } from './status-controls'
 
 type Item = Place | GoaEvent
 
@@ -181,7 +182,9 @@ export function MapScreen() {
             Close
           </button>
         </div>
+        {/* Keyed by item, so nothing one pin's row holds is carried over to the next pin's. */}
         <ItemRow
+          key={picked.id}
           row={{
             id: picked.id,
             kind: 'name' in picked ? 'place' : 'event',
@@ -225,6 +228,7 @@ export function MapScreen() {
           </div>
         </div>
         {panel}
+        <BookedPrompt />
       </Frame>
     )
   }
@@ -259,6 +263,7 @@ export function MapScreen() {
         )}
       </div>
       {panel}
+      <BookedPrompt />
     </Frame>
   )
 }

@@ -17,23 +17,34 @@ function tab(): Store | null {
   }
 }
 
-/** Remember it for this tab. Only the latest is kept. */
-export function setPending(pending: Pending, store: Store | null = tab()) {
+/** Remember it for this tab. Only the latest is kept. False when storage is full or blocked, so the caller can say so. */
+export function setPending(pending: Pending, store: Store | null = tab()): boolean {
   try {
-    store?.setItem(KEY, JSON.stringify(pending))
+    store!.setItem(KEY, JSON.stringify(pending))
+    return true
   } catch {
-    // Storage is full or blocked: the question is simply not asked.
+    return false
   }
 }
 
-/** The pending booking for this item, removed as it is read so the question is asked once. */
-export function takePending(id: string, store: Store | null = tab()): Pending | null {
+/**
+ * The booking waiting for an answer, whichever item it was raised for. It is kept until `clearPending`,
+ * so the question survives a re-ranked row, a closed panel or a reload on the way back.
+ */
+export function readPending(store: Store | null = tab()): Pending | null {
   try {
     const pending = JSON.parse(store?.getItem(KEY) ?? 'null') as Pending | null
-    if (pending?.id !== id) return null
-    store?.removeItem(KEY)
-    return pending
+    return typeof pending?.id === 'string' ? pending : null
   } catch {
     return null
+  }
+}
+
+/** The question was answered: it is not asked again. */
+export function clearPending(store: Store | null = tab()) {
+  try {
+    store?.removeItem(KEY)
+  } catch {
+    // Blocked storage held nothing to clear.
   }
 }

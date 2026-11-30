@@ -12,6 +12,7 @@ import { Empty } from './browse-parts'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
 import { Notices } from './notices'
+import { BookedPrompt } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
@@ -43,7 +44,17 @@ const ListLabel = ({ children }: { children: ReactNode }) => (
   <p className="mx-5 mt-6 border-b-[1.5px] border-ink pb-2 text-sm font-bold">{children}</p>
 )
 
+/** The screen, with the one "Mark as booked?" question it asks for whichever item it was raised for. */
 export function NowScreen() {
+  return (
+    <>
+      <Now />
+      <BookedPrompt />
+    </>
+  )
+}
+
+function Now() {
   const state = useStore()
   const now = useClock()
   const [mode, setMode] = useState<Mode>('now')

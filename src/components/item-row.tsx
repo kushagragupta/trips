@@ -9,7 +9,6 @@ import { useStore } from '@/lib/use-store'
 import { ActionBar } from './action-bar'
 import { Flag, Mark, markOf } from './mark'
 import { SourceChips } from './source-chips'
-import { BookedPrompt } from './status-controls'
 
 /**
  * What a row needs to know. `Ranked` and `Ahead` from `now.ts` both fit, and a screen can build one from an id.
@@ -125,7 +124,6 @@ export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?:
         {under ? null : <div className="mt-2.5">{actions}</div>}
       </div>
       {under ? <div className="col-span-2 mt-3">{actions}</div> : null}
-      <BookedPrompt item={item} />
     </article>
   )
 }
