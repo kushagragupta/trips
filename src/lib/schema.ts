@@ -11,7 +11,7 @@ const onCalendar = (s: string) => {
   return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === day
 }
 const NO_SUCH_DATE = 'must be a date that exists'
-const IsoDate = z
+export const IsoDate = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}$/, { error: 'must be YYYY-MM-DD', abort: true })
   .refine(onCalendar, NO_SUCH_DATE)
@@ -20,7 +20,7 @@ const GoaDateTime = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d\+05:30$/, { error: 'must be an ISO datetime ending +05:30', abort: true })
   .refine(onCalendar, NO_SUCH_DATE)
-const Url = z.url({ protocol: /^https?$/, error: 'must be an http or https link' })
+export const Url = z.url({ protocol: /^https?$/, error: 'must be an http or https link' })
 const Tier = z.union([z.literal(1), z.literal(2), z.literal(3)])
 
 export const AreaSchema = z

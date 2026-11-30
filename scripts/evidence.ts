@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import type { Tier } from '../src/lib/schema'
+import { IsoDate, Url, type Tier } from '../src/lib/schema'
 import { CATEGORIES } from '../src/lib/vocab'
 import { canonicalUrl } from './url'
 
@@ -10,8 +10,8 @@ export const EvidenceSchema = z
     category: z.enum(CATEGORIES),
     area: z.string().optional(),
     source: z.enum(['reddit', 'instagram', 'x', 'youtube', 'quora', 'web', 'list']),
-    url: z.string().url(),
-    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(), // when the source said it
+    url: Url,
+    date: IsoDate.optional(), // when the source said it
     sentiment: z.enum(['pos', 'neg', 'mixed']),
     note: z.string().min(1).max(240), // own words
     handle: z.string().optional(), // an Instagram handle the source gave, without the @

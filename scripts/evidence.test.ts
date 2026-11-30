@@ -14,6 +14,23 @@ describe('evidence', () => {
     expect(EvidenceSchema.safeParse({ ...line({}), note: 'x'.repeat(241) }).success).toBe(false)
     expect(EvidenceSchema.safeParse(line({})).success).toBe(true)
   })
+  const parses = (over: object) => EvidenceSchema.safeParse({ ...line({}), ...over }).success
+  it.each(['javascript:alert(1)', 'tel:+910000000000', 'htps://example.com', 'ftp://example.com/file'])('rejects the link %s', bad => {
+    expect(parses({ url: bad })).toBe(false)
+  })
+  it('accepts http and https links, and keeps them as written', () => {
+    expect(parses({ url: 'http://example.com/a' })).toBe(true)
+    const written = 'https://Example.com/a?b=1#c'
+    expect(EvidenceSchema.parse({ ...line({}), url: written }).url).toBe(written)
+  })
+  it.each(['2026-12-32', '2026-02-30', '2027-02-29', '2026-13-01', '2026-00-10', '2026-1-5'])('rejects the date %s, which does not exist', bad => {
+    expect(parses({ date: bad })).toBe(false)
+  })
+  it('accepts a real date, leap day included, and a line with no date', () => {
+    expect(parses({ date: '2025-03-01' })).toBe(true)
+    expect(parses({ date: '2028-02-29' })).toBe(true)
+    expect(parses({ date: undefined })).toBe(true)
+  })
   it('weights sources and counts a repeated link once', () => {
     expect(score([line({ source: 'list' })])).toBe(3)
     expect(score([line({ source: 'reddit' })])).toBe(2)
