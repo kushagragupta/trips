@@ -42,6 +42,14 @@ describe('evidence', () => {
     expect(score([line({ source: 'web', date: '2025-03-01' })])).toBe(2)
     expect(score([line({ source: 'web', date: '2023-03-01' })])).toBe(1)
   })
+  it('gives the recent-mention point only for a mention that is not negative', () => {
+    expect(score([line({ source: 'reddit', date: '2023-03-01' }), line({ sentiment: 'neg', date: '2025-06-01' })])).toBe(0)
+    expect(score([line({ source: 'web', sentiment: 'mixed', date: '2025-06-01' })])).toBe(2)
+  })
+  it('counts a mention as recent from 2025-01-01, not the day before', () => {
+    expect(score([line({ source: 'web', date: '2025-01-01' })])).toBe(2)
+    expect(score([line({ source: 'web', date: '2024-12-31' })])).toBe(1)
+  })
   it('groups by key, keeps every name used, and sorts by score', () => {
     const rows = scoreCandidates([
       line({ key: 'a', candidate: 'Alpha' }),
@@ -59,7 +67,9 @@ describe('evidence', () => {
       ...many('strong', 2), // 4
       ...many('ok', 1), // 2
       ...many('weak', 1, 'web'), // 1
-      ...many('p5', 1), ...many('p6', 1), ...many('p7', 1), // 2 each
+      // 2 each. p8 was added when the tier 1 share moved to kept candidates: without it only 6 are kept
+      // (weak is dropped), and the old fixture passed only because the dropped one was counted.
+      ...many('p5', 1), ...many('p6', 1), ...many('p7', 1), ...many('p8', 1),
     ])
     const tiers = assignTiers(rows)
     expect(tiers.get('top')).toBe(1)
@@ -69,5 +79,28 @@ describe('evidence', () => {
     // a high score without three mentions cannot be tier 1
     const thin = assignTiers(scoreCandidates([...many('two-lists', 2, 'list'), ...many('f1', 1), ...many('f2', 1), ...many('f3', 1), ...many('f4', 1), ...many('f5', 1), ...many('f6', 1)]))
     expect(thin.get('two-lists')).toBe(2)
+  })
+
+  // strong: score 6 from three links, good enough for tier 1. weak: score 1, dropped.
+  const strong = (k: number) => Array.from({ length: k }, (_, i) => Array.from({ length: 3 }, () => line({ key: `strong-${String(i).padStart(2, '0')}`, source: 'reddit' }))).flat()
+  const weak = (k: number) => Array.from({ length: k }, (_, i) => line({ key: `weak-${i}`, source: 'web' }))
+  const tierOnes = (lines: Evidence[]) => [...assignTiers(scoreCandidates(lines))].filter(([, tier]) => tier === 1).map(([key]) => key)
+
+  it('takes the tier 1 share from kept candidates, not from ones it drops', () => {
+    const tiers = assignTiers(scoreCandidates([...strong(3), ...weak(17)]))
+    expect([...tiers.values()].filter(t => t === 1)).toEqual([])
+    expect(tiers.get('strong-00')).toBe(2)
+    expect(tierOnes([...strong(13), ...weak(7)])).toEqual(['strong-00']) // 15 percent of 13 kept, not of 20
+  })
+  it('gives no tier 1 until 7 candidates are kept', () => {
+    expect(tierOnes(strong(6))).toEqual([])
+    expect(tierOnes([...strong(6), ...weak(1)])).toEqual([])
+    expect(tierOnes(strong(7))).toEqual(['strong-00'])
+  })
+  it('rounds the 15 percent down', () => {
+    expect(tierOnes(strong(13))).toEqual(['strong-00']) // 1.95
+    expect(tierOnes(strong(14))).toEqual(['strong-00', 'strong-01']) // 2.1
+    expect(tierOnes(strong(19))).toEqual(['strong-00', 'strong-01']) // 2.85
+    expect(tierOnes(strong(20))).toEqual(['strong-00', 'strong-01', 'strong-02']) // 3
   })
 })

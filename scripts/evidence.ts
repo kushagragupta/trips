@@ -45,7 +45,7 @@ export function scoreCandidates(lines: Evidence[]): Scored[] {
     let score = 0
     for (const source of SOURCES) score += Math.min(good.filter(m => m.source === source).length, CAP[source]) * WEIGHT[source]
     score -= Math.min(negatives, 2) * 2
-    if (mentions.some(m => (m.date ?? '') >= '2025-01-01')) score += 1
+    if (good.some(m => (m.date ?? '') >= '2025-01-01')) score += 1 // a recent complaint earns nothing
     out.push({ key, category: rows[0].category, names: [...new Set(rows.map(r => r.candidate))], score, independent: good.length, negatives, mentions })
   }
   return out.sort((a, b) => b.score - a.score || a.key.localeCompare(b.key))
@@ -53,7 +53,8 @@ export function scoreCandidates(lines: Evidence[]): Scored[] {
 
 /** Tier per candidate key for one category's scored list (already sorted by score). Null means dropped. */
 export function assignTiers(scored: Scored[]): Map<string, Tier | null> {
-  const topCount = scored.length >= 7 ? Math.max(1, Math.floor(scored.length * 0.15)) : 0
+  const kept = scored.filter(s => s.score >= 2).length // the rest are dropped, so they earn no tier 1 places
+  const topCount = kept >= 7 ? Math.max(1, Math.floor(kept * 0.15)) : 0
   const tiers = new Map<string, Tier | null>()
   scored.forEach((s, rank) => {
     if (rank < topCount && s.independent >= 3 && s.score >= 4) tiers.set(s.key, 1)
