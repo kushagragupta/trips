@@ -25,17 +25,20 @@ export const EMPTY: UserState = { v: 1, profile: { name: '', partySize: 2 }, sta
 
 type Store = { getItem(key: string): string | null; setItem(key: string, value: string): void }
 
+const THEMES: Theme[] = ['system', 'light', 'dark']
+const isRecord = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x)
+
 // ponytail: only v1 exists, so anything else loads as empty. Add one case per version when v2 ships.
+// A field of the wrong shape loads as its empty value. Rows inside stays, flights and items are trusted as stored.
 export function migrate(raw: unknown): UserState {
-  if (!raw || typeof raw !== 'object' || (raw as { v?: unknown }).v !== 1) return EMPTY
-  const r = raw as Partial<UserState>
+  if (!isRecord(raw) || raw.v !== 1) return EMPTY
   return {
     v: 1,
-    profile: { ...EMPTY.profile, ...r.profile },
-    stays: r.stays ?? [],
-    flights: r.flights ?? [],
-    items: r.items ?? {},
-    theme: r.theme ?? 'system',
+    profile: { ...EMPTY.profile, ...(isRecord(raw.profile) ? raw.profile : {}) },
+    stays: Array.isArray(raw.stays) ? raw.stays : [],
+    flights: Array.isArray(raw.flights) ? raw.flights : [],
+    items: isRecord(raw.items) ? (raw.items as UserState['items']) : {},
+    theme: THEMES.find(t => t === raw.theme) ?? 'system',
   }
 }
 
@@ -85,5 +88,6 @@ export const removeFlight = (s: UserState, id: string): UserState => ({ ...s, fl
 export const setProfile = (s: UserState, profile: UserState['profile']): UserState => ({ ...s, profile })
 export const setTheme = (s: UserState, theme: Theme): UserState => ({ ...s, theme })
 
-/** The stay covering a day, else the first stay. */
-export const currentStay = (s: UserState, day: string) => s.stays.find(x => x.from <= day && day <= x.to) ?? s.stays[0]
+/** The stay covering a day, else the first stay. On a changeover day that is the one being checked into. */
+export const currentStay = (s: UserState, day: string): Stay | undefined =>
+  s.stays.filter(x => x.from <= day && day <= x.to).sort((a, b) => b.from.localeCompare(a.from))[0] ?? s.stays[0]

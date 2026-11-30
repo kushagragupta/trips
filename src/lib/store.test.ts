@@ -25,6 +25,15 @@ describe('store', () => {
   it('fills gaps in an older stored shape', () => {
     expect(migrate({ v: 1, items: { a: { saved: true } } })).toEqual({ ...EMPTY, items: { a: { saved: true } } })
   })
+  it('loads a wrong-shaped field as its empty value, and keeps the good fields beside it', () => {
+    expect(migrate({ v: 1, profile: 'Sam', stays: 'x', flights: {}, items: [1], theme: 'neon' })).toEqual(EMPTY)
+    expect(migrate({ v: 1, profile: null, stays: null, flights: null, items: null, theme: null })).toEqual(EMPTY)
+    expect(migrate({ v: 1, profile: ['Sam'], items: 'abc' })).toEqual(EMPTY)
+    expect(migrate({ v: 1, stays: 7, items: { a: { saved: true } }, theme: 'dark' })).toEqual({ ...EMPTY, items: { a: { saved: true } }, theme: 'dark' })
+    const stored = load(memory({ [KEY]: JSON.stringify({ v: 1, stays: {}, items: [] }) }))
+    expect(currentStay(stored, '2026-12-26')).toBeUndefined()
+    expect(toggleSaved(stored, 'a').items).toEqual({ a: { saved: true } })
+  })
   it('reports a failed write instead of throwing', () => {
     const full = { getItem: () => null, setItem: () => { throw new Error('quota') } }
     expect(save(full, EMPTY)).toBe(false)
@@ -43,6 +52,17 @@ describe('store', () => {
     s = setBooking(setDone(s, 'a', null), 'a', null)
     expect(s.items.a).toEqual({ saved: true })
   })
+  it('picks the stay being checked into on a changeover day, whatever order they were added in', () => {
+    const first = stay({})
+    const second = stay({ id: 's2', from: '2026-12-27', to: '2027-01-03' })
+    for (const stays of [[first, second], [second, first]]) {
+      const s = { ...EMPTY, stays }
+      expect(currentStay(s, '2026-12-26')?.id).toBe('s1')
+      expect(currentStay(s, '2026-12-27')?.id).toBe('s2')
+      expect(currentStay(s, '2026-12-28')?.id).toBe('s2')
+      expect(currentStay(s, '2026-12-01')).toBe(stays[0])
+    }
+  })
   it('keeps stays and the profile, and picks the stay for a day', () => {
     let s = upsertStay(EMPTY, stay({}))
     s = upsertStay(s, stay({ id: 's2', name: 'Second', from: '2026-12-27', to: '2027-01-03' }))
@@ -50,6 +70,7 @@ describe('store', () => {
     expect(s.stays.map(x => x.name)).toEqual(['Renamed', 'Second'])
     expect(currentStay(s, '2026-12-30')?.id).toBe('s2')
     expect(currentStay(s, '2026-12-01')?.id).toBe('s1')
+    expect(currentStay(EMPTY, '2026-12-26')).toBeUndefined()
     expect(removeStay(s, 's1').stays.map(x => x.id)).toEqual(['s2'])
     expect(setProfile(s, { name: 'Sam', partySize: 4 }).profile).toEqual({ name: 'Sam', partySize: 4 })
   })
