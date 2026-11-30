@@ -35,15 +35,23 @@ export function useDetail(item: Item): Detail {
   }
 }
 
+type Entries = { currentEntry: NavigationHistoryEntry | null; entries(): NavigationHistoryEntry[] }
+
 /**
- * True on the page this tab opened the app at. Whatever is before it in the history is another site, or nothing,
- * so going back from here would leave the app. ponytail: compared by path, so the same page reached again in the
- * app counts too, and Back then leads to `to` rather than back. The Navigation API can tell the two apart.
+ * True when the history entry before this one is a page of the app, so going back stays in it. The Navigation API
+ * lists this tab's own entries, and a reload (as a phone does on the way back from a ticket page) keeps them.
+ * ponytail: without it, the page the tab loaded is compared, which after a reload is this one, so Back leads to `to`.
  */
-function openedHere() {
+function cameFromApp() {
+  const navigation = (window as { navigation?: Entries }).navigation
+  if (navigation?.currentEntry) {
+    const before = navigation.entries()[navigation.currentEntry.index - 1]
+    const app = `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/goa/`
+    return !!before && (before.url === null || new URL(before.url).pathname.startsWith(app)) // a null url is this site's, hidden
+  }
   const path = (url: string) => new URL(url, location.href).pathname.replace(/\/$/, '')
   const first = performance.getEntriesByType('navigation')[0]?.name
-  return !first || path(first) === path(location.href)
+  return !!first && path(first) !== path(location.href)
 }
 
 /** Back to the screen the visitor came from. Opened from a shared link there is nothing in the app to go back to, so it leads to `to`. */
@@ -53,7 +61,7 @@ export function BackButton({ to = '/goa/' }: { to?: string }) {
     <button
       type="button"
       className={`${PILL.sm} ${PILL.line} gap-1.5 pl-2.5`}
-      onClick={() => (openedHere() ? router.push(to) : router.back())}
+      onClick={() => (cameFromApp() ? router.back() : router.push(to))}
     >
       <ArrowLeftIcon aria-hidden size={15} weight="bold" />
       Back

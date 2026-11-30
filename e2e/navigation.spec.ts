@@ -11,6 +11,32 @@ test('Back on a page opened from another site stays in the app', async ({ page, 
   await expect(page).toHaveURL(new URL('/goa/', baseURL).href)
 })
 
+test('Back on a page the phone reloaded still goes back, to the Now mode left', async ({ page, baseURL }) => {
+  // The trip's clock, set by hand: Playwright's own clock also fakes the page timings the app's Back button reads.
+  await page.addInitScript(() => {
+    const fixed = Date.parse('2026-12-26T17:00:00+05:30')
+    const Real = Date
+    globalThis.Date = class extends Real {
+      constructor(...args: ConstructorParameters<typeof Date>) {
+        super(...((args.length ? args : [fixed]) as [number]))
+      }
+      static now = () => fixed
+    } as DateConstructor
+  })
+  await page.goto('/goa/')
+  await page.getByRole('radio', { name: 'Tonight' }).check()
+  await expect(page).toHaveURL(/\/goa\/\?show=tonight$/)
+  await page.getByTestId('now-row').nth(1).getByRole('heading').getByRole('link').click()
+  await expect(page).toHaveURL(/\/goa\/(place|event)\//)
+
+  // As a phone does on the way back from a ticket page
+  await page.reload()
+  await expect(page.getByText('Loading', { exact: true })).toHaveCount(0) // the page has come to life
+  await page.getByRole('button', { name: 'Back' }).click()
+  await expect(page).toHaveURL(new URL('/goa/?show=tonight', baseURL).href)
+  await expect(page.getByRole('radio', { name: 'Tonight' })).toBeChecked()
+})
+
 test('a search left for a result at once is still there on Back', async ({ page }) => {
   await page.clock.install()
   await page.goto('/goa/explore/')
