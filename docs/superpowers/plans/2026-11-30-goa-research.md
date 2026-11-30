@@ -794,6 +794,15 @@ git commit -m "data: harvested evidence for nine categories"
 
 **Verify:** `pnpm validate` → `content ok: N places ...` with N between 307 and 457 (the 7 sample places are still there)
 
+**Staging (decided 2026-11-30, after the harvest):**
+
+- **Scope.** The harvest scored 1,144 places. Records are written for tiers 1 and 2 only: 446 places once a place filed under several categories is counted once, under the category where it scores best. `research/staging/worklist.json` is that list, in 24 batches. Tier 3 waits for a later run.
+- **Tier share.** A tier is a place's rank among everything researched, so 156 of the 446 shipped places are tier 1. The "at most 15 percent" line below applies to the scored set, not to what ships.
+- **Where records go.** Each batch writes `research/staging/batches/<batch id>.json`, never `data/goa/`, so half-finished records cannot break the app's build. `scripts/check-batch.sh <file>` validates one batch. The merged set lives in `research/staging/goa/` until Task 9 copies it into `data/goa/`.
+- **Coordinates.** In this order: (a) `scripts/geocode.sh "<name>, <area>, Goa"` when a match is clearly this place; (b) coordinates printed on the place's own page or a listing page; (c) the street, ward or landmark in the place's published address, geocoded. For (c), `links.maps` must be the name-search link, so directions still reach the door, and the batch report lists the id as approximate.
+- **Area.** The listed area whose centre is nearest to the coordinates. `scripts/check-batch.sh` names it when a record has another.
+- **Tags.** Batches do not edit `src/lib/vocab.ts`; they report the tags they wanted.
+
 **Record rules (binding):**
 
 | Field | Rule |
