@@ -81,6 +81,60 @@ test('a question left from before a reload is asked whatever rows show', async (
   await expect(question(page)).toHaveCount(0) // answered, so not asked again
 })
 
+test('an item booked another way is not asked about again, here or on any other screen', async ({ page }) => {
+  await page.goto('/goa/event/sample-gig-anjuna-dec-26/')
+  await leaveAndReturn(page, () => page.getByRole('link', { name: 'Tickets' }).click())
+  await expect(question(page)).toContainText('Sample Live Gig')
+
+  // Left unanswered, and booked with Mark booked instead
+  await page.getByRole('button', { name: 'Mark booked' }).click()
+  await page.getByRole('dialog', { name: 'Your booking' }).getByRole('button', { name: 'Save booking' }).click()
+  await expect(page.getByText('Booked Sat 26 Dec, 10:30 pm, 2 people')).toBeVisible()
+  await expect(question(page)).toHaveCount(0)
+
+  await page.goto('/goa/')
+  await expect(page.getByTestId('now-row').first()).toBeVisible()
+  await expect(question(page)).toHaveCount(0)
+  await page.goto('/goa/map/?focus=sample-gig-anjuna-dec-26')
+  await expect(page.getByRole('region', { name: 'Picked on the map' })).toContainText('Sample Live Gig')
+  await expect(question(page)).toHaveCount(0)
+})
+
+test('a WhatsApp booking left to ask about does not replace a booking made since', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem('seeded')) return
+    sessionStorage.setItem('seeded', '1')
+    // Raised by Open WhatsApp for 9 pm; then the table was booked for 7 pm with Mark booked
+    sessionStorage.setItem('goa.pending', JSON.stringify({ id: 'sample-dinner-assagao', at: '2026-12-26T21:00:00+05:30', partySize: 4 }))
+    const booking = { at: '2026-12-26T19:00:00+05:30', partySize: 2, note: 'Table 4' }
+    localStorage.setItem('goa.v1', JSON.stringify({ v: 1, profile: { name: '', partySize: 2 }, stays: [], flights: [], items: { 'sample-dinner-assagao': { booking } }, theme: 'system' }))
+  })
+  await page.goto('/goa/place/sample-dinner-assagao/')
+  await expect(page.getByText('Booked Sat 26 Dec, 7:00 pm, 2 people')).toBeVisible()
+  await expect(page.getByText('Note: Table 4')).toBeVisible()
+  await expect(question(page)).toHaveCount(0)
+  await page.reload()
+  await expect(page.getByText('Booked Sat 26 Dec, 7:00 pm, 2 people')).toBeVisible()
+  await expect(question(page)).toHaveCount(0)
+})
+
+test('a booked table changed on WhatsApp is still asked about, and Yes keeps the new time', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem('seeded')) return
+    sessionStorage.setItem('seeded', '1')
+    const booking = { at: '2026-12-26T19:00:00+05:30', partySize: 2 }
+    localStorage.setItem('goa.v1', JSON.stringify({ v: 1, profile: { name: '', partySize: 2 }, stays: [], flights: [], items: { 'sample-dinner-assagao': { booking } }, theme: 'system' }))
+  })
+  await page.goto('/goa/place/sample-dinner-assagao/')
+  await page.getByRole('button', { name: 'WhatsApp' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Book on WhatsApp' })
+  await sheet.getByLabel('Time').fill('21:00')
+  await leaveAndReturn(page, () => sheet.getByRole('button', { name: 'Open WhatsApp' }).click())
+  await expect(question(page)).toContainText('Sample Dinner House')
+  await question(page).getByRole('button', { name: 'Yes' }).click()
+  await expect(page.getByText('Booked Sat 26 Dec, 9:00 pm, 2 people')).toBeVisible()
+})
+
 test('the question is announced: its status region is on the page before there is anything to ask', async ({ page }) => {
   await page.goto('/goa/event/sample-gig-anjuna-dec-26/')
   const region = page.getByTestId('booked-prompt')

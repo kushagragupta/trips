@@ -120,7 +120,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
     const at = bookingAt(form.date, form.time.slice(0, 5))
     if (name !== state.profile.name || people !== state.profile.partySize) update(s => setProfile(s, { name, partySize: people }))
     if (opens && number && message) {
-      const kept = setPending({ id: item.id, at, partySize: people })
+      const kept = setPending({ id: item.id, at, partySize: people, over: state.items[item.id]?.booking?.at })
       window.open(whatsappUrl(number, message), '_blank', 'noopener,noreferrer')
       if (!kept) {
         setUnkept(true) // the sheet stays open, with what was typed, to be saved once the venue confirms

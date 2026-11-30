@@ -1,11 +1,11 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import { getEvent, getPlace } from '@/lib/data'
-import { clearPending, readPending, type Pending } from '@/lib/pending'
+import { bookedSince, clearPending, readPending, type Pending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setDone, toggleSaved } from '@/lib/store'
 import { fmtDay, fmtTime, goaClock, tripDay } from '@/lib/time'
-import { update, useStore } from '@/lib/use-store'
+import { snapshot, update, useStore } from '@/lib/use-store'
 import { BookingSheet } from './booking-sheet'
 import { Mark, markOf } from './mark'
 import { PILL } from './pill'
@@ -30,11 +30,13 @@ export function refocus(...targets: (() => Element | null | undefined)[]) {
 /**
  * Asks "Mark as booked?" when the visitor comes back from WhatsApp, a booking page or a ticket page.
  * One per screen, for whichever item the question was raised for, so it does not hang on a row that a mode switch,
- * a re-rank or a closed map panel takes away. The record stays until it is answered.
+ * a re-rank or a closed map panel takes away. The record stays until it is answered, or until the item is booked
+ * another way (Mark booked, Yes on another screen, another tab), after which it is not asked again.
  * A bar above the tabs, so it is seen wherever the page was left scrolled. It is drawn inside a status region that is
  * on the page from the start, so a screen reader announces the question when it arrives.
  */
 export function BookedPrompt() {
+  const { items } = useStore()
   const [pending, setPending] = useState<Pending | null>(null)
   const [sheet, setSheet] = useState<Item | null>(null)
   // Where the visitor was when the question came: focus goes back there once it is answered.
@@ -45,8 +47,9 @@ export function BookedPrompt() {
     const check = () => {
       if (document.visibilityState !== 'visible') return
       const found = readPending()
-      if (found && !itemOf(found.id)) clearPending() // an item the content no longer holds
-      if (!found || !itemOf(found.id)) return
+      if (!found) return
+      // An item the content no longer holds, or one booked since: nothing to ask.
+      if (!itemOf(found.id) || bookedSince(found, snapshot().items)) return clearPending()
       if (!region.current?.contains(document.activeElement)) was.current = document.activeElement
       setPending(found)
     }
@@ -55,6 +58,12 @@ export function BookedPrompt() {
     document.addEventListener('visibilitychange', check)
     return () => document.removeEventListener('visibilitychange', check)
   }, [])
+
+  // Booked another way while the question is up: it goes, and its record with it (removing it twice does no harm).
+  if (pending && bookedSince(pending, items)) {
+    setPending(null)
+    clearPending()
+  }
 
   const item = pending ? itemOf(pending.id) : undefined
   const back = (id: string) => refocus(() => was.current, () => document.querySelector(`main a[href*="/${id}/"]`))

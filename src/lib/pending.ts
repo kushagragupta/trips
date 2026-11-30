@@ -1,8 +1,13 @@
 /**
  * A booking the visitor left the app to make (WhatsApp, a booking page, a ticket page) and has not confirmed yet.
  * `at` is known when the booking sheet asked for it first; a tap on Book or Tickets leaves it out.
+ * `over` is the time the item was already booked for when it was raised, if it was.
  */
-export type Pending = { id: string; at?: string; partySize?: number }
+export type Pending = { id: string; at?: string; partySize?: number; over?: string }
+
+/** The item's booking is not the one it had when the question was raised: it was booked another way since, so it is not asked. */
+export const bookedSince = (pending: Pending, items: Record<string, { booking?: { at: string } }>) =>
+  items[pending.id]?.booking?.at !== pending.over
 
 type Store = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>
 
