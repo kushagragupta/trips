@@ -1,5 +1,6 @@
 'use client'
-import { useState, type ReactNode } from 'react'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useRef, useState, type ReactNode, type Ref } from 'react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
@@ -8,11 +9,11 @@ import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase
 import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { PILL } from './action-bar'
-import { Empty } from './browse-parts'
+import { Empty, setQuery } from './browse-parts'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
 import { Notices } from './notices'
-import { BookedPrompt } from './status-controls'
+import { BookedPrompt, refocus } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
@@ -30,9 +31,9 @@ function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) 
   )
 }
 
-function Rows({ rows, now, lead, label }: { rows: Row[]; now: Date; lead?: boolean; label?: string }) {
+function Rows({ rows, now, lead, label, ref }: { rows: Row[]; now: Date; lead?: boolean; label?: string; ref?: Ref<HTMLElement> }) {
   return (
-    <section aria-label={label} className="mx-5 divide-y-[1.5px] divide-line">
+    <section ref={ref} aria-label={label} className="mx-5 divide-y-[1.5px] divide-line">
       {rows.map((row, i) => (
         <ItemRow key={row.id} row={row} now={now} lead={lead && i === 0} />
       ))}
@@ -44,12 +45,70 @@ const ListLabel = ({ children }: { children: ReactNode }) => (
   <p className="mx-5 mt-6 border-b-[1.5px] border-ink pb-2 text-sm font-bold">{children}</p>
 )
 
+const MODES: Mode[] = ['now', 'near', 'tonight', 'tomorrow']
+type View = { mode: Mode; more: boolean }
+
+/**
+ * The mode and "Show more" are kept in the address, as Saved and Map keep their views, so Back from a row's page returns
+ * to the same list. A tap shows at once and the address follows; the address leads when something else changes it:
+ * Back, or a tap on the Now tab.
+ */
+function useView(): [View, (view: View) => void] {
+  const params = useSearchParams()
+  const inAddress: View = { mode: MODES.find(m => m === params.get('show')) ?? 'now', more: params.get('more') === '1' }
+  const key = `${inAddress.mode} ${inAddress.more}`
+  const [view, setView] = useState(inAddress)
+  const [seen, setSeen] = useState(key)
+  if (key !== seen) {
+    setSeen(key)
+    setView(inAddress)
+  }
+  const set = (next: View) => {
+    setView(next)
+    setQuery({ show: next.mode === 'now' ? null : next.mode, more: next.more ? '1' : null })
+  }
+  return [view, set]
+}
+
 /** The screen, with the one "Mark as booked?" question it asks for whichever item it was raised for. */
 export function NowScreen() {
   return (
     <>
-      <Now />
+      {/* The screen reads the address, so the exported page holds the loading shape until the browser takes over. */}
+      <Suspense fallback={<NowLoading />}>
+        <Now />
+      </Suspense>
       <BookedPrompt />
+    </>
+  )
+}
+
+/** The header and the shape of three rows, until the clock and the address have been read. */
+function NowLoading() {
+  return (
+    <>
+      <Notices />
+      <Header />
+      <div aria-busy="true">
+        <p role="status" className="sr-only">
+          Loading
+        </p>
+        <div className="mt-1 aspect-[390/124]" />
+        <div className="mx-5 h-11 rounded-full border-[1.5px] border-line" />
+        <div className="mx-5 mt-1 divide-y-[1.5px] divide-line">
+          {[0, 1, 2].map(i => (
+            <div key={i} className="grid grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5 py-3.5">
+              <div className="h-9 w-16 rounded-full bg-ink/10" />
+              <div>
+                <div className="h-6 w-4/5 rounded-full bg-ink/10" />
+                <div className="mt-2.5 h-3.5 rounded-full bg-ink/10" />
+                <div className="mt-2 h-3.5 w-2/3 rounded-full bg-ink/10" />
+                <div className="mt-3.5 h-9 w-3/4 rounded-full border-[1.5px] border-line" />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
     </>
   )
 }
@@ -57,43 +116,16 @@ export function NowScreen() {
 function Now() {
   const state = useStore()
   const now = useClock()
-  const [mode, setMode] = useState<Mode>('now')
+  const [{ mode, more }, setView] = useView()
   const [asked, setAsked] = useState(false)
-  const [more, setMore] = useState(false)
+  const list = useRef<HTMLElement>(null)
   const asking = mode === 'near' || asked
   const where = useWhere(state, now, asking)
   const blocked = useLocationBlocked(asking)
 
   const notices = <Notices />
 
-  if (!now) {
-    return (
-      <>
-        {notices}
-        <Header />
-        <div aria-busy="true">
-          <p role="status" className="sr-only">
-            Loading
-          </p>
-          <div className="mt-1 aspect-[390/124]" />
-          <div className="mx-5 h-11 rounded-full border-[1.5px] border-line" />
-          <div className="mx-5 mt-1 divide-y-[1.5px] divide-line">
-            {[0, 1, 2].map(i => (
-              <div key={i} className="grid grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5 py-3.5">
-                <div className="h-9 w-16 rounded-full bg-ink/10" />
-                <div>
-                  <div className="h-6 w-4/5 rounded-full bg-ink/10" />
-                  <div className="mt-2.5 h-3.5 rounded-full bg-ink/10" />
-                  <div className="mt-2 h-3.5 w-2/3 rounded-full bg-ink/10" />
-                  <div className="mt-3.5 h-9 w-3/4 rounded-full border-[1.5px] border-line" />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </>
-    )
-  }
+  if (!now) return <NowLoading />
 
   const clock = goaClock(now)
   const stage = phase(now, META)
@@ -195,22 +227,24 @@ function Now() {
       </Header>
       <SunArc sunrise={sun.sunrise} sunset={sun.sunset} nowMin={nowMin} pins={pins} />
       <div className="mx-5 mb-1">
-        <ModeSwitch
-          value={mode}
-          onChange={m => {
-            setMode(m)
-            setMore(false)
-          }}
-        />
+        <ModeSwitch value={mode} onChange={m => setView({ mode: m, more: false })} />
       </div>
       {shown.length ? (
-        <Rows rows={shown} now={rowNow} lead />
+        <Rows ref={list} rows={shown} now={rowNow} lead />
       ) : (
         <Empty>Nothing fits right now.</Empty>
       )}
       {!more && rest > 0 ? (
         <div className="mx-5 border-t-[1.5px] border-line pt-3.5">
-          <button type="button" className={`${PILL.lg} ${PILL.line} w-full`} onClick={() => setMore(true)}>
+          <button
+            type="button"
+            className={`${PILL.lg} ${PILL.line} w-full`}
+            onClick={() => {
+              setView({ mode, more: true })
+              // The button goes once it is used, so focus moves to the first row it revealed.
+              refocus(() => list.current?.querySelectorAll('h2 a')[3])
+            }}
+          >
             Show {rest} more
           </button>
         </div>
