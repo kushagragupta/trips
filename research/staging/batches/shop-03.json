@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "panjim-municipal-market",
+    "name": "Panjim Market",
+    "category": "shop",
+    "tags": [
+      "market",
+      "local-goods",
+      "souvenir",
+      "budget",
+      "crowded"
+    ],
+    "area": "panjim",
+    "lat": 15.49953,
+    "lng": 73.8224,
+    "tier": 2,
+    "why": "Panjim's daily central bazaar for cashews, Goan spice masalas and everyday goods, with Christmas decor stalls in season.",
+    "tips": [
+      "Buy cashews at the big cashew shops here; a Goa travel writer rates their range and prices.",
+      "Pick up vindaloo, cafreal and recheado masala mixes to cook Goan dishes at home.",
+      "In December the main market and the lane beside it cover most Christmas decor on a budget."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 75,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Panjim%20Market%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1grdwng/",
+          "note": "A local's tip for cheap Christmas decor: the main market and the lane next to it."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/your-guide-to-goas-coolest-flea-markets-and-what-to-buy-there",
+          "note": "Daily market by the fish market: clothes, homeware, books, bakes, sweets and street snacks."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
+          "note": "City guide lists local fruit and veg, cashews, accessories, small furniture and souvenirs."
+        },
+        {
+          "source": "web",
+          "url": "https://inditales.com/top-goa-souvenirs-shopping-in-goa/",
+          "note": "A Goa travel writer's pick for cashews, with Mario Miranda merchandise sold nearby."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+          "note": "Suggested, with Mapusa's Friday market, for Goan spice mixes."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1323657968",
+        "hours": "https://www.openstreetmap.org/way/1323657968"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "pascoal-mapusa",
+    "name": "Pascoal Bakery",
+    "category": "shop",
+    "tags": [
+      "dessert",
+      "goan",
+      "local-goods",
+      "budget"
+    ],
+    "area": "mapusa",
+    "lat": 15.60251,
+    "lng": 73.81263,
+    "tier": 2,
+    "why": "Mapusa bakery that locals name for traditional Goan sweets such as bebinca and dodol, an easy stop for edible gifts.",
+    "tips": [
+      "Ask for bebinca and dodol, the two sweets locals name it for.",
+      "It also makes bolinhas, doce and sannas."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 20,
+    "hours": null,
+    "price": 1,
+    "priceNote": "About Rs 450 for two, per a 2024 Slurrp listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pascoal%20Bakery%2C%20Duler%20Ground%20Road%2C%20Mapusa%2C%20Goa",
+      "phone": "+919850464230"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+          "note": "Named among the dependable Mapusa shops for bebinca and dodol."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+          "note": "Recommended three times in a thread on North Goa's best bebinca and dodol."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12918587393",
+        "price": "https://www.slurrp.com/article/top-10-spots-to-have-bebinca-in-goa-as-recommended-by-local-foodies-1703072035568",
+        "contact": "https://www.slurrp.com/article/top-10-spots-to-have-bebinca-in-goa-as-recommended-by-local-foodies-1703072035568"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "wendell-rodricks-panjim",
+    "name": "Wendell Rodricks Design Space",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "heritage",
+      "splurge"
+    ],
+    "area": "panjim",
+    "lat": 15.49421,
+    "lng": 73.81741,
+    "tier": 2,
+    "why": "The late designer's house-boutique in Campal, known for organic, naturally dyed clothing and revived Kunbi weave saris.",
+    "tips": [
+      "Look for Kunbi saris, the revived Goan tribal weave; they cost more here than coarser village versions.",
+      "Opening hours are not published, so check with the label before going.",
+      "The label also lists Goa stockists at Como Designers Collective in Pilerne and at Antares in Vagator."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Wendell%20Rodricks%20Design%20Space%2C%20Campal%2C%20Panaji%2C%20Goa",
+      "website": "https://www.wendellrodricks.com/i/wendell-rodricks-design-space",
+      "instagram": "https://www.instagram.com/wendellrodrickslabel/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook entry: designer clothes in organic, naturally dyed fabrics at fair prices, in Campal."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+          "note": "The designer's Panjim store, suggested for Kunbi saris."
+        },
+        {
+          "source": "web",
+          "url": "https://inditales.com/top-goa-souvenirs-shopping-in-goa/",
+          "note": "Where to find fine Kunbi saris, though pricier than village versions."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1156762018"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "casa-jaali",
+    "name": "Jaali Boutique",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "local-goods",
+      "quiet",
+      "sunset-view"
+    ],
+    "area": "patnem",
+    "lat": 14.99969,
+    "lng": 74.034,
+    "tier": 2,
+    "why": "Patnem boutique in a Portuguese-style house selling Goa-made clothing, jewellery and home pieces, plus its own linen line.",
+    "tips": [
+      "A second Jaali shop in Agonda sells its own linen, cotton and satin line.",
+      "Stay for a drink at the sea-view kitchen at Casa Jaali; two guides single out its sunset cocktails.",
+      "Find it on the rocky headland at the south end of Patnem beach."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Jaali%2C%20Patnem%2C%20Goa",
+      "phone": "+919309591796",
+      "website": "https://jaaliboutique.com/",
+      "instagram": "https://www.instagram.com/jaali.jaali"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vwsxz5/food_reccsthings_to_do_near_palolem_beach/",
+          "note": "Suggested as a quiet cafe near Palolem."
+        },
+        {
+          "source": "web",
+          "url": "https://blog.lohono.com/south-goas-best-boutique-stores/",
+          "note": "Relaxed Patnem boutique for Goa-made clothes, jewellery and small home pieces with a slow-fashion bent."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-stores-south-goa",
+          "note": "Two shops, Patnem and Agonda; the Patnem one sits in a Portuguese-style house."
+        },
+        {
+          "source": "web",
+          "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+          "note": "Recommended for handmade, earthy things to take home."
+        },
+        {
+          "source": "web",
+          "url": "https://unsobered.com/best-bars-in-south-goa-for-sunset-drinks",
+          "note": "A quieter sunset spot for cocktails and gin drinks."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/5413901724",
+        "hours": "https://lbb.in/goa/best-stores-south-goa",
+        "contact": "https://jaaligoa.com/casa-jaali"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "farmers-market-navelim",
+    "name": "Goan Farmers Market",
+    "category": "shop",
+    "tags": [
+      "market",
+      "local-goods",
+      "goan",
+      "hidden-gem"
+    ],
+    "area": "margao",
+    "lat": 15.25659,
+    "lng": 73.96642,
+    "tier": 2,
+    "why": "A small Navelim store for Goan farm produce, homemade pantry goods and seasonal cashews, sold close to the growers.",
+    "tips": [
+      "Look for small-grower cashews, roasted over fire, in season from about March.",
+      "Shelves also carry farm eggs, honey, coconut oil, pickles, plants and eco-friendly household items."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goan%20Farmers%20Market%2C%20Navelim%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/19dm99b/",
+          "note": "Small shop selling fire-roasted cashews packed for growers; seasonal from about March."
+        },
+        {
+          "source": "web",
+          "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+          "note": "Organic, sustainably grown produce sold from a house in Navelim."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4229438713"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "galeria-azulejos",
+    "name": "Galeria Azulejos de Goa",
+    "category": "shop",
+    "tags": [
+      "souvenir",
+      "heritage",
+      "local-goods"
+    ],
+    "area": "panjim",
+    "lat": 15.50077,
+    "lng": 73.82892,
+    "tier": 2,
+    "why": "A gallery shop in Panjim selling hand-painted, Portuguese-style azulejo tiles, a giftable piece of Goa's colonial craft.",
+    "tips": [
+      "It faces the Captain of Ports jetty on Dayanand Bandodkar Marg.",
+      "Beyond tiles, the gallery also sells handmade jewellery and art."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Galeria%20Azulejos%20de%20Goa%2C%20Panaji%2C%20Goa",
+      "phone": "+919822976867"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "Heritage house in Panaji where hand-painted Portuguese-style tiles are shown and sold."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+          "note": "Blue-and-white azulejo tiles from a shop opposite the Captain of Ports jetty."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4551090290",
+        "contact": "https://lbb.in/places/Galeria-Azulejos-De-Goa-panjim-e501ae"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "gandhi-market-margao",
+    "name": "Gandhi Market",
+    "category": "shop",
+    "tags": [
+      "market",
+      "local-goods",
+      "crowded",
+      "budget"
+    ],
+    "area": "margao",
+    "lat": 15.27135,
+    "lng": 73.95985,
+    "tier": 2,
+    "why": "Margao's crowded working bazaar for produce, cashews, baskets and made-to-order shoes, with old Portuguese-era shop names.",
+    "tips": [
+      "One local buys cashews only here; compare a few stalls first.",
+      "It sits a little past Margao's New Market; follow the smell of rose tea at the entrance."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Gandhi%20Market%2C%20Margao%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/158d1nm/",
+          "note": "A local says it is the only place they buy cashews."
+        },
+        {
+          "source": "web",
+          "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+          "note": "Called South Goa's oldest market: clothes, homeware, baskets, jewellery, custom shoes and bags."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/322213261"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "kramonde-margao",
+    "name": "Kramonde",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "christmas",
+      "splurge"
+    ],
+    "area": "margao",
+    "lat": 15.27292,
+    "lng": 73.95832,
+    "tier": 2,
+    "why": "Upmarket Margao store for home decor, tableware and gifts, with a strong Christmas decorations range in season.",
+    "tips": [
+      "Come in November or December for its Christmas decor.",
+      "It sells home pieces and gifts, not clothing."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 40,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Kramonde%2C%20Costa%20Towers%2C%20Varde%20Valaulikar%20Road%2C%20Margao%2C%20Goa",
+      "phone": "+919920427645"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://blog.lohono.com/south-goas-best-boutique-stores/",
+          "note": "Pajifond store for upmarket home decor, tableware and gifts; statement pieces, no clothes."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-stores-south-goa",
+          "note": "Margao home and gift shop: artefacts, cutlery, crockery, clocks and Christmas decor."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/local-shopping-spots-goa",
+          "note": "Design studio known for Christmas decor, with leather goods, ceramics and art prints too."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2548066557",
+        "hours": "https://lbb.in/goa/best-stores-south-goa",
+        "contact": "https://lbb.in/goa/best-stores-south-goa"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "maikai-aldona",
+    "name": "Maikai",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "hidden-gem",
+      "quiet"
+    ],
+    "area": "chorao",
+    "lat": 15.57835,
+    "lng": 73.8755,
+    "tier": 2,
+    "why": "Small-batch slow-fashion studio in Carona village making natural-fibre dresses and swimwear; visits by appointment.",
+    "tips": [
+      "Book a visit ahead: the studio opens by appointment only.",
+      "Look for the synthetic-free sports bra alongside the dresses and swimwear."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Maikai%2C%20Khursa%20Waddo%2C%20Carona%2C%20Aldona%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Slow-fashion label in Carona, Aldona: natural-fibre dresses, swimwear and a synthetic-free sports bra."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13249176047",
+        "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "pilerne-thursday-heritage-market",
+    "name": "Pilerne Thursday Heritage Market",
+    "category": "shop",
+    "tags": [
+      "market",
+      "local-goods",
+      "goan",
+      "christmas",
+      "family"
+    ],
+    "area": "porvorim",
+    "lat": 15.52193,
+    "lng": 73.8124,
+    "tier": 2,
+    "why": "Weekly village market on Thursday evenings where Pilerne residents sell homemade food, sweets, crochet, plants and pottery.",
+    "tips": [
+      "Bring your own cup and plate; organisers have asked visitors to cut plastic waste.",
+      "The pre-Christmas edition adds a Santa evening and a carol contest.",
+      "Times have shifted between editions: 4 to 8pm at launch, 5 to 9pm for the 2024 Christmas market."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=St%20John%20the%20Baptist%20Church%2C%20Pilerne%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/pilerne-thursday-heritage-market-spreads-christmas-cheer/140788.html",
+          "note": "Still running in December 2025: Goan food, sweets, produce and self-help-group crafts."
+        },
+        {
+          "source": "web",
+          "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/three-must-visit-christmas-pop-up-markets-in-goa",
+          "note": "Free Christmas edition at the church in December 2024 with decor, jewellery, art and Goan food."
+        },
+        {
+          "source": "web",
+          "url": "https://www.gomantaktimes.com/my-goa/art-culture/if-its-thursday-its-time-to-head-to-the-pilerne-thursday-market",
+          "note": "Launched in November 2022 as a weekly Thursday bazaar of village-made goods."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1360227877"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "saltylulla-parra",
+    "name": "Saltylulla & Co. The Shop",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "hidden-gem"
+    ],
+    "area": "mapusa",
+    "lat": 15.57366,
+    "lng": 73.79317,
+    "tier": 2,
+    "why": "Parra concept store pairing the founder's bright tropical cotton prints with more than 25 labels run by women.",
+    "tips": [
+      "Look for the founder's own print-led maxi dresses and shirts among the guest labels."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 40,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Saltylulla%20%26%20Co%2C%20Gamma%20Waddo%2C%20Parra%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Founder's cotton tropical label shown with 25-plus women-led brands; opened in Parra in 2022."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4270043841",
+        "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "siesta-oclock",
+    "name": "Siesta o'Clock",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "local-goods"
+    ],
+    "area": "porvorim",
+    "lat": 15.54375,
+    "lng": 73.83368,
+    "tier": 2,
+    "why": "Printed organic-cotton shirts and dresses with Goan motifs, made in small runs and sold from the label's Socorro shop.",
+    "tips": [
+      "A smaller corner of the range sits inside Jugnu in Assagao, if Socorro is out of the way."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 40,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Siesta%20o%27Clock%2C%20Vista%20de%20Paix%2C%20Socorro%2C%20Goa",
+      "whatsapp": "918527610220",
+      "website": "https://www.siestaoclock.com/",
+      "instagram": "https://instagram.com/siestaoclock"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Small-run organic-cotton prints with Goan motifs by two former journalists; also a corner at Jugnu, Assagao."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/14191221398",
+        "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+        "contact": "https://www.siestaoclock.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "sosas-panjim",
+    "name": "Sosa's",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "splurge"
+    ],
+    "area": "panjim",
+    "lat": 15.49824,
+    "lng": 73.83268,
+    "tier": 2,
+    "why": "Long-running Panjim boutique stocking Goan and Indian designers: resort wear, gowns, sarongs, menswear and jewellery.",
+    "tips": [
+      "Look for pieces by Goan designer Savio Jon.",
+      "It sits opposite the footbridge near Rua de Ourem, on the edge of Fontainhas."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 40,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sosa%27s%2C%20Rua%20de%20Ourem%2C%20Panaji%2C%20Goa",
+      "phone": "+918322228063",
+      "instagram": "https://www.instagram.com/sosasgoa/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook entry: Rua de Ourem boutique carrying Goan designers including Savio Jon."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
+          "note": "Two-decade-old boutique for Indian designers: gowns, resort and beachwear, menswear, jewellery."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1155877319",
+        "hours": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
+        "contact": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "whim-assagao",
+    "name": "Whim",
+    "category": "shop",
+    "tags": [
+      "boutique"
+    ],
+    "area": "assagao",
+    "lat": 15.59487,
+    "lng": 73.77813,
+    "tier": 2,
+    "why": "Assagao shop for a decade-old label's playful, Korean-influenced cuts: bright shirts, bubble-hem dresses, roomy trousers.",
+    "tips": [
+      "It stays open until 9pm daily, so it fits after a beach afternoon."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 40,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Whim%2C%20Assagao%20Road%2C%20Assagao%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Ten-year-old label made in India with Korean-influenced shapes; open daily into the evening."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1386489656",
+        "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "shamana-spa-grand-hyatt",
+    "name": "Shamana Spa at Grand Hyatt Goa",
+    "category": "wellness",
+    "tags": [
+      "spa",
+      "splurge",
+      "couples",
+      "quiet"
+    ],
+    "area": "dona-paula",
+    "lat": 15.4515,
+    "lng": 73.85134,
+    "tier": 2,
+    "why": "The Grand Hyatt's resort spa on Bambolim bay, which Panjim locals name as their safe, polished pick for a proper massage.",
+    "tips": [
+      "Couples suites are available, which is why a couples-spa roundup lists it.",
+      "If you hold a Hyatt or hotel club membership, ask about member rates; one local says the discount is large.",
+      "Open 9 am to 9 pm daily; call or email the spa desk to book a slot."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shamana%20Spa%2C%20Grand%20Hyatt%20Goa%2C%20Bambolim%2C%20Goa",
+      "phone": "+918326634175",
+      "website": "https://www.hyatt.com/en-US/spas/Shamana-Spa/home",
+      "instagram": "https://www.instagram.com/grandhyattgoa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1xbl3h4/any_locals_know_a_genuinely_good_massage_place_in/",
+          "note": "A local's second choice after Snip in Panjim is the Grand Hyatt spa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1ucb1wh/need_genuine_spa_options_in_goa/",
+          "note": "A local rates it good and says hotel club members get a sizeable discount."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripoto.com/trip/indulge-in-these-10-romantic-spas-in-goa-for-couples-61923096db111.amp",
+          "note": "Couples-spa roundup pick, citing many treatment rooms with couples suites and pools."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1020907799",
+        "hours": "https://www.hyatt.com/en-US/spas/Shamana-Spa/contact",
+        "contact": "https://www.hyatt.com/en-US/spas/Shamana-Spa/contact"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "all-india-institute-of-ayurveda-goa",
+    "name": "All India Institute of Ayurveda, Goa",
+    "category": "wellness",
+    "tags": [
+      "quiet",
+      "solo"
+    ],
+    "area": "siolim",
+    "lat": 15.68849,
+    "lng": 73.83459,
+    "tier": 2,
+    "why": "A central government Ayurveda hospital near Mopa, for a doctor-led treatment rather than a spa-style oil massage.",
+    "tips": [
+      "Start with a consultation in the outpatient department; therapies such as panchakarma are prescribed there, not booked like a spa.",
+      "Outpatients are seen on weekday mornings and afternoons and on Saturday mornings, with tokens handed out first, so arrive early.",
+      "It is on the airport road at Dhargal, well inland from the beaches, so plan the drive."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "13:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=All%20India%20Institute%20of%20Ayurveda%2C%20Dhargal%2C%20Goa",
+      "phone": "+918322918205",
+      "website": "https://aiiagoa.org/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1jdz566/any_reputed_ayurvedic_massage_in_north_goa/",
+          "note": "Suggested for medical rather than spa-style Ayurveda: a central government institute near Mopa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p6nwmk/looking_for_villaretreat_center_in_goa_for_yoga/",
+          "note": "Put forward as a known institute where Ayurveda sessions can be booked."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1127335985",
+        "hours": "https://aiiagoa.org/out-patient-department-opd-charges/",
+        "contact": "https://aiiagoa.org/contact-us/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "andaz-arambol",
+    "name": "Andaz Arambol",
+    "category": "wellness",
+    "tags": [
+      "yoga",
+      "solo",
+      "groups"
+    ],
+    "area": "arambol",
+    "lat": 15.68308,
+    "lng": 73.718885,
+    "tier": 2,
+    "why": "An inland Arambol party hostel that also runs yoga sessions, named by locals for a class and for mixing work with yoga.",
+    "tips": [
+      "Ask at the desk for the yoga timetable; sessions are part of the hostel's activities, not a separate studio.",
+      "It sits on Temple Road, inland, so it is a short ride rather than a walk from Arambol beach.",
+      "One commenter recommends it for remote workers who want yoga and meditation on site."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Andaz%20Arambol%2C%20Arambol%2C%20Goa",
+      "phone": "+918999541081"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nomvtj/looking_for_yoga_class_near_arambol_beach/",
+          "note": "The only concrete reply to a visitor after a yoga class near Arambol beach in October."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uwwbwi/can_anyone_suggest_best_place_to_work_from_goa/",
+          "note": "Named as a place to work remotely with yoga and meditation alongside."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/6539965/andaz-arambol-247",
+        "contact": "https://wanderlog.com/place/details/6539965/andaz-arambol-247"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "blue-terra-spa",
+    "name": "Blue Terra Spa, Calangute",
+    "category": "wellness",
+    "tags": [
+      "spa",
+      "family",
+      "groups"
+    ],
+    "area": "calangute",
+    "lat": 15.53387,
+    "lng": 73.76401,
+    "tier": 2,
+    "why": "A clean, above-board massage spa on the Aguada road, put forward by locals as a safe choice in a belt known for upselling.",
+    "tips": [
+      "The other Goa branch is in Panjim on St Inez Road, where a local says the packages are good value.",
+      "The brand advertises a discount for booking ahead, so call before walking in.",
+      "One visitor calls it family-friendly, with no pressure to add extras."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Blue%20Terra%20Spa%2C%20Calangute%2C%20Goa",
+      "phone": "+917303619445",
+      "website": "https://blueterra.in/goa/",
+      "instagram": "https://www.instagram.com/blueterraspa/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s33zfp/extortion_scam_in_spa/",
+          "note": "In a spa-scam thread, suggested for Calangute as hygienic, family-suitable and free of shady upselling."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1xbl3h4/any_locals_know_a_genuinely_good_massage_place_in/",
+          "note": "A local points to the Panaji branch for its reasonably priced packages."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/765754104",
+        "hours": "https://www.mappls.com/4edp06",
+        "contact": "https://blueterra.in/goa/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "gaia-fit-lab-morjim",
+    "name": "Gaia Fit Lab at Home of Gaia",
+    "category": "wellness",
+    "tags": [
+      "yoga",
+      "solo",
+      "groups"
+    ],
+    "area": "morjim",
+    "lat": 15.6302416,
+    "lng": 73.7375163,
+    "tier": 2,
+    "why": "A jungle training space at a Morjim hostel with boxing, Muay Thai, BJJ, MMA and yoga drop-ins, open to non-guests.",
+    "tips": [
+      "Drop-in sessions include the pool; message on WhatsApp first, as the timetable shifts through the season.",
+      "Yoga is mid-morning, Monday to Saturday, in the open-air theatre.",
+      "A free sparring club meets on Mondays, Wednesdays and Fridays."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "Drop-in classes Rs 700 to 1,000 per person; gym day pass Rs 500.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Home%20of%20Gaia%2C%20Morjim%2C%20Goa",
+      "phone": "+918669369813",
+      "whatsapp": "918669369813",
+      "website": "https://www.gaiahostels.com/fitlab.html",
+      "instagram": "https://www.instagram.com/gaiafitlab"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vf34ln/10day_solo_trip_to_mandrem_looking_for/",
+          "note": "A long-stayer in Mandrem points to its yoga, MMA and boxing classes about 7 km away."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tjavjj/any_good_places_in_goa_for_people_into_fitness/",
+          "note": "A guest of the hostel describes daily Muay Thai, yoga and beach runs; possibly promotional."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.hostelworld.com/hostels/p/336888/home-of-gaia/",
+        "hours": "https://www.gaiahostels.com/fitlab.html",
+        "price": "https://www.gaiahostels.com/fitlab.html",
+        "contact": "https://www.gaiahostels.com/fitlab.html"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "neomis-salon",
+    "name": "Neomis Salon & Spa, Patto",
+    "category": "wellness",
+    "tags": [
+      "spa"
+    ],
+    "area": "panjim",
+    "lat": 15.49611,
+    "lng": 73.83465,
+    "tier": 2,
+    "why": "A Goan salon-and-spa chain running since 1997 that Panjim locals trust for a professional, no-nonsense massage.",
+    "tips": [
+      "Two Panjim branches, Patto and Miramar, plus Calangute, Mapusa, Margao and Ponda.",
+      "Every branch is closed on Mondays.",
+      "One local finds its massages decent but prefers Snip in Panjim."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Neomis%20Salon%20%26%20Spa%2C%20Dempo%20Towers%2C%20Patto%2C%20Panaji%2C%20Goa",
+      "phone": "+917774006503",
+      "whatsapp": "917774006591",
+      "website": "https://neomissalonandspa.com/",
+      "instagram": "https://www.instagram.com/neomis_goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xxflqu/spa/",
+          "note": "A regular calls it very professional, and a second commenter counts it among the genuine spas."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1xbl3h4/any_locals_know_a_genuinely_good_massage_place_in/",
+          "note": "Locals name the Panjim branch twice; one says the massage is fine but Snip is better."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1340224360",
+        "hours": "https://neomissalonandspa.com/",
+        "contact": "https://neomissalonandspa.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "zoya-thai-spa",
+    "name": "Zoya Thai Spa",
+    "category": "wellness",
+    "tags": [
+      "spa",
+      "groups"
+    ],
+    "area": "baga",
+    "lat": 15.5554425,
+    "lng": 73.7563963,
+    "tier": 2,
+    "why": "A plain Thai massage spot off Tito's Lane where a repeat visitor says you get the massage and nothing pushed on top.",
+    "tips": [
+      "The brand has four branches across Calangute and Baga; this one is on Tito's Lane.",
+      "Agree the price before you start; one group got a better rate by bargaining.",
+      "Most of the praise online comes from a single enthusiastic reviewer, so weigh it accordingly."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 75,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Zoya%20Thai%20Spa%2C%20Tito%27s%20Lane%2C%20Baga%2C%20Goa",
+      "phone": "+919650369804"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xxflqu/spa/",
+          "note": "A group had a straightforward massage with no extras offered, cheaper after haggling; the same user praises it in several threads."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s33zfp/extortion_scam_in_spa/",
+          "note": "Three people had an hour of deep tissue each with nothing extra suggested; same reviewer as above."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://magicpin.in/Goa/Baga/Other/Zoya-Thai-Spa/store/1a5b590",
+        "contact": "https://magicpin.in/Goa/Baga/Other/Zoya-Thai-Spa/store/1a5b590"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "aum-yoga-anjuna",
+    "name": "Aum Yoga Studio",
+    "category": "wellness",
+    "tags": [
+      "yoga",
+      "quiet"
+    ],
+    "area": "anjuna",
+    "lat": 15.58072,
+    "lng": 73.74759,
+    "tier": 2,
+    "why": "A long-running Anjuna studio teaching Iyengar-rooted Hatha and prop-based restorative yoga, with weekday drop-ins.",
+    "tips": [
+      "Weekday mornings only: Hatha first thing, then a restorative class with props.",
+      "It also runs intensives and teacher trainings, including a 100-hour course from 10 to 20 December 2026.",
+      "The studio is at Sana by Artjuna, by the Artjuna car park opposite the garden cafe."
+    ],
+    "slots": [
+      "breakfast"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "08:00",
+          "09:15"
+        ],
+        [
+          "09:45",
+          "11:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "09:15"
+        ],
+        [
+          "09:45",
+          "11:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "09:15"
+        ],
+        [
+          "09:45",
+          "11:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "09:15"
+        ],
+        [
+          "09:45",
+          "11:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "09:15"
+        ],
+        [
+          "09:45",
+          "11:00"
+        ]
+      ],
+      "6": []
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Aum%20Yoga%20Studio%2C%20Sana%20by%20Artjuna%2C%20Anjuna%2C%20Goa",
+      "phone": "+917058913869",
+      "website": "https://www.aumyoga.in/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/drop-in-yoga-classes-in-goa",
+          "note": "Drop-in listing: a teacher of more than 15 years rooted in Iyengar, with weekday Hatha and restorative classes."
+        },
+        {
+          "source": "web",
+          "url": "https://balancegurus.com/blog/top-15-drop-in-yoga-classes-in-goa",
+          "note": "Drop-in roundup: a studio running for about a decade, offering Hatha, restorative Iyengar and intensives."
+        },
+        {
+          "source": "web",
+          "url": "https://www.global-gallivanting.com/best-yoga-teacher-training-courses-yoga-retreats-goa/",
+          "note": "A 2026 yoga guide lists it as the Anjuna choice among long-established class venues."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4560482192",
+        "hours": "https://www.aumyoga.in/",
+        "contact": "https://www.aumyoga.in/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "aym-yoga-arambol",
+    "name": "AYM Yoga School, Goa",
+    "category": "wellness",
+    "tags": [
+      "yoga",
+      "budget"
+    ],
+    "area": "arambol",
+    "lat": 15.68391,
+    "lng": 73.71073,
+    "tier": 2,
+    "why": "An Arambol teacher-training school whose daily drop-ins cover pranayama, Hatha and Ashtanga, and keep going off-season.",
+    "tips": [
+      "Three drop-ins a day: meditation and pranayama at dawn, Hatha mid-morning, Ashtanga in the early evening.",
+      "The school is tucked behind Lavish restaurant in Girkarwada.",
+      "One visitor found classes running in August, when most Arambol studios were shut."
+    ],
+    "slots": [
+      "breakfast",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:45",
+          "07:45"
+        ],
+        [
+          "08:30",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "18:30"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Rs 400 a drop-in class per person.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=AYM%20Yoga%20School%2C%20Girkarwada%2C%20Arambol%2C%20Goa",
+      "phone": "+919528023387",
+      "website": "https://yogateachertraininggoa.com/",
+      "instagram": "https://www.instagram.com/aymyogaschool"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1mc0j02/yoga_classes_morjim_area/",
+          "note": "The asker found it starting Hatha, Iyengar and Ashtanga vinyasa classes in early August, rare out of season."
+        },
+        {
+          "source": "web",
+          "url": "https://balancegurus.com/blog/top-15-drop-in-yoga-classes-in-goa",
+          "note": "Drop-in roundup lists its pranayama, Ashtanga, Hatha and Iyengar classes in Arambol."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4516723189",
+        "hours": "https://yogateachertraininggoa.com/yoga-classes-in-goa/",
+        "price": "https://yogateachertraininggoa.com/yoga-classes-in-goa/",
+        "contact": "https://yogateachertraininggoa.com/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "balu-ashtanga-yoga-arambol",
+    "name": "Balu Ashtanga Yoga Shala",
+    "category": "wellness",
+    "tags": [
+      "yoga",
+      "quiet"
+    ],
+    "area": "arambol",
+    "lat": 15.68941,
+    "lng": 73.7048,
+    "tier": 2,
+    "why": "A small Arambol shala teaching traditional Ashtanga, led and Mysore style, plus short adjustment and led-series courses.",
+    "tips": [
+      "This season has a led-series course from 13 to 18 December 2026 and another in February 2027.",
+      "Returning students remember its workshops from a decade ago, and it is still teaching.",
+      "Check the shala's website for the season timetable and day rates before you turn up."
+    ],
+    "slots": [
+      "breakfast"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Balu%20Ashtanga%20Yoga%20Shala%2C%20Arambol%2C%20Goa",
+      "website": "https://baluashtangayogashala.com/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wft59x/arambol_ashtanga_teacher/",
+          "note": "A returning visitor recalls excellent Ashtanga workshops here; a reply shares the shala's current site and pin."
+        },
+        {
+          "source": "web",
+          "url": "https://balancegurus.com/blog/top-15-drop-in-yoga-classes-in-goa",
+          "note": "Drop-in roundup: a small shala for led and Mysore-style Ashtanga with day and six-day rates."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/6315442187"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "divine-retreats-arambol",
+    "name": "Divine Retreats Wellness Center",
+    "category": "wellness",
+    "tags": [
+      "spa",
+      "quiet"
+    ],
+    "area": "querim",
+    "lat": 15.71651,
+    "lng": 73.70423,
+    "tier": 2,
+    "why": "A small Arambol wellness centre built around a private mud-bath pool, paired with Tibetan sound healing.",
+    "tips": [
+      "Sessions last one to two hours, with a shower before and after and a disposable kit provided.",
+      "Skip the full bath with a fever, a fresh wound or bad knees; staff can apply the mud externally instead.",
+      "Most of the online praise comes from the centre itself, so judge it on the session."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Divine%20Retreats%20Wellness%20Center%2C%20Arambol%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1jdz566/any_reputed_ayurvedic_massage_in_north_goa/",
+          "note": "The centre's own account advertises its mud-bath therapies; promotion, not a review."
+        },
+        {
+          "source": "web",
+          "url": "https://www.gomantaktimes.com/best-of-goa/wellness/retreat-into-serene-goa-and-emerge-rejuvenated",
+          "note": "The local paper points readers to the mud-bath pool at this Arambol retreat."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13430549501"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "kalpaka-spa-palolem",
+    "name": "Kalpaka Spa",
+    "category": "wellness",
+    "tags": [
+      "spa",
+      "couples"
+    ],
+    "area": "palolem",
+    "lat": 15.01178,
+    "lng": 74.02098,
+    "tier": 2,
+    "why": "A Kerala-style Ayurvedic spa inside Palolem Beach Resort, doing shirodhara, herbal kizhi and couples massages.",
+    "tips": [
+      "Book through the spa's WhatsApp or online form before going.",
+      "Pick an Ayurvedic treatment such as shirodhara or kizhi rather than a generic oil massage.",
+      "A longer package adds a herbal steam bath and a yoga class to the massage."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Kalpaka%20Spa%2C%20Palolem%20Beach%20Resort%2C%20Palolem%2C%20Goa",
+      "phone": "+919497094115",
+      "whatsapp": "919497094115",
+      "booking": "https://form.jotform.me/82394848884477",
+      "website": "https://kalpakaspa.com/",
+      "instagram": "https://www.instagram.com/indian.spa/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1sosp67/couple_massage_in_south_goa/",
+          "note": "A couple shortlisted it for a couples massage but left before trying it, so no verdict."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripoto.com/trip/indulge-in-these-10-romantic-spas-in-goa-for-couples-61923096db111.amp",
+          "note": "The cheapest pick in a couples-spa roundup, for Ayurvedic treatments at a Palolem beach resort."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/6857211343",
+        "contact": "https://kalpakaspa.com/contact-us/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  }
+]

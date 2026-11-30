@@ -1,0 +1,1842 @@
+[
+ {
+  "id": "anand-anjuna",
+  "name": "Anand Seafood Bar & Restaurant",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "crowded"
+  ],
+  "area": "assagao",
+  "lat": 15.595797,
+  "lng": 73.760793,
+  "tier": 2,
+  "why": "Plain seafood joint on the Anjuna-Vagator road whose fish thali is the yardstick many Goa regulars measure others by.",
+  "tips": [
+   "Order the fish thali; the chicken xacuti gets praise too.",
+   "Arrive before 1pm, the lunch rush fills it fast.",
+   "Regulars are split: some say hype has made it inconsistent."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "1": [],
+   "2": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "12:30",
+     "16:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 900 for two, per District's thali guide.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Anand%20Seafood%20Bar%20%26%20Restaurant%2C%20Anjuna%2C%20Goa",
+   "phone": "+918237998363"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1g41bw1/where_can_i_find_the_best_authentic_goan_cuisine/",
+     "note": "Top-voted answer for real Goan food; a long-time regular calls its fish thali their favourite."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1rmb7kl/best_fish_thali_ive_ever_had/",
+     "note": "One regular's benchmark thali and another's favourite, while a third finds it very inconsistent now."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Fish thali stop on the main road out of Anjuna; go before 1pm because it fills up."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1tnsje9/honest_reviews_of_hype_vs_non_hype_places_in_goa/",
+     "note": "Filed under commercial thali places: decent and consistent, but toned down for visitors."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "A local advises skipping it for thali, saying it is overhyped these days."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/815707/anand-sea-food-bar--restaurant-anjuna",
+    "hours": "https://wanderlog.com/place/details/815707/anand-sea-food-bar--restaurant-anjuna",
+    "contact": "https://lbb.in/goa/anand-seafood-restaurant-bar-90b95b",
+    "price": "https://www.district.in/blog/goan-thali-spots-goa"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "antonio-31",
+  "name": "Antonio@31",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "bar",
+   "cocktails"
+  ],
+  "area": "panjim",
+  "lat": 15.49862,
+  "lng": 73.83156,
+  "tier": 2,
+  "why": "Small tapas bar on the edge of Fontainhas pairing Goan small plates with feni and kokum cocktails.",
+  "tips": [
+   "Drink the feni and kokum cocktail or the bimbli gin sour.",
+   "Small plates to try: truffle rissois and bone marrow."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Antonio%4031%2C%20Rua%2031%20de%20Janeiro%2C%20Panaji%2C%20Goa",
+   "phone": "+918380057888",
+   "instagram": "https://www.instagram.com/antonioat31/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "Included in a commenter's list of favourite restaurants."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1vqn5ec/north_goa_food_caf%C3%A9_recommendations/",
+     "note": "Listed among places whose reputation matches the experience."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1whpfrb/need_cafe_recommendations_fontainhas/pascfxk/",
+     "note": "Picked out among Fontainhas bars for a cocktail of kokum and feni."
+    },
+    {
+     "source": "web",
+     "url": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales",
+     "note": "Tavern roundup: Panjim bar matching Goan small plates to cocktails with Goan and Portuguese touches."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/13413200902",
+    "hours": "https://wanderlog.com/place/details/1125190/antonio31",
+    "contact": "https://wanderlog.com/place/details/1125190/antonio31"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "bawri",
+  "name": "Bawri",
+  "category": "eat",
+  "tags": [
+   "groups",
+   "crowded"
+  ],
+  "area": "assagao",
+  "lat": 15.59673,
+  "lng": 73.78843,
+  "tier": 2,
+  "why": "Open-flame regional Indian cooking in a big Assagao house; three stars in Culinary Culture's 2025 national ratings.",
+  "tips": [
+   "Reserve on District before going; its booking guide says tables go fast and walk-ins are not taken.",
+   "Opinion is split: critics rate it, but one Reddit thread files it under influencer hype."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 100,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "18:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "18:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": 3,
+  "priceNote": "District lists Rs 2,800 for two; EazyDiner shows about Rs 1,500.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bawri%2C%20Assagao%2C%20Goa",
+   "phone": "+919205056766",
+   "booking": "https://www.district.in/dining/goa/bawri-assagao",
+   "instagram": "https://www.instagram.com/bawriindia"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "list",
+     "url": "https://www.tribuneindia.com/news/business/celebrating-culinary-excellence-the-ultimate-star-winners-of-2025-unveiled-by-culinary-culture",
+     "note": "Given three stars, the 'very good' level, in a critic-led national restaurant rating for 2025."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "Named by a commenter as a favourite."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1me7ezn/name_the_worst_restaurantcafe_you_tried_after/",
+     "note": "Turns up in a thread about places that disappointed after influencer hype."
+    },
+    {
+     "source": "web",
+     "url": "https://www.district.in/blog/goa-restaurants-reservations",
+     "note": "Reservation guide: large open-flame restaurant where tables fill quickly and booking is expected."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/11792018488",
+    "hours": "https://wanderlog.com/place/details/7192847/bawri",
+    "contact": "https://www.district.in/dining/goa/bawri-assagao",
+    "price": "https://www.district.in/dining/goa/bawri-assagao"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "burger-factory",
+  "name": "Burger Factory, Anjuna",
+  "category": "eat",
+  "tags": [
+   "groups"
+  ],
+  "area": "anjuna",
+  "lat": 15.58585,
+  "lng": 73.74359,
+  "tier": 2,
+  "why": "Much-argued burger joint: fans still call these Goa's best burgers, while former regulars say the growing chain has slipped.",
+  "tips": [
+   "Other outlets are listed at Morjim and Dona Paula; Reddit regulars also name Nerul and rate its setting best.",
+   "The meat burgers get the praise; one commenter found the veg ones only okay.",
+   "Phone before going: listings disagree on the hours and the weekly day off."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 45,
+  "hours": null,
+  "price": 2,
+  "priceNote": "About Rs 1,100 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Burger%20Factory%2C%20Anjuna%20Mapusa%20Road%2C%20Anjuna%2C%20Goa",
+   "phone": "+919075640690",
+   "website": "https://www.facebook.com/burgerfactorygoa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "Three commenters call these the best burgers; of the outlets, Nerul then Morjim are said to have the nicest setting."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Named by three people, though one thought the vegetarian burgers were just okay."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1q5fphx/please_suggest_places_to_eat/",
+     "note": "Two ex-fans say it was once worth a long drive but is now a pricey franchise that skimps on fillings."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1me7ezn/name_the_worst_restaurantcafe_you_tried_after/",
+     "note": "Top complaint in a hype-letdown thread; an early fan says prices rose and burgers shrank."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1l2ksql/my_personal_favourites_recommendations_nightclubs/",
+     "note": "On a personal favourites list for juicy burgers in a casual setting."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/4290799295",
+    "contact": "https://wanderlog.com/place/details/745456/burger-factory",
+    "price": "https://www.eazydiner.com/goa/burger-factory-anjuna-north-goa-638245"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "cafe-chocolatti",
+  "name": "Cafe Chocolatti",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "breakfast",
+   "dessert"
+  ],
+  "area": "candolim",
+  "lat": 15.51048,
+  "lng": 73.76893,
+  "tier": 2,
+  "why": "Daytime cafe on Candolim's Fort Aguada Road that one regular calls the best breakfast in Goa, whatever you order.",
+  "tips": [
+   "Go for breakfast; it is a short walk from Candolim beach.",
+   "Check it is open first: a past visitor was unsure it still ran, and most listings show Tuesday off."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "1": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "2": [],
+   "3": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "4": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "5": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "6": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,000 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Chocolatti%2C%20Fort%20Aguada%20Road%2C%20Candolim%2C%20Goa",
+   "phone": "+919326112006"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1rwxulu/just_found_the_best_breakfast_in_goa/",
+     "note": "A commenter rates it the best breakfast regardless of what you pick."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1p7d3x4/looking_for_good_beachside_caf%C3%A9s_for_breakfast/",
+     "note": "On the main Candolim road, walkable from the beach; was good, but confirm it is still open."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2639990508",
+    "hours": "https://wanderlog.com/place/details/58202",
+    "contact": "https://wanderlog.com/place/details/58202",
+    "price": "https://www.eazydiner.com/goa/cafe-chocolatti-candolim-north-goa-638370"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "cafe-jazz-candolim",
+  "name": "Cafe Jazz",
+  "category": "eat",
+  "tags": [
+   "live-music",
+   "bar",
+   "late-night"
+  ],
+  "area": "candolim",
+  "lat": 15.51588,
+  "lng": 73.76819,
+  "tier": 2,
+  "why": "Candolim bar-restaurant where the nightly live band is the draw; commenters rate the music well above the food.",
+  "tips": [
+   "Come for drinks and the band rather than a full meal; the food is called average.",
+   "Find it opposite Delfino's supermarket on the main Candolim road."
+  ],
+  "slots": [
+   "dinner",
+   "late"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "1": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "2": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "3": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "4": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "5": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "6": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 700 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Jazz%2C%20opposite%20Delfino%27s%2C%20Candolim%2C%20Goa",
+   "phone": "+919822587050"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1q59l29/places_in_candolim_that_arent_a_complete_rip_off/",
+     "note": "Food is average but the band is great, so it works for a drink."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Named as a pick for Candolim."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2641263646",
+    "hours": "https://wanderlog.com/place/details/2842792/cafe-jazz",
+    "contact": "https://wanderlog.com/place/details/2842792/cafe-jazz",
+    "price": "https://www.eazydiner.com/goa/cafe-jazz-candolim-north-goa-638319"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "cafe-lento",
+  "name": "Cafe Lento",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "breakfast",
+   "brunch"
+  ],
+  "area": "saligao",
+  "lat": 15.5511378,
+  "lng": 73.7891852,
+  "tier": 2,
+  "why": "Daytime cafe beside The Second House in Saligao that bakes its own sourdough; the chicken pav sandwich is the cult order.",
+  "tips": [
+   "Order the chicken pav sandwich on sourdough.",
+   "Also praised: the crab-stuffed omelette and the morning bakes."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "1": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "2": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "3": [],
+   "4": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "5": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "6": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Lento%2C%20next%20to%20The%20Second%20House%2C%20Saligao%2C%20Goa",
+   "phone": "+918208579567"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1nmgugc/need_some_recommendations_for_good_restaurant_in/",
+     "note": "Next door to Second House; the chicken pav sandwich on sourdough gets raves and the rest of the menu is rated too."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1xgnblr/looking_for_superexpensive_lowquality_eateries_to/",
+     "note": "One person lists it as overpriced; another pushes back hard and calls it genuinely good."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://lbb.in/goa/cafe-lento-goa-review",
+    "hours": "https://lbb.in/goa/cafe-lento-goa-review",
+    "contact": "https://lbb.in/goa/cafe-lento-goa-review"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "chocolate-house",
+  "name": "Chocolate House",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "breakfast",
+   "dessert"
+  ],
+  "area": "colva",
+  "lat": 15.272999,
+  "lng": 73.927275,
+  "tier": 2,
+  "why": "All-day Colva cafe that South Goa regulars send people to for burgers, omelettes and pancakes, with desserts on the side.",
+  "tips": [
+   "Burgers are the Reddit pick; omelettes and pancakes at breakfast.",
+   "Listing reviewers rate the cheesecake and hot chocolate."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "dinner"
+  ],
+  "durationMin": 45,
+  "hours": {
+   "0": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "1": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "2": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "3": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "4": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "5": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ],
+   "6": [
+    [
+     "08:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chocolate%20House%2C%20Colva%2C%20Goa",
+   "phone": "+919579135505",
+   "website": "https://www.facebook.com/chocolatehousecolva/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1r3vdln/best_food_in_south_goa/",
+     "note": "Recommended for burgers; a second commenter likes its omelettes and pancakes."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1stclxj/restaurant_recommendations/",
+     "note": "Put forward as the burger option."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/2021580",
+    "hours": "https://wanderlog.com/place/details/2021580",
+    "contact": "https://wanderlog.com/place/details/2021580"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "cinnamon-benaulim",
+  "name": "Cinnamon",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "breakfast",
+   "brunch"
+  ],
+  "area": "benaulim",
+  "lat": 15.259797,
+  "lng": 73.926558,
+  "tier": 2,
+  "why": "Benaulim Beach Road cafe named in two threads for breakfast; eggs Benedict and the big breakfast plate are the usual orders.",
+  "tips": [
+   "Go for breakfast: eggs Benedict or the Cinnamon Big Breakfast.",
+   "It opens at 7:30am and moves on to burgers and steak later in the day."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "1": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "2": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "3": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "4": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "5": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "6": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "Rs 1,050 for two, per magicpin.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cinnamon%2C%20Benaulim%20Beach%20Road%2C%20Benaulim%2C%20Goa",
+   "phone": "+917448083862",
+   "website": "https://www.facebook.com/cinnamon.benaulim/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1r3vdln/best_food_in_south_goa/",
+     "note": "Chosen as the breakfast stop in a South Goa food rundown."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1stclxj/restaurant_recommendations/",
+     "note": "Recommended for breakfast."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/2852059",
+    "hours": "https://magicpin.in/Goa/Colva/Restaurant/Cinnamon/store/5740c5/",
+    "contact": "https://wanderlog.com/place/details/2852059",
+    "price": "https://magicpin.in/Goa/Colva/Restaurant/Cinnamon/store/5740c5/"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "coastal-tawa",
+  "name": "The Coastal Tawa",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood"
+  ],
+  "area": "margao",
+  "lat": 15.26873,
+  "lng": 73.96857,
+  "tier": 2,
+  "why": "Goan and Mangalorean kitchen opposite Margao railway station, named on Reddit for fish thali and as a good recent opening.",
+  "tips": [
+   "Go at lunch for the fish thali; one listing review found it sold out later in the day."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 3,
+  "priceNote": "District lists Rs 1,800 for two.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Coastal%20Tawa%2C%20opposite%20Margao%20Railway%20Station%2C%20Margao%2C%20Goa",
+   "phone": "+917058601255"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1uyv4ku/on_a_quest_to_find_the_best_fish_thali/",
+     "note": "Put forward for fish thali in South Goa."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1nal6dg/my_honest_take_on_restaurants_around_margao/",
+     "note": "A commenter counts it among the good newer restaurants around Margao."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/12598770901",
+    "hours": "https://yappe.in/goa/margao/the-coastal-tawa/1255818",
+    "contact": "https://www.district.in/dining/goa/the-coastal-tawa-3-margao",
+    "price": "https://www.district.in/dining/goa/the-coastal-tawa-3-margao"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "cotinga",
+  "name": "Cafe Cotinga",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "couples",
+   "quiet"
+  ],
+  "area": "assagao",
+  "lat": 15.58866,
+  "lng": 73.76461,
+  "tier": 2,
+  "why": "Cafe-restaurant inside The Tamarind hotel, opposite St Michael's Church in Anjuna, suggested for a quiet romantic dinner.",
+  "tips": [
+   "Phone to check hours; listings disagree on when it closes."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": 2,
+  "priceNote": "About Rs 1,200 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Cotinga%2C%20The%20Tamarind%20Hotel%2C%20Anjuna%2C%20Goa",
+   "phone": "+918605010949"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/GoaEats/comments/1x9mor2/need_suggestions/",
+     "note": "Suggested when someone asked for a quiet, romantic dinner."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1qm9xzv/caf%C3%A9_suggestions_in_north_goa/",
+     "note": "Named in a list of North Goa cafe suggestions."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/12258231925",
+    "contact": "https://lbb.in/places/Cafe-Cotinga-anjuna-730cd5",
+    "price": "https://www.eazydiner.com/goa/cotinga-anjuna-north-goa-639474"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "de-candolim-deck",
+  "name": "De Candolim Deck",
+  "category": "eat",
+  "tags": [
+   "seafood",
+   "goan",
+   "late-night"
+  ],
+  "area": "candolim",
+  "lat": 15.51317,
+  "lng": 73.76865,
+  "tier": 2,
+  "why": "Main-road Candolim restaurant that regulars keep on their dinner lists, broad on Goan seafood and busy well past midnight.",
+  "tips": [
+   "Listing reviewers pick the Goan seafood: kingfish tawa fry, squid recheado, fish curry rice.",
+   "Reviews describe it lively around 1am; confirm the hours by phone."
+  ],
+  "slots": [
+   "dinner",
+   "late"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=De%20Candolim%20Deck%2C%20Candolim%2C%20Goa",
+   "phone": "+918956545246"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Chosen as a dinner spot."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "Appears in a commenter's list of favourites."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2641263672",
+    "contact": "https://wanderlog.com/place/details/766214/de-candolim-deck-restaurant--bar"
+   },
+   "unconfirmed": [
+    "hours",
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "dinhas",
+  "name": "Dinha's Restaurant",
+  "category": "eat",
+  "tags": [
+   "breakfast",
+   "brunch"
+  ],
+  "area": "benaulim",
+  "lat": 15.26001,
+  "lng": 73.92683,
+  "tier": 2,
+  "why": "Open-air breakfast spot on Benaulim's beach road; pancakes, omelettes and a full English are what people come for.",
+  "tips": [
+   "Order the banana pancakes or the English breakfast.",
+   "Spicing runs mild; ask if you want more heat."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "1": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "2": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "3": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "4": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "5": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "6": [
+    [
+     "07:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Dinha%27s%20Restaurant%2C%20Vasvaddo%20Beach%20Road%2C%20Benaulim%2C%20Goa",
+   "phone": "+919922787371"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1r3vdln/best_food_in_south_goa/",
+     "note": "Chosen for breakfast in a South Goa food rundown."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1stclxj/restaurant_recommendations/",
+     "note": "Recommended for breakfast."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/4299624811",
+    "hours": "https://wanderlog.com/place/details/1880705/dinhas-restaurant",
+    "contact": "https://wanderlog.com/place/details/1880705/dinhas-restaurant"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "dsilvas-miramar",
+  "name": "D'Silva Fast Food",
+  "category": "eat",
+  "tags": [
+   "street-food",
+   "goan",
+   "budget"
+  ],
+  "area": "dona-paula",
+  "lat": 15.48182,
+  "lng": 73.80901,
+  "tier": 2,
+  "why": "Takeaway counter opposite Miramar beach that locals name for cutlet pao: cheap, quick and best eaten on the sand.",
+  "tips": [
+   "Order the beef cutlet pao; the ros omelette is the other favourite.",
+   "Take it away to the beach: seating is basic and waits can be long."
+  ],
+  "slots": [
+   "day",
+   "sunset",
+   "dinner"
+  ],
+  "durationMin": 20,
+  "hours": {
+   "0": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 1,
+  "priceNote": "Cutlet bread was Rs 90 each in a 2022 Gomantak Times listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=D%27Silva%20Fast%20Food%2C%20Dr%20Jack%20de%20Sequeira%20Road%2C%20Miramar%2C%20Panaji%2C%20Goa",
+   "phone": "+919822158338"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1l2ksql/my_personal_favourites_recommendations_nightclubs/",
+     "note": "Cheap local stop for cutlet pao near Sharda Mandir school, walkable from Miramar beach."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+     "note": "Local snack counter named for its cutlets and similar bites."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/4077108691",
+    "hours": "https://wanderlog.com/place/details/2292243/dsilva-caterers-and-fast-food",
+    "contact": "https://wanderlog.com/place/details/2292243/dsilva-caterers-and-fast-food",
+    "price": "https://www.gomantaktimes.com/my-goa/places-to-eat/the-wonderful-goan-cutlet-pao"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "farmhouse-colva",
+  "name": "The Farmhouse Restaurant",
+  "category": "eat",
+  "tags": [
+   "live-music",
+   "family",
+   "groups"
+  ],
+  "area": "varca",
+  "lat": 15.243876,
+  "lng": 73.9449051,
+  "tier": 2,
+  "why": "Garden restaurant south of Benaulim with a local dinner crowd and live music; some rank it above Martin's Corner.",
+  "tips": [
+   "Go for dinner; it gets busy, with a mostly local crowd and live music.",
+   "Listing reviewers like the fish and the chicken lollipops.",
+   "Not everyone agrees: one commenter says the food has slipped a lot."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "1": [],
+   "2": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Farmhouse%20Restaurant%2C%20Varca-Margao%20Road%2C%20Benaulim%2C%20Goa",
+   "phone": "+918322770534",
+   "website": "https://www.facebook.com/thefarmhousegoa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1wbdhtj/restaurants_in_south_goa/",
+     "note": "Included in a list of good South Goa restaurants."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1o86nb0/over_hyped_restaurants/",
+     "note": "Two people prefer it to Martin's Corner, while a third says its food has gone downhill."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1whyq25/goa_trip_with_my_wife_suggestions_would_be_really/pa6f8e3/",
+     "note": "Busy at dinner, with a friendly local crowd and live music."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://yappe.in/goa/benaulim/the-farmhouse-restaurant/1150785",
+    "hours": "https://yappe.in/goa/benaulim/the-farmhouse-restaurant/1150785",
+    "contact": "https://yappe.in/goa/benaulim/the-farmhouse-restaurant/1150785"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "fishermans-cove",
+  "name": "Fisherman's Cove",
+  "category": "eat",
+  "tags": [],
+  "area": "candolim",
+  "lat": 15.51689,
+  "lng": 73.76822,
+  "tier": 2,
+  "why": "Main-road Candolim restaurant one regular calls a good bet on a strip of tourist traps; another finds it slightly overrated.",
+  "tips": [],
+  "slots": [
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": 2,
+  "priceNote": "About Rs 700 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Fisherman%27s%20Cove%2C%20Main%20Candolim%20Road%2C%20Candolim%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1q59l29/places_in_candolim_that_arent_a_complete_rip_off/",
+     "note": "Described as a reliable choice in Candolim."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/The_Internet_Said_So/comments/1gq7ohy/goa_restaurants_list/",
+     "note": "On a podcaster's Goa list, with a note that it is a little overrated."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2641263705",
+    "price": "https://www.eazydiner.com/goa/fisherman-s-cove-candolim-north-goa-639841"
+   },
+   "unconfirmed": [
+    "hours",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "fishkas",
+  "name": "Fishka Bar & Restaurant",
+  "category": "eat",
+  "tags": [
+   "seafood",
+   "goan"
+  ],
+  "area": "majorda",
+  "lat": 15.30616,
+  "lng": 73.91272,
+  "tier": 2,
+  "why": "Seafood bar-restaurant opposite Alila Diwa in Betalbatim that two threads rate above the nearby Martin's Corner.",
+  "tips": [
+   "Order the bacon-wrapped prawns, calamari and cheese garlic naan.",
+   "Parking is tight: arrive early and use the lane beside it."
+  ],
+  "slots": [
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": 2,
+  "priceNote": "About Rs 800 for two, per EazyDiner.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Fishka%20Bar%20%26%20Restaurant%2C%20Betalbatim%2C%20Goa",
+   "phone": "+919637379228"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1tp7mq6/recommendations_on_some_good_fine_dining/",
+     "note": "Said to beat Martin's Corner, which is in the same area."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1o86nb0/over_hyped_restaurants/",
+     "note": "Offered as the better choice near Martin's Corner."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/3150078430",
+    "contact": "https://lbb.in/goa/vindaloo-magic-bacon-wrapped-prawns-fish-ka-betalbatim",
+    "price": "https://www.eazydiner.com/goa/fish-ka-betalbatim-south-goa-638495"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "german-bakery-palolem",
+  "name": "German Bakery, Palolem",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "breakfast",
+   "brunch",
+   "dessert"
+  ],
+  "area": "palolem",
+  "lat": 15.0093,
+  "lng": 74.02766,
+  "tier": 2,
+  "why": "Palolem cafe on Ourem Road suggested for breakfast and brunch; breakfast platters, pancakes and strudel are the draw.",
+  "tips": [
+   "Order a breakfast platter or the pancakes; the apple strudel is the bake to try.",
+   "The coffee gets weaker reviews than the food."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "07:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=German%20Bakery%2C%20Ourem%20Road%2C%20Palolem%2C%20Goa",
+   "phone": "+918351008160"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1s5gqbt/looking_for_breakfast_spots_in_south_goa_not/",
+     "note": "Put forward for breakfast at Palolem."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
+     "note": "Recommended as a brunch stop in Palolem."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2614415392",
+    "hours": "https://wanderlog.com/place/details/1067181/german-bakery",
+    "contact": "https://wanderlog.com/place/details/1067181/german-bakery"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "girija-ghar-jewon",
+  "name": "Girija Ghar Jevon",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "hidden-gem"
+  ],
+  "area": "patnem",
+  "lat": 15.02351,
+  "lng": 74.07742,
+  "tier": 2,
+  "why": "Home-style thali kitchen in Shristhal village, inland from Palolem; the fish thali is called simple, unfussy and really tasty.",
+  "tips": [
+   "Order the fish thali.",
+   "Plan it as a lunch stop and check before the drive: the one listing found shows afternoon hours only."
+  ],
+  "slots": [
+   "day"
+  ],
+  "durationMin": 45,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Girija%20Ghar%20Jevon%2C%20Shristhal%2C%20Canacona%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1uyv4ku/on_a_quest_to_find_the_best_fish_thali/",
+     "note": "Praised as a simple thali that is not piled high yet tastes really good."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1j3gulj/thali_suggestions/",
+     "note": "Offered as a thali suggestion."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/13669512263"
+   },
+   "unconfirmed": [
+    "hours",
+    "contact",
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "hotel-samrat-saligao",
+  "name": "Cafe Samrat",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "breakfast"
+  ],
+  "area": "saligao",
+  "lat": 15.546,
+  "lng": 73.79033,
+  "tier": 2,
+  "why": "Local cafe on Chogm Road, Saligao, where residents send visitors for a Goan breakfast of bhaji, pao and ros omelette.",
+  "tips": [
+   "Order the mixed bhaji with pao or the ros omelette.",
+   "Go in the morning; locals use it for breakfast and Goan snacks."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 30,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Samrat%2C%20Chogm%20Road%2C%20Saligao%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1nccj6o/need_food_and_restaurant_recommendations_in/",
+     "note": "Two locals point here for mixed bhaji, ros omelette and Goan snacks."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Suggested for a local-style Goan breakfast."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/4288366789"
+   },
+   "unconfirmed": [
+    "hours",
+    "contact",
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "johncys",
+  "name": "Johncy Restaurant & Bar",
+  "category": "eat",
+  "tags": [
+   "beachfront",
+   "goan",
+   "seafood"
+  ],
+  "area": "benaulim",
+  "lat": 15.257408,
+  "lng": 73.919453,
+  "tier": 2,
+  "why": "Long-standing restaurant on Benaulim beach, held up as real Goan atmosphere at a fraction of the smarter places' prices.",
+  "tips": [
+   "Order the rawa-fried prawns or mussels with fish curry rice.",
+   "Butter garlic prawns and the beef roast also get named."
+  ],
+  "slots": [
+   "day",
+   "sunset",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": 2,
+  "priceNote": "Rs 1,200 for two, per magicpin.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Johncy%20Restaurant%20%26%20Bar%2C%20Benaulim%20Beach%2C%20Goa",
+   "phone": "+919822124900"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1r3vdln/best_food_in_south_goa/",
+     "note": "Picked for both lunch and dinner."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1j5hofp/what_are_some_expensive_overhyped_cafes_or_pubs/",
+     "note": "Cited as proper Goan atmosphere for far less money than the fancy spots."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-11-30",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/791432/johncy-restaurant--bar",
+    "contact": "https://wanderlog.com/place/details/791432/johncy-restaurant--bar",
+    "price": "https://magicpin.in/Goa/Benaulim/Restaurant/Johncy/store/1231c9/menu"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ }
+]

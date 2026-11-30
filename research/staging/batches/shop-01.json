@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "saturday-night-market-arpora",
+    "name": "Arpora Saturday Night Market",
+    "category": "shop",
+    "tags": [
+      "night-market",
+      "market",
+      "live-music",
+      "street-food",
+      "groups"
+    ],
+    "area": "arpora",
+    "lat": 15.56697,
+    "lng": 73.76612,
+    "tier": 1,
+    "why": "Saturday-evening bazaar of clothes, crafts and food stalls around a live stage; closer to the old flea spirit than Anjuna.",
+    "tips": [
+      "Saturdays from late afternoon, in season only (roughly November to April); in mid-November 2026 a local was unsure it had opened, so check first.",
+      "Bargain on clothes and jewellery, and save room for the food stalls and bars, where most of the evening goes.",
+      "It has its own parking, so coming by car or scooter is easiest."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Arpora%20Saturday%20Night%20Market%2C%20Arpora%2C%20Goa"
+    },
+    "signal": {
+      "score": 16,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook lists stones, art, books, clothes, food and music on Saturday nights, but warns organiser rows have moved or shut it."
+        },
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/goa/",
+          "note": "Guidebook finds it well run and fun: more commercial than Anjuna, many foreign traders, a live stage into the small hours."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xyco8i/",
+          "note": "November 2026 thread: Saturday evenings, but one reply doubted it had started yet for want of permits."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s5yl5q/",
+          "note": "Missed by regulars for free entry, good food and surprises, and rated above the Hilltop Friday market."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wkm34l/",
+          "note": "Answer to an off-season question: it runs only from November to April."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1155293983"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "anjuna-flea-market",
+    "name": "Anjuna Flea Market",
+    "category": "shop",
+    "tags": [
+      "flea-market",
+      "market",
+      "souvenir",
+      "crowded",
+      "tourist-classic"
+    ],
+    "area": "anjuna",
+    "lat": 15.57639,
+    "lng": 73.74398,
+    "tier": 1,
+    "why": "The long-running Wednesday flea market in a palm grove behind Anjuna beach, for party wear, cheap dresses, hammocks and souvenirs.",
+    "tips": [
+      "Wednesdays only, in the dry season; go in the morning, as it thins out by sunset.",
+      "Bargain firmly, and expect thin fabric: buy for the trip rather than to keep.",
+      "Coach and taxi traffic clogs the lanes all day; several locals say it is not worth a long ride from the south on its own."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Flea%20Market%2C%20Anjuna%2C%20Goa"
+    },
+    "signal": {
+      "score": 13,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook describes around a thousand Wednesday stalls, hammocks to party wear, with trance playing and a mixed crowd."
+        },
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/goa/",
+          "note": "Guidebook places it in a palm grove at the south end of the beach; good for souvenirs, bad for traffic."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x4q7ee/",
+          "note": "October 2026 reply confirms it is a Wednesday market."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1un5ell/",
+          "note": "Cheap dresses and co-ords after bargaining, but the poster found the fabric poor."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q21no7/",
+          "note": "January 2026 visitor found little worth buying; others say skip it unless you are partying nearby."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1312974191"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "mapusa-market",
+    "name": "Mapusa Municipal Market",
+    "category": "shop",
+    "tags": [
+      "market",
+      "local-goods",
+      "goan",
+      "crowded",
+      "budget"
+    ],
+    "area": "mapusa",
+    "lat": 15.58858,
+    "lng": 73.81188,
+    "tier": 1,
+    "why": "A working town market that swells each Friday with village sellers of chouris, spices, kokum, clay pots and Goan sweets.",
+    "tips": [
+      "Go on a Friday between about 8 and 11am, before the midday crush.",
+      "Buy chouris, home-ground masalas, kokum and cashews here rather than on the tourist strips.",
+      "Carry cash, watch your pockets, and ask before photographing sellers."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "18:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mapusa%20Municipal%20Market%2C%20Mapusa%2C%20Goa"
+    },
+    "signal": {
+      "score": 13,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook calls it lively and genuine: sausages, pickles, breads, sweets and cheap household goods."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o2w9k1/",
+          "note": "A visitor gave it 10/10: mostly locals, busiest mid-morning, reachable by direct bus from Candolim."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1u2r3gw/",
+          "note": "Recommended for Goan things to take home: kokum, coconut oil, sweets, chouris, dodol."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/158d1nm/",
+          "note": "Locals' way round the cashew scam: buy in Mapusa market or Panjim, not on the beach strips."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/zn6fkt/",
+          "note": "Locals' pick for Christmas shopping; Friday is the day to go."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/156504125",
+        "hours": "https://www.openstreetmap.org/way/156504125"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "literati-bookshop",
+    "name": "Literati Bookshop & Cafe",
+    "category": "shop",
+    "tags": [
+      "cafe",
+      "quiet",
+      "solo"
+    ],
+    "area": "candolim",
+    "lat": 15.531134,
+    "lng": 73.762433,
+    "tier": 1,
+    "why": "Independent bookshop and cafe in an old Goan house with a garden: new and second-hand books, a Goa shelf and regular events.",
+    "tips": [
+      "Browse the Goa section and the second-hand shelves, then sit in the garden with a coffee.",
+      "It hosts readings and a book club often, so look at what is on before you go.",
+      "Closed on Sundays."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://maps.app.goo.gl/PArTX6ygVtsUUjdD8",
+      "phone": "+917447437768",
+      "whatsapp": "917447437768",
+      "website": "https://www.literatigoa.com/",
+      "instagram": "https://www.instagram.com/literatigoa/"
+    },
+    "signal": {
+      "score": 12,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook rates it the best bookshop in the state, with a cafe and events, in Gaura Vaddo."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1d2c3dv/",
+          "note": "Liked for its big old house, friendly owner and mix of old and new books; still thanked for the tip in 2026."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1dlsm5f/",
+          "note": "Two locals add it to the list of Goa's good bookshops."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Indianbooks/comments/1c7amno/",
+          "note": "A visitor on a national books forum found it worth the stop."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/life-sunday/no-algorithm-just-aisles-goa’s-indie-bookstore-magic/147015.html",
+          "note": "Local paper marks its twentieth year, noting the Goa shelf, events and a book club open to remote members."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://lbb.in/places/Literati-Bookshop-and-Cafe-calangute-a3356a",
+        "hours": "https://www.literatigoa.com/",
+        "contact": "https://www.literatigoa.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "no-nasties",
+    "name": "No Nasties",
+    "category": "shop",
+    "tags": [
+      "boutique",
+      "local-goods"
+    ],
+    "area": "assagao",
+    "lat": 15.59753,
+    "lng": 73.78771,
+    "tier": 1,
+    "why": "Goa-born label selling organic, fair-trade cotton clothes for men, women and children from a heritage house in Assagao.",
+    "tips": [
+      "Look for the organic-cotton tees, dresses and sleepwear; prices run a little above the high street.",
+      "There is a second Goa shop in Fontainhas, Panjim (Rua de Natal), and another in Morjim."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/place/No+Nasties/@15.5983656,73.7782099,14z/data=!4m5!3m4!1s0x0:0x4daf97a8ba2aa7d1!8m2!3d15.5973736!4d73.7877371",
+      "phone": "+917499080266",
+      "website": "https://www.nonasties.in/",
+      "instagram": "https://www.instagram.com/nonasties"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Fashion guide picks its organic, fair-trade cotton basics, sold from a heritage house in Assagao."
+        },
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "Panjim guide singles out its Fontainhas shop for bright clothes in organic cotton."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/local-shopping-spots-goa",
+          "note": "Listed for organic, vegan, fair-trade dresses, skirts, sarongs and sleepwear."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-stores-in-north-goa",
+          "note": "Clothing for the whole family without harsh dyes; a little pricier than average."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
+          "note": "Named among Goa's indie boutiques for its sustainability-first label."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13704959781",
+        "hours": "https://www.nonasties.in/pages/stores",
+        "contact": "https://www.nonasties.in/pages/stores"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "arambol-market-road",
+    "name": "Hippie's Market, Arambol",
+    "category": "shop",
+    "tags": [
+      "flea-market",
+      "market",
+      "souvenir",
+      "budget"
+    ],
+    "area": "arambol",
+    "lat": 15.68546,
+    "lng": 73.71083,
+    "tier": 1,
+    "why": "Daily run of stalls in Arambol for boho clothes, beachwear, jewellery, crystals and dreamcatchers, with more choice than lone shops.",
+    "tips": [
+      "Counter at about 30 to 40 percent of the first price; dresses and beachwear start around Rs 250 to 350.",
+      "Stalls can be shut off-season or at short notice; a December 2025 visitor found it closed, so check before a special trip.",
+      "A handy fallback when the weekly flea and night markets are not on."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Hippie%27s%20Market%2C%20Arambol%2C%20Goa"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rjhcz8/",
+          "note": "Recommended over scattered shops for beachwear and dresses because of the range; bargain hard."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q9xcoy/",
+          "note": "One reply likes it for boho finds; another found it temporarily closed in December 2025."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qyfled/",
+          "note": "Offered as an everyday street market when the Saturday night market is not running."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
+          "note": "Listed as open all day, every day, mostly for a foreign crowd, with jewellery, crafts, books and crystals."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/miagoaairport/status/1685505659826257921",
+          "note": "On the Mopa airport account's list of Goa flea markets."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "broadway-book-centre-panjim",
+    "name": "Broadway Book Centre",
+    "category": "shop",
+    "tags": [
+      "solo"
+    ],
+    "area": "panjim",
+    "lat": 15.4948825,
+    "lng": 73.8205582,
+    "tier": 1,
+    "why": "Big Panjim bookshop that locals send visitors to for books on Goan history and culture, alongside the bestsellers.",
+    "tips": [
+      "Head straight for the Goa section: local history, culture and cookbooks.",
+      "This branch is on 18th June Road; there is a second Panjim branch at Caculo Mall, St Inez, and another shop in Candolim."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Broadway%20Book%20Centre%2C%2018th%20June%20Road%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/shopping",
+          "note": "Guidebook calls it Goa's largest bookshop, upstairs in Ashirwad Building on 18th June Road."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1dlsm5f/",
+          "note": "Four locals name it for Goan history and culture; one prefers it to Singbal's."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1d2c3dv/",
+          "note": "Mild praise as a decent Panjim bookshop."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Indianbooks/comments/1c7amno/",
+          "note": "A visitor found plenty of local history and culture beside the bestsellers."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://gogoanow.com/item/broadway-book-centre/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "dogears-bookshop-margao",
+    "name": "The Dogears Bookshop",
+    "category": "shop",
+    "tags": [
+      "solo",
+      "hidden-gem"
+    ],
+    "area": "margao",
+    "lat": 15.28001,
+    "lng": 73.958,
+    "tier": 1,
+    "why": "Family-run Margao bookshop and small publisher with a deep Goa section, second-hand finds and a busy calendar of talks.",
+    "tips": [
+      "Ask for the Goa history, art and culture shelves, which locals rate highly.",
+      "Look out for its author talks, workshops and poetry nights.",
+      "There is no cafe or seating, so plan coffee elsewhere."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "13:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "18:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Dogears%20Bookshop%2C%20Rua%20Bernardo%20da%20Costa%2C%20Margao%2C%20Goa",
+      "whatsapp": "919922974479",
+      "website": "https://www.thedogearsbookshop.com/",
+      "instagram": "https://www.instagram.com/the_dogears_bookshop"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1dlsm5f/",
+          "note": "Three locals recommend it, one strongly, for Goan history, art and culture."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1d2c3dv/",
+          "note": "Small family shop near the Lighthouse bookstore; the only wish is for coffee and chairs."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Indianbooks/comments/1c7amno/",
+          "note": "Named in a thread on good Goa bookshops."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/life-sunday/no-algorithm-just-aisles-goa’s-indie-bookstore-magic/147015.html",
+          "note": "Local paper profiles it as a community space tied to a small press, with dozens of events a year."
+        },
+        {
+          "source": "web",
+          "url": "https://outlooktraveller.com/explore/shopping/quaint-bookstores-in-goa-every-bibliophile-should-make-their-way-to",
+          "note": "Travel magazine notes hard-to-find second-hand titles, workshops and slam poetry nights."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4333838849",
+        "hours": "https://www.thedogearsbookshop.com/",
+        "contact": "https://www.thedogearsbookshop.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "zantyes-cashew",
+    "name": "Zantye's (Patto, Panjim)",
+    "category": "shop",
+    "tags": [
+      "local-goods",
+      "souvenir"
+    ],
+    "area": "panjim",
+    "lat": 15.49826,
+    "lng": 73.83607,
+    "tier": 1,
+    "why": "Generations-old Goan cashew firm whose own shops are where locals send visitors for genuine nuts, plain or flavoured.",
+    "tips": [
+      "Buy at Zantye's own outlets; look-alike packs and imported nuts are sold elsewhere as Goan.",
+      "Salted and pepper cashews get the most praise; locals are less keen on the chocolate-coated ones.",
+      "Other outlets are in Mapusa and in Margao near Tato's."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 20,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Zantye%27s%2C%20Patto%2C%20Panaji%2C%20Goa",
+      "website": "https://www.zantyes.com/",
+      "instagram": "https://www.instagram.com/zantyesgoa"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/19dm99b/",
+          "note": "Locals' top answer for real Goan cashews: the Panjim factory outlet, including flavoured kinds."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/158d1nm/",
+          "note": "Most-upvoted fix for the cashew scam: buy the blue Zantye packs in its own shops, and beware fakes."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1894if6/",
+          "note": "Advice to buy cashews only at its Mapusa, Panjim or Margao shops."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/15svbn3/",
+          "note": "Top Panjim answer for nuts; salted and pepper praised, chocolate ones not."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1qfc8l6/",
+          "note": "January 2026: the one Goan cashew brand a commenter still trusts."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4524341615"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "calangute-market-square",
+    "name": "Calangute Market Square",
+    "category": "shop",
+    "tags": [
+      "market",
+      "souvenir",
+      "crowded",
+      "budget",
+      "tourist-classic"
+    ],
+    "area": "calangute",
+    "lat": 15.545868,
+    "lng": 73.760114,
+    "tier": 1,
+    "why": "Everyday cluster of stalls near Calangute beach for cheap beachwear, dresses, souvenirs and shell crafts; busiest on Saturdays.",
+    "tips": [
+      "Bargain hard: dresses and co-ords are cheap but thin, fine for wearing on the trip.",
+      "A fallback when the weekly flea and night markets are not running."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Calangute%20Market%20Square%2C%20Calangute%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1un5ell/",
+          "note": "Cheap dresses and co-ords with bargaining, though the material is flimsy."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qyfled/",
+          "note": "Suggested as an everyday street market when the Saturday night market is off."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/your-guide-to-goas-coolest-flea-markets-and-what-to-buy-there",
+          "note": "Daily market near the beach for beachwear, souvenirs, handicrafts and shells; crowded, busiest Saturdays."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
+          "note": "Listed as open daily for beachwear and general goods."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/miagoaairport/status/1685505659826257921",
+          "note": "On the Mopa airport account's list of Goa flea markets."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "delfinos-supermarket",
+    "name": "Delfino's, Candolim",
+    "category": "shop",
+    "tags": [
+      "local-goods",
+      "souvenir"
+    ],
+    "area": "candolim",
+    "lat": 15.51608,
+    "lng": 73.76856,
+    "tier": 1,
+    "why": "Goan supermarket worth a stop for take-home food: locally made bebinca and sweets, Goan curry pastes and coconut feni.",
+    "tips": [
+      "Pick up ready Goan masala pastes: recheado, cafreal, xacuti, vindaloo, balchao.",
+      "Good for coconut feni and other Goan bottles, and bebinca from local makers.",
+      "Its Porvorim store sets up a Christmas decorations kiosk in December."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Delfino%27s%2C%20Candolim%2C%20Goa",
+      "phone": "+917774001168"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1toamen/",
+          "note": "Suggested near Candolim for bebinca, since it stocks Goan sweets from local makers."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ldtp6j/",
+          "note": "Named as a reliable place in the north to find coconut feni."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/zn6fkt/",
+          "note": "A local bought Christmas decorations at the kiosk outside its Porvorim store."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/bring-back-slice-goa-7-local-goan-masalas-deserve-spot-kitchen",
+          "note": "One of four supermarkets named for the full range of Goan curry pastes."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4290844993",
+        "hours": "https://www.openstreetmap.org/node/4290844993",
+        "contact": "https://www.openstreetmap.org/node/4290844993"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "mr-baker-1922-panjim",
+    "name": "Mr. Baker 1922",
+    "category": "shop",
+    "tags": [
+      "goan",
+      "dessert",
+      "local-goods"
+    ],
+    "area": "panjim",
+    "lat": 15.499723,
+    "lng": 73.828776,
+    "tier": 1,
+    "why": "Old family bakery opposite Panjim's municipal garden, the local pick for bebinca and dodol to carry home.",
+    "tips": [
+      "Ask for bebinca; it comes in two styles, one baked over coals.",
+      "Add dodol to the bag; both travel well.",
+      "Shut for lunch from about 2 to 4pm, and closed on Sundays."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 20,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "14:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mr.%20Baker%201922%2C%20Dada%20Vaidya%20Road%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+          "note": "A local's first choice in Panjim, selling two kinds of bebinca."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+          "note": "Four separate replies name it for bebinca."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ky3t73/",
+          "note": "Suggested to a visitor wanting good bebinca to take home from Panjim."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+          "note": "Travel magazine's spot for bebinca and dodol on Dada Vaidya Road."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/1357576/mr-baker-1922",
+        "hours": "https://wanderlog.com/place/details/1357576/mr-baker-1922"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "simonias-bakery",
+    "name": "Simonia's (Mapusa Market)",
+    "category": "shop",
+    "tags": [
+      "goan",
+      "dessert",
+      "local-goods"
+    ],
+    "area": "mapusa",
+    "lat": 15.58808,
+    "lng": 73.81141,
+    "tier": 1,
+    "why": "Family maker of Goan sweets that locals keep recommending for bebinca, dodol and baath; this shop is inside Mapusa market.",
+    "tips": [
+      "Buy bebinca, dodol or baath to eat within a few days; they beat the long-life packs.",
+      "Opinions on the bebinca vary, but the dodol is consistently praised.",
+      "Other branches are on the highway at Alto-Porvorim and at Saipem, Candolim."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 20,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Simonia%27s%2C%20Mapusa%20Municipal%20Market%2C%20Mapusa%2C%20Goa",
+      "phone": "+919607351182",
+      "website": "https://www.simoniasgoa.com/"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+          "note": "The most-seconded answer for quality bebinca in November 2025: trusted and fairly priced."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+          "note": "Dodol loved, bebinca found heavy by one poster; another still backs the Saipem branch."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1ex0vmz/",
+          "note": "Suggested for fresh Goan sweets meant to be eaten soon."
+        },
+        {
+          "source": "web",
+          "url": "https://www.incredibleindia.gov.in/en/goa/goa/12-food-souvenirs-to-bring-back-from-panaji-goa",
+          "note": "National tourism site picks its bebinca as a food souvenir."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12740626456",
+        "contact": "https://www.simoniasgoa.com/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "goa-collective-bazaar",
+    "name": "The Goa Collective Bazaar",
+    "category": "shop",
+    "tags": [
+      "night-market",
+      "market",
+      "live-music",
+      "dj",
+      "boutique",
+      "groups"
+    ],
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "tier": 1,
+    "why": "Friday-night market at Hilltop, Vagator: 100-plus stalls of homegrown labels, crafts and food, with DJs and live music.",
+    "tips": [
+      "Fridays only, late November to April; check the organisers' page that week, as noise complaints have shut it before.",
+      "Go for the music and the crowd; regulars find the food, drink and many stalls overpriced.",
+      "Entry has been ticketed and parking gets chaotic, so come by taxi."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Goa%20Collective%20Bazaar%2C%20Hilltop%2C%20Vagator%2C%20Goa",
+      "phone": "+918055160674"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x1s0l4/",
+          "note": "A first-timer loved the atmosphere in October 2026; an after-party followed from 11pm."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qxasp0/",
+          "note": "Good vibe and finds but pricey food and drink; shut one Friday after noise complaints."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s5yl5q/",
+          "note": "Critics call it a rip-off next to old Arpora: paid entry, generic stalls, parking chaos, good music."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p9jv0z/",
+          "note": "Running and ticketed by late November 2025, recommended over Anjuna by a stallholder."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/prudentgoa/status/2127072310314324107",
+          "note": "Back on by late November 2026, but a noise complaint was filed on 28 November."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2349835663",
+        "contact": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "mario-gallery-panjim",
+    "name": "Mario Gallery",
+    "category": "shop",
+    "tags": [
+      "souvenir",
+      "local-goods"
+    ],
+    "area": "panjim",
+    "lat": 15.50009,
+    "lng": 73.82775,
+    "tier": 1,
+    "why": "Shop-gallery for cartoonist Mario Miranda's busy Goan scenes: originals on show, and prints, mugs and gifts to buy.",
+    "tips": [
+      "Pick up a print or a mug of his crowded village and city scenes, a classic Goa souvenir.",
+      "It is in Navelkar Trade Centre on MG Road, opposite Azad Maidan; other branches are in Porvorim, Calangute and Margao."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 30,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mario%20Gallery%2C%20Navelkar%20Trade%20Centre%2C%20Panaji%2C%20Goa",
+      "phone": "+918322421776",
+      "website": "https://www.mariodemiranda.com/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "Panjim guide sends readers here for Mario Miranda originals and prints."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pgtj5s/",
+          "note": "Recommended for a good range of souvenirs."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+          "note": "Tops a magazine's list of heritage buys in Panjim for his prints and merchandise."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/5020565425",
+        "hours": "https://yappe.in/goa/panaji/mario-gallery/1892899",
+        "contact": "https://yappe.in/goa/panaji/mario-gallery/1892899"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "omo-panjim",
+    "name": "Omo - On My Own",
+    "category": "shop",
+    "tags": [
+      "boutique"
+    ],
+    "area": "panjim",
+    "lat": 15.4992652,
+    "lng": 73.83285,
+    "tier": 1,
+    "why": "Mumbai label's shop in an old Panjim house shared with a cafe: cotton and handloom clothes, ceramics, jewellery and NGO crafts.",
+    "tips": [
+      "Pair it with a coffee at Mo's, the cafe in the same house.",
+      "Look for the natural-fabric separates, ceramics and the small organic grocery corner.",
+      "Find it near the Head Post Office, at the Altinho end of Panjim."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Omo%20-%20On%20My%20Own%2C%20Altinho%2C%20Panaji%2C%20Goa",
+      "phone": "+918322230353"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+          "note": "Fashion guide notes boho cotton separates and tie-dye, in a space shared with a cafe."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/local-shopping-spots-goa",
+          "note": "Restored bungalow liked by locals for natural-fabric outfits, bags, ceramics and stationery."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-stores-in-north-goa",
+          "note": "Tucked-away shop with organic clothing, NGO handicrafts, jewellery and ceramics."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
+          "note": "Cotton and handloom clothes, playful jewellery and crockery, beside Mo's cafe."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://lbb.in/places/OMO-On-My-Own-panjim-698aea",
+        "contact": "https://lbb.in/places/OMO-On-My-Own-panjim-698aea"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  }
+]

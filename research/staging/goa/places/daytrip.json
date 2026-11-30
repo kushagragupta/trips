@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "old-goa",
+    "name": "Old Goa",
+    "category": "daytrip",
+    "tags": [
+      "heritage",
+      "church",
+      "tourist-classic",
+      "family"
+    ],
+    "area": "old-goa",
+    "lat": 15.50233,
+    "lng": 73.91174,
+    "tier": 1,
+    "why": "The old Portuguese capital: Bom Jesus with St Francis Xavier's relics and Se Cathedral, UNESCO-listed and a road apart.",
+    "tips": [
+      "Go in the morning, when it is cooler and the cloisters are quiet, and dress modestly for the churches.",
+      "Cover Bom Jesus, Se Cathedral, St Francis of Assisi and the St Augustine tower; the archaeological museum is in the same complex.",
+      "Pair it with Divar: the Old Goa ferry crosses to the island, so you can go in via Ribandar and come out here."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: visit in the morning, dress modestly, and consider a local guided heritage walk."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1utzqdb/",
+          "note": "A reply to a photo post lists the essentials: Bom Jesus and the saint's relics, St Francis of Assisi, Se Cathedral, St Augustine tower."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ngucjc/",
+          "note": "Used as the exit of a Divar loop, ferry in at Ribandar and out at Old Goa, so both fit one outing."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wqoppz/",
+          "note": "A couple's full-day taxi tour from Candolim took in Old Goa, Harvalem falls and Aguada for about Rs 6,000."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Tops Outlook Traveller's day-trip list for Bom Jesus, the cathedral opposite, its chapels and the museum."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/245632163"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "divar-island",
+    "name": "Divar Island",
+    "category": "daytrip",
+    "tags": [
+      "island",
+      "heritage",
+      "church",
+      "quiet",
+      "hidden-gem"
+    ],
+    "area": "divar",
+    "lat": 15.52509,
+    "lng": 73.90782,
+    "tier": 1,
+    "why": "A ferry hop from Panjim to paddy fields, Portuguese-era houses and a hilltop church, with village life still unhurried.",
+    "tips": [
+      "Cross on the Ribandar ferry and leave by the Old Goa one to loop the island; ferries keep a timetable and need no booking.",
+      "Bring a scooter or bicycle: the island is too spread out to walk and public transport is thin.",
+      "It is a lived-in village rather than an attraction, so keep the noise down and respect residents' privacy."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Divar%20Island%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ngucjc/",
+          "note": "Monsoon visitor's route: car ferry from Ribandar, out by the Old Goa ferry; 1.5 to 2 hours covers the lanes and hilltop church."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1useao6/",
+          "note": "Popular post from someone who stayed on Divar and island-hopped by bicycle and ferry."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/",
+          "note": "Local advice: hire a scooter in Panjim, see Chorao first, then cross to Divar and ride round."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rzll7c/",
+          "note": "Is it hype? Sincere replies call it a quiet day of history and small bars for explorers; one found little to do."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uf1wee/",
+          "note": "Locals mention a Kadamba bus loop from the Old Goa ferry point and long car queues at the ferries."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/17864734"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "dudhsagar-jeep-safari",
+    "name": "Dudhsagar Falls jeep safari",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature",
+      "tourist-classic",
+      "crowded",
+      "family"
+    ],
+    "area": "mollem",
+    "lat": 15.33714,
+    "lng": 74.24275,
+    "tier": 1,
+    "why": "Shared jeeps run from Collem through the forest to the foot of the 300 m Dudhsagar falls, with about 90 minutes at the pool.",
+    "tips": [
+      "Be at the Collem counter early: in season queues build fast, and the operators stop booking at 2:30pm.",
+      "Jeeps run roughly October to May; the route shuts in the monsoon and the falls thin out by April, so check status a day ahead.",
+      "Several websites claim to be the official booking site amid an operators' dispute, so confirm before paying anyone online."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 2,
+    "priceNote": "Shared seat Rs 600 a person or Rs 4,200 for a seven-seat jeep, plus forest entry, counter fees and a compulsory life jacket.",
+    "bookAhead": true,
+    "bookAheadNote": "Slots fill in peak season. The operators say online booking is coming but it was not live in late 2026, so arrive at the counter early.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa",
+      "phone": "+918806727889",
+      "whatsapp": "918806727889"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: access rules change by season and only authorised 4WDs go in; start early."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1jcqegj/",
+          "note": "Local operator: October to May the jeeps leave Kulem and the round trip is about three hours."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xkxbft/",
+          "note": "November 2026 advice: nothing to do online, just reach Kulem early because slots go quickly."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xi55iv/",
+          "note": "A reply quotes about Rs 4,200 for a seven-seat jeep plus a per-head entry fee, paid at the pickup point."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qdhsp7/",
+          "note": "January advice: join the ticket queue around 6am to be done by early afternoon."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1707049631",
+        "price": "https://stag.dudhsagarjeeps.com/",
+        "contact": "https://stag.dudhsagarjeeps.com/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "chorao-island",
+    "name": "Chorao Island",
+    "category": "daytrip",
+    "tags": [
+      "island",
+      "nature",
+      "wildlife",
+      "heritage",
+      "quiet"
+    ],
+    "area": "chorao",
+    "lat": 15.54731,
+    "lng": 73.87778,
+    "tier": 1,
+    "why": "A Mandovi island a short ferry ride from Ribandar, with the Salim Ali bird sanctuary's mangroves, old churches and quiet lanes.",
+    "tips": [
+      "Take the Ribandar ferry, which carries vehicles from early morning; you will want a scooter or car on the island.",
+      "For birds, take the hour-long boat or canoe trip into the mangroves of the Salim Ali sanctuary, arranged at the forest counter.",
+      "Combine it with Divar: ride back to Ribandar and take the separate Divar ferry."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Chorao%20Island%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/",
+          "note": "Local plan: Ribandar ferry over, the bird sanctuary and lanes, then back to Ribandar for the Divar ferry."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/explore/inspiration/chorao-island-in-is-where-you-can-experience-goas-susegaad-life",
+          "note": "Outlook Traveller: no bridge, ferries from early morning, an old church, a temple, taverns and a birding boat ride."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/chorao-island-goa-guide",
+          "note": "Local guide: vehicle ferry from Ribandar, 16th-century churches, a village drive and canoe trips in the mangroves."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Outlook Traveller pairs it with Divar as a rural break on the Mandovi."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1979829714362704031",
+          "note": "October 2025 post on a new roll-on roll-off ferry between Ribandar and Chorao."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4270043361"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "bhagwan-mahavir-sanctuary-walks",
+    "name": "Bhagwan Mahaveer Wildlife Sanctuary",
+    "category": "daytrip",
+    "tags": [
+      "wildlife",
+      "nature",
+      "trek",
+      "temple"
+    ],
+    "area": "mollem",
+    "lat": 15.34011,
+    "lng": 74.24957,
+    "tier": 1,
+    "why": "Evergreen Western Ghats forest around Mollem, with a walk to Tambdi Surla temple and a chance of hornbills, gaur and deer.",
+    "tips": [
+      "Go between October and March and ask at the Mollem forest checkpost about permits, guides and which 4WD routes are open.",
+      "Do not wander in alone: entry needs a permit and a guide, and going in without one risks a fine.",
+      "Combine it with Tambdi Surla, the 12th-century temple reached by a shaded forest walk."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "16:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bhagwan%20Mahaveer%20Wildlife%20Sanctuary%2C%20Mollem%2C%20Goa"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: hornbills, deer and the odd leopard; permits, guides and 4WD trips at the Mollem checkpost."
+        },
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet lists it for Western Ghats wildlife, Tambdi Surla and short hikes to waterfalls."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xf19f3/",
+          "note": "Reply to a January planner: the falls lie inside the sanctuary and entry needs a permit and a guide."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/driving-through-the-wildlife-sanctuaries-of-goa",
+          "note": "Outlook Traveller writer drove a rough forest track here and came across a herd of gaur."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4548108303",
+        "hours": "https://www.openstreetmap.org/node/4548108303"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "cotigao-wildlife-sanctuary",
+    "name": "Cotigao Wildlife Sanctuary",
+    "category": "daytrip",
+    "tags": [
+      "wildlife",
+      "nature",
+      "quiet",
+      "hidden-gem"
+    ],
+    "area": "galgibaga",
+    "lat": 14.96116,
+    "lng": 74.15125,
+    "tier": 2,
+    "why": "A quiet forest sanctuary inland from Palolem with a 25 m treetop watchtower over a waterhole that animals visit at dawn and dusk.",
+    "tips": [
+      "Arrive at the 7am opening for birdsong; sightings are never guaranteed and road traffic scares animals off.",
+      "Ask at the interpretation centre for the way to the treetop watchtower above the waterhole.",
+      "Pair it with Netravali or Bamanbudo waterfall for an inland day from the southern beaches."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "17:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cotigao%20Wildlife%20Sanctuary%2C%20Canacona%2C%20Goa",
+      "phone": "+918322965601",
+      "website": "https://www.goa.gov.in/places/cotigao-wildlife-sanctuary/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uo583u/",
+          "note": "Suggested as an offbeat inland day from the South Goa beaches."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uprmc3/",
+          "note": "Top of a commenter's list of inland trips from Palolem."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/294392",
+          "note": "Review digest: quiet trails, birdsong and a treetop hide, but animals are hard to spot."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/driving-through-the-wildlife-sanctuaries-of-goa",
+          "note": "Outlook Traveller: a ranger calls it the smallest sanctuary in Goa; the writer saw a pied hornbill and a flying squirrel."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/your-perfect-3-day-south-goa-itinerary",
+          "note": "Outlook Traveller's South Goa itinerary pairs it with Netravali for forest trails."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/3278226461",
+        "hours": "https://wanderlog.com/place/details/294392",
+        "contact": "https://wanderlog.com/place/details/294392"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "sahakari-spice-farm",
+    "name": "Sahakari Spice Farm",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "goan",
+      "tourist-classic",
+      "family",
+      "crowded"
+    ],
+    "area": "ponda",
+    "lat": 15.40815,
+    "lng": 74.02382,
+    "tier": 2,
+    "why": "A guided walk under areca palms past pepper, nutmeg, cardamom and vanilla, then a Goan lunch served on banana leaves.",
+    "tips": [
+      "Arrive around 10am, ahead of the coach groups; the farm closes mid-afternoon.",
+      "Bring insect repellent and wear closed shoes for the plantation walk.",
+      "The walk itself lasts about half an hour, so treat it as a relaxed half-day with lunch."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sahakari%20Spice%20Farm%2C%20Ponda%2C%20Goa",
+      "phone": "+918322312394",
+      "website": "https://sahakarispicefarm.com/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: guided spice walk then a banana-leaf lunch; bring repellent and closed shoes."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1lw8ml5/",
+          "note": "A visitor loved it: the entry covered lunch, a feni shot and a guide explaining each plant."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q67zo8/",
+          "note": "Asked about bringing a child, both replies call the walk poor value and the food weak."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/129186/sahakari-spice-farm",
+          "note": "Review digest: friendly guides and welcome, average buffet, short walk; arrive near 10."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Outlook Traveller names it for the Ponda plantation day, ending with a banana-leaf lunch."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/6452529785",
+        "hours": "https://wanderlog.com/place/details/129186/sahakari-spice-farm",
+        "contact": "https://www.sahakarispicefarm.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dandeli",
+    "name": "Dandeli",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "kayak"
+    ],
+    "area": "mollem",
+    "lat": 15.24903,
+    "lng": 74.6236,
+    "outsideGoa": true,
+    "tier": 2,
+    "why": "A Karnataka forest town on the Kali river, about 88 km past the Goa border, known for white-water rafting and kayaking.",
+    "tips": [
+      "Commenters suggest it as a weekend trip rather than a single day, given the drive."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 600,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dandeli%2C%20Karnataka"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rvvqyz/",
+          "note": "Two commenters name it as a weekend escape from Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usa9h8/",
+          "note": "One commenter rates Goa's own monsoon rafting above Dandeli's."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/destinations/india/places-to-visit-near-goa",
+          "note": "Outlook Traveller's places-near-Goa list: river and forest adventure town with rafting and kayaking."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/612546262"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "dudhsagar-train-view",
+    "name": "Dudhsagar Falls by train",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature"
+    ],
+    "area": "mollem",
+    "lat": 15.31562,
+    "lng": 74.31425,
+    "tier": 2,
+    "why": "The Castle Rock to Kulem railway crosses right in front of Dudhsagar falls, so a train ride gives the classic view of it.",
+    "tips": [
+      "Pick a train that passes in daylight; some Goa Express runs cross the falls before dawn.",
+      "Have the camera ready near Dudhsagar station, where the bridge view opens; spray can fog the close-up."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20Falls%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1v3f153/",
+          "note": "Rider on the Castle Rock to Kulem line describes the bridge view after Dudhsagar station, then the full fall."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1u31ka1/",
+          "note": "The Goa Express passes the falls; one direction crosses in the dark, the other in daylight."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/2126973833848782990",
+          "note": "A traveller remembers seeing the falls from a train decades ago."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1241285499"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "netravali-sanctuary-trails",
+    "name": "Netravali Wildlife Sanctuary",
+    "category": "daytrip",
+    "tags": [
+      "wildlife",
+      "nature",
+      "trek",
+      "hidden-gem"
+    ],
+    "area": "chandor",
+    "lat": 15.13369,
+    "lng": 74.25113,
+    "tier": 2,
+    "why": "A big Western Ghats sanctuary in Sanguem with forest trails, the Savari and Mainapi falls and winter birdlife, far from the coast.",
+    "tips": [
+      "Come with your own transport: no buses reach the gates.",
+      "Winter is the season for birds; expect leeches on muddy trails after rain.",
+      "Combine it with Cotigao or Bamanbudo waterfall from a South Goa base."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 300,
+    "hours": null,
+    "price": 1,
+    "priceNote": "Forest entry fee Rs 100, as itemised in the forest corporation's safari price.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Wildlife%20Sanctuary%2C%20Sanguem%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uo583u/",
+          "note": "Named with Bamanbudo and Cotigao as the inland side of a South Goa stay."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1guyldf/",
+          "note": "A 2026 commenter rates the sanctuary trails for forest and wildlife on a trekking day."
+        },
+        {
+          "source": "web",
+          "url": "https://roundglasssustain.com/travel/netravali-wildlife-sanctuary-guide",
+          "note": "Roundglass guide: entry at the Matoni or Dhargini gate, no public transport, winter for birds, leeches after rain."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/your-perfect-3-day-south-goa-itinerary",
+          "note": "Outlook Traveller's South Goa itinerary lists it with Cotigao for trails and wildlife."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1913453462333112622",
+          "note": "An April visitor hiked in and swam in a waterfall pool here."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/19619039",
+        "price": "https://goafdc.goa.gov.in/?p=11476"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "savari-waterfall-netravali",
+    "name": "Savari Waterfall",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature",
+      "trek"
+    ],
+    "area": "patnem",
+    "lat": 15.06132,
+    "lng": 74.23179,
+    "tier": 2,
+    "why": "A forest waterfall with a deep pool inside Netravali sanctuary, reached by a short trail or the forest corporation's jeep.",
+    "tips": [
+      "Walkers are let in 8am to 4pm and jeeps run 7am to 4:30pm; register and pay at the Netravali gate.",
+      "Expect a few hundred steps down to the pool, and guards who stop you going beyond it.",
+      "Reach the gate by about 8am to have it quieter; the canteen serves a fish thali, slowly."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "Rs 570 for the forest corporation's jeep safari to Savari or Mainapi, forest entry included.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Savari%20Waterfall%2C%20Netravali%2C%20Goa",
+      "phone": "+918326689067",
+      "booking": "https://goafdc.goa.gov.in/?p=11476"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1w71vr8/",
+          "note": "Register and pay at Netorlim; one fall is reachable by car, the other needs an SUV and costs extra."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wnvuh3/",
+          "note": "An easy trek that draws crowds, so be at the sanctuary gate by 8am."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/",
+          "note": "Recommended from Agonda or Palolem: a two to three hour jungle trail to the fall."
+        },
+        {
+          "source": "web",
+          "url": "https://goafdc.goa.gov.in/?p=11476",
+          "note": "Forest corporation page with walking and jeep hours, the jeep price and online booking."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/1551926",
+          "note": "Review digest: about 350 steps down, clean changing rooms, good but slow canteen thali."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/7236718287",
+        "hours": "https://goafdc.goa.gov.in/?p=11476",
+        "price": "https://goafdc.goa.gov.in/?p=11476",
+        "contact": "https://goafdc.goa.gov.in/?p=11476"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "tanshikar-spice-farm",
+    "name": "Tanshikar Spice Farm",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "goan",
+      "family",
+      "quiet"
+    ],
+    "area": "patnem",
+    "lat": 15.09536,
+    "lng": 74.21144,
+    "tier": 2,
+    "why": "A family-run organic spice farm beside Netravali sanctuary, with a home-style Goan lunch and day packages that add a waterfall trek.",
+    "tips": [
+      "Take the package with the jeep safari and waterfall trek to fold the farm and Netravali into one day.",
+      "Lunch is a home-style Goan thali cooked with the farm's own spices.",
+      "It is far from North Goa and signal is patchy, so it suits a South Goa base or an overnight stay."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 2,
+    "priceNote": "Spice tour with lunch Rs 600 a person; with jeep safari and waterfall trek Rs 1,550.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Tanshikar%20Spice%20Farm%2C%20Netravali%2C%20Goa",
+      "phone": "+919421184114",
+      "website": "https://tanshikarspicefarm.com/",
+      "instagram": "https://www.instagram.com/tanshikarspicefarm"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uprmc3/",
+          "note": "Listed among inland options from Palolem, with Netravali and Cotigao."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/1261/tanshikar-spice-farm",
+          "note": "Review digest: keen guides, fresh thali, and packages that add a jeep ride and waterfall."
+        },
+        {
+          "source": "web",
+          "url": "https://travjoy.com/blog/spice-plantations-in-goa-a-complete-guide-for-discerning-travellers-which-farm-what-to-expect-and-how-to-plan-it",
+          "note": "Spice-farm guide picks it for a stay near Netravali; rustic and a long way from the north."
+        },
+        {
+          "source": "web",
+          "url": "https://roundglasssustain.com/travel/netravali-wildlife-sanctuary-guide",
+          "note": "Roundglass names it as the place to stay for Netravali sanctuary."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1267946808",
+        "price": "https://tanshikarspicefarm.com/packages/",
+        "contact": "https://tanshikarspicefarm.com/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "bamanbudo-waterfall",
+    "name": "Bamanbudo Waterfall",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature",
+      "hidden-gem"
+    ],
+    "area": "patnem",
+    "lat": 15.058,
+    "lng": 74.15818,
+    "tier": 2,
+    "why": "A waterfall in the Canacona hinterland that locals suggest as an offbeat stop from Palolem or Agonda, with Netravali and Cotigao.",
+    "tips": [
+      "Pair it with Cotigao or Netravali for an inland day from Palolem or Agonda."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bamanbudo%20Waterfall%2C%20Canacona%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uo583u/",
+          "note": "Named with Netravali and Cotigao as an offbeat inland stop from the southern beaches."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uprmc3/",
+          "note": "On a commenter's list of inland places to pick by distance from Palolem."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4290216992"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "chorla-ghat-treks",
+    "name": "Chorla Ghat",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "trek"
+    ],
+    "area": "divar",
+    "lat": 15.64963,
+    "lng": 74.11913,
+    "tier": 2,
+    "why": "A forested ghat road where Goa, Karnataka and Maharashtra meet, for a cool morning drive, viewpoints and guided forest trails.",
+    "tips": [
+      "Start early: riders head up for breakfast, and the trails turn humid by late morning.",
+      "Drive with care at dawn and dusk; a panther has been seen on the road.",
+      "Go with a guide for the Mhadei sanctuary trails and the longer waterfall treks."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 300,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Chorla%20Ghat%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1guyldf/",
+          "note": "Suggested for a trekking day; a 2026 commenter praises the quiet trails and viewpoints."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/adventure/guide-to-chorla-ghat-top-things-to-do-in-goas-hidden-gem",
+          "note": "Outlook Traveller guide: Anjunem dam, Mhadei sanctuary with a guide, forest trails and a waterfall trek."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/driving-through-the-wildlife-sanctuaries-of-goa",
+          "note": "Outlook Traveller writer drives up to where three states meet and walks the forest at dawn."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1916399362357264864",
+          "note": "A rider did the 80 km run up the ghat on a Sunday just for breakfast."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1956727761168445786",
+          "note": "Local news of a panther on the ghat road early one morning in August 2025."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/7004095385"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "gokarna",
+    "name": "Gokarna",
+    "category": "daytrip",
+    "tags": [
+      "temple",
+      "beachfront"
+    ],
+    "area": "galgibaga",
+    "lat": 14.54396,
+    "lng": 74.31844,
+    "outsideGoa": true,
+    "tier": 2,
+    "why": "A Karnataka temple town with quieter beaches, about 69 km past the border at Polem; best as one long day or a stop en route.",
+    "tips": [
+      "A Goa-plated rental car cannot cross into Karnataka; your own car needs no permit.",
+      "Carry your vehicle papers: the Karnataka checkpost searches for alcohol and fines lapsed pollution or insurance certificates.",
+      "Its beaches are far apart and mostly reached on foot, so one day is enough for most visitors."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 600,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Gokarna%2C%20Karnataka"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wby3d2/",
+          "note": "Recent visitors found three days too many: beaches far apart, few places to eat; a day at most."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1sdnyxl/",
+          "note": "Driving over: Goa rentals cannot cross, and the checkpost searches cars and checks papers."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1we5s26/",
+          "note": "A local rates it for lunch and sunset on the way back from Murudeshwar, beaches emptier than Goa's."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/your-perfect-3-day-south-goa-itinerary",
+          "note": "Outlook Traveller's South Goa itinerary adds it as a short hop for beaches and temples."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/destinations/india/places-to-visit-near-goa",
+          "note": "Outlook Traveller's places-near-Goa list: pilgrimage town with clean beaches and surfing."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/245628061"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "amboli",
+    "name": "Amboli",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "waterfall"
+    ],
+    "area": "querim",
+    "lat": 15.96672,
+    "lng": 74.01053,
+    "outsideGoa": true,
+    "tier": 2,
+    "why": "A Maharashtra hill station about 60 km from Arambol with waterfalls, a fort and viewpoints; Panjim riders do it as a day run.",
+    "tips": [
+      "Bikers from Panjim make it a Sunday ride there and back."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 480,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Amboli%2C%20Sindhudurg%2C%20Maharashtra"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uqy01g/",
+          "note": "A Panjim rider looks for company on a Sunday bike run to Amboli and back."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/destinations/india/places-to-visit-near-goa",
+          "note": "Outlook Traveller's places-near-Goa list: hill station with falls, a fort and viewpoints."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/245633887"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "fort-aguada",
+    "name": "Fort Aguada",
+    "category": "daytrip",
+    "tags": [
+      "fort",
+      "heritage",
+      "sunset-view",
+      "tourist-classic"
+    ],
+    "area": "sinquerim",
+    "lat": 15.49233,
+    "lng": 73.7732,
+    "tier": 2,
+    "why": "A 17th-century Portuguese fort on the Sinquerim headland with a dry moat, an 1864 lighthouse and wide views over the Arabian Sea.",
+    "tips": [
+      "Arrive near opening to dodge heat and crowds; steep steps and ramps are hard going for older visitors.",
+      "Pair it with Reis Magos fort, or make it the last stop of an Old Goa day.",
+      "Two-wheeler parking is charged by the panchayat, and it is unclear where the paid zone starts."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Fort%20Aguada%2C%20Sinquerim%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wqoppz/",
+          "note": "Last stop of a full-day taxi tour from Candolim with Old Goa and Harvalem."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "Visited from Margao on day one of a trip aimed at people who avoid party crowds."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ktcwvg/",
+          "note": "Complaint about a parking collector charging two-wheelers with no signs marking the zone."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Outlook Traveller's day-trip list: 17th-century fort with lighthouse and views, paired with Reis Magos."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Homegrown counts it among Goa's best-preserved Portuguese forts, entered across a dry moat, with an 1864 lighthouse."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/6411420",
+        "hours": "https://www.openstreetmap.org/relation/6411420"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "mainapi-waterfall-trek",
+    "name": "Mainapi Waterfall",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature",
+      "trek"
+    ],
+    "area": "patnem",
+    "lat": 15.06938,
+    "lng": 74.25689,
+    "tier": 2,
+    "why": "A remote Netravali waterfall at the end of a 4.5 km forest trail, more secluded than Savari because of the longer walk.",
+    "tips": [
+      "Walkers are admitted only 8am to 2pm; the forest corporation's jeep runs until 4:30pm.",
+      "Expect a 4 to 4.5 km trail and several hundred steps; some visitors found it hard.",
+      "Check with forest staff that the trail to the base is open; it usually opens once the flow drops after the rains."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "Rs 570 for the forest corporation's jeep safari to Savari or Mainapi, forest entry included.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mainapi%20Waterfall%2C%20Netravali%2C%20Goa",
+      "phone": "+918326689067",
+      "booking": "https://goafdc.goa.gov.in/?p=11476"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wnvuh3/",
+          "note": "Secluded thanks to the long walk in; base access usually opens around November."
+        },
+        {
+          "source": "web",
+          "url": "https://goafdc.goa.gov.in/?p=11476",
+          "note": "Forest corporation page: reachable by its jeep safari or on foot, with walkers admitted 8am to 2pm."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/1551926",
+          "note": "Reviewers count about 570 steps on a 4 to 4.5 km trail that some found tough."
+        },
+        {
+          "source": "web",
+          "url": "https://roundglasssustain.com/travel/netravali-wildlife-sanctuary-guide",
+          "note": "Roundglass guide: a 4.5 km trail from the Matoni gate, longer than the walk to Savari."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10943523192",
+        "hours": "https://goafdc.goa.gov.in/?p=11476",
+        "price": "https://goafdc.goa.gov.in/?p=11476",
+        "contact": "https://goafdc.goa.gov.in/?p=11476"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "netravali-bubbling-lake",
+    "name": "Budbudyanche Taley (Netravali Bubbling Lake)",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "hidden-gem"
+    ],
+    "area": "patnem",
+    "lat": 15.09422,
+    "lng": 74.20911,
+    "tier": 2,
+    "why": "A small pond at Netravali where streams of gas bubbles rise from the bed, a short stop on the way to Savari falls.",
+    "tips": [
+      "Treat it as a short detour on a Netravali day with the forest drive and Savari falls, not a trip on its own."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Bubbling%20Lake%2C%20Netravali%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x8vvjp/",
+          "note": "A stop in an October 2026 video of a Netravali day with the forest drive and Savari trek."
+        },
+        {
+          "source": "web",
+          "url": "https://www.soultravelling.in/post/netravali-waterfall-goa-the-complete-guide-to-the-trek-timings-and-the-bubbling-lake",
+          "note": "Tour firm's guide: a pond near the waterfall with bubbles rising from the bed; a detour, not a destination."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/388669361"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "salaulim-dam",
+    "name": "Salaulim Dam",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "family"
+    ],
+    "area": "chandor",
+    "lat": 15.21372,
+    "lng": 74.17965,
+    "tier": 2,
+    "why": "A Sanguem reservoir with a landscaped garden; its spillway is the draw, but only after the monsoon has filled the dam.",
+    "tips": [
+      "The spillway flows after the monsoon fills the dam; by January locals say nothing goes over, so check before you make the drive.",
+      "Photos are barred only at the spillway itself.",
+      "Pair it with Tambdi Surla temple for a relaxed family day."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Salaulim%20Dam%2C%20Sanguem%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wllw0l/",
+          "note": "Recommends a family snack stall by the car park; photos are only banned at the spillway."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qdhsp7/",
+          "note": "January advice: skip it, there is no water going over."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vh0ri8/",
+          "note": "Suggested with Tambdi Surla for a relaxed family trip."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1v5bym6/",
+          "note": "Late July: told to wait a week or more for the spillway to run."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/visitors-shocked-by-100-hike-in-entry-fee-to-selaulim-dam/115070.html",
+          "note": "The Goan reports visitors upset at a doubled garden entry fee with no new facilities."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/782347717"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  }
+]

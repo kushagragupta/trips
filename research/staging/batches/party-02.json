@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "noah",
+    "name": "Noah",
+    "category": "party",
+    "tags": [
+      "beachfront",
+      "sunset-view",
+      "late-night"
+    ],
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "tier": 2,
+    "why": "Pool and beach club on Ozran beach, Vagator: a sundowner stop that keeps going to about 3am, for nights without hard techno.",
+    "tips": [
+      "Use it for sunset and drinks before moving on to a club; regulars do exactly that.",
+      "A pick for groups who are not into techno; the night is over by about 3am."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,900 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Noah%2C%20Vagator%2C%20Goa",
+      "phone": "+918007100033",
+      "instagram": "https://www.instagram.com/noahgoa_/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "Suggested with Hammerzz and Thalassa for people who skip techno; wraps up by about 3am."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ry8c0m/",
+          "note": "Called really nice by a commenter who did not enjoy Thalassa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x77wzp/",
+          "note": "Named as the sunset stop before a club night."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/noah-vagator",
+        "hours": "https://www.district.in/dining/goa/noah-vagator",
+        "price": "https://www.district.in/dining/goa/noah-vagator",
+        "contact": "https://www.district.in/dining/goa/noah-vagator"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "ocean-pirate-cafe",
+    "name": "Ocean Pirates Cafe",
+    "category": "party",
+    "tags": [
+      "shack",
+      "beachfront",
+      "psytrance",
+      "techno",
+      "budget"
+    ],
+    "area": "anjuna",
+    "lat": 15.57839,
+    "lng": 73.73935,
+    "tier": 2,
+    "why": "Cheap Anjuna beach shack that throws psytrance and techno nights most weekends, plus a trance gathering on New Year's Eve.",
+    "tips": [
+      "Its New Year's Eve trance gathering starts in the afternoon of 31 December; several posters point to it.",
+      "Party nights are listed ahead on event sites such as ravist and Dizko; check before you go.",
+      "Expect a plain shack with decent music, not a polished club."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About Rs 1,400 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Ocean%20Pirates%20Cafe%2C%20Anjuna%2C%20Goa",
+      "phone": "+919552186742"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xyjwu6/",
+          "note": "Pointed to a group tired of Tito's Lane for New Year's Eve: a trance gathering in the Shiva Valley style."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xoegqx/",
+          "note": "A solo traveller flags its psytrance gathering on the 31st."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thebrokebackpacker.com/goa-party-nightlife-guide/",
+          "note": "Shack on the Lilliput lane with psytrance and techno most weekends; cheap and central, nothing special."
+        },
+        {
+          "source": "web",
+          "url": "https://www.technoairlines.com/events/goa",
+          "note": "Lists it as host of a New Year's Eve trance event from 4pm."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4595826990",
+        "hours": "https://www.district.in/dining/goa/ocean-pirates-cafe-anjuna",
+        "price": "https://www.district.in/dining/goa/ocean-pirates-cafe-anjuna",
+        "contact": "https://www.district.in/dining/goa/ocean-pirates-cafe-anjuna"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "orion-beach-club",
+    "name": "Orion Beach Club",
+    "category": "party",
+    "tags": [
+      "beachfront",
+      "psytrance",
+      "groups"
+    ],
+    "area": "ashwem",
+    "lat": 15.63884,
+    "lng": 73.72024,
+    "tier": 2,
+    "why": "Beach restaurant on the Morjim-Ashwem strip that turns into a ticketed psytrance and Goa trance venue on party nights.",
+    "tips": [
+      "Parties are ticketed events, such as its Saturday trance nights; check the listings before going.",
+      "Recommended to an all-male group as easier on stag entry than the Baga and Candolim clubs.",
+      "Maps and booking sites list it as Orion Beach Restaurant."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About Rs 1,000 for two on food and drink (District listing); party nights are ticketed.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Orion%20Beach%20Club%2C%20Ashwem%2C%20Goa",
+      "phone": "+917720946209"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1sb65kw/",
+          "note": "Named with Hilltop, Shiva Valley and Curlies as a venue that might change a disappointed visitor's mind."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1w6ybrw/",
+          "note": "Suggested to an all-male group facing high stag charges elsewhere."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1req356/",
+          "note": "Noted as announcing its own night party for Holi."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13708368701",
+        "hours": "https://www.openstreetmap.org/node/13708368701",
+        "price": "https://www.district.in/dining/goa/orion-beach-restaurant-morjim",
+        "contact": "https://www.district.in/dining/goa/orion-beach-restaurant-morjim"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soho-panjim",
+    "name": "Soho",
+    "category": "party",
+    "tags": [
+      "bar",
+      "dj",
+      "heritage",
+      "late-night"
+    ],
+    "area": "panjim",
+    "lat": 15.4992029,
+    "lng": 73.8336168,
+    "tier": 2,
+    "why": "Two-floor bar in a Fontainhas heritage building with balconies over the Mandovi and regular DJ nights; Panjim's main late spot.",
+    "tips": [
+      "Reserve a table and get there around 8 to 9pm, as a regular advises.",
+      "Men on their own have been quoted a stag entry of about Rs 2,000.",
+      "Not to be confused with SoHo Goa, the Bollywood club on the Calangute-Baga road."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "03:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,800 for two on food and drink (District, LBB); LBB quotes a Rs 2,000 stag entry.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Soho%2C%20Panjim%2C%20Goa",
+      "phone": "+919168383800",
+      "booking": "https://www.district.in/dining/goa/soho-panaji",
+      "instagram": "https://www.instagram.com/soho_goa/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wu3fx3/",
+          "note": "Suggested for a night out; the advice is to book on District and arrive early."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1wvumje/",
+          "note": "A local calls it fun when asked for clubs near Panjim."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
+          "note": "Heritage building in Fontainhas over two floors with river-view balconies and DJ evenings; young crowd."
+        },
+        {
+          "source": "web",
+          "url": "https://traveltriangle.com/blog/nightlife-in-panjim/",
+          "note": "Two-level pub with DJs and a small outdoor area on the street."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/soho-panaji",
+        "hours": "https://www.district.in/dining/goa/soho-panaji",
+        "price": "https://www.district.in/dining/goa/soho-panaji",
+        "contact": "https://www.district.in/dining/goa/soho-panaji"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "thalassa-siolim",
+    "name": "Thalassa Siolim",
+    "category": "party",
+    "tags": [
+      "sunset-view",
+      "dj",
+      "bollywood",
+      "crowded",
+      "tourist-classic"
+    ],
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "tier": 2,
+    "why": "Greek-themed riverside venue in Siolim: sunset views, fire and belly-dance shows, then DJ nights. As often called overhyped as loved.",
+    "tips": [
+      "Reserve: booked guests get in free, while walk-ins have been charged a cover of about Rs 1,500 to 2,000 a head.",
+      "Go for sunset or around 10pm for a couple of hours, then move on; it closes by 1am.",
+      "Book a taxi back in advance, as app cabs can be hard to get here."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 2,200 for two on food and drink (District); walk-ins may pay a cover.",
+    "bookAhead": true,
+    "bookAheadNote": "LBB says it is mostly booked and only reserved guests skip the cover; Reddit regulars say it is always full.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Thalassa%20Siolim%2C%20Siolim%2C%20Goa",
+      "phone": "+917447441771",
+      "whatsapp": "917447441771",
+      "website": "https://thalassaindia.com",
+      "instagram": "https://www.instagram.com/thalassagreektaverna/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wklpk8/",
+          "note": "Called overrated but always full; go about 10pm for two hours, then a club. Cover said to be about Rs 2k a head."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "Said to close around 1 to 2am; the old all-night shack days are gone."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y52zjv/",
+          "note": "Suggested for a couple's first night out in Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ry8c0m/",
+          "note": "A recent visitor calls it bad."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
+          "note": "Greek-style sunset venue with belly dancing, fire shows, plate smashing and guest DJs; reserve to avoid the walk-in cover."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10966010301",
+        "hours": "https://thalassaindia.com",
+        "contact": "https://thalassaindia.com",
+        "price": "https://www.district.in/dining/goa/thalassa-siolim"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "twice-in-nature",
+    "name": "Twice in Nature",
+    "category": "party",
+    "tags": [
+      "live-music",
+      "bar",
+      "budget",
+      "solo"
+    ],
+    "area": "arambol",
+    "lat": 15.69365,
+    "lng": 73.70461,
+    "tier": 2,
+    "why": "Laid-back Arambol bar where travelling musicians jam; the Monday open mic is the draw, with DJs other nights until about 1am.",
+    "tips": [
+      "Go on a Monday for the open mic.",
+      "It winds down around midnight to 1am; for later parties head to Vagator or Chapora.",
+      "Early in the season it can be quiet, with repetitive DJ sets."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About Rs 1,000 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Twice%20in%20Nature%2C%20Arambol%2C%20Goa",
+      "phone": "+919958862490"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x66odw/",
+          "note": "Described as about the only party option in Arambol, closing around 1am."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xbd6o0/",
+          "note": "Late October visit: fine, but the DJs sounded samey and the season had barely begun."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1v8uogw/monsoon_goa_itinerary_help_solo_birthday_trip/p0msbna/",
+          "note": "Good for meeting easy-going people, usually with a techno DJ."
+        },
+        {
+          "source": "web",
+          "url": "https://refuje.com/blog/live-music-north-goa-guide",
+          "note": "Its Monday open mic draws musicians from many countries."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thebrokebackpacker.com/goa-party-nightlife-guide/",
+          "note": "Small resort with hippie get-togethers most nights in season, mainly live music."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4515639594",
+        "hours": "https://www.district.in/dining/goa/twice-in-nature-arambol",
+        "price": "https://www.district.in/dining/goa/twice-in-nature-arambol",
+        "contact": "https://www.district.in/dining/goa/twice-in-nature-arambol"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "curlies",
+    "name": "Curlies",
+    "category": "party",
+    "tags": [
+      "shack",
+      "beachfront",
+      "sunset-view",
+      "techno",
+      "psytrance",
+      "late-night"
+    ],
+    "area": "anjuna",
+    "lat": 15.56942,
+    "lng": 73.74256,
+    "tier": 2,
+    "why": "Long-running South Anjuna beach shack: rooftop sunsets first, then techno and trance nights that can run to about 3am.",
+    "tips": [
+      "Get there around 4pm to catch the rooftop sunset.",
+      "The music changes by night between techno and trance; check its Instagram for the week."
+    ],
+    "slots": [
+      "sunset",
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "03:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,900 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Curlies%2C%20Anjuna%2C%20Goa",
+      "phone": "+919822168628"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1sb65kw/",
+          "note": "Listed among venues for a better party; events are posted on Instagram."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thenoxclubs.com/india/goa",
+          "note": "Placed ninth; called a fixture of south Anjuna, with terraces facing the sea, trance at sundown and late parties after."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/goa-party-with-friends",
+          "note": "Come about 4pm for the rooftop sunset; techno and trance nights anchor the week."
+        },
+        {
+          "source": "web",
+          "url": "https://offbeatpeak.com/destination/clubs-in-goa/",
+          "note": "Daytime hangout that becomes a party after dark, with a relaxed stag policy and no dress code."
+        },
+        {
+          "source": "web",
+          "url": "https://www.slurrp.com/article/valentines-week-in-goa-2026-where-to-party-as-hilltop-and-salud-shut-down-1770526444939",
+          "note": "Kept its Tuesday and weekend gatherings going in early 2026 under tighter noise rules."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12238203260",
+        "hours": "https://www.district.in/dining/goa/curlies-anjuna",
+        "price": "https://www.district.in/dining/goa/curlies-anjuna",
+        "contact": "https://www.district.in/dining/goa/curlies-anjuna"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "d-dropp-hammerzz",
+    "name": "D-Dropp Hammerzz",
+    "category": "party",
+    "tags": [
+      "club",
+      "dj",
+      "late-night"
+    ],
+    "area": "vagator",
+    "lat": 15.5948221,
+    "lng": 73.7350726,
+    "tier": 2,
+    "why": "Ticketed club nights on Ozran Beach Road in Vagator, sister to Hammerzz Makarena; commercial English music on some nights.",
+    "tips": [
+      "Entry is 21 and over, with photo ID checked at the door.",
+      "Drinks are pricey, so many arrive having had a few elsewhere.",
+      "Tickets are sold per night on District; check what is on before going."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=D-Dropp%20Hammerzz%2C%20Vagator%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wleh88/",
+          "note": "Said to play commercial English music on some nights."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uud4h4/",
+          "note": "A decent club with good food and service, but expensive drinks."
+        },
+        {
+          "source": "web",
+          "url": "https://goa2go.in/blog/best-live-music-comedy-venues-goa",
+          "note": "Sister of Hammerzz Makarena on Ozran Beach Road, with its own event listings."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "gypsea",
+    "name": "Gypsea Beach Club",
+    "category": "party",
+    "tags": [
+      "beachfront",
+      "sunset-view",
+      "dj",
+      "couples",
+      "groups",
+      "splurge"
+    ],
+    "area": "anjuna",
+    "lat": 15.5789288,
+    "lng": 73.7391341,
+    "tier": 2,
+    "why": "Bohemian Anjuna beach club with cabanas that drifts from a lazy afternoon into a melodic-house party after sunset.",
+    "tips": [
+      "Come in the afternoon and stay through sunset; the music builds to a party that ends about 2am.",
+      "Couples can take a cabana; it also suits big mixed groups."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About Rs 4,300 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Gypsea%20Beach%20Club%2C%20Anjuna%2C%20Goa",
+      "phone": "+919112221671"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xhwggs/",
+          "note": "Recommended for English and electronic music rather than Bollywood."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thenoxclubs.com/india/goa",
+          "note": "Ranked fifteenth: a day-to-night beach club with cabanas and sunset melodic house."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/goa-party-with-friends",
+          "note": "Afternoon hangout turning into an evening party; cabanas for couples, good for big groups."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/sea-view-party-spots-goa",
+          "note": "Beach seating and cabanas, music building to a party until about 2am."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/gypsea-beach-club-anjuna",
+        "hours": "https://www.district.in/dining/goa/gypsea-beach-club-anjuna",
+        "price": "https://www.district.in/dining/goa/gypsea-beach-club-anjuna",
+        "contact": "https://www.district.in/dining/goa/gypsea-beach-club-anjuna"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-vagator",
+    "name": "HillTop",
+    "category": "party",
+    "tags": [
+      "psytrance",
+      "techno",
+      "new-year",
+      "tourist-classic",
+      "crowded"
+    ],
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "tier": 2,
+    "why": "Vagator's open-air psytrance ground, the name most tied to Goa trance; at its fullest on Sundays, full moons and New Year's Eve.",
+    "tips": [
+      "It runs on scheduled parties and festivals rather than every night; check the listings before heading up.",
+      "Noise rules have shut it before (two months in early 2026), so nights can end early.",
+      "Entry depends on the event, from a few hundred to a few thousand rupees, and drinks are expensive."
+    ],
+    "slots": [
+      "sunset",
+      "late"
+    ],
+    "durationMin": 300,
+    "hours": null,
+    "price": 2,
+    "priceNote": "LBB puts food and drink at about Rs 1,500 for two; event entry is extra.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=HillTop%2C%20Vagator%2C%20Goa",
+      "phone": "+917038066665",
+      "instagram": "https://www.instagram.com/hilltopgoa/"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xbgfhl/",
+          "note": "Reported open for the season in mid October 2026 and already packed."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x49yfs/",
+          "note": "A visitor the previous weekend praises the crowd."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s2gt7j/",
+          "note": "February 2026 festival: the poster loved it, commenters found it dangerously overcrowded."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thenoxclubs.com/india/goa",
+          "note": "Ranked first of 17 Goa venues: open-air psychedelic institution known for Sunday parties and festivals."
+        },
+        {
+          "source": "web",
+          "url": "https://www.slurrp.com/article/valentines-week-in-goa-2026-where-to-party-as-hilltop-and-salud-shut-down-1770526444939",
+          "note": "Reports a two-month closure order in early 2026 over repeated noise breaches."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2349835663",
+        "price": "https://lbb.in/goa/best-night-clubs-in-goa/",
+        "contact": "https://lbb.in/goa/best-night-clubs-in-goa/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley",
+    "name": "Leopard Valley",
+    "category": "party",
+    "tags": [
+      "club",
+      "techno",
+      "late-night",
+      "groups"
+    ],
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "tier": 2,
+    "why": "Open-air club in a stone-walled jungle valley between Agonda and Palolem; the south's one proper dance floor, with techno on Fridays.",
+    "tips": [
+      "Friday is techno night; it fills late and can run to 3 or 4am.",
+      "It opens on event nights, so check before making the drive.",
+      "Arrange a cab both ways: it sits on the Agonda road, away from the villages."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 3,
+    "priceNote": "About Rs 2,500 for two on food and drink (District, LBB); LBB quotes Rs 1,200 entry for two.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Leopard%20Valley%2C%20Palolem%2C%20Goa",
+      "phone": "+917422000088",
+      "instagram": "https://www.instagram.com/leopardvalleygoa/"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ryptpb/",
+          "note": "Named as the closest party venue to Palolem."
+        },
+        {
+          "source": "web",
+          "url": "https://goaitinerary.com/goa-nightlife-guide/",
+          "note": "Valley club near Palolem, open on event nights only, house and techno till 4am."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
+          "note": "Remote club full of long-stay travellers; picks up late and runs to 4am at weekends, techno on Fridays."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/nightlife-in-south-goa-433.html",
+          "note": "Jungle quarry venue on the Agonda road with guest DJs and lasers."
+        },
+        {
+          "source": "web",
+          "url": "https://tripxl.com/blog/party-places-in-south-goa/",
+          "note": "Large open-air club in the jungle with fire shows; techno, trance and house."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2631561074",
+        "price": "https://www.district.in/dining/goa/leopard-valley-palolem",
+        "contact": "https://www.district.in/dining/goa/leopard-valley-palolem"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "misfit-saligao",
+    "name": "Misfit",
+    "category": "party",
+    "tags": [
+      "live-music",
+      "goan",
+      "heritage"
+    ],
+    "area": "saligao",
+    "lat": 15.540587,
+    "lng": 73.7870262,
+    "tier": 2,
+    "why": "Saligao bar and restaurant, the former Cantare, where a live jazz band and old-style partner dancing fill Monday nights.",
+    "tips": [
+      "Go on a Monday for the jazz band, and book a table early.",
+      "Thursdays have also had live music.",
+      "Try the Goan dishes, such as the beef roast."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ],
+      "2": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ],
+      "3": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ],
+      "4": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ],
+      "5": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ],
+      "6": [
+        [
+          "19:00",
+          "23:59"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,800 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Misfit%2C%20Saligao%2C%20Goa",
+      "phone": "+917218381533",
+      "instagram": "https://www.instagram.com/misfit.goa/"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/goa-restaurants-bars-live-music-monsoon-guide-2025",
+          "note": "The Nod says the old Cantare reopened under new owners and kept its Monday jazz band."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nccj6o/need_food_and_restaurant_recommendations_in/",
+          "note": "A Saligao local's pick; go Monday or Thursday for live jazz."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
+          "note": "Monday jazz with jive and foxtrot dancing for all ages; book a table early."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/live-music-in-goa/",
+          "note": "Older write-up under the Cantare name: jazz and rock nights in a restored Goan house."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/misfit-saligao",
+        "hours": "https://www.district.in/dining/goa/misfit-saligao",
+        "price": "https://www.district.in/dining/goa/misfit-saligao",
+        "contact": "https://www.district.in/dining/goa/misfit-saligao"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "purple-martini",
+    "name": "Purple Martini",
+    "category": "party",
+    "tags": [
+      "sunset-view",
+      "cocktails",
+      "dj",
+      "tourist-classic"
+    ],
+    "area": "anjuna",
+    "lat": 15.58308,
+    "lng": 73.73748,
+    "tier": 2,
+    "why": "Cliff-edge lounge above Anjuna beach made for sunset drinks, with DJs or live music after dark; the cover is steep, so time it well.",
+    "tips": [
+      "Go for the sunset itself; regulars say it is not worth it later.",
+      "Cover is lower on weekdays and sea-side tables cost most; call ahead to check.",
+      "Come for the view and drinks; locals rate the food poorly."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 2,900 for two on food and drink (District); a cover is charged on top.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Purple%20Martini%2C%20Anjuna%2C%20Goa",
+      "phone": "+918793242210"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xsvkji/",
+          "note": "A good sundowner at sunset, with lower cover expected on weekdays."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y52zjv/",
+          "note": "Suggested in Anjuna for a couple's first Goa night out."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y455u4/sundowner/",
+          "note": "A Sunday sunset visit judged worth it for the crowd, DJ and food."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1me7ezn/name_the_worst_restaurantcafe_you_tried_after/",
+          "note": "Named straight away as the worst influencer-hyped place."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/sea-view-party-spots-goa",
+          "note": "Cliffside lounge that livens up after dark with live music and DJs; best from sunset."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/7020201187",
+        "hours": "https://www.district.in/dining/goa/purple-martini-seaside-lounge-and-restobar-anjuna",
+        "price": "https://www.district.in/dining/goa/purple-martini-seaside-lounge-and-restobar-anjuna",
+        "contact": "https://www.district.in/dining/goa/purple-martini-seaside-lounge-and-restobar-anjuna"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "aura-beach-cafe",
+    "name": "Aura Beach Cafe",
+    "category": "party",
+    "tags": [
+      "shack",
+      "beachfront"
+    ],
+    "area": "anjuna",
+    "lat": 15.5739572,
+    "lng": 73.7407207,
+    "tier": 2,
+    "why": "Anjuna beach cafe known for after-parties that start around sunrise and can roll on to about 1pm.",
+    "tips": [
+      "Come after a night elsewhere: the afters reportedly start about 7am."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "03:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About Rs 1,500 for two on food and drink (District listing).",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Aura%20Beach%20Cafe%2C%20Anjuna%2C%20Goa",
+      "phone": "+919637010207"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "After-party spot: starts about 7am and sometimes runs on until about 1pm."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wu3fx3/",
+          "note": "Named when someone asked for party and rave places in early October."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/aura-beach-cafe-anjuna",
+        "hours": "https://www.district.in/dining/goa/aura-beach-cafe-anjuna",
+        "price": "https://www.district.in/dining/goa/aura-beach-cafe-anjuna",
+        "contact": "https://www.district.in/dining/goa/aura-beach-cafe-anjuna"
+      },
+      "unconfirmed": []
+    }
+  }
+]

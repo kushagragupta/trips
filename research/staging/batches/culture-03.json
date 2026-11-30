@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "naval-aviation-museum",
+    "name": "Naval Aviation Museum",
+    "category": "culture",
+    "tags": [
+      "family"
+    ],
+    "area": "bogmalo",
+    "lat": 15.37467,
+    "lng": 73.83874,
+    "tier": 2,
+    "why": "Retired Indian Navy aircraft parked in the open plus an indoor gallery on naval flying, on a plateau above Bogmalo.",
+    "tips": [
+      "Closed on Mondays, and staff shut the gates promptly at 5:30pm.",
+      "Reviewers say tickets are paid by UPI QR code, so have a payment app ready.",
+      "It is on the Vasco to Bogmalo road, so pair it with a swim at Bogmalo beach."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Naval%20Aviation%20Museum%2C%20Bogmalo%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wshqrp/",
+          "note": "Named among five Goa museums that a commenter rates as all worth a visit."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "Outdoor park of retired navy aircraft with an indoor gallery on naval aviation; gives Monday as the closed day."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Review roundup, 4.6 of 5: strong aircraft collection; gripes about curt staff, a strict closing time and QR-only payment."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/280416231",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/naval-aviation-museum"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "partagali-math",
+    "name": "Shree Samsthan Gokarn Partagali Jeevottam Math",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "quiet"
+    ],
+    "area": "galgibaga",
+    "lat": 14.993,
+    "lng": 74.10737,
+    "tier": 2,
+    "why": "A math far inland in Canacona, known for its huge Ram statue; a serene, peaceful first stop on a far-south day.",
+    "tips": [
+      "It is well inland from Canacona, so make it the first stop of a far-south day before Palolem or Agonda.",
+      "The large Ram statue is what locals single out as the reason to go."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Partagali%20Jeevottam%20Math%2C%20Partagali%2C%20Canacona%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "Started a far-south day here and found it peaceful, if a bit out of the way, before heading to Palolem and Agonda."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vh0ri8/",
+          "note": "Suggested in a list of quiet inland sights in the south, for its huge Ram statue."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/169709738",
+        "hours": "https://www.bhaktibharat.com/en/mandir/shri-saunsthan-gokarn-partagali-jeevottam-math"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "reis-magos-church",
+    "name": "Reis Magos Church",
+    "category": "culture",
+    "tags": [
+      "church",
+      "christmas"
+    ],
+    "area": "panjim",
+    "lat": 15.4978,
+    "lng": 73.80895,
+    "tier": 2,
+    "why": "Small church at Verem whose open-air Konkani midnight mass is a local pick for Christmas Eve.",
+    "tips": [
+      "Christmas midnight mass is held outdoors and in Konkani, with long sermons.",
+      "Dress as for church; locals grumble about visitors who turn up mainly for photos in beachwear."
+    ],
+    "slots": [
+      "day",
+      "late"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Reis%20Magos%20Church%2C%20Verem%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xp9kvz/",
+          "note": "A local includes it among churches to try for Christmas midnight mass, marked as a Konkani service."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1nwwvhd/",
+          "note": "Mixed local view: small church, open-air Konkani mass with long sermons, and many visitors who come underdressed for photos."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/618726579"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "st-augustine-tower",
+    "name": "St. Augustine Tower",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "church",
+      "tourist-classic"
+    ],
+    "area": "old-goa",
+    "lat": 15.50049,
+    "lng": 73.90633,
+    "tier": 2,
+    "why": "The lone tower left of a vast Augustinian church finished in 1602, standing over the ruins in UNESCO-listed Old Goa.",
+    "tips": [
+      "Read the signboards around the ruins; they explain what once stood where.",
+      "It is up the hill by the Santa Monica nunnery, a short walk from the Basilica.",
+      "Entry is free."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": 1,
+    "priceNote": "Free entry, per its Holidify listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=St.%20Augustine%20Tower%2C%20Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1utzqdb/",
+          "note": "Picked out by a commenter as one of four Old Goa sights worth seeing from a popular photo post."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/experiences/heritage/top-10-places-to-visit-in-north-goa-if-youre-a-history-buff",
+          "note": "Listed for history buffs as the surviving tower of a ruined Augustinian monastery."
+        },
+        {
+          "source": "web",
+          "url": "https://hippie-inheels.com/places-in-old-goa-india/",
+          "note": "A blogger found the lone tower and ruins pleasantly eerie and advises reading the signboards."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1349501088",
+        "price": "https://www.holidify.com/places/goa/monastery-of-st-augustine-sightseeing-123838.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "viceroys-arch",
+    "name": "Viceroy's Arch",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "tourist-classic"
+    ],
+    "area": "old-goa",
+    "lat": 15.50577,
+    "lng": 73.91362,
+    "tier": 2,
+    "why": "Riverside gateway from 1599 that once led into the old capital, raised in Vasco da Gama's honour; most Old Goa walks start here.",
+    "tips": [
+      "Start an Old Goa walk here and head inland to the churches, as Frommer's suggests.",
+      "Look at the river-facing side for the statue of Vasco da Gama.",
+      "It stands on the road to the Divar ferry, so you can add a crossing to the island."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 20,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Viceroy%27s%20Arch%2C%20Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/attractions/overview",
+          "note": "Frommer's opens its Old Goa walk at this late-1500s gateway marking Vasco da Gama's arrival."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Picked among Goa's architectural highlights as the 1599 ceremonial entrance to the old city, with a da Gama statue facing the river."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/experiences/heritage/top-10-places-to-visit-in-north-goa-if-youre-a-history-buff",
+          "note": "Listed for history buffs as the 1599 gateway honouring Vasco da Gama."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1349279010"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "archbishops-house-midnight-mass",
+    "name": "Archbishop's House, Altinho",
+    "category": "culture",
+    "tags": [
+      "church",
+      "christmas"
+    ],
+    "area": "panjim",
+    "lat": 15.49178,
+    "lng": 73.82609,
+    "tier": 2,
+    "why": "On Christmas Eve the courtyard of Panjim's Archbishop's House holds an open-air midnight service that locals recommend.",
+    "tips": [
+      "In 2025 a preparation prayer began at 11:30pm before the midnight service; check the 2026 timing nearer the date.",
+      "Locals name it alongside Se Cathedral as the midnight mass to attend."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Archbishop%27s%20House%2C%20Altinho%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1nwwvhd/",
+          "note": "A well-upvoted local reply names it, together with Se Cathedral, as the midnight mass to go to."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/festivity-grips-goa-midnight-services-usher-in-christmas/140996.html",
+          "note": "News report: in 2025 the auxiliary bishop led an outdoor courtyard service at midnight, after a prayer from 11:30pm."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/156471651"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "figueiredo-house",
+    "name": "Figueiredo House",
+    "category": "culture",
+    "tags": [
+      "heritage"
+    ],
+    "area": "loutolim",
+    "lat": 15.34659,
+    "lng": 73.97881,
+    "tier": 2,
+    "why": "A Loutolim family mansion shown on guided tours of rooms full of porcelain, chandeliers and old furniture.",
+    "tips": [
+      "Visits are guided; reviewers praise the guides but say tours feel rushed when it is busy.",
+      "Listings disagree on the lunch break, so call ahead before driving out.",
+      "Part of the house is a homestay, bookable on its own website."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": 1,
+    "priceNote": "Rs 300 museum ticket, per its LBB listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Figueiredo%20House%2C%20Loutolim%2C%20Goa",
+      "phone": "+919552017514",
+      "website": "https://www.figueiredohouse.com/",
+      "instagram": "https://www.instagram.com/figueiredohouse/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "Family mansion showing porcelain, chandeliers, furniture and costume, with a few rooms let as a homestay."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/experiences/heritage/the-rich-heritage-of-goa-offbeat-places-in-goa",
+          "note": "Named among the old aristocratic houses that let visitors in."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Review roundup, 4.5 of 5: knowledgeable guides and antique-filled rooms; some find tickets pricey and tours rushed."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1482886930",
+        "contact": "https://www.figueiredohouse.com/museum",
+        "price": "https://lbb.in/goa/museums-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "gallery-gitanjali",
+    "name": "Gallery Gitanjali",
+    "category": "culture",
+    "tags": [],
+    "area": "panjim",
+    "lat": 15.49527,
+    "lng": 73.83138,
+    "tier": 2,
+    "why": "Indian contemporary art shown in an old building in Fontainhas, Panjim's Latin quarter.",
+    "tips": [
+      "Its map listing showed it as temporarily closed in mid-2026, so check it has reopened before going.",
+      "Fold it into a walk through the Fontainhas lanes."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Gallery%20Gitanjali%2C%20Panjim%2C%20Goa",
+      "website": "http://www.gallerygitanjali.com/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "Recommended in a Panaji city guide for Indian contemporary art."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Called a gallery not to miss inside Fontainhas."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Reviewers like the shows and the old building, but the listing marked it temporarily closed in mid-2026."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/6684063721"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "goa-state-museum",
+    "name": "Goa State Museum",
+    "category": "culture",
+    "tags": [
+      "heritage"
+    ],
+    "area": "panjim",
+    "lat": 15.50072,
+    "lng": 73.83002,
+    "tier": 2,
+    "why": "Free state museum in the riverside Adil Shah palace, with galleries on Christian art, printing, coins and the freedom struggle.",
+    "tips": [
+      "Weekdays only: closed Saturday and Sunday, with a lunch break from 1:15 to 2pm.",
+      "It now sits in the Old Secretariat on the riverfront; older guides still give the former Patto address.",
+      "Reviewers find labelling thin and much of the collection in storage, so treat it as a short stop."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "09:45",
+          "13:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:45",
+          "13:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:45",
+          "13:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:45",
+          "13:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:45",
+          "13:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ],
+      "6": []
+    },
+    "price": 1,
+    "priceNote": "Free entry, per the museum's own site.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20State%20Museum%2C%20Panjim%2C%20Goa",
+      "phone": "+918322434406",
+      "website": "https://museum.goa.gov.in/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "Tops a 12-museum roundup for its galleries on Christian art, printing, coins, furniture and the freedom movement."
+        },
+        {
+          "source": "web",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "Placed in the former Secretariat on the Mandovi and recommended for carvings, paintings and objects from Goa's past."
+        },
+        {
+          "source": "web",
+          "url": "https://makeithappen.co.in/?p=10312",
+          "note": "Lists galleries on printing, coins, Christian art and the freedom struggle, housed in the old Adil Shah palace."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Review roundup, 3.8 of 5: free and in a historic palace, but small, thinly labelled and partly in storage."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/405523397",
+        "hours": "https://museum.goa.gov.in/",
+        "contact": "https://museum.goa.gov.in/",
+        "price": "https://museum.goa.gov.in/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "kamakshi-temple-shiroda",
+    "name": "Shri Kamakshi Temple, Shiroda",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage"
+    ],
+    "area": "loutolim",
+    "lat": 15.32072,
+    "lng": 74.03336,
+    "tier": 2,
+    "why": "Shiroda temple with a pagoda-like octagonal tower, a big tank and a tall lamp tower, busiest on new-moon days.",
+    "tips": [
+      "Go in the morning or evening; some listings show it shut in the middle of the day.",
+      "New-moon days and the Shivaratri festival bring big crowds.",
+      "Look up for the hooded-serpent carvings in the ceiling corners."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Kamakshi%20Temple%2C%20Shiroda%2C%20Goa",
+      "phone": "+918322306225",
+      "website": "https://www.shreekamakshisaunsthan.org/home"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1soko6g/",
+          "note": "Appears in a photo tour of eight lesser-known Goa temples."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/famous-temples-in-goa",
+          "note": "Listed for its pagoda-like tower and large tank."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1180744863",
+        "contact": "https://utsav.gov.in/view-darshan/kamakshi-temple-shiroda"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "laxmi-narasimha-temple-veling",
+    "name": "Shri Laxmi Narasimha Temple, Veling",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "quiet"
+    ],
+    "area": "ponda",
+    "lat": 15.43308,
+    "lng": 73.97262,
+    "tier": 2,
+    "why": "Veling temple to Vishnu's lion avatar, with a spring-fed tank ringed by palms, carved wooden reliefs and a musicians' gallery.",
+    "tips": [
+      "Walk round the spring-fed tank, the setting most visitors remember.",
+      "Inside, look for the painted avatars of Vishnu and the wooden reliefs.",
+      "It closes in the afternoon until 4:30pm, so time a Ponda temple loop around that."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:30",
+          "12:45"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Laxmi%20Narasimha%20Temple%2C%20Veling%2C%20Ponda%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1soko6g/",
+          "note": "Part of a well-received photo tour of eight temples off the tourist trail."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/famous-temples-in-goa",
+          "note": "Notes its spring-fed tank, carved wooden reliefs and a gallery for temple musicians."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/169716280",
+        "hours": "https://itsgoa.com/famous-temples-in-goa"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "rachol-fort",
+    "name": "Rachol Fort",
+    "category": "culture",
+    "tags": [
+      "fort",
+      "heritage",
+      "quiet"
+    ],
+    "area": "loutolim",
+    "lat": 15.30907,
+    "lng": 74.00525,
+    "tier": 2,
+    "why": "Remains of a fort with 15th-century Bahmani roots, later held and reworked by the Portuguese, in quiet Rachol village.",
+    "tips": [
+      "Entry is free.",
+      "Little is said about what survives, so pair it with other South Goa heritage stops."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": 1,
+    "priceNote": "Free entry, per its Holidify listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Rachol%20Fort%2C%20Rachol%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o66trf/",
+          "note": "On a family sightseeing list of South Goa heritage stops, away from the party scene."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/collections/forts-in-goa",
+          "note": "Listed for its pre-Portuguese origins, with free entry."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1425373389",
+        "price": "https://www.holidify.com/collections/forts-in-goa"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "san-thome-museum",
+    "name": "San Thome Museum: Back in Time",
+    "category": "culture",
+    "tags": [],
+    "area": "varca",
+    "lat": 15.239834,
+    "lng": 73.941495,
+    "tier": 2,
+    "why": "A private Varca collection of vintage gadgets, instruments and household objects, with the owner walking you through it.",
+    "tips": [
+      "Photography is not allowed inside.",
+      "Let the owner talk you through the pieces; reviewers rate his explanations.",
+      "Go earlier in the day; reviewers mention an early close."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=San%20Thome%20Museum%20Back%20in%20Time%2C%20Chadwado%2C%20Varca%2C%20Goa",
+      "phone": "+919822363917",
+      "website": "https://goamuseum.com/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1l9cxzf/",
+          "note": "Suggested with Braganza House and Tambdi Surla to someone staying near Margao."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Review roundup, 4.0 of 5: a big collection of old gadgets and an owner who explains well, though cluttered and strict about photos."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/1603869/san-thome-museum",
+        "contact": "https://wanderlog.com/place/details/1603869/san-thome-museum"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "saptakoteshwar-temple-narve",
+    "name": "Shri Saptakoteshwar Temple",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage"
+    ],
+    "area": "divar",
+    "lat": 15.554,
+    "lng": 73.937,
+    "tier": 2,
+    "why": "Shiva temple once favoured by the Kadamba kings, mixing a Mughal-style dome, a European-style hall and a tall lamp tower.",
+    "tips": [
+      "Gokulashtami is its big festival day.",
+      "Read up on its history first; visitors find the story and inscriptions the most interesting part."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Saptakoteshwar%20Temple%2C%20Narve%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1soko6g/",
+          "note": "In a photo tour of eight temples; commenters ask for more on its history and inscriptions."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/famous-temples-in-goa",
+          "note": "Listed for its blend of Mughal-style dome, European-style hall and tall lamp tower."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://en.wikipedia.org/wiki/Saptakoteshwar_Temple"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  }
+]

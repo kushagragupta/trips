@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "aram-bar",
+    "name": "Aram Bar",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "quiet",
+      "hidden-gem"
+    ],
+    "area": "vagator",
+    "lat": 15.60357,
+    "lng": 73.74182,
+    "tier": 2,
+    "why": "Small village bar on Chapora's main lane, liked for its flavoured shots and, in the cashew season, fresh urrak.",
+    "tips": [
+      "Order the mango chilli shot, which one regular calls the smoothest they have had.",
+      "From roughly February to May ask for urrak; Curly Tales suggests the kokum version."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Aram%20Bar%2C%20Chapora%2C%20Goa",
+      "instagram": "https://www.instagram.com/arambar_chapora/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wre38l/visiting_goa_for_birthday_solo_28f/pcrdhiw/",
+          "note": "Tip for a solo traveller: get the mango chilli shot here."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1rvcxxb/urrak_season_is_here/",
+          "note": "A local opens the urrak season with a glass at this Chapora bar."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10819590937",
+        "hours": "https://curlytales.com/goa-on-your-mind-spend-a-night-in-chaporas-buzzing-hotspots-for-your-dose-of-fun-adventure"
+      },
+      "unconfirmed": [
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "ashwe-351",
+    "name": "Ashwé 351",
+    "category": "drink",
+    "tags": [
+      "beachfront",
+      "cocktails",
+      "sunset-view",
+      "quiet"
+    ],
+    "area": "mandrem",
+    "lat": 15.6481934,
+    "lng": 73.7168243,
+    "tier": 2,
+    "why": "Beachfront café-bar of Palma Beach Resort on Ashwem: an easy, cover-free place for cocktails as the sun goes down.",
+    "tips": [
+      "A good escape when the bigger North Goa sunset venues feel crowded or charge a heavy cover.",
+      "The menu runs all day, from a seaside breakfast to sunset cocktails."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Ashw%C3%A9%20351%2C%20Palma%20Beach%20Resort%2C%20Ashwem%2C%20Goa",
+      "phone": "+918484804496",
+      "whatsapp": "918484804496",
+      "website": "https://www.palmagoa.com/",
+      "instagram": "https://www.instagram.com/palmagoa/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xtg2mg/ashwe_351_was_so_wonderful_it_totally_made_up_for/",
+          "note": "A visitor says this beach bar rescued a trip after two let-down days in busy North Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xtg2mg/ashwe_351_was_so_wonderful_it_totally_made_up_for/19sh7b7v4ok2t/",
+          "note": "Found on the final day, after tiring of sunset spots that charge steep cover fees."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://urbanaut.app/spot/palma-beach-resort",
+        "contact": "https://www.palmagoa.com/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "bebde-panjim",
+    "name": "BEBDE",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "live-music"
+    ],
+    "area": "panjim",
+    "lat": 15.4993314,
+    "lng": 73.8336188,
+    "tier": 2,
+    "why": "Panjim bar by the Old Patto Bridge said to put on a different live band each night, with the mood shifting after 11pm.",
+    "tips": [
+      "Go late: the regular who recommends it says the place changes character after 11pm.",
+      "Works as one stop on a relaxed Panjim bar evening rather than a full night out."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "About ₹1,600 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=BEBDE%2C%20Near%20Old%20Patto%20Bridge%2C%20Panaji%2C%20Goa",
+      "phone": "+918888884663"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xz87nl/goa_panjim_guide/",
+          "note": "A Panjim guide names it among three bars for an easygoing evening drink."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1v787l8/club_recommendation/p01ahjn/",
+          "note": "Described as a Panjim bar with a new live band every night and a change of mood after 11pm."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/bebde-panaji",
+        "contact": "https://www.district.in/dining/goa/bebde-panaji",
+        "price": "https://www.district.in/dining/goa/bebde-panaji"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "chapora-lane",
+    "name": "Chapora Lane",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "late-night",
+      "crowded",
+      "groups",
+      "dj",
+      "budget"
+    ],
+    "area": "vagator",
+    "lat": 15.60073,
+    "lng": 73.74419,
+    "tier": 2,
+    "why": "Chapora's main street of small bars side by side, a cheaper and younger alternative to Tito's Lane once it gets late.",
+    "tips": [
+      "Go late: it fills up after midnight, and several regulars say after 1am.",
+      "Take a taxi: the approach roads are dark, police checks are common and parking costs about Rs 200.",
+      "Most bars charge no entry, though one began a Rs 500 cover for newcomers after about 2am."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Chapora%20Market%20Road%2C%20Chapora%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y58v30/bar_recommendation_for_jamming_pleaseee/19t7mgzxfkg6d/",
+          "note": "A group picked it over Tito's Lane for an 11pm to 2am night and liked the mood much more."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xxbavn/is_vagator_optimal_for_bar_hopping/19t13h95zhdt0/",
+          "note": "Suggested for bar hopping, with a lively and very young crowd."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "Busy after midnight any night; bars charge no entry and mix DJs, some techno and plenty of karaoke."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xsvkji/good_party_nightlife_spots_for_a_couple/19si9zrweipcy/",
+          "note": "Advice to a couple: turn up after 1am, when it gets going."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xx4j5v/review_of_my_solo_trip_to_ozran_vagator_10th_nov/",
+          "note": "A solo visitor found the approach roads dark and empty at night; locals told him to take a cab."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1180277075"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "hungry-hornbill",
+    "name": "The Hungry Hornbill By Fat Panda",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "live-music",
+      "groups"
+    ],
+    "area": "candolim",
+    "lat": 15.5137054,
+    "lng": 73.7689668,
+    "tier": 2,
+    "why": "Naga and north-eastern kitchen on the Candolim to Sinquerim road that turns into a loud live-music bar late in the evening.",
+    "tips": [
+      "Come after 10pm for the rowdy version; earlier it is a dinner place.",
+      "Suggested as an alternative when you want live music in the style of Cohiba."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "1": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "2": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "3": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "4": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "5": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ],
+      "6": [
+        [
+          "13:00",
+          "23:59"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About ₹1,000 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Hungry%20Hornbill%20By%20Fat%20Panda%2C%20Candolim%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xyk6gl/nightlife_recommendations_in_north_goa/19ss4xk1p080x/",
+          "note": "Offered as the Calangute-side pick, with a warning that nights get wild after 10pm."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y8k0n5/any_suggestions_to_go_out_tonight/19tdo54xnwgkl/",
+          "note": "Suggested to someone looking for a live-music bar in the mould of Cohiba."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+          "note": "Named as a dinner choice."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.eazydiner.com/goa/the-hungry-hornbill-by-fat-panda-candolim-north-goa-700612",
+        "hours": "https://www.eazydiner.com/goa/the-hungry-hornbill-by-fat-panda-candolim-north-goa-700612",
+        "price": "https://www.eazydiner.com/goa/the-hungry-hornbill-by-fat-panda-candolim-north-goa-700612"
+      },
+      "unconfirmed": [
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "kala-bahia",
+    "name": "Kala Bahia",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "brunch",
+      "beachfront"
+    ],
+    "area": "patnem",
+    "lat": 15.00234,
+    "lng": 74.02813,
+    "tier": 2,
+    "why": "Headland venue at Colomb Bay between Palolem and Patnem with sea on three sides; locals send people for brunch and a drink.",
+    "tips": [
+      "It is mainly a wedding venue now, so phone before going: a private event can close it to walk-ins.",
+      "Shut on Wednesdays.",
+      "Suggested for brunch and continental plates rather than Goan food."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Kala%20Bahia%2C%20Colomb%20Bay%2C%20Canacona%2C%20Goa",
+      "phone": "+919764863073",
+      "website": "https://www.kalabahia.com/",
+      "instagram": "https://www.instagram.com/kalabahiagoa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xye654/south_goa_local_bar_reccs/19srw3vlcvvaa/",
+          "note": "The single South Goa bar this commenter had been to and would send others to."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vs0jtk/want_to_eat_like_a_local_in_south_goa/p4m9plv/",
+          "note": "Put forward at Colomb for brunch or continental cooking."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/5236032426",
+        "hours": "https://www.kalabahia.com/",
+        "contact": "https://www.kalabahia.com/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "kiki-by-the-sea",
+    "name": "Kiki - By The Sea",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "sunset-view",
+      "beachfront",
+      "live-music",
+      "crowded",
+      "splurge"
+    ],
+    "area": "vagator",
+    "lat": 15.6089573,
+    "lng": 73.7502379,
+    "tier": 2,
+    "why": "Waterside restaurant-bar at Badem picked for sundowners that roll into a party; pricey, and packed in season.",
+    "tips": [
+      "Come for sunset drinks rather than a long dinner: one group found portions small for the money.",
+      "Ask about any cover charge before you sit down.",
+      "If the view matters, confirm your table is on the open sea-facing side, not the glassed-in room."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About ₹2,900 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Kiki%20By%20The%20Sea%2C%20Badem%2C%20Vagator%2C%20Goa",
+      "phone": "+919999074074",
+      "booking": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wzgdmk/visiting_goa_in_november/ped4y7d/",
+          "note": "Recommended for sunset drinks that carry on into a party."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uixia1/solo_trip_to_goa_25f/oujxl81/",
+          "note": "One of five places a commenter lists for sundowners, food and cocktails."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o6fl3o/kiki_by_the_sea_is_soo_overrated/",
+          "note": "A group paid about Rs 3,000 a head and felt short-changed: a glassed-in room instead of the sea view they booked, small portions and a cover charge."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1mn1fim/thalassa_what_a_scam/",
+          "note": "A group that gave up on Thalassa came here in August and got a quiet table by the water and good food."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator",
+        "hours": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator",
+        "contact": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator",
+        "price": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "seven-rivers",
+    "name": "Seven Rivers Brewing Co.",
+    "category": "drink",
+    "tags": [
+      "beer",
+      "bar",
+      "live-music",
+      "groups"
+    ],
+    "area": "sinquerim",
+    "lat": 15.50174,
+    "lng": 73.77064,
+    "tier": 2,
+    "why": "Taj's brewpub at Sinquerim pouring beers built on Goan ingredients, from a kokum gose to a lager mashed with poi bread.",
+    "tips": [
+      "Order the kokum gose: it is the beer both a Reddit regular and the guides single out.",
+      "Ask the brewers for the free walk-through of the brewery.",
+      "Closed on Mondays."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About ₹2,100 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Seven%20Rivers%20Brewing%20Co%2C%20Taj%20Holiday%20Village%2C%20Sinquerim%2C%20Goa",
+      "phone": "+918326645858",
+      "website": "https://www.tajhotels.com/en-in/hotels/taj-holiday-village-goa/restaurants/seven-rivers-brewing-co-goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xx96md/beers_to_try_in_goa/19sq09p6qbnes/",
+          "note": "In a thread on beers to try in Goa, the advice is to come here for the kokum gose."
+        },
+        {
+          "source": "web",
+          "url": "https://beerasia.net/craft-beer-guides/goa-craft-beer-guide/",
+          "note": "Craft-beer guide entry: brewpub in the Taj grounds near Aguada, with a coconut stout and tasting flights besides the gose."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/goan-off-beat-bars",
+          "note": "Listed among offbeat bars for its live music, brewery tour and a Saturday unlimited-beer offer."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11913333969",
+        "hours": "https://lbb.in/goa/seven-rivers-brewing-co-goa",
+        "contact": "https://lbb.in/goa/seven-rivers-brewing-co-goa",
+        "price": "https://www.district.in/dining/goa/seven-rivers-brewing-co-taj-holiday-village-candolim"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "treize",
+    "name": "Treize",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "bar",
+      "hidden-gem",
+      "splurge"
+    ],
+    "area": "anjuna",
+    "lat": 15.58514,
+    "lng": 73.7416,
+    "tier": 2,
+    "why": "Thirteen-seat cocktail bar inside an Anjuna liquor store, where any bottle on the shelves can be poured as a tasting.",
+    "tips": [
+      "Eat first: there is no kitchen, only popcorn and olives.",
+      "Ask for a tasting pour of any bottle in the shop; the cost comes off if you then buy it.",
+      "Try the No Sleep Club, a coffee and feni cocktail both reviews single out."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About ₹3,500 for two",
+    "bookAhead": true,
+    "bookAheadNote": "Only 13 seats: Time Out advises calling ahead and The Nod described it as reservation-only.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Treize%2C%20Vaz%20Enterprises%2C%20Anjuna%2C%20Goa",
+      "phone": "+917769088826"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+          "note": "On Time Out's best bars in Goa: a 13-seat bar in the Vaz Enterprises shop with shelf bottles to taste and very little food."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/goa-new-bars-restaurants-openings-menus-may-2026",
+          "note": "Flagged in May 2026 as a coming reservation-only bar and tasting room with cocktails and no food."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/18055283",
+        "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+        "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+        "contact": "https://thenodmag.com/content/treize-anjuna-goa-bar-cocktails-liquor-tasting-review"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "zacs-taverna",
+    "name": "Zac's Taverna",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "bar",
+      "goan",
+      "heritage"
+    ],
+    "area": "benaulim",
+    "lat": 15.2706815,
+    "lng": 73.9339587,
+    "tier": 2,
+    "why": "New 40-seat feni bar in a 350-year-old Benaulim house, working cashew feni, kokum and mango into its cocktails.",
+    "tips": [
+      "Order a feni cocktail with the Goan bar plates: fish cutlets, prawn cafreal or kheema pao.",
+      "The hotel also runs feni tastings; ask about one when you get in touch.",
+      "It opened in late 2026 and publishes no hours yet, so check with Silva Heritage before making the trip."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Zac%27s%20Taverna%2C%20Silva%20Heritage%2C%20Benaulim%2C%20Goa",
+      "website": "https://www.silvaheritage.in/",
+      "instagram": "https://www.instagram.com/silva.heritage_goa/"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x86q6n/solo_travel_to_benaulim/pha5ufq/",
+          "note": "Mentioned to a solo traveller in Benaulim as a new opening that may be worth a look."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/goa-new-restuarants-bars-food-menus-experiences",
+          "note": "November 2026 round-up: a 40-seat feni-led bar at Silva Heritage with Goan bar plates plus quiz and music nights."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/south-goa-monsoon-travel-food-hotel-stay-bars-restaurant-guide",
+          "note": "The heritage hotel it sits in lists feni tasting among its guest activities."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.eazydiner.com/goa/mesa-dulcina-benaulim-south-goa-711070"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "bar-high-five",
+    "name": "Bar High Five",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "bollywood",
+      "live-music"
+    ],
+    "area": "vagator",
+    "lat": 15.6021217,
+    "lng": 73.7433727,
+    "tier": 2,
+    "why": "Street-side bar on Chapora's main street known for cocktails, a loud friendly crowd and dancing to Bollywood tracks.",
+    "tips": [
+      "Treat it as one stop on a Chapora Lane crawl; the other small bars are a few steps away.",
+      "Go for the cocktails and the crowd, not a quiet drink."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": 2,
+    "priceNote": "About ₹1,200 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20High%20Five%2C%20Chapora%20Main%20Street%2C%20Vagator%2C%20Goa",
+      "phone": "+918369538982",
+      "instagram": "https://www.instagram.com/bar.high.five/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wre38l/visiting_goa_for_birthday_solo_28f/pcrdhiw/",
+          "note": "Pointed to, with some doubt over the name, as the Chapora bar for dancing to Bollywood music."
+        },
+        {
+          "source": "web",
+          "url": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales",
+          "note": "Tavern-bar round-up calls it a street bar with good cocktails and a noisy, friendly crowd."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/bar-high-five-vagator",
+        "contact": "https://www.district.in/dining/goa/bar-high-five-vagator",
+        "price": "https://www.district.in/dining/goa/bar-high-five-vagator"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "chafe-braz",
+    "name": "Cháfé Braz",
+    "category": "drink",
+    "tags": [
+      "cafe",
+      "live-music",
+      "heritage"
+    ],
+    "area": "panjim",
+    "lat": 15.50101,
+    "lng": 73.8288,
+    "tier": 2,
+    "why": "Balcony cafe in a 200-year-old Panjim house above the Mandovi, named for saxophonist Braz Gonsalves, with a small jazz room.",
+    "tips": [
+      "Go for the Indo-Portuguese home cooking; a meal for two runs to about Rs 600.",
+      "It shuts at 7pm and all day Sunday, so plan it as a daytime stop unless a concert is on.",
+      "Ask about the next jazz night in the room next door."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About ₹600 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1f%C3%A9%20Braz%2C%20Dayanand%20Bandodkar%20Marg%2C%20Panaji%2C%20Goa",
+      "phone": "+919011494624"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "On Time Out's list of Goa's best new restaurants for 2026: an Altinho cafe named after a Goan saxophonist, with a small room for jazz concerts."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/5383434",
+        "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+        "contact": "https://wanderlog.com/place/details/5383434",
+        "price": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "cuebebar",
+    "name": "Cuebebar On The Beach",
+    "category": "drink",
+    "tags": [
+      "beachfront",
+      "beer",
+      "cocktails",
+      "bar",
+      "sunset-view"
+    ],
+    "area": "mandrem",
+    "lat": 15.6504774,
+    "lng": 73.7163965,
+    "tier": 2,
+    "why": "Beach outpost of Assagao's smokehouse bar: craft beer, house cocktails and smoked meats with the sunset at Ashwem.",
+    "tips": [
+      "Pair a craft beer with something from the smoker; long-smoked meat is what the name was built on.",
+      "Budget for it: a resident spent about Rs 3,000 to 3,500 on drinks alone.",
+      "The original barn-style Cuebebar is listed behind Soro on the Assagao to Badem road; check it is open before going."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "About ₹2,200 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cuebebar%20On%20The%20Beach%2C%20Ashwem%2C%20Goa",
+      "phone": "+919307261463"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xtqq0y/recent_places_i_tried_in_north_goa/",
+          "note": "A Goa resident scored it 8 out of 10 for drinks by the beach and spent roughly Rs 3,000 to 3,500 on drinks."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vysi89/what_are_your_must_eat_at_spots_in_goa_solo/",
+          "note": "A commenter staying in the far north recommends the Ashwem outlet for its continental food."
+        },
+        {
+          "source": "web",
+          "url": "https://oteats.outlooktraveller.com/features/guides/7-locals-guide-you-to-the-best-bars-in-goa",
+          "note": "A local's pick for the original barn-style bar: vintage motorbikes, six craft beers and long-smoked meats."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem",
+        "contact": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem",
+        "price": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "paulos-chapora",
+    "name": "Paulos Antique Bar",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "beer",
+      "solo"
+    ],
+    "area": "vagator",
+    "lat": 15.60372,
+    "lng": 73.7413,
+    "tier": 2,
+    "why": "Tiny vintage-styled bar on Chapora's main street: rock on the speakers, cold beer and easy talk with strangers.",
+    "tips": [
+      "There is no kitchen and spirits come neat, so eat beforehand and keep expectations simple.",
+      "The house picks the music; requests are not taken.",
+      "Photos are not allowed inside."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Paulos%20Antique%20Bar%2C%20Chapora%2C%20Goa",
+      "instagram": "https://www.instagram.com/paulosbarchapora/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xx4j5v/review_of_my_solo_trip_to_ozran_vagator_10th_nov/",
+          "note": "The best part of a solo week in Vagator: creative drinks and chats with strangers."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wre38l/visiting_goa_for_birthday_solo_28f/pcrdhiw/",
+          "note": "Warm hosts, and a no-photos rule the commenter says keeps the place real."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1sy8pr1/paulos_bar/oitdqqn/",
+          "note": "A regular explains it never took music requests, has no kitchen and pours spirits neat."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1sy8pr1/paulos_bar/",
+          "note": "A first-timer disliked the owner's manner, the music and the drinks, and could not see the hype."
+        },
+        {
+          "source": "web",
+          "url": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales",
+          "note": "Listed as a vintage Chapora tavern for rock fans and beer."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4262378090",
+        "hours": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales"
+      },
+      "unconfirmed": [
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "sogo",
+    "name": "Bar SoGo",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "bar",
+      "sunset-view"
+    ],
+    "area": "varca",
+    "lat": 15.220439,
+    "lng": 73.944087,
+    "tier": 2,
+    "why": "Cocktail bar beside a working paddy field in Varca, with drinks themed on Goa's old trade routes and a zero-proof list.",
+    "tips": [
+      "Arrive before sunset for the view across the fields.",
+      "Non-drinkers get a proper alcohol-free list, not just sodas.",
+      "Closed on Tuesdays."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "23:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20SoGo%2C%20Langottem%20Road%2C%20Fatrade%2C%20Varca%2C%20Goa",
+      "phone": "+917420062006",
+      "instagram": "https://www.instagram.com/barsogo"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wu1vga/day_1_in_goa_fortunee_resort_itc_need_suggestions/pczpg4y/",
+          "note": "Included in a South Goa list for its atmosphere."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/south-goa-monsoon-travel-food-hotel-stay-bars-restaurant-guide",
+          "note": "Monsoon guide entry: paddy-edge pub with trade-route cocktails, alcohol-free drinks, masterclasses and pop-ups."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/7632600/barsogo",
+        "hours": "https://wanderlog.com/place/details/7632600/barsogo",
+        "contact": "https://wanderlog.com/place/details/7632600/barsogo"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soro",
+    "name": "Soro - The Village Pub",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "beer",
+      "live-music",
+      "dj",
+      "techno",
+      "late-night",
+      "groups"
+    ],
+    "area": "assagao",
+    "lat": 15.60132623,
+    "lng": 73.76158275,
+    "tier": 2,
+    "why": "Assagao pub in a warehouse-styled old house: live bands some nights, DJs and techno on others, salsa on Sundays.",
+    "tips": [
+      "Check the night's programme first: it swings between rock gigs, techno and Sunday salsa.",
+      "One listing reports a cover of about Rs 2,000 a head; ask at the door before going in.",
+      "Good with a group: there are pool tables and room to spread out."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About ₹1,600 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Soro%20-%20The%20Village%20Pub%2C%20Siolim%20Road%2C%20Assagao%2C%20Goa",
+      "phone": "+919881934440",
+      "instagram": "https://www.instagram.com/soro_goa/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://unsobered.com/best-bars-in-north-goa-for-sunset-drinks",
+          "note": "Listed for sunset drinks on a busy rooftop that carry on into a night out."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/goa-party-with-friends",
+          "note": "Recommended for groups: a corner building styled like a 1940s warehouse, with pool tables and live music."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
+          "note": "Night-club round-up: bands on some nights, DJs on most others and a Sunday salsa class."
+        },
+        {
+          "source": "web",
+          "url": "https://all.accor.com/a/en/limitless/thematics/lifestyle-trends/goa-nightlife.html",
+          "note": "Nightlife guide notes local musicians playing a mix of Goan and international styles."
+        },
+        {
+          "source": "web",
+          "url": "https://slurrp.com/article/city-foodies-recommend-top-8-dive-bars-around-goa-1706715821773",
+          "note": "Described as a slightly smarter pub that puts on gigs and techno nights."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://magicpin.in/Goa/Vagator/Restaurant/Soro/store/123713/",
+        "hours": "https://magicpin.in/Goa/Vagator/Restaurant/Soro/store/123713/",
+        "contact": "https://magicpin.in/Goa/Vagator/Restaurant/Soro/store/123713/",
+        "price": "https://magicpin.in/Goa/Vagator/Restaurant/Soro/store/123713/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "the-lab-amaraanth",
+    "name": "The Lab at Amaraanth",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "bar",
+      "hidden-gem",
+      "couples"
+    ],
+    "area": "varca",
+    "lat": 15.2136999,
+    "lng": 73.9358439,
+    "tier": 2,
+    "why": "Bar of a small boutique hotel near Fatrade beach with an inventive cocktail list designed by a Boilermaker co-founder.",
+    "tips": [
+      "It sits inside a 12-suite hotel, so call ahead to check a table is free for non-residents."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Amaraanth%2C%20Fatrade%20Beach%20Road%2C%20Varca%2C%20Goa",
+      "phone": "+919225588790",
+      "website": "https://www.amaraanth.com/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qy7ovs/can_somebody_suggest_me_some_cool_bars_in_south/o42jdra/",
+          "note": "Offered as an answer to a search for interesting South Goa bars; the commenter found it memorable."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/south-goa-monsoon-travel-food-hotel-stay-bars-restaurant-guide",
+          "note": "A South Goa guide notes the Fatrade hotel bar and its drinks list by a Boilermaker co-founder."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://urbanaut.app/spot/amaraanth",
+        "contact": "https://urbanaut.app/spot/amaraanth"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "verre",
+    "name": "Verre",
+    "category": "drink",
+    "tags": [
+      "cocktails",
+      "rooftop",
+      "bar",
+      "late-night",
+      "splurge",
+      "couples"
+    ],
+    "area": "dona-paula",
+    "lat": 15.47072,
+    "lng": 73.80802,
+    "tier": 2,
+    "why": "Space-themed rooftop bar on the Vivanta at Miramar with Mandovi views and cocktails built on miso and black garlic.",
+    "tips": [
+      "Go early for a quiet date-night drink; later it turns into a busy lounge.",
+      "Try one of the savoury cocktails the bar is known for."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About ₹4,000 for two",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Verre%2C%20Vivanta%20Goa%20Miramar%2C%20Caranzalem%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "On Time Out's list of Goa's best new restaurants for 2026: hotel rooftop bar using savoury ingredients such as miso and black garlic that starts as a date spot and ends as a lively lounge."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-11-30",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13475312001",
+        "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+        "price": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+      },
+      "unconfirmed": [
+        "contact"
+      ]
+    }
+  }
+]

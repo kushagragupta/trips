@@ -1,0 +1,1669 @@
+[
+  {
+    "id": "se-cathedral",
+    "name": "Sé Cathedral",
+    "category": "culture",
+    "tags": [
+      "church",
+      "heritage",
+      "tourist-classic",
+      "christmas",
+      "family"
+    ],
+    "area": "old-goa",
+    "lat": 15.50373,
+    "lng": 73.91219,
+    "tier": 1,
+    "why": "Old Goa's vast 16th-century cathedral, with fifteen altars and the Golden Bell, facing Bom Jesus across the square.",
+    "tips": [
+      "Cover shoulders and knees: the Old Goa churches hold visitors to a dress code.",
+      "Go in the morning, before the heat builds on the open square.",
+      "At Christmas the Cardinal leads the midnight mass here, a calmer pick than the crowds at Bom Jesus."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:30",
+          "18:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20Cathedral%2C%20Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 17,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/attractions/overview",
+          "note": "Frommer's says it outsizes any church in Portugal; the Golden Bell hangs in its one remaining tower."
+        },
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/goa/",
+          "note": "Rough Guides is struck by the scale and gilded interior, noting fifteen altars and a cross said to heal."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tqudeu/",
+          "note": "Paired with Bom Jesus in a popular Old Goa photo post; a commenter urges people not to skip Old Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1nwwvhd/",
+          "note": "A well-upvoted local reply picks it, with the Archbishop's House, as the midnight mass to attend."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rij3e7/",
+          "note": "Suggested with Bom Jesus as the Old Goa stops for an easy three-day trip with elderly parents."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/201243945",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/se-cathedral"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "basilica-of-bom-jesus",
+    "name": "Basilica of Bom Jesus",
+    "category": "culture",
+    "tags": [
+      "church",
+      "heritage",
+      "tourist-classic",
+      "christmas",
+      "crowded",
+      "family"
+    ],
+    "area": "old-goa",
+    "lat": 15.5007,
+    "lng": 73.9117,
+    "tier": 1,
+    "why": "Holds the tomb and relics of St Francis Xavier in a church finished in 1605, a pilgrimage site for Catholics across Asia.",
+    "tips": [
+      "Wear long clothes or carry a shawl; the dress code is said to be enforced strictly.",
+      "Go on a weekday morning: weekends are crowded and afternoons hot.",
+      "The Christmas midnight mass draws thousands, so arrive early for the carols."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "18:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Bom%20Jesus%2C%20Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 14,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/attractions/overview",
+          "note": "Frommer's dates it to 1594-1605, built to house St Francis Xavier's remains, opposite the cathedral."
+        },
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/goa/",
+          "note": "Rough Guides singles out the saint's tomb, which brings Catholic pilgrims from all over Asia."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tqudeu/",
+          "note": "Commenters on a popular Old Goa photo post say its architecture and calm show Goa is more than beaches."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1utzqdb/",
+          "note": "A poster revisiting Old Goa after childhood gets the Basilica labelled first in the replies."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "Part of a non-party couple's heritage day before a sunset cruise, in a trip they rate a surprise hit."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/3569663",
+        "hours": "https://www.goa.gov.in/places/basilica-church-for-churches/"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "braganza-house",
+    "name": "Braganza House",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "hidden-gem",
+      "quiet",
+      "couples"
+    ],
+    "area": "chandor",
+    "lat": 15.2612,
+    "lng": 74.04354,
+    "tier": 1,
+    "why": "A lived-in 17th-century mansion on Chandor's square, its salons crowded with chandeliers, porcelain and antique furniture.",
+    "tips": [
+      "The house is split into two family wings shown separately; see both if you have time.",
+      "Look for the east wing's small chapel, which keeps a relic of St Francis Xavier.",
+      "Carry cash: the family asks visitors for an entry donation or fee."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Braganza%20House%2C%20Chandor%2C%20Goa",
+      "phone": "+918322784227"
+    },
+    "signal": {
+      "score": 14,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/attractions/overview",
+          "note": "Frommer's calls it Goa's largest house, with tours led by a family member arranged by phone."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o9lk8h/",
+          "note": "A reply to a heritage-trip planner names it as the Chandor mansion not to miss."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uo059e/",
+          "note": "Recommended to antique lovers as a rambling old house full of them, paired with a spice farm lunch."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pky84r/",
+          "note": "One of a commenter's three inland picks, alongside Tambdi Surla and Mollem."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Homegrown describes the two family wings, the chandeliers and porcelain, and the chapel relic."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1408882771",
+        "contact": "https://www.goa.gov.in/places/braganza-house/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "museum-of-goa",
+    "name": "Museum of Goa (MOG)",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "couples",
+      "family"
+    ],
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "tier": 1,
+    "why": "Artist Subodh Kerkar's contemporary art museum, telling Goa's story through large installations, with a well-liked cafe.",
+    "tips": [
+      "Give it half a day; it suits people after art more than a history lesson.",
+      "Check the programme for weekend film screenings and talks.",
+      "Stop at the canteen for tea with a view of the trees."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Adults Rs 300, children Rs 200; students Rs 150 on Wednesdays.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Goa%2C%20Pilerne%2C%20Goa",
+      "phone": "+917722089666",
+      "booking": "https://museumofgoa.com/buy-tickets/",
+      "website": "https://www.museumofgoa.com/",
+      "instagram": "https://www.instagram.com/museumofgoa/"
+    },
+    "signal": {
+      "score": 12,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o9lk8h/",
+          "note": "Top of the museum list for a culture-and-heritage trip, and the replies agree."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wshqrp/",
+          "note": "Split verdict on the fee: worth half a day for art lovers, less so for history buffs."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1urnimm/",
+          "note": "A commenter on a photo post fondly remembers tea in the canteen overlooking the trees."
+        },
+        {
+          "source": "web",
+          "url": "https://makeithappen.co.in/?p=10312",
+          "note": "A local tour firm puts it first among ten museums for its installation-led take on Goan history."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1494216",
+          "note": "Reviews average 4.1: varied art, good cafe and film nights, though some find the ticket steep."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4288424613",
+        "hours": "https://www.museumofgoa.com/",
+        "price": "https://www.museumofgoa.com/",
+        "contact": "https://www.museumofgoa.com/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "tambdi-surla-temple",
+    "name": "Mahadeva Temple, Tambdi Surla",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "nature",
+      "hidden-gem",
+      "quiet"
+    ],
+    "area": "mollem",
+    "lat": 15.43904,
+    "lng": 74.25254,
+    "tier": 1,
+    "why": "Goa's oldest standing temple, a carved 12th-century basalt Shiva shrine deep in the forest of Bhagwan Mahavir sanctuary.",
+    "tips": [
+      "The forest drive is half the appeal; go between October and March rather than in heavy rain.",
+      "It is a long half-day from the north coast, so hire a taxi or local driver.",
+      "Pair it with a waterfall or Mollem, and stop for a village Goan lunch on the way back."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Tambdi%20Surla%20Mahadeva%20Temple%2C%20Goa"
+    },
+    "signal": {
+      "score": 12,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "National Geographic sends readers along a shaded forest trail to this 12th-century temple, best October to March."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "A non-party couple rank it in their Goa top three, praising the calm and the forest road in."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1sfn7op/",
+          "note": "Recommended with a photo of the basalt shrine and its carvings of Vishnu and Nataraja."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1og6mmg/",
+          "note": "First on a commenter's list of places they visited: good road, hills, streams and a waterfall walk nearby."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pc617p/",
+          "note": "Called a small gem in the sanctuary, with a tip to eat a rural Goan lunch on the way back."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1209242187"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "palacio-do-deao",
+    "name": "Palácio do Deão",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "goan",
+      "hidden-gem",
+      "quiet",
+      "couples"
+    ],
+    "area": "chandor",
+    "lat": 15.21387,
+    "lng": 74.07356,
+    "tier": 1,
+    "why": "A restored 18th-century Indo-Portuguese house and garden in Quepem, shown on guided tours with home-cooked Goan-Portuguese lunches.",
+    "tips": [
+      "Book the Goan-Portuguese lunch in advance; it is not served to walk-ins.",
+      "Message the owners before you go, since visits are by appointment.",
+      "The guided tour of the house takes around half an hour."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": true,
+    "bookAheadNote": "Its own site says visits are by appointment only, and several sources say the lunch must be booked ahead.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pal%C3%A1cio%20do%20De%C3%A3o%2C%20Quepem%2C%20Goa",
+      "phone": "+919823175639",
+      "whatsapp": "919823175639",
+      "website": "http://palaciododeao.com/",
+      "instagram": "https://www.instagram.com/palaciododeao/"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/goa/",
+          "note": "Rough Guides recommends the restored 1787 house of a churchman, with an engaging half-hour guided tour."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vh0ri8/",
+          "note": "A commenter calls lunch in the mansion a one-off experience, stressing it has to be booked."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o9lk8h/",
+          "note": "Suggested in a reply as a fine heritage house to add to a culture-focused trip."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "LBB covers the gardens and rare-book library, with Goan meals served only on prior booking."
+        },
+        {
+          "source": "web",
+          "url": "https://outlooktraveller.com/ampstories/destinations/india/10-historical-places-to-visit-in-south-goa",
+          "note": "On Outlook Traveller's South Goa history list for its mixed Hindu and Portuguese design by the river."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1459345782",
+        "contact": "http://palaciododeao.com/contacts.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "reis-magos-fort",
+    "name": "Reis Magos Fort",
+    "category": "culture",
+    "tags": [
+      "fort",
+      "heritage",
+      "family"
+    ],
+    "area": "panjim",
+    "lat": 15.49651,
+    "lng": 73.80913,
+    "tier": 1,
+    "why": "A Portuguese fort from 1551 on the Mandovi across from Panjim, restored, with steep steps, dark cells and wide river views.",
+    "tips": [
+      "The stairs are steep and the ramparts open to the sun; bring water and a hat.",
+      "Allow a few hours: besides the views, the restored rooms hold exhibitions.",
+      "Pair it with Fort Aguada and the Aguada jail museum further along the same shore."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "1": [],
+      "0": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "17:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Reis%20Magos%20Fort%2C%20Reis%20Magos%2C%20Goa"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o9lk8h/",
+          "note": "Suggested to a heritage-minded traveller as a well-restored fort with river views and exhibitions."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tsw0n8/",
+          "note": "Recommended with the Customs museum and Old Goa for a family's first trip."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xgr449/",
+          "note": "A commenter says to budget three to four hours for it."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1s7j6q4/",
+          "note": "Part of a hot-day plan: Fontainhas lanes in the late afternoon, then the fort for the evening light."
+        },
+        {
+          "source": "web",
+          "url": "https://outlooktraveller.com/experiences/heritage/revisit-goan-history-through-its-forts",
+          "note": "Outlook Traveller describes the steep steps, dark cells and sea and river views of the restored fort."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/194550880",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/reis-magos-fort"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "aguada-jail-museum",
+    "name": "Aguad Port & Jail Complex",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "fort",
+      "sunset-view",
+      "family",
+      "christmas"
+    ],
+    "area": "sinquerim",
+    "lat": 15.49162,
+    "lng": 73.77626,
+    "tier": 1,
+    "why": "The old jail below Fort Aguada, where freedom fighters were held, now an interactive museum on Goa's past with wide sea views.",
+    "tips": [
+      "It is a separate site from the hilltop fort; take the lower road in via Candolim.",
+      "It stays open until 8 pm, so it pairs well with sunset at Fort Aguada above.",
+      "At Christmas it hosts the Christmas by the Sea fair with bands, carols and food stalls."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Aguad%20Port%20%26%20Jail%20Complex%2C%20Sinquerim%2C%20Goa",
+      "phone": "+918380011612",
+      "booking": "https://pages.razorpay.com/pl_MZO2EossLKijxt/view",
+      "website": "https://www.aguad.in/",
+      "instagram": "https://www.instagram.com/aguadgoa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q94zw2/",
+          "note": "Called underrated: room after room on Goa's history, nature and art, with striking sea views."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rx1nlu/",
+          "note": "A regular tells first-timers to spend time at Aguada and enjoy the interactive museum."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1r4m650/",
+          "note": "Named as the North Goa non-beach outing, with a reminder that the fort and jail are separate sites."
+        },
+        {
+          "source": "web",
+          "url": "https://outlooktraveller.com/experiences/heritage/revisit-goan-history-through-its-forts",
+          "note": "Outlook Traveller notes the jail held freedom fighters and is now a museum in a waterfront complex."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thrillophilia.com/christmas-in-goa",
+          "note": "Lists the Christmas by the Sea event here, with tree lighting, live bands and food stalls."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/6411430",
+        "hours": "https://www.aguad.in/",
+        "contact": "https://www.aguad.in/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "chapora-fort",
+    "name": "Chapora Fort",
+    "category": "culture",
+    "tags": [
+      "fort",
+      "heritage",
+      "sunset-view",
+      "tourist-classic"
+    ],
+    "area": "vagator",
+    "lat": 15.60598,
+    "lng": 73.73631,
+    "tier": 1,
+    "why": "A ruined 1717 hilltop fort above the Chapora river with sweeping views over Vagator, famous from the film Dil Chahta Hai.",
+    "tips": [
+      "There is no shade on top; bring water, sunscreen and a hat or umbrella.",
+      "Arrive by 4 pm: it is listed as closing at 5 pm, before the winter sunset.",
+      "Little of the fort survives inside, so come for the view rather than the ruins."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Chapora%20Fort%2C%20Vagator%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nf2vyq/",
+          "note": "The poster calls the view breathtaking and a must for big views and fresh air."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rwznwa/couple_here_where_shall_we_go_for_sunset_by_the/",
+          "note": "Top reply for a raised sunset view points to Chapora, or the Anjuna and Vagator cliffs."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wnziu5/",
+          "note": "A just-returned visitor keeps it on the list but warns there is no shade at all."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wp371k/",
+          "note": "A photo post of the view; a reply says the fort closes at 5 pm."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Homegrown dates it to 1717 and notes traces of two old supply tunnels."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/15959326",
+        "hours": "https://www.openstreetmap.org/relation/15959326"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "goa-chitra-museum",
+    "name": "Goa Chitra Museum",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "hidden-gem",
+      "family"
+    ],
+    "area": "benaulim",
+    "lat": 15.26482,
+    "lng": 73.94134,
+    "tier": 1,
+    "why": "Victor Hugo Gomes's huge collection of old Goan farm tools, carts, palanquins and ritual objects, shown on guided tours.",
+    "tips": [
+      "Tours are guided and included in the ticket; the guide is what makes the visit.",
+      "The top ticket covers all three museums on the farm; allow about two hours.",
+      "Pair it with Big Foot in Loutolim for a day of Goan village heritage."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Rs 150 for one museum, Rs 250 for two, Rs 300 for all three.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20Chitra%20Museum%2C%20Benaulim%2C%20Goa",
+      "phone": "+918322772911",
+      "website": "https://goachitramuseums.com/",
+      "instagram": "https://www.instagram.com/goachitramuseum_official/"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o9lk8h/",
+          "note": "Two commenters in a heritage thread single it out for its traditional Goan objects."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1of84fp/",
+          "note": "A visitor found three museums behind a modest gate, with the curator himself leading a tour."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1v6thg0/",
+          "note": "Suggested for local history: thousands of farm objects on an organic farm, best seen with a guide."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p9sri2/",
+          "note": "Recommended with Big Foot to anyone curious about Goan culture."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "LBB praises the thousands of farm and household tools, carts and pottery on show."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4270037210",
+        "hours": "https://goachitramuseums.com/index.php/plan-your-visit/",
+        "price": "https://goachitramuseums.com/index.php/plan-your-visit/",
+        "contact": "https://goachitramuseums.com/index.php/plan-your-visit/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "immaculate-conception-church-panjim",
+    "name": "Our Lady of the Immaculate Conception Church",
+    "category": "culture",
+    "tags": [
+      "church",
+      "heritage",
+      "tourist-classic",
+      "christmas",
+      "crowded"
+    ],
+    "area": "panjim",
+    "lat": 15.49853,
+    "lng": 73.82974,
+    "tier": 1,
+    "why": "Panjim's white landmark church above the main square, reached by zigzag stairs; first built in the 1540s and floodlit at night.",
+    "tips": [
+      "Treat it as a short stop: the facade and stairs are the sight, and the interior is sometimes shut.",
+      "Come back after dark, when the facade is floodlit.",
+      "Christmas midnight mass here is packed and said in Konkani; arrive early."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 30,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Our%20Lady%20of%20the%20Immaculate%20Conception%20Church%2C%20Panjim%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wnziu5/",
+          "note": "A just-returned visitor sees it as a quick photo stop rather than a visit in itself."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1nwwvhd/",
+          "note": "A local says its midnight mass is scenic but small, crowded, in Konkani and often disturbed by tourists."
+        },
+        {
+          "source": "web",
+          "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+          "note": "National Geographic's Panaji guide points to the white church over the square, best floodlit."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thrillophilia.com/christmas-in-goa",
+          "note": "Describes Christmas Eve crowds with candles on the stairs and brass bands in the square below."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/festivity-grips-goa-midnight-services-usher-in-christmas/140996.html",
+          "note": "The local paper's Christmas 2025 report shows the parish priest placing the infant in the crib here."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/429448104"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "mangeshi-temple",
+    "name": "Shri Manguesh Temple",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "quiet",
+      "family"
+    ],
+    "area": "ponda",
+    "lat": 15.4449,
+    "lng": 73.96641,
+    "tier": 1,
+    "why": "A major Ponda temple that commenters call a must for temple-goers, calm and easy to pair with Old Goa on the way to Panjim.",
+    "tips": [
+      "Pair it with the Shantadurga temple at Kavlem; both are in Ponda taluka.",
+      "Expect a walk of about 500 m and a few steps from the car park."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Manguesh%20Temple%2C%20Mangeshi%2C%20Ponda%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tsw0n8/",
+          "note": "Called a must, with Shanta Durga, for anyone who wants to see Goa's temples."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "Part of a temple-and-heritage day from Margao that the poster counts among the trip's highlights."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nbbm2w/",
+          "note": "One of two temples recommended for calm, with Tambdi Surla as the longer add-on."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q64p0g/",
+          "note": "Suggested as an easy stop alongside Old Goa on the way north to Panjim."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y5rawy/",
+          "note": "First of four major temples listed for someone staying around Panjim and Mapusa."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/614843591"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "shantadurga-temple-kavlem",
+    "name": "Shri Shantadurga Temple",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "quiet",
+      "family"
+    ],
+    "area": "ponda",
+    "lat": 15.39614,
+    "lng": 73.98548,
+    "tier": 2,
+    "why": "An 18th-century temple to the goddess Shantadurga at Kavlem, mixing a tiered tower with Roman-arched windows and stained glass.",
+    "tips": [
+      "Follow the dress code: no shorts, short skirts or sleeveless tops; guards hand out shawls.",
+      "Cameras are not allowed inside, and weekends bring queues.",
+      "Combine it with the Mangueshi temple a short drive north."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Shantadurga%20Temple%2C%20Kavlem%2C%20Ponda%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "The poster found it peaceful on a day that also took in Mangeshi, Big Foot and Bom Jesus."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tsw0n8/",
+          "note": "Named with Mangueshi as the two Ponda temples to see."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rr5m2i/",
+          "note": "Top suggestion for a traveller who has seen enough churches."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y5rawy/",
+          "note": "One of four major temples listed for someone staying in North and central Goa."
+        },
+        {
+          "source": "web",
+          "url": "https://homegrown.co.in/amp/story/homegrown-explore/from-churches-to-heritage-homes-10-architectural-wonders-you-need-to-see-in-goa",
+          "note": "Homegrown notes the blend of temple tower with arched windows, built 1713-38."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1185058830"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "asi-museum-old-goa",
+    "name": "Archaeological Museum, Old Goa",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "quiet",
+      "budget"
+    ],
+    "area": "old-goa",
+    "lat": 15.50309,
+    "lng": 73.9109,
+    "tier": 2,
+    "why": "In the Franciscan convent beside the Old Goa churches: portraits of Portuguese governors, hero stones, inscriptions and sculpture.",
+    "tips": [
+      "It is closed on Fridays.",
+      "Photography is not allowed inside.",
+      "Fold it into a walk round Sé Cathedral and Bom Jesus, a few minutes away."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 45,
+    "hours": {
+      "5": [],
+      "0": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Entry is about Rs 10.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Museum%2C%20Old%20Goa%2C%20Goa",
+      "phone": "+918322285333"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.frommers.com/destinations/goa/attractions/overview",
+          "note": "Frommer's points to the convent beside the cathedral, now the archaeological museum."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wshqrp/",
+          "note": "Listed among five Goa museums a commenter rates as all good."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "LBB lists the viceroy portraits, inscriptions, Portuguese arms and medieval sculpture."
+        },
+        {
+          "source": "web",
+          "url": "https://makeithappen.co.in/?p=10312",
+          "note": "A local tour firm highlights the hero stones and the gallery of Portuguese governors."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/experiences/heritage/top-10-places-to-visit-in-north-goa-if-youre-a-history-buff",
+          "note": "Outlook Traveller lists it for colonial and earlier sculpture, paintings and manuscripts."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4532503789",
+        "hours": "https://www.openstreetmap.org/node/4532503789",
+        "price": "https://lbb.in/goa/museums-in-goa",
+        "contact": "https://lbb.in/goa/museums-in-goa"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "museum-of-christian-art",
+    "name": "Museum of Christian Art (MoCA)",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "church",
+      "quiet"
+    ],
+    "area": "old-goa",
+    "lat": 15.50125,
+    "lng": 73.90695,
+    "tier": 2,
+    "why": "Centuries of Indo-Portuguese sacred sculpture, silver, ivory and embroidery inside the Santa Monica convent on Holy Hill.",
+    "tips": [
+      "Walk up Holy Hill from the main Old Goa churches; the convent church is free to enter.",
+      "The ticket counter closes at 4:30 pm.",
+      "Look out for its concerts and shows around Christmas."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Adults Rs 100, students Rs 50.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Christian%20Art%2C%20Old%20Goa%2C%20Goa",
+      "phone": "+918322285299",
+      "booking": "https://museumofchristianart.com/book-tickets/",
+      "website": "https://www.museumofchristianart.com/",
+      "instagram": "https://www.instagram.com/mocagoaofficial"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wshqrp/",
+          "note": "Listed among five Goa museums a commenter rates as all good."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xp4scq/",
+          "note": "Suggested with Goa Chitra for a slow family trip with older relatives."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "LBB points to the Indo-Portuguese sculpture, ivory, silver and Holy Trinity pieces."
+        },
+        {
+          "source": "web",
+          "url": "https://makeithappen.co.in/?p=10312",
+          "note": "A local tour firm covers its sacred sculpture, silver, furniture and embroidery."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/amp/story/destinations/india/tis-the-season-heres-how-to-spend-christmas-2024-in-goa",
+          "note": "Outlook Traveller lists it for performances and shows in the Christmas season."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11623115969",
+        "hours": "https://museumofchristianart.com/plan-a-visit",
+        "price": "https://museumofchristianart.com/plan-a-visit",
+        "contact": "https://lbb.in/goa/museums-in-goa"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "big-foot-museum",
+    "name": "Big Foot (Ancestral Goa)",
+    "category": "culture",
+    "tags": [
+      "heritage",
+      "family",
+      "souvenir",
+      "local-goods"
+    ],
+    "area": "loutolim",
+    "lat": 15.33952,
+    "lng": 73.9876,
+    "tier": 2,
+    "why": "An open-air model village in Loutolim with life-size scenes of old rural Goan life and a long laterite carving of the saint Mirabai.",
+    "tips": [
+      "Pair it with the Alvares house museum across the road, or with Goa Chitra.",
+      "The craft shop is a good place for traditional Goan souvenirs.",
+      "It suits families with children more than serious history buffs."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 75,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "Entry is well under Rs 500 a head.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Big%20Foot%2C%20Loutolim%2C%20Goa",
+      "phone": "+919785246578",
+      "website": "https://www.bigfootgoa.com/",
+      "instagram": "https://www.instagram.com/bigfootgoa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wv76wy/",
+          "note": "First stop of a heritage day, done together with the Alvares house across the road."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p9sri2/",
+          "note": "Recommended with Goa Chitra to anyone interested in Goan culture."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pgtj5s/",
+          "note": "Its shop is suggested for traditional Goan artefacts to take home."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/museums-in-goa",
+          "note": "LBB describes the life-size village figures, handicraft section and Mirabai carving."
+        },
+        {
+          "source": "web",
+          "url": "https://makeithappen.co.in/?p=10312",
+          "note": "A local tour firm notes the record-listed Mirabai carving and a collection of crosses."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4270094091",
+        "hours": "https://lbb.in/goa/museums-in-goa",
+        "price": "https://lbb.in/goa/museums-in-goa",
+        "contact": "https://www.bigfootgoa.com/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "chandreshwar-bhootnath-temple",
+    "name": "Shri Chandreshwar Bhootnath Temple",
+    "category": "culture",
+    "tags": [
+      "temple",
+      "heritage",
+      "quiet",
+      "nature",
+      "hidden-gem"
+    ],
+    "area": "chandor",
+    "lat": 15.21334,
+    "lng": 74.03666,
+    "tier": 2,
+    "why": "A hilltop Shiva temple on Chandranath hill at Paroda, reached by stone steps or a road, in serene, striking surroundings.",
+    "tips": [
+      "Expect a walk and a climb up stone steps, though a road also reaches the top.",
+      "Combine it with Tambdi Surla or the Chandor mansions on a non-beach day in the south."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Chandreshwar%20Bhootnath%20Temple%2C%20Paroda%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1og6mmg/",
+          "note": "On a commenter's list of places they visited: a hilltop temple in striking surroundings, reached by stairs."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ubimn9/",
+          "note": "Added to a South Goa list as a hilltop temple the commenter found very serene."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uprmc3/",
+          "note": "Listed with Tambdi Surla among non-beach places in the south."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p9sri2/",
+          "note": "Recommended as an ancient temple to add once the Old Goa churches are done."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/famous-temples-in-goa",
+          "note": "A local site describes the hilltop Shiva temple, reached by stone steps or a road."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1259742396"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  }
+]
