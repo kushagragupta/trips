@@ -47,14 +47,19 @@ export function validateContent(c: Content): string[] {
     if (contact && !sources.contact) bad('phone and whatsapp need a source in verified.sources.contact')
   }
 
-  const first = `${c.meta.window.start}T00:00:00+05:30`
-  const past = `${addDays(c.meta.window.end, 1)}T03:00:00+05:30` // the last night runs to 03:00
+  const { start, end } = c.meta.window
+  const windowOk = start <= end
+  if (!windowOk) errors.push(`meta: window start ${start} is after its end ${end}`)
+  const opens = Date.parse(`${start}T00:00:00+05:30`)
+  const closes = Date.parse(`${addDays(end, 1)}T03:00:00+05:30`) // the last night runs to 03:00
   for (const e of c.events) {
     unique(e.id, 'event')
     if (!areaIds.has(e.area)) errors.push(`event ${e.id}: unknown area "${e.area}"`)
     if (!inBox(e.lat, e.lng)) errors.push(`event ${e.id}: coordinates outside Goa`)
     if (e.placeId && !placeIds.has(e.placeId)) errors.push(`event ${e.id}: unknown place "${e.placeId}"`)
-    if (e.start < first || e.start >= past) errors.push(`event ${e.id}: starts outside the trip window`)
+    const begins = Date.parse(e.start)
+    const finishes = e.end ? Date.parse(e.end) : begins + 3 * 3_600_000 // an event with no end lasts 3 hours
+    if (windowOk && (begins >= closes || finishes <= opens)) errors.push(`event ${e.id}: falls outside the trip window`)
     if (e.end && e.end <= e.start) errors.push(`event ${e.id}: ends before it starts`)
 
     const { sources, unconfirmed } = e.verified
@@ -81,8 +86,8 @@ export function validateContent(c: Content): string[] {
   }
 
   const days: string[] = []
-  for (let d = c.meta.window.start; d <= c.meta.window.end; d = addDays(d, 1)) days.push(d)
-  if (c.meta.sun.map(r => r.date).join() !== days.join()) {
+  for (let d = start; d <= end; d = addDays(d, 1)) days.push(d)
+  if (windowOk && c.meta.sun.map(r => r.date).join() !== days.join()) {
     errors.push(`meta: sun table must have one row per trip day, ${days[0]} to ${days[days.length - 1]}`)
   }
 

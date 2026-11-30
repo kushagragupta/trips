@@ -118,6 +118,29 @@ describe('validateContent', () => {
     expect(errorsAfter(c => { c.events[0].start = '2027-01-04T10:00:00+05:30'; delete c.events[0].end })).toMatch(/outside the trip window/)
     expect(errorsAfter(c => { c.events[0].start = '2027-01-04T01:00:00+05:30'; delete c.events[0].end })).toBe('')
   })
+  it('accepts an event that began before the window and is still running inside it', () => {
+    expect(errorsAfter(c => { c.events[0].start = '2026-12-19T22:00:00+05:30'; c.events[0].end = '2026-12-20T02:00:00+05:30' })).toBe('')
+  })
+  it('flags an event wholly outside the window, on either side', () => {
+    const outside = `event ${GIG}: falls outside the trip window`
+    const run = (start: string, end: string) => errorsAfter(c => { c.events[0].start = start; c.events[0].end = end })
+    expect(run('2026-12-19T18:00:00+05:30', '2026-12-19T23:00:00+05:30')).toBe(outside)
+    expect(run('2026-12-19T18:00:00+05:30', '2026-12-20T00:00:00+05:30')).toBe(outside) // over as the first day begins
+    expect(run('2026-12-19T18:00:00+05:30', '2026-12-20T00:00:01+05:30')).toBe('')
+    expect(run('2027-01-04T02:59:59+05:30', '2027-01-04T06:00:00+05:30')).toBe('')
+    expect(run('2027-01-04T03:00:00+05:30', '2027-01-04T06:00:00+05:30')).toBe(outside) // the last night is over at 03:00
+  })
+  it('gives an event with no end three hours', () => {
+    const startAt = (start: string) => errorsAfter(c => { c.events[0].start = start; delete c.events[0].end })
+    expect(startAt('2026-12-19T21:00:01+05:30')).toBe('') // still on one second into the first day
+    expect(startAt('2026-12-19T21:00:00+05:30')).toBe(`event ${GIG}: falls outside the trip window`)
+  })
+  it('flags a trip window that ends before it starts, once, without blaming the events or the sun table', () => {
+    const reversed = 'meta: window start 2027-01-03 is after its end 2026-12-20'
+    expect(errorsAfter(c => { c.meta.window = { start: '2027-01-03', end: '2026-12-20' }; c.meta.sun = []; c.events = [] })).toBe(reversed)
+    expect(errorsAfter(c => { c.meta.window = { start: '2027-01-03', end: '2026-12-20' } })).toBe(reversed)
+    expect(errorsAfter(c => { c.meta.window = { start: '2026-12-26', end: '2026-12-26' }; c.meta.sun = c.meta.sun.filter(r => r.date === '2026-12-26'); c.events = [c.events[0]] })).toBe('')
+  })
   it('flags an event that ends before it starts', () => {
     expect(errorsAfter(c => { c.events[0].end = '2026-12-26T20:00:00+05:30' })).toMatch(/ends before it starts/)
   })
