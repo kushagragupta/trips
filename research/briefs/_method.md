@@ -38,7 +38,7 @@ Run `agent-reach channels` once to see exact actions and flags.
 
 **X.** `agent-reach twitter search "<query>" --limit 20`.
 
-**Instagram.** Only if `research/ACCESS.md` says it works. `agent-reach instagram search "<query>"` and `agent-reach instagram posts <handle>`. You can read captions, comments, tagged locations and poster images. You cannot watch video. Always record the handle.
+**Instagram.** A category harvest does not read Instagram. Record every handle you come across in the `handle` field; a separate run reads those accounts one at a time. Only the run whose brief says "read Instagram" may use `scripts/ig.sh` (`profile <handle>` for the 12 newest posts, `post <path>` for a post's date and caption), under the rules in `research/ACCESS.md`. `agent-reach instagram` is broken; do not call it. You cannot watch video.
 
 **Web, Quora, award lists.** Your web search tool, then read the page. `agent-reach web search` and `agent-reach read <url>` are the fallback.
 
