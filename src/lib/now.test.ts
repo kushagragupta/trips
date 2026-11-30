@@ -1,0 +1,117 @@
+import { describe, expect, it } from 'vitest'
+import type { GoaEvent, Hours, Meta, Place } from './schema'
+import { bookAhead, rankNow, type Mode } from './now'
+import { EMPTY, setBooking, setDone, toggleSaved, type UserState } from './store'
+import { goaInstant } from './time'
+
+const meta: Meta = {
+  destination: 'goa',
+  window: { start: '2026-12-20', end: '2027-01-03' },
+  generatedOn: '2026-11-30',
+  eventsRefreshedOn: '2026-11-30',
+  sun: [{ date: '2026-12-26', sunrise: '07:00', sunset: '18:11' }],
+}
+const pos = { lat: 15.6, lng: 73.73 }
+const at = (hhmm: string, date = '2026-12-26') => goaInstant(date, hhmm)
+const daily = (open: string, close: string): Hours =>
+  ({ '0': [[open, close]], '1': [[open, close]], '2': [[open, close]], '3': [[open, close]], '4': [[open, close]], '5': [[open, close]], '6': [[open, close]] })
+
+const place = (over: Partial<Place>): Place => ({
+  id: 'p', name: 'P', category: 'eat', tags: [], area: 'vagator', lat: pos.lat, lng: pos.lng, tier: 3,
+  why: 'w', tips: [], slots: ['day'], durationMin: 60, hours: null, price: null, bookAhead: false,
+  links: { maps: 'https://example.com/m' }, signal: { score: 0, mentions: [] },
+  verified: { on: '2026-11-30', sources: {}, unconfirmed: [] }, ...over,
+})
+const event = (over: Partial<GoaEvent>): GoaEvent => ({
+  id: 'e', title: 'E', type: 'gig', venueName: 'V', area: 'vagator', lat: pos.lat, lng: pos.lng,
+  start: '2026-12-26T22:30:00+05:30', lineup: [], sourceUrl: 'https://example.com/s', status: 'confirmed', tier: 3,
+  why: 'w', verified: { on: '2026-11-30', sources: {}, unconfirmed: [] }, ...over,
+})
+const rank = (o: { now?: Date; mode?: Mode; places?: Place[]; events?: GoaEvent[]; state?: UserState }) =>
+  rankNow({ now: at('17:00'), pos, mode: 'now', places: [], events: [], state: EMPTY, meta, ...o })
+const ids = (o: Parameters<typeof rank>[0]) => rank(o).map(r => r.id)
+
+describe('rankNow', () => {
+  it('ranks what fits the hour above a higher tier', () => {
+    const places = [place({ id: 'dinner', slots: ['dinner'], tier: 1 }), place({ id: 'sunset', slots: ['sunset'] })]
+    expect(ids({ places })).toEqual(['sunset', 'dinner'])
+  })
+  it('counts the next slot once it starts within 90 minutes', () => {
+    const places = [place({ id: 'sunset', slots: ['sunset'] }), place({ id: 'dinner', slots: ['dinner'], tier: 1 })]
+    expect(ids({ now: at('17:40'), places })).toEqual(['dinner', 'sunset'])
+  })
+  it('puts saved places first', () => {
+    const places = [place({ id: 'a' }), place({ id: 'b' })]
+    expect(ids({ now: at('12:00'), places, state: toggleSaved(EMPTY, 'b') })).toEqual(['b', 'a'])
+  })
+  it('orders by tier when all else is equal', () => {
+    const places = [place({ id: 't3', tier: 3 }), place({ id: 't1', tier: 1 }), place({ id: 't2', tier: 2 })]
+    expect(ids({ now: at('12:00'), places })).toEqual(['t1', 't2', 't3'])
+  })
+  it('prefers open over unknown hours over closed', () => {
+    const places = [
+      place({ id: 'closed', hours: daily('19:00', '23:00') }),
+      place({ id: 'unknown' }),
+      place({ id: 'open', hours: daily('10:00', '20:00') }),
+    ]
+    expect(ids({ now: at('12:00'), places })).toEqual(['open', 'unknown', 'closed'])
+  })
+  it('prefers the nearer of two equal places', () => {
+    const places = [place({ id: 'far', lat: pos.lat + 0.09 }), place({ id: 'near' })]
+    expect(ids({ now: at('12:00'), places })).toEqual(['near', 'far'])
+  })
+  it('lets Near me weigh distance above the slot', () => {
+    const places = [place({ id: 'fits', lat: pos.lat - 0.108 }), place({ id: 'close', slots: ['breakfast'], lat: pos.lat + 0.009 })]
+    expect(ids({ now: at('12:00'), places })).toEqual(['fits', 'close'])
+    expect(ids({ now: at('12:00'), mode: 'near', places })).toEqual(['close', 'fits'])
+  })
+  it('caps the distance penalty at 30 km and breaks ties on signal', () => {
+    const places = [
+      place({ id: 'forty', lat: pos.lat - 0.36 }),
+      place({ id: 'sixty', lat: pos.lat - 0.54, signal: { score: 9, mentions: [] } }),
+    ]
+    expect(ids({ now: at('12:00'), places })).toEqual(['sixty', 'forty'])
+  })
+  it('never shows done items', () => {
+    expect(ids({ now: at('12:00'), places: [place({ id: 'a' })], state: setDone(EMPTY, 'a', '2026-12-25') })).toEqual([])
+  })
+  it('pins a booking in the next 3 hours first, with a leave-by time', () => {
+    const places = [place({ id: 'sunset', slots: ['sunset'], tier: 1 }), place({ id: 'booked', slots: ['dinner'] })]
+    const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T19:00:00+05:30' })
+    const [first, second] = rank({ places, state })
+    expect(first).toMatchObject({ id: 'booked', pinned: true, travelMin: 0, leaveBy: at('18:50').toISOString() })
+    expect(second).toMatchObject({ id: 'sunset', pinned: false })
+  })
+  it('does not pin a booking more than 3 hours away', () => {
+    const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T21:00:00+05:30' })
+    expect(rank({ places: [place({ id: 'booked', slots: ['dinner'] })], state })[0].pinned).toBe(false)
+  })
+  it('never ranks cancelled or sold-out events', () => {
+    const events = [event({ id: 'off', status: 'cancelled' }), event({ id: 'full', status: 'sold-out' }), event({ id: 'on' })]
+    expect(ids({ now: at('18:00'), events })).toEqual(['on'])
+  })
+  it('shows events starting within 6 hours today, and tomorrow only in Tomorrow', () => {
+    const events = [event({ id: 'tonight' }), event({ id: 'tomorrow', start: '2026-12-27T22:30:00+05:30' })]
+    expect(ids({ now: at('18:00'), events })).toEqual(['tonight'])
+    expect(ids({ now: at('12:00'), events })).toEqual([])
+    expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['tomorrow'])
+  })
+  it('scores Tonight against dinner and late', () => {
+    const places = [place({ id: 'cafe', slots: ['breakfast'], tier: 1 }), place({ id: 'bar', slots: ['late'] })]
+    expect(ids({ now: at('12:00'), mode: 'tonight', places })).toEqual(['bar', 'cafe'])
+  })
+})
+
+describe('bookAhead', () => {
+  it('lists ticketed events and book-ahead places by tier, then date, and drops booked ones', () => {
+    const places = [place({ id: 'table', bookAhead: true, tier: 1 }), place({ id: 'walk-in' })]
+    const events = [
+      event({ id: 'nye', ticketUrl: 'https://example.com/t', tier: 1, start: '2026-12-31T21:00:00+05:30' }),
+      event({ id: 'gig', ticketUrl: 'https://example.com/t', tier: 2 }),
+      event({ id: 'free' }),
+    ]
+    expect(bookAhead(places, events, EMPTY).map(r => r.id)).toEqual(['nye', 'table', 'gig'])
+    const state = setBooking(EMPTY, 'nye', { at: '2026-12-31T21:00:00+05:30' })
+    expect(bookAhead(places, events, state).map(r => r.id)).toEqual(['table', 'gig'])
+  })
+})

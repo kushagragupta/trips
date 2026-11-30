@@ -1,0 +1,125 @@
+import { haversineKm, travelMin, type LatLng } from './geo'
+import type { GoaEvent, Meta, Place, Tier } from './schema'
+import type { UserState } from './store'
+import { addDays, goaInstant, openState, slotAt, tripDay } from './time'
+
+export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
+
+export type Ranked = {
+  id: string
+  kind: 'place' | 'event'
+  pinned: boolean
+  score: number
+  km: number
+  travelMin: number
+  at?: string // ISO: the booking time when pinned, the start for an event
+  leaveBy?: string // ISO, pinned only
+}
+
+const HOUR = 3_600_000
+const MIN = 60_000
+const WEIGHT: Record<Mode, { slot: number; km: number }> = {
+  now: { slot: 40, km: 1 },
+  near: { slot: 10, km: 4 },
+  tonight: { slot: 40, km: 1 },
+  tomorrow: { slot: 40, km: 1 },
+}
+const OPEN_BONUS = { open: 15, soon: 15, unknown: 5, closed: 0 }
+
+/** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned. */
+export function modeWindow(mode: Mode, now: Date): { from: number; to: number } {
+  const today = tripDay(now)
+  const t = now.getTime()
+  if (mode === 'tonight') {
+    return { from: Math.max(t, goaInstant(today, '18:00').getTime()), to: goaInstant(addDays(today, 1), '03:00').getTime() }
+  }
+  if (mode === 'tomorrow') {
+    return { from: goaInstant(addDays(today, 1), '03:00').getTime(), to: goaInstant(addDays(today, 2), '03:00').getTime() }
+  }
+  return { from: t - 30 * MIN, to: t + 3 * HOUR }
+}
+
+function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
+  if (mode === 'tomorrow') return true
+  if (mode === 'tonight') return p.slots.includes('dinner') || p.slots.includes('late')
+  const s = slotAt(now, meta)
+  return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
+}
+
+function eventFits(e: GoaEvent, mode: Mode, now: Date): boolean {
+  const start = Date.parse(e.start)
+  const end = e.end ? Date.parse(e.end) : start + 3 * HOUR
+  const t = now.getTime()
+  const w = modeWindow(mode, now)
+  if (mode === 'tomorrow') return start >= w.from && start < w.to
+  if (end <= t) return false
+  if (mode === 'tonight') return start < w.to && end > w.from
+  return start - t <= 6 * HOUR
+}
+
+export function rankNow(input: {
+  now: Date; pos: LatLng; mode: Mode
+  places: Place[]; events: GoaEvent[]; state: UserState; meta: Meta
+}): Ranked[] {
+  const { now, pos, mode, state, meta } = input
+  const weight = WEIGHT[mode]
+  const pin = modeWindow(mode, now)
+  const live = mode === 'now' || mode === 'near'
+  const t = now.getTime()
+  const pinned: Ranked[] = []
+  const scored: (Ranked & { signal: number })[] = []
+
+  const consider = (
+    id: string, kind: Ranked['kind'], where: LatLng,
+    fact: { fits: boolean; tier: Tier; open: number; signal: number; hidden: boolean; start?: string },
+  ) => {
+    const mine = state.items[id] ?? {}
+    if (mine.done) return
+    const km = haversineKm(pos, where)
+    const mins = travelMin(km)
+    const bookedAt = mine.booking ? Date.parse(mine.booking.at) : NaN
+    if (bookedAt >= pin.from && bookedAt < pin.to) {
+      const leaveBy = new Date(bookedAt - (mins + 10) * MIN).toISOString()
+      pinned.push({ id, kind, pinned: true, score: 0, km, travelMin: mins, at: mine.booking!.at, leaveBy })
+      return
+    }
+    if (fact.hidden) return
+    const score =
+      (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
+      fact.open - Math.min(km, 30) * weight.km
+    scored.push({ id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, signal: fact.signal })
+  }
+
+  for (const p of input.places) {
+    consider(p.id, 'place', p, {
+      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: false,
+      open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
+    })
+  }
+  for (const e of input.events) {
+    const fits = eventFits(e, mode, now)
+    consider(e.id, 'event', e, {
+      fits, tier: e.tier, signal: 0, start: e.start,
+      hidden: !fits || e.status === 'cancelled' || e.status === 'sold-out',
+      open: live && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
+    })
+  }
+
+  pinned.sort((a, b) => a.at!.localeCompare(b.at!))
+  scored.sort((a, b) => b.score - a.score || b.signal - a.signal || a.id.localeCompare(b.id))
+  return [...pinned, ...scored.map(({ signal: _signal, ...r }) => r)]
+}
+
+export type Ahead = { id: string; kind: 'place' | 'event'; tier: Tier; at?: string }
+
+/** What to book before the trip: ticketed events and book-ahead places, most important first. */
+export function bookAhead(places: Place[], events: GoaEvent[], state: UserState): Ahead[] {
+  const open = (id: string) => !state.items[id]?.booking && !state.items[id]?.done
+  const rows: Ahead[] = [
+    ...events
+      .filter(e => e.ticketUrl && e.status !== 'cancelled' && open(e.id))
+      .map(e => ({ id: e.id, kind: 'event' as const, tier: e.tier, at: e.start })),
+    ...places.filter(p => p.bookAhead && open(p.id)).map(p => ({ id: p.id, kind: 'place' as const, tier: p.tier })),
+  ]
+  return rows.sort((a, b) => a.tier - b.tier || (a.at ?? '9').localeCompare(b.at ?? '9') || a.id.localeCompare(b.id))
+}
