@@ -2,7 +2,7 @@ import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const out = path.resolve('out')
+const out = path.resolve(process.env.GOA_OUT || 'out') // GOA_OUT: the folder next.config.ts exported to
 const base = process.env.NEXT_PUBLIC_BASE_PATH || ''
 const files = []
 const walk = dir => {

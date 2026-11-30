@@ -7,7 +7,7 @@ import { loadContent } from './load-content'
 import { validateContent } from './validate-content'
 
 const sample = (): Content => {
-  const { content, errors } = loadContent(path.resolve(process.cwd(), 'data/goa'))
+  const { content, errors } = loadContent(path.resolve(process.cwd(), 'scripts/fixtures/goa'))
   if (!content) throw new Error(errors.join('\n'))
   return structuredClone(content)
 }

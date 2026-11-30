@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { checkLinks, collectUrls } from './check-links'
 import { loadContent } from './load-content'
 
-const sample = () => loadContent(path.resolve(process.cwd(), 'data/goa')).content!
+const sample = () => loadContent(path.resolve(process.cwd(), 'scripts/fixtures/goa')).content!
 const dns = () => Object.assign(new Error('fetch failed'), { cause: { code: 'ENOTFOUND' } })
 
 describe('check-links', () => {

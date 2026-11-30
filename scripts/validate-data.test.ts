@@ -24,7 +24,7 @@ const edit = (dir: string, file: string, change: (rows: Json[]) => void) => {
 /** The sample set with every sample marker renamed away, plus whatever `change` puts back. */
 const shippable = (change: (dir: string) => void = () => {}) => {
   const dir = fs.mkdtempSync(path.join(tmp, 'data-'))
-  fs.cpSync('data/goa', dir, { recursive: true })
+  fs.cpSync('scripts/fixtures/goa', dir, { recursive: true })
   for (const file of fs.readdirSync(dir, { recursive: true, encoding: 'utf8' }).filter(f => f.endsWith('.json'))) {
     const text = fs.readFileSync(path.join(dir, file), 'utf8')
     fs.writeFileSync(path.join(dir, file), text.replace(/"sample": true,/, '').replaceAll('sample', 'real').replaceAll('Sample', 'Real'))
@@ -35,7 +35,7 @@ const shippable = (change: (dir: string) => void = () => {}) => {
 
 describe('validate-data --no-sample', () => {
   it('lets the sample set through without the flag', () => {
-    expect(run('data/goa')).toMatchObject({ status: 0, problems: [] })
+    expect(run('scripts/fixtures/goa')).toMatchObject({ status: 0, problems: [] })
   })
   it('passes content that carries no sample marker', () => {
     const r = run(shippable(), '--no-sample')
@@ -44,7 +44,7 @@ describe('validate-data --no-sample', () => {
     expect(r.stdout).toMatch(/^content ok: 7 places, 3 events, 1 lists, 1 guides/)
   })
   it('names every kind of sample entry in the sample set', () => {
-    const r = run('data/goa', '--no-sample')
+    const r = run('scripts/fixtures/goa', '--no-sample')
     expect(r.status).toBe(1)
     expect(r.problems).toContain('meta.sample is true: sample data must not ship')
     expect(r.problems).toContain('sample-dinner-assagao: sample entry must not ship')

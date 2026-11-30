@@ -1,1 +1,247 @@
-[{ "handle": "sample_venue", "kind": "venue", "placeId": "sample-cocktail-bar-anjuna", "note": "Sample entry" }]
+[
+  {
+    "handle": "whatsupgoa.official",
+    "kind": "listing",
+    "note": "Long-running Goa guide that reposts event promos; nothing for the trip window posted yet."
+  },
+  {
+    "handle": "goa",
+    "kind": "listing",
+    "note": "Goa.me culture collective; mostly scenery and culture reels, few event posts."
+  },
+  {
+    "handle": "ravist.in",
+    "kind": "listing",
+    "note": "Electronic-music listings; one poster per night, posted one to five days ahead."
+  },
+  {
+    "handle": "partyhunt",
+    "kind": "listing",
+    "note": "Ticketing app; promos a few days out, including Dynamo's Monday techno series."
+  },
+  {
+    "handle": "madvibes_official",
+    "kind": "listing",
+    "note": "Psytrance ticket shop resharing promoter posts (Stomp, Digital Om, House of Chapora)."
+  },
+  {
+    "handle": "southgoalife",
+    "kind": "listing",
+    "note": "South Goa event calendar; pushes the Saturday silent-disco night at The Mount, Palolem."
+  },
+  {
+    "handle": "whatshappening365_goa",
+    "kind": "listing",
+    "note": "Goa round-up page; venue promos plus monthly event carousels."
+  },
+  {
+    "handle": "nichoexperience",
+    "kind": "promoter",
+    "note": "House/techno promoter: BLOND:ISH 28 Dec, Massano NYE, Zamna 2-3 Jan at Gate No 3."
+  },
+  {
+    "handle": "homefestival.in",
+    "kind": "promoter",
+    "note": "Two-day Vagator festival 29-30 Dec; day split and prices only in images."
+  },
+  {
+    "handle": "anamcarafestival",
+    "kind": "promoter",
+    "note": "Trance festival 24-26 Dec, now at DPedro, Mandrem; earlier posts said Vagator."
+  },
+  {
+    "handle": "septomgathering",
+    "kind": "promoter",
+    "note": "Old-school trance festival at Hilltop 27-29 Dec; acts shown only on posters."
+  },
+  {
+    "handle": "satellitebeachside",
+    "kind": "promoter",
+    "note": "2-3 Jan: sunrise at Malaga, Vagator from 3am, sundowner at Thalassa from 4pm."
+  },
+  {
+    "handle": "thegoacollectivebazaar",
+    "kind": "promoter",
+    "placeId": "goa-collective-bazaar",
+    "note": "Friday market at Hilltop from 5pm; skipped 27 Nov, so recheck 25 Dec and 1 Jan."
+  },
+  {
+    "handle": "serendipityartsfestival",
+    "kind": "promoter",
+    "note": "Panjim arts festival 13-20 Dec; posts daily concert bills, 20 Dec not out yet."
+  },
+  {
+    "handle": "hilltopgoa",
+    "kind": "venue",
+    "placeId": "hilltop-vagator",
+    "note": "Vagator psy venue: SeptOM, an undated New Year gathering, Sunday day parties."
+  },
+  {
+    "handle": "thalassabeachgoa",
+    "kind": "venue",
+    "placeId": "thalassa-ashwem",
+    "note": "Ashwem beach club: weekend headline nights, Amnesia 28 Dec, Wednesday film nights."
+  },
+  {
+    "handle": "houseofchapora",
+    "kind": "venue",
+    "placeId": "house-of-chapora",
+    "note": "Chapora Jetty club posting almost every night; numbered Monday and Friday series."
+  },
+  {
+    "handle": "oceanpiratescafe",
+    "kind": "venue",
+    "placeId": "ocean-pirate-cafe",
+    "note": "Anjuna psy shack; promoter posters for single nights, such as a darkpsy night 23 Dec."
+  },
+  {
+    "handle": "dynamo.goa",
+    "kind": "venue",
+    "placeId": "dynamo",
+    "note": "Vagator cliffside club from 4pm; techno nights incl. a Christmas run 25-27 Dec."
+  },
+  {
+    "handle": "saludgoa",
+    "kind": "venue",
+    "note": "Vagator lounge-club; a poster per guest night about a week ahead."
+  },
+  {
+    "handle": "junagoa",
+    "kind": "venue",
+    "placeId": "juna",
+    "note": "Anjuna bar-club, closed Tuesdays; weekly programme posted a few days ahead."
+  },
+  {
+    "handle": "titliegoa",
+    "kind": "venue",
+    "placeId": "titlie",
+    "note": "Small Vagator cliff bar; promoter posters one to two weeks out, no festive dates yet."
+  },
+  {
+    "handle": "thericemill",
+    "kind": "venue",
+    "placeId": "rice-mill",
+    "note": "Morjim cafe-bar with Saturday jazz; gig posters carry no dates."
+  },
+  {
+    "handle": "museumofgoa",
+    "kind": "venue",
+    "placeId": "museum-of-goa",
+    "note": "Pilerne art museum, shut Mondays; Rohit Chawla photo show 5 Dec to 31 Jan."
+  },
+  {
+    "handle": "sunaparanta_goa",
+    "kind": "venue",
+    "note": "Panjim arts centre; a group show and a makers' store run through the trip."
+  },
+  {
+    "handle": "team.innovation",
+    "kind": "promoter",
+    "note": "National concert promoter behind HOME Festival; little else for Goa."
+  },
+  {
+    "handle": "goasunsplash",
+    "kind": "promoter",
+    "note": "Reggae festival 16-17 Jan, after the trip; no warm-up night in the window."
+  },
+  {
+    "handle": "soul.travelling",
+    "kind": "promoter",
+    "placeId": "soul-travelling",
+    "note": "Heritage walks; teasing a 12 Days of Christmas series, dates not out yet."
+  },
+  {
+    "handle": "twice_in_nature_arambol",
+    "kind": "venue",
+    "placeId": "twice-in-nature",
+    "note": "Arambol venue with a weekly programme: reggae Tue, bazaar Wed, INDIGOA Thu."
+  },
+  {
+    "handle": "w_goa",
+    "kind": "venue",
+    "note": "Vagator hotel; lifestyle posts only so far, no Casa Bacardi, Christmas or NYE posts."
+  },
+  {
+    "handle": "artjunagoa",
+    "kind": "venue",
+    "placeId": "artjuna",
+    "note": "Anjuna garden cafe; food and community posts, no gig or market dates for the trip."
+  },
+  {
+    "handle": "mocagoaofficial",
+    "kind": "venue",
+    "placeId": "museum-of-christian-art",
+    "note": "Old Goa church-art museum; Carols on the Hill 18-19 Dec, just before the trip."
+  },
+  {
+    "handle": "cohibagoa",
+    "kind": "venue",
+    "placeId": "cohiba",
+    "note": "Candolim bar with five weekly theme nights, Wednesday to Sunday."
+  },
+  {
+    "handle": "cavalagoa",
+    "kind": "venue",
+    "placeId": "cavala",
+    "note": "Baga resort bar; Friday live-band night at The Quarter Bar from 9pm."
+  },
+  {
+    "handle": "hammerzznightclub",
+    "kind": "venue",
+    "placeId": "hammerzz",
+    "note": "Big Baga Bollywood club; nightly DJ posts and a pinned NYE night from 9pm."
+  },
+  {
+    "handle": "clubtitosgoaofficial",
+    "kind": "venue",
+    "placeId": "titos-baga",
+    "note": "Baga club; dated Bollywood nights 26-30 Dec and its NYE party, all from 6pm."
+  },
+  {
+    "handle": "thalassagreektaverna",
+    "kind": "venue",
+    "placeId": "thalassa-siolim",
+    "note": "Siolim Greek taverna; mood posts and nightly shows, no dated programme."
+  },
+  {
+    "handle": "raeethgoa",
+    "kind": "venue",
+    "placeId": "raeeth",
+    "note": "Vagator club; guest DJ bills and a Thursday techno night in the Iriss Room."
+  },
+  {
+    "handle": "leopardvalleygoa",
+    "kind": "venue",
+    "placeId": "leopard-valley",
+    "note": "Club near Palolem; Fri, Sat (Bollywood) and Sun DJ nights from 9pm."
+  },
+  {
+    "handle": "ftr_vinylbar",
+    "kind": "venue",
+    "placeId": "for-the-record",
+    "note": "Panjim vinyl bar, closed Wednesdays; no dated selector nights posted."
+  },
+  {
+    "handle": "soro_goa",
+    "kind": "venue",
+    "placeId": "soro",
+    "note": "Assagao village pub; undated party and guest-DJ reels."
+  },
+  {
+    "handle": "sinqnightclub",
+    "kind": "venue",
+    "placeId": "sinq",
+    "note": "Candolim club; party recaps, no dates. Venue may now post as sinqhospitality."
+  },
+  {
+    "handle": "mayan.beachclub",
+    "kind": "venue",
+    "note": "Anjuna beach club; occasional weekend DJ line-ups, none for the trip yet."
+  },
+  {
+    "handle": "lpkwaterfront",
+    "kind": "venue",
+    "placeId": "lpk-waterfront",
+    "note": "Nerul riverside club; NYE night on three stages, early-bird passes on sale."
+  }
+]

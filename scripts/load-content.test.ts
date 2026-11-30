@@ -9,13 +9,13 @@ afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }))
 
 describe('loadContent', () => {
   it('loads the sample set', () => {
-    const { content, errors } = loadContent(path.resolve('data/goa'))
+    const { content, errors } = loadContent(path.resolve('scripts/fixtures/goa'))
     expect(errors).toEqual([])
     expect(content!.places.map(p => p.category)).toEqual(['eat', 'eat', 'drink', 'beach', 'beach', 'daytrip', 'shop'])
   })
   it('rejects a place filed under another category', () => {
     const dir = path.join(tmp, 'misfiled')
-    fs.cpSync('data/goa', dir, { recursive: true })
+    fs.cpSync('scripts/fixtures/goa', dir, { recursive: true })
     const eat = path.join(dir, 'places', 'eat.json')
     const drink = path.join(dir, 'places', 'drink.json')
     const rows = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8')) as unknown[]

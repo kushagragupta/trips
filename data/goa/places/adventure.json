@@ -1,1 +1,1456 @@
-[]
+[
+  {
+    "id": "palolem-sea-kayaking",
+    "name": "Kayaking at Palolem Beach",
+    "category": "adventure",
+    "tags": [
+      "kayak",
+      "sunset-view",
+      "family",
+      "solo"
+    ],
+    "area": "palolem",
+    "lat": 15.00931,
+    "lng": 74.02423,
+    "tier": 1,
+    "why": "Palolem's sheltered bay is calm enough for a first-timer to paddle out to the rocky point and stay on the water for sunset.",
+    "tips": [
+      "Hire from the vendors who walk the beach; settle the price and the hour before you push off, and wear the life jacket.",
+      "Go at dawn or just before sunset, and check the tide before heading for the rocks at the end of the bay.",
+      "Several people who tried Cola's crowded lagoon say Palolem is the better paddle."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Palolem%20Beach%2C%20Canacona%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/best-beaches-in-india",
+          "note": "Lonely Planet's India beaches list picks out the calm bay for kayaking and paddleboarding."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qrboeu/the_best_kayaking_spot_in_goa/",
+          "note": "Thread on the best kayaking in Goa: early morning or sunset on Palolem gets the votes."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
+          "note": "Open-sea hour from the beach vendors, life jacket required, best just before sunset."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
+          "note": "Solo traveller thread rates a sunset kayak session as a must."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p4eqa2/need_help_in_kayaking/",
+          "note": "Recommended over Cola as quieter, with sunset on the beach afterwards."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/8111859"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "butterfly-beach-boat-trip",
+    "name": "Butterfly Beach boat trip",
+    "category": "adventure",
+    "tags": [
+      "boat",
+      "dolphin",
+      "nature",
+      "groups"
+    ],
+    "area": "palolem",
+    "lat": 15.01947,
+    "lng": 74.00163,
+    "tier": 1,
+    "why": "A boat ride from Palolem, Patnem or Agonda to a small hidden cove, with a fair chance of dolphins on the way out.",
+    "tips": [
+      "Boats leave from Palolem, Patnem and the south end of Agonda beach.",
+      "Boatmen quote per boat and expect to haggle; joining a shared boat cuts the cost a lot.",
+      "Go early in the morning for the best odds of dolphins, but sightings are never guaranteed."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Butterfly%20Beach%2C%20Canacona%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
+          "note": "Early boat from the south end of Agonda, about an hour, stop at the cove, dolphins at a distance."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1q8vova/best_time_to_go_for_dolphin_sightseeing/",
+          "note": "Shared boat from Palolem met dolphins mid-morning; about 90 minutes, luck decides."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ppu88y/hey_peeps_were_a_group_of_five_planning_a_boat/",
+          "note": "Group thread: worth it once the opening price has been bargained down."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xaydca/",
+          "note": "Suggested instead of scuba: a sightseeing boat for dolphins or to Butterfly beach."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripoto.com/trip/a-must-boat-trip-patnem-palolem-5fd8997528b22",
+          "note": "Trip report from Patnem: dolphins on the way and a clean, empty beach after about 40 minutes."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/409238682"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "scuba-evolution-india",
+    "name": "Scuba Evolution India",
+    "category": "adventure",
+    "tags": [
+      "scuba",
+      "island"
+    ],
+    "area": "baga",
+    "lat": 15.56134,
+    "lng": 73.75372,
+    "tier": 1,
+    "why": "PADI dive centre diving the reefs around Grande Island, picked out by divers as a safety-first operator rather than a combo boat.",
+    "tips": [
+      "Book a dive-only trip rather than a beach water-sports package; travellers say that is where safety slips.",
+      "The centre is off on Tuesdays, and dive teams head out at 7am.",
+      "Certified divers can go on to advanced and nitrox courses here."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 360,
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Scuba%20Evolution%20India%2C%20Hotel%20Lua%20Nova%2C%20Baga%2C%20Goa",
+      "phone": "+917261942119",
+      "whatsapp": "917261942002",
+      "website": "https://www.scubaevolutionindia.com",
+      "instagram": "https://www.instagram.com/scubaevolutionindia/"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
+          "note": "One of four dive-only operators recommended for safety; pricier than combo deals."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1d5pzkq/do_not_book_for_scuba_diving/",
+          "note": "Diver who logged 10+ dives here rates gear and briefings as on par with abroad."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o4gj1r/water_sports/",
+          "note": "Pointed out as PADI-certified and a good first dive for novices."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+          "note": "Listed among the certified centres for Grande Island dives."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2656687939",
+        "hours": "https://www.scubaevolutionindia.com",
+        "contact": "https://www.scubaevolutionindia.com"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "surf-wala",
+    "name": "Surf Wala",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "solo",
+      "family"
+    ],
+    "area": "arambol",
+    "lat": 15.67652,
+    "lng": 73.70702,
+    "tier": 1,
+    "why": "One of Goa's original surf schools, teaching small groups on Arambol's morning waves from September to May.",
+    "tips": [
+      "Lessons run in two morning batches, so plan the afternoon for something else.",
+      "A 3- or 5-day course is the way to actually stand up; non-swimmers can ask for a private lesson.",
+      "Kids' lessons are offered too."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "Beginner lessons from about Rs 3,000, per LBB's listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Surf%20Wala%2C%20Arambol%2C%20Goa",
+      "phone": "+919146118015",
+      "booking": "https://www.surfwala.com/book/",
+      "website": "https://www.surfwala.com",
+      "instagram": "https://www.instagram.com/surfwala/"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet names it among Goa's best-known surf schools, mornings outside the monsoon."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Solotravelindia/comments/1q94j59/which_beach_for_surfing_in_goa/",
+          "note": "Strongly recommended by a commenter for learning the basics."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB roundup: small groups, private lessons for non-swimmers, multi-day courses."
+        },
+        {
+          "source": "web",
+          "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
+          "note": "Surf Atlas recommends it as one of the area's original, well-rated schools."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/3214384661",
+        "hours": "https://www.surfwala.com/book/",
+        "contact": "https://www.surfwala.com",
+        "price": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "blive-ebike-tours",
+    "name": "BLive Electric Bike Tours",
+    "category": "adventure",
+    "tags": [
+      "island",
+      "heritage",
+      "groups"
+    ],
+    "area": "old-goa",
+    "lat": 15.50009,
+    "lng": 73.91435,
+    "tier": 1,
+    "why": "Guided three-hour e-bike loop that ferries you over to Divar island for village lanes, old temple ruins and a riverside meal.",
+    "tips": [
+      "Read the cancellation terms when booking: a rider who missed a tour was given credit, not a refund.",
+      "Riders must be over 5 ft and under 90 kg; groups can be big and the pace brisk.",
+      "Rides start from its hub at Old Goa Residency, and other routes include an Old Goa island safari."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=BLive%20Electric%20Bike%20Tours%2C%20Old%20Goa%20Residency%2C%20Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/chorao_and_divar_traveling_on_islands/",
+          "note": "Suggested for getting round Chorao and Divar without a scooter."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vnwkl9/anyone_interested_in_an_ebike_ridetour/",
+          "note": "Missed booking left as credit, not refunded; lists its Divar, Old Goa and Vagator rides."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripadvisor.in/AttractionProductReview-g1584785-d15526321-BLive_Electric_Bike_Tours_Discovery_of_Divar_Island-Ponda_North_Goa_District_Goa.html",
+          "note": "Rated about 4.9 on Tripadvisor over a thousand-plus reviews."
+        },
+        {
+          "source": "web",
+          "url": "https://thebikingtraveler.com/blive-electric-bike-tours-discovery-of-divar-island/",
+          "note": "Review digest: guides praised; late starts, large groups and a fast pace noted."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11055333864"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "octopus-surf-school",
+    "name": "Octopus Surf School",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "family",
+      "solo"
+    ],
+    "area": "ashwem",
+    "lat": 15.63396,
+    "lng": 73.72216,
+    "tier": 1,
+    "why": "Morjim surf school working from the S2 shack since 2012, where shallow water and gentle waves suit a very first lesson.",
+    "tips": [
+      "Regulars suggest asking for Eddie at the S2 shack.",
+      "Closed on Mondays; lesson batches start at 8am, 10am and noon.",
+      "If you plan several sessions, the yearly membership makes lessons and board hire cheaper."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "Beginner lesson Rs 2,000 a person, Rs 1,500 for members, per its site.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Octopus%20Surf%20School%2C%20S2%20Beach%20Shack%2C%20Morjim%2C%20Goa",
+      "phone": "+918806549475",
+      "booking": "https://octopussurf.simplybook.me/v2/",
+      "website": "https://octopus-surf.squarespace.com",
+      "instagram": "https://www.instagram.com/surfinggoa/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet lists it among Goa's popular surf schools."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1su9wl1/how_does_one_learn_surfing_in_goa/",
+          "note": "Three commenters call it the best place to learn; team described as professional."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: cheapest school on its list; land drill first, then an hour in waist-deep water."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/5276913022",
+        "hours": "https://octopus-surf.squarespace.com/faq",
+        "contact": "https://octopus-surf.squarespace.com/beginner",
+        "price": "https://octopus-surf.squarespace.com/beginner"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "terra-conscious",
+    "name": "Terra Conscious",
+    "category": "adventure",
+    "tags": [
+      "dolphin",
+      "boat",
+      "wildlife",
+      "family"
+    ],
+    "area": "vagator",
+    "lat": 15.60597,
+    "lng": 73.73938,
+    "tier": 1,
+    "why": "Ethical dolphin trips in Chapora Bay: trained boatmen cut engines near the pods and never chase, unlike the cheap beach boats.",
+    "tips": [
+      "Expect a short briefing before boarding; the trip takes most of a morning.",
+      "It does not run in the monsoon.",
+      "The same team also runs mangrove kayaking and a forest cycling trail ending in breakfast."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Listed from Rs 2,000 to Rs 3,000 on a responsible-tourism operator listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Terra%20Conscious%2C%20Chapora%2C%20Goa",
+      "phone": "+918308600699"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/best-beaches-in-goa",
+          "note": "Lonely Planet names it as the responsible pick for dolphin boat rides in North Goa."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/amp/story/destinations/india/go-goa-go-green",
+          "note": "Writer's trip in Chapora Bay: boats kept their distance, eight or nine humpbacks seen."
+        },
+        {
+          "source": "web",
+          "url": "https://thebetterindia.com/150908/eco-ethical-water-sports-goa-dolphin-boat",
+          "note": "Explains the rules: engines off near pods, no chasing, no music, no swimming with dolphins."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/now-can-watch-beautiful-dolphins-without-harming-goa/",
+          "note": "Morning trip of about four hours on a small boat; closed in the monsoon."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/202763387",
+        "price": "https://www.responsibletourismindia.com/operators/terra-conscious/411",
+        "contact": "https://lbb.in/goa/now-can-watch-beautiful-dolphins-without-harming-goa/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "vaayu-kula",
+    "name": "Vaayu Kula",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "beachfront",
+      "new-year"
+    ],
+    "area": "mandrem",
+    "lat": 15.66399,
+    "lng": 73.71299,
+    "tier": 1,
+    "why": "Mandrem beach resort whose in-house school has ISA-certified instructors for surf and paddleboard sessions on gentle waves.",
+    "tips": [
+      "Surf in the morning, roughly 9 to noon; afternoon winds from January suit kitesurfing instead.",
+      "Book at reception or ahead; boards rent by the hour if you already surf.",
+      "Its Prana beach club throws a New Year's Eve party that North Goa's clubbers rate."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Surf sessions from Rs 2,500, per its site.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vaayu%20Kula%2C%20Mandrem%2C%20Goa",
+      "phone": "+919850050403",
+      "website": "https://vaayukula.com",
+      "instagram": "https://www.instagram.com/vaayukula"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet lists it among Goa's popular surf schools."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wrn2k7/where_do_single_3040s_actually_hang_out_in_north/pch8bhx/",
+          "note": "Named on a list of bars where single thirty-somethings actually go."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: ISA-certified instructors, plus stand-up paddle and kitesurf."
+        },
+        {
+          "source": "web",
+          "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
+          "note": "Surf Atlas: hotel school with lessons and board hire on learner-friendly waves."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripadvisor.in/Attraction_Review-g1010240-d5888183-Reviews-or10-Vaayu-Mandrem_North_Goa_District_Goa.html",
+          "note": "Well rated for surf, SUP, kayak and kite lessons with certified instructors."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11349418335",
+        "price": "https://vaayukula.com/surf-school/",
+        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "johns-boat-tours",
+    "name": "John's Boat Tours",
+    "category": "adventure",
+    "tags": [
+      "boat",
+      "dolphin",
+      "wildlife"
+    ],
+    "area": "candolim",
+    "lat": 15.51791,
+    "lng": 73.76792,
+    "tier": 2,
+    "why": "Candolim boat outfit whose backwater trip runs up the Mandovi to see mugger crocodiles basking along the Cumbarjua canal.",
+    "tips": [
+      "The crocodile trip takes 4-5 hours with birding and snacks; prices are given only on enquiry, so ring ahead.",
+      "Its dolphin trip runs on a no-dolphin, no-pay promise.",
+      "Boarding can be disorganised and starts late, so leave slack in the day."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 270,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=John%27s%20Boat%20Tours%2C%20Candolim%2C%20Goa",
+      "phone": "+917030554400",
+      "website": "https://www.johnboattours.com"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet's tip for seeing muggers: its backwater tour with birding and snacks."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/llbgoa-dolphin-sighting-e6a599/",
+          "note": "Dolphin trip: friendly crew, beer and food, good life jackets, but a late, messy start."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/things-to-do/crocodile-spotting-in-goa",
+          "note": "Route past Chorao and Divar into the canal where dozens of crocodiles live."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/13279695701",
+        "contact": "https://www.johnboattours.com/contact.php"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salim-ali-bird-sanctuary",
+    "name": "Dr. Salim Ali Bird Sanctuary",
+    "category": "adventure",
+    "tags": [
+      "wildlife",
+      "nature",
+      "boat",
+      "quiet"
+    ],
+    "area": "chorao",
+    "lat": 15.51316,
+    "lng": 73.87034,
+    "tier": 2,
+    "why": "Mangrove reserve on Chorao island where a canoe trip with a local boatman turns up storks, herons and now and then a crocodile.",
+    "tips": [
+      "Take the Ribandar ferry across, and bring a scooter or bike for the island.",
+      "Time a canoe trip with the tide: at low water the boats cannot get far into the mangroves.",
+      "It has shut for spells in 2025 and 2026, so check it is open before going."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dr.%20Salim%20Ali%20Bird%20Sanctuary%2C%20Chorao%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo pick: paddle the mangrove creeks with a community boatman."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/chorao_and_divar_traveling_on_islands/",
+          "note": "Local advice: ferry from Ribandar for the sanctuary, then on to Divar."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1unsbbu/",
+          "note": "July 2026: maps showed it temporarily closed, so call first."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ngucjc/",
+          "note": "Commenters found it closed that month and some months before."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/driving-through-the-wildlife-sanctuaries-of-goa",
+          "note": "Writer's canoe trip with a local guide: storks, herons, a darter."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10242191208",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/dr-salim-ali-bird-sanctuary"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "agonda-backwater-kayaking",
+    "name": "Saleri river kayaking, Agonda",
+    "category": "adventure",
+    "tags": [
+      "kayak",
+      "quiet",
+      "nature"
+    ],
+    "area": "agonda",
+    "lat": 15.05892,
+    "lng": 73.98538,
+    "tier": 2,
+    "why": "Calm river paddle about a kilometre inland from Agonda beach, with clear water and far fewer kayaks than Cola's lagoon.",
+    "tips": [
+      "Kayak hirers wait by the bridge on the road toward Cabo de Rama.",
+      "Rates change with the season, so agree the price and time first."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Saleri%20river%20kayaking%2C%20Agonda%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qrboeu/the_best_kayaking_spot_in_goa/",
+          "note": "Poster who paddled Cola, Palolem and Agonda rates the Agonda backwaters best."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1osbd3m/which_beach_should_i_go_to_for_kayaking_in_south/",
+          "note": "River near the beach toward Cabo de Rama; a December visitor loved it."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10230189135"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "bat-island-pequeno",
+    "name": "Pequeno Island (Bat Island)",
+    "category": "adventure",
+    "tags": [
+      "island",
+      "snorkel",
+      "boat",
+      "hidden-gem"
+    ],
+    "area": "bogmalo",
+    "lat": 15.3759,
+    "lng": 73.79578,
+    "tier": 2,
+    "why": "Uninhabited rocky islet a kilometre off Baina beach, reached by boat for snorkelling in clearer water than the mainland shore.",
+    "tips": [
+      "Most visits are half-day shared boat trips with a dolphin stop, snorkel gear and lunch.",
+      "Guided dives here cost a good deal more than a snorkel trip."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pequeno%20Island%2C%20Baina%2C%20Vasco%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.travelandleisureasia.com/in/destinations/india/hidden-gems-in-and-around-goa-to-visit/",
+          "note": "Travel + Leisure Asia hidden gem: water sports off Baina away from the crowds."
+        },
+        {
+          "source": "web",
+          "url": "https://offbeatpeak.com/destination/bat-island-goa/",
+          "note": "Guide: clearer water than the mainland; shared snorkel boats or dearer guided dives."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/19852707"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "dudhsagar-falls-trek",
+    "name": "Dudhsagar Falls trek",
+    "category": "adventure",
+    "tags": [
+      "trek",
+      "waterfall",
+      "nature"
+    ],
+    "area": "mollem",
+    "lat": 15.31562,
+    "lng": 74.31425,
+    "tier": 2,
+    "why": "A guided walk of roughly 12 km each way through forest to the huge Dudhsagar falls, for those who would rather hike than ride the jeep.",
+    "tips": [
+      "A forest permit and an official guide are compulsory; carry ID.",
+      "Sleep near Kulem or Mollem the night before, as treks set off in the morning.",
+      "It closes at the start of the rains and after accidents, so check it is open before travelling."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 480,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20Falls%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1guyldf/best_treks_in_goa/",
+          "note": "Commenter says the views repay the effort in the right season."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1jcqegj/",
+          "note": "Local operator: guided trek from Kulem of about seven hours; report early."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vpzew1/",
+          "note": "Monsoon detail: permit at Collem or online, morning entry, guide per ten walkers."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1w73tdt/",
+          "note": "Two routes: along the railway or through the forest; carry ID."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ug8h5j/goa_waterfalls_that_are_open/",
+          "note": "Found closed at the start of the rains; trek possible only with a guide."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1241285499"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "goa-diving-bogmalo",
+    "name": "Goa Diving Centre",
+    "category": "adventure",
+    "tags": [
+      "scuba",
+      "island"
+    ],
+    "area": "bogmalo",
+    "lat": 15.36937,
+    "lng": 73.83412,
+    "tier": 2,
+    "why": "PADI dive school on Bogmalo beach running first dives to nearby islands; travellers rank it with the safety-minded operators.",
+    "tips": [
+      "Pick a dive-only school like this over a water-sports combo boat.",
+      "Certified divers can ask about overnight trips south to Netrani island.",
+      "Booking is by phone or WhatsApp; there is no online booking."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20Diving%20Centre%2C%20Bogmalo%2C%20Goa",
+      "phone": "+918390862942",
+      "whatsapp": "918390862942",
+      "website": "https://www.goadiving.com",
+      "instagram": "https://www.instagram.com/goadiving"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
+          "note": "One of four scuba-only operators named for their safety focus."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+          "note": "Holidify: PADI courses, beginner island dives and overnight Netrani trips."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripadvisor.co.uk/Attraction_Review-g1204880-d3846940-Reviews-Goa_diving-Vasco_da_Gama_South_Goa_District_Goa.html",
+          "note": "Well rated; a first-timer in 2025 loved the intro dive from the beach."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/44130848",
+        "contact": "https://www.goadiving.com"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "mumu-surf-school",
+    "name": "Mumu Surf School",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "solo"
+    ],
+    "area": "agonda",
+    "lat": 15.04173,
+    "lng": 73.99344,
+    "tier": 2,
+    "why": "One of the few surf schools in South Goa, on Agonda beach, with board, rash guard and instructor included in the lesson.",
+    "tips": [
+      "Five- and ten-day packages bring the per-lesson price down.",
+      "Lessons are in the morning and stop for the monsoon."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Beginner lessons from Rs 1,800, per LBB's listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mumu%20Surf%20School%2C%20Saxony%20Cottages%2C%20Agonda%2C%20Goa",
+      "phone": "+919789844191"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet's South Goa pick among popular surf schools."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: lesson includes board, rash guard and instructor; discounted packages."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/53806154",
+        "price": "https://lbb.in/goa/surfing-classes-in-goa",
+        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "swell-cats-surf-club",
+    "name": "Swell Cats Surf Club",
+    "category": "adventure",
+    "tags": [
+      "surf"
+    ],
+    "area": "ashwem",
+    "lat": 15.64091,
+    "lng": 73.72275,
+    "tier": 2,
+    "why": "Ashwem surf club with ISA-certified instructors, board hire and three- to eight-day courses for learners.",
+    "tips": [
+      "Multi-day courses of 3, 5 or 8 days work out better than single lessons.",
+      "Lessons are in the morning and stop for the monsoon."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Beginner lessons from Rs 2,500, per LBB's listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Swell%20Cats%20Surf%20Club%2C%20Ashwem%2C%20Mandrem%2C%20Goa",
+      "phone": "+917358668591"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet lists it among Goa's popular surf schools."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: certified instructors, board rental and multi-day courses."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1894927605",
+        "price": "https://lbb.in/goa/surfing-classes-in-goa",
+        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "beatroute-explorers-mangrove-kayaking",
+    "name": "Mangrove Kayaking with Beatroute Explorers",
+    "category": "adventure",
+    "tags": [
+      "kayak",
+      "nature",
+      "wildlife"
+    ],
+    "area": "siolim",
+    "lat": 15.62702,
+    "lng": 73.76569,
+    "tier": 2,
+    "why": "Naturalist-led paddle through the mangrove channels of the Siolim and Chapora backwaters, with morning and evening slots.",
+    "tips": [
+      "Take the evening session if you can; it is the one Time Out singles out.",
+      "Sessions run by prior booking only.",
+      "The same team runs khazan land walks, tide-pool walks and night walks on the plateaus."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Mangrove kayaking from Rs 1,912 on its booking page.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Beatroute%20Explorers%2C%20Siolim%2C%20Goa",
+      "phone": "+917666597702",
+      "whatsapp": "917666597702",
+      "booking": "https://www.beatroutexplorers.fun/book-online",
+      "website": "https://www.beatroutexplorers.fun"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+          "note": "Time Out pick: guided mangrove paddle in Siolim and Chapora, evening slot recommended."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1894932463",
+        "price": "https://www.beatroutexplorers.fun/service-page/mangrove-kayaking",
+        "contact": "https://www.beatroutexplorers.fun"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "cola-beach-lagoon-kayaking",
+    "name": "Cola Beach lagoon kayaking",
+    "category": "adventure",
+    "tags": [
+      "kayak",
+      "crowded",
+      "beachfront"
+    ],
+    "area": "agonda",
+    "lat": 15.05925,
+    "lng": 73.97015,
+    "tier": 2,
+    "why": "A short paddle on the lagoon behind Cola's secluded beach: pretty, but jammed with kayaks in peak season.",
+    "tips": [
+      "Go early or outside December, when dozens of kayaks clog the stream.",
+      "Budget for the jeep shuttle from the car park down to the beach on top of the kayak fee.",
+      "It has been shut at times, so check it is running before the drive."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cola%20Beach%2C%20Canacona%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
+          "note": "Called a waste of money: jeep fee plus a short loop in a packed, shallow lagoon."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wji95y/this_southern_goas_cola_beach_is_too_good/",
+          "note": "Poster liked it; replies say 80-100 kayaks jam the stream and prices have climbed."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1osbd3m/which_beach_should_i_go_to_for_kayaking_in_south/",
+          "note": "Two commenters liked the calm water and the view."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1p4eqa2/need_help_in_kayaking/",
+          "note": "Reported closed in late November 2025; check before going."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
+          "note": "Commenter finds it too commercial for a quiet paddle."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/256543711"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "goa-surf-school-arambol",
+    "name": "Goa Surf School",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "family"
+    ],
+    "area": "arambol",
+    "lat": 15.68788,
+    "lng": 73.7056,
+    "tier": 2,
+    "why": "Arambol surf school that teaches all ages and non-swimmers, though its beginner lesson is one of the dearest in Goa.",
+    "tips": [
+      "Compare quotes with the other Arambol schools first; prices vary a lot.",
+      "Children and non-swimmers are taught."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": 4,
+    "priceNote": "Beginner lessons from Rs 4,000, per LBB's listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20Surf%20School%2C%20Khalchawada%2C%20Arambol%2C%20Goa",
+      "phone": "+919518936409"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1reb1qm/need_advice_about_surfing_schools_in_arambol/",
+          "note": "The one Arambol school a commenter names; poster found Arambol prices steep."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: takes all ages and non-swimmers, but flagged as one of the priciest."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/355798208",
+        "price": "https://lbb.in/goa/surfing-classes-in-goa",
+        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "socorro-plateau-trail",
+    "name": "Socorro Plateau Trail with Make It Happen",
+    "category": "adventure",
+    "tags": [
+      "nature",
+      "trek",
+      "wildlife"
+    ],
+    "area": "mapusa",
+    "lat": 15.57302,
+    "lng": 73.83929,
+    "tier": 2,
+    "why": "Naturalist-led walk over a laterite plateau north of Panjim to spot birds, wild orchids and insect-eating plants.",
+    "tips": [
+      "Bring binoculars.",
+      "Walks run only on set dates, so reserve early."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 3,
+    "priceNote": "From Rs 1,800 a person, per Time Out.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Socorro%20Plateau%2C%20Socorro%2C%20Goa",
+      "phone": "+919764972646",
+      "whatsapp": "919764972646",
+      "booking": "https://makeithappen.co.in/tours/",
+      "website": "https://www.makeithappen.co.in",
+      "instagram": "https://www.instagram.com/makeithappen.co.in/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+          "note": "Time Out pick: guided plateau walk for birds, orchids and carnivorous plants."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/16019800",
+        "price": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+        "contact": "https://www.makeithappen.co.in"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  }
+]

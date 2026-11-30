@@ -18,7 +18,7 @@ test.beforeAll(async ({}, worker) => {
   site = fs.mkdtempSync(path.join(os.tmpdir(), 'goa-site-'))
   out = path.join(site, 'out')
   // The build's own file times: the server validates by the second, and the redeploy below must read as newer.
-  fs.cpSync('out', out, { recursive: true, preserveTimestamps: true })
+  fs.cpSync('out-e2e', out, { recursive: true, preserveTimestamps: true }) // the fixture build (playwright.config.ts)
   server = spawn('python3', ['-m', 'http.server', String(port), '--directory', out, '--protocol', 'HTTP/1.1'], { stdio: 'ignore' })
   for (let i = 0; i < 100; i++) {
     const up = await fetch(`http://127.0.0.1:${port}/goa/`).then(r => r.ok, () => false)
