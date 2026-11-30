@@ -8,7 +8,10 @@
     "price": 3, "priceNote": "Sample price note", "bookAhead": true, "bookAheadNote": "Sample: books out in peak season",
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.5942,73.7689", "phone": "+910000000000", "whatsapp": "910000000000", "booking": "https://example.com/book" },
     "signal": { "score": 5, "mentions": [{ "source": "reddit", "url": "https://example.com/thread-1", "note": "Sample mention" }] },
-    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["hours", "price"] }
+    "verified": { "on": "2026-11-30", "sources": {
+      "location": "https://example.com/location-proof-dinner", "hours": "https://example.com/hours-proof-dinner",
+      "contact": "https://example.com/contact-proof-dinner", "price": "https://example.com/price-proof-dinner"
+    }, "unconfirmed": [] }
   },
   {
     "id": "sample-breakfast-cafe-assagao", "name": "Sample Breakfast Cafe", "category": "eat",
@@ -19,6 +22,8 @@
     "price": 2, "bookAhead": false,
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.5961,73.7702" },
     "signal": { "score": 2, "mentions": [] },
-    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["hours"] }
+    "verified": { "on": "2026-11-30", "sources": {
+      "location": "https://example.com/location-proof-cafe", "hours": "https://example.com/hours-proof-cafe", "price": "https://example.com/price-proof-cafe"
+    }, "unconfirmed": [] }
   }
 ]

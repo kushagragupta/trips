@@ -31,6 +31,20 @@ export function validateContent(c: Content): string[] {
       if (!p.verified.sources.location) errors.push(`place ${p.id}: tier 1 needs a confirmed location source`)
       if (new Set(p.signal.mentions.map(m => canonicalUrl(m.url))).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
     }
+
+    // Never guess: a fact is either sourced or listed as unconfirmed and left empty.
+    const { sources, unconfirmed } = p.verified
+    const bad = (message: string) => errors.push(`place ${p.id}: ${message}`)
+    if (!sources.location) bad('location needs a source in verified.sources.location')
+    if (unconfirmed.includes('location')) bad('location may not be listed as unconfirmed')
+    if (unconfirmed.includes('hours') && p.hours) bad('hours are listed as unconfirmed, so hours must be null')
+    if (p.hours && !sources.hours) bad('hours need a source in verified.sources.hours')
+    if (unconfirmed.includes('price') && p.price !== null) bad('price is listed as unconfirmed, so price must be null')
+    if (unconfirmed.includes('price') && p.priceNote !== undefined) bad('price is listed as unconfirmed, so there must be no priceNote')
+    if (p.price !== null && !sources.price) bad('price needs a source in verified.sources.price')
+    const contact = p.links.phone !== undefined || p.links.whatsapp !== undefined
+    if (unconfirmed.includes('contact') && contact) bad('contact is listed as unconfirmed, so there must be no phone or whatsapp')
+    if (contact && !sources.contact) bad('phone and whatsapp need a source in verified.sources.contact')
   }
 
   const first = `${c.meta.window.start}T00:00:00+05:30`
@@ -42,6 +56,11 @@ export function validateContent(c: Content): string[] {
     if (e.placeId && !placeIds.has(e.placeId)) errors.push(`event ${e.id}: unknown place "${e.placeId}"`)
     if (e.start < first || e.start >= past) errors.push(`event ${e.id}: starts outside the trip window`)
     if (e.end && e.end <= e.start) errors.push(`event ${e.id}: ends before it starts`)
+
+    const { sources, unconfirmed } = e.verified
+    if (unconfirmed.includes('dates') && e.status !== 'rumoured') errors.push(`event ${e.id}: dates are listed as unconfirmed, so status must be rumoured`)
+    if (e.status === 'confirmed' && !sources.dates) errors.push(`event ${e.id}: status confirmed needs a source in verified.sources.dates`)
+    if (unconfirmed.includes('price') && e.price !== undefined) errors.push(`event ${e.id}: price is listed as unconfirmed, so there must be no price`)
   }
 
   const listIds = new Set<string>()

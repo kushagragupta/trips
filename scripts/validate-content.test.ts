@@ -130,3 +130,88 @@ describe('validateContent', () => {
     expect(errorsAfter(c => { c.meta.sun.pop() })).toMatch(/sun table/)
   })
 })
+
+describe('never guess: a fact is sourced or it is left empty', () => {
+  type Place = Content['places'][number]
+  type GoaEvent = Content['events'][number]
+  const dinner = (change: (p: Place) => void) => errorsAfter(c => change(placeById(c, DINNER)))
+  const gig = (change: (e: GoaEvent) => void) => errorsAfter(c => change(eventById(c, GIG)))
+  const at = `place ${DINNER}`
+
+  it('needs a location source on every place, whatever its tier', () => {
+    expect(dinner(p => { delete p.verified.sources.location })).toBe(`${at}: location needs a source in verified.sources.location`)
+  })
+  it('does not let a place list its location as unconfirmed', () => {
+    expect(dinner(p => { p.verified.unconfirmed.push('location') })).toBe(`${at}: location may not be listed as unconfirmed`)
+  })
+
+  it('wants hours left null when they are listed as unconfirmed', () => {
+    expect(dinner(p => { p.verified.unconfirmed.push('hours') })).toBe(`${at}: hours are listed as unconfirmed, so hours must be null`)
+    expect(dinner(p => { p.verified.unconfirmed.push('hours'); p.hours = null })).toBe('')
+  })
+  it('needs an hours source when hours are given', () => {
+    expect(dinner(p => { delete p.verified.sources.hours })).toBe(`${at}: hours need a source in verified.sources.hours`)
+    expect(dinner(p => { delete p.verified.sources.hours; p.hours = null })).toBe('')
+  })
+
+  it('wants price left null, with no note, when price is listed as unconfirmed', () => {
+    const noPrice = `${at}: price is listed as unconfirmed, so price must be null`
+    const noNote = `${at}: price is listed as unconfirmed, so there must be no priceNote`
+    expect(dinner(p => { p.verified.unconfirmed.push('price') })).toBe(`${noPrice}\n${noNote}`)
+    expect(dinner(p => { p.verified.unconfirmed.push('price'); delete p.priceNote })).toBe(noPrice)
+    expect(dinner(p => { p.verified.unconfirmed.push('price'); p.price = null })).toBe(noNote)
+    expect(dinner(p => { p.verified.unconfirmed.push('price'); p.price = null; delete p.priceNote })).toBe('')
+  })
+  it('needs a price source when a price is given', () => {
+    expect(dinner(p => { delete p.verified.sources.price })).toBe(`${at}: price needs a source in verified.sources.price`)
+    expect(dinner(p => { delete p.verified.sources.price; p.price = null })).toBe('')
+  })
+
+  it('wants no phone and no whatsapp when contact is listed as unconfirmed', () => {
+    const none = `${at}: contact is listed as unconfirmed, so there must be no phone or whatsapp`
+    expect(dinner(p => { p.verified.unconfirmed.push('contact') })).toBe(none)
+    expect(dinner(p => { p.verified.unconfirmed.push('contact'); delete p.links.phone })).toBe(none)
+    expect(dinner(p => { p.verified.unconfirmed.push('contact'); delete p.links.whatsapp })).toBe(none)
+    expect(dinner(p => { p.verified.unconfirmed.push('contact'); delete p.links.phone; delete p.links.whatsapp })).toBe('')
+  })
+  it('needs a contact source when a phone or a whatsapp number is given', () => {
+    const needs = `${at}: phone and whatsapp need a source in verified.sources.contact`
+    expect(dinner(p => { delete p.verified.sources.contact })).toBe(needs)
+    expect(dinner(p => { delete p.verified.sources.contact; delete p.links.phone })).toBe(needs)
+    expect(dinner(p => { delete p.verified.sources.contact; delete p.links.whatsapp })).toBe(needs)
+    expect(dinner(p => { delete p.verified.sources.contact; delete p.links.phone; delete p.links.whatsapp })).toBe('')
+  })
+
+  it('lets only a rumoured event list its dates as unconfirmed', () => {
+    const rumour = `event ${GIG}: dates are listed as unconfirmed, so status must be rumoured`
+    expect(gig(e => { e.verified.unconfirmed.push('dates') })).toBe(rumour)
+    expect(gig(e => { e.verified.unconfirmed.push('dates'); e.status = 'sold-out' })).toBe(rumour)
+    expect(gig(e => { e.verified.unconfirmed.push('dates'); e.status = 'cancelled' })).toBe(rumour)
+    expect(gig(e => { e.verified.unconfirmed.push('dates'); e.status = 'rumoured' })).toBe('')
+  })
+  it('needs a dates source on a confirmed event', () => {
+    expect(gig(e => { delete e.verified.sources.dates })).toBe(`event ${GIG}: status confirmed needs a source in verified.sources.dates`)
+    expect(errorsAfter(c => { eventById(c, MARKET_NIGHT).status = 'confirmed' })).toBe([
+      `event ${MARKET_NIGHT}: dates are listed as unconfirmed, so status must be rumoured`,
+      `event ${MARKET_NIGHT}: status confirmed needs a source in verified.sources.dates`,
+    ].join('\n'))
+  })
+  it('wants no price on an event that lists price as unconfirmed', () => {
+    expect(gig(e => { e.price = 'Rs 500' })).toBe(`event ${GIG}: price is listed as unconfirmed, so there must be no price`)
+    expect(gig(e => { e.price = 'Rs 500'; e.verified.unconfirmed = [] })).toBe('')
+  })
+
+  it('keeps the two deliberate unconfirmed examples and the rumoured one in the sample data', () => {
+    const c = sample()
+    const listed = [...c.places, ...c.events].filter(x => x.verified.unconfirmed.length).map(x => [x.id, x.verified.unconfirmed])
+    expect(listed).toEqual([
+      ['sample-waterfall-day-trip', ['price']],
+      [GIG, ['price']],
+      [MARKET_NIGHT, ['dates']],
+    ])
+    expect(placeById(c, 'sample-waterfall-day-trip').price).toBeNull()
+    expect(eventById(c, GIG).price).toBeUndefined()
+    expect(eventById(c, MARKET_NIGHT).status).toBe('rumoured')
+    expect(placeById(c, SUNSET).verified.sources.location).toBe('https://example.com/location-proof')
+  })
+})

@@ -8,6 +8,8 @@
     "price": 2, "bookAhead": false,
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.5712,73.7455" },
     "signal": { "score": 4, "mentions": [] },
-    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["hours"] }
+    "verified": { "on": "2026-11-30", "sources": {
+      "location": "https://example.com/location-proof-market", "hours": "https://example.com/hours-proof-market", "price": "https://example.com/price-proof-market"
+    }, "unconfirmed": [] }
   }
 ]

@@ -22,6 +22,8 @@
     "price": 2, "bookAhead": false,
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.6302,73.7361" },
     "signal": { "score": 3, "mentions": [] },
-    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["hours"] }
+    "verified": { "on": "2026-11-30", "sources": {
+      "location": "https://example.com/location-proof-shack", "hours": "https://example.com/hours-proof-shack", "price": "https://example.com/price-proof-shack"
+    }, "unconfirmed": [] }
   }
 ]

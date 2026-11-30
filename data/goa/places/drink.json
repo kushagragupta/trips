@@ -8,6 +8,8 @@
     "price": 3, "bookAhead": false,
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.5761,73.7412", "instagram": "https://example.com/sample_venue" },
     "signal": { "score": 6, "mentions": [{ "source": "instagram", "url": "https://example.com/reel-2", "note": "Sample mention" }] },
-    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["hours"] }
+    "verified": { "on": "2026-11-30", "sources": {
+      "location": "https://example.com/location-proof-bar", "hours": "https://example.com/hours-proof-bar", "price": "https://example.com/price-proof-bar"
+    }, "unconfirmed": [] }
   }
 ]
