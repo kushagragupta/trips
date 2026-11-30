@@ -18,21 +18,19 @@ type Action = { key: string; label: string; href?: string; out?: boolean; books?
 
 /**
  * The actions an item supports, and nothing else: an action whose link is missing from the data is not rendered.
- * With `primary` that action leads, larger and in red, falling back to Directions when its link is missing.
- * WhatsApp opens the booking sheet first; Book and Tickets leave a note so the visitor is asked "Mark as booked?" on return.
- * `withStatus` adds Save and Done; pages that show status controls of their own leave it off.
+ * With `primary` that action leads, falling back to Directions when its link is missing.
+ * Book and Tickets leave a note so the visitor is asked "Mark as booked?" on return; WhatsApp opens the booking sheet first.
  * `onMap` leaves out Map: the row is already on it.
- * `few` is a Now row: the lead and one more beside Done, so three rows fit on a phone. Save and Map are on the item's page,
- * and once it is booked, booking it again is not offered.
+ * `few` is a Now row: the lead and one more, so three rows fit on a phone. Map is on the item's page,
+ * and once it is `booked`, booking it again is not offered.
  */
-export function ActionBar({ item, primary, withStatus, onMap, few }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean; onMap?: boolean; few?: boolean }) {
-  const mine = useStore().items[item.id]
-  const [sheet, setSheet] = useState(false)
+export function actionsFor(item: Place | GoaEvent, { booked, primary, onMap, few }: { booked?: boolean; primary?: Primary; onMap?: boolean; few?: boolean }) {
   const place = 'name' in item ? item : null
   const event = 'name' in item ? null : item
-
+  // A cancelled or sold-out event has no tickets to buy, so nothing to book and nothing to ask about on the way back.
+  const selling = event && event.status !== 'cancelled' && event.status !== 'sold-out'
   const every: Action[] = [
-    { key: 'tickets', label: 'Tickets', href: event?.ticketUrl, out: true, books: true },
+    { key: 'tickets', label: 'Tickets', href: selling ? event.ticketUrl : undefined, out: true, books: true },
     { key: 'book', label: 'Book', href: place?.links.booking, out: true, books: true },
     { key: 'whatsapp', label: 'WhatsApp', sheet: !!place?.links.whatsapp },
     { key: 'directions', label: 'Directions', href: directionsUrl(item), out: true },
@@ -40,9 +38,19 @@ export function ActionBar({ item, primary, withStatus, onMap, few }: { item: Pla
     { key: 'cab', label: 'Cab', href: getGuide('getting-around') && '/goa/guides/getting-around/' },
     { key: 'map', label: 'Map', href: onMap || few ? undefined : mapPath(item.id) },
   ]
-  const all = every.filter(a => (a.href || a.sheet) && !(few && mine?.booking && (a.books || a.sheet)))
-  const lead = primary && (all.find(a => a.key === primary) ?? all.find(a => a.key === 'directions'))
-  const actions = (lead ? [lead, ...all.filter(a => a !== lead)] : all).slice(0, few ? 2 : undefined)
+  const all = every.filter(a => (a.href || a.sheet) && !(few && booked && (a.books || a.sheet)))
+  const lead = primary ? (all.find(a => a.key === primary) ?? all.find(a => a.key === 'directions')) : undefined
+  return { lead, actions: (lead ? [lead, ...all.filter(a => a !== lead)] : all).slice(0, few ? 2 : undefined) }
+}
+
+/**
+ * An item's actions as pills, the lead larger and in red. `withStatus` adds Save and Done; pages that show status
+ * controls of their own leave it off. On a Now row (`few`) Save is on the item's page.
+ */
+export function ActionBar({ item, primary, withStatus, onMap, few }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean; onMap?: boolean; few?: boolean }) {
+  const mine = useStore().items[item.id]
+  const [sheet, setSheet] = useState(false)
+  const { lead, actions } = actionsFor(item, { booked: !!mine?.booking, primary, onMap, few })
 
   return (
     <div className="flex flex-wrap items-center gap-x-1.5 gap-y-2">

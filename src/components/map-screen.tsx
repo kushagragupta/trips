@@ -168,8 +168,9 @@ export function MapScreen() {
   if (picked) {
     const mine = state.items[picked.id] ?? {}
     const area = getArea(picked.area)?.name
-    // Red is for a time that can be acted on: not one that is over, called off, or only rumoured.
-    const off = !!mine.done || ('status' in picked && (picked.status === 'cancelled' || picked.status === 'rumoured'))
+    // Red is for a time that can be acted on: not one that is over, called off, only rumoured, or sold out to the visitor.
+    const off =
+      !!mine.done || ('status' in picked && (picked.status === 'cancelled' || picked.status === 'rumoured' || (picked.status === 'sold-out' && !mine.booking)))
     const here = pins.filter(pin => pin.lat === picked.lat && pin.lng === picked.lng).length
     panel = (
       <section aria-label="Picked on the map" className="border-t-[1.5px] border-ink bg-raised px-5">
