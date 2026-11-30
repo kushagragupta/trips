@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useDeferredValue, useEffect, useRef, useState } from 'react'
 import { MagnifyingGlassIcon, XIcon } from '@phosphor-icons/react'
 import { byRank, matches } from '@/lib/browse'
 import { EVENTS, LISTS, META, PLACES, eventsOn, getArea, listProgress, placesIn } from '@/lib/data'
@@ -59,7 +59,9 @@ export function ExploreScreen() {
   const state = useStore()
   const now = useClock()
   const [text, setText, flush] = useQueryText(params.get('q') ?? '')
-  const query = text.trim()
+  // The box takes each letter at once; the results follow when the phone has a moment, as one letter can match most of 550 items.
+  const query = useDeferredValue(text.trim())
+  const held = useRef<HTMLDivElement>(null)
 
   const today = now ? tripDay(now) : undefined
   // The day in the address, else today during the trip, else the first day. Without either, no day is chosen until the clock arrives.
@@ -154,7 +156,8 @@ export function ExploreScreen() {
                 return (
                   // Nine cells in two columns: the hairline is drawn from the second line down, and the odd one out takes the full width.
                   <li key={category} className="border-line last:odd:col-span-2 nth-[n+3]:border-t-[1.5px]">
-                    <Link href={`/goa/explore/${category}/`} className="group grid min-h-[3.25rem] grid-cols-[2.75rem_minmax(0,1fr)] items-center gap-x-1.5 py-2 pr-2">
+                    {/* The count column holds three figures: Eat lists more than a hundred places. */}
+                    <Link href={`/goa/explore/${category}/`} className="group grid min-h-[3.25rem] grid-cols-[3.25rem_minmax(0,1fr)] items-center gap-x-1.5 py-2 pr-2">
                       <span aria-hidden className={FIGURE}>
                         {n}
                       </span>
@@ -193,14 +196,32 @@ export function ExploreScreen() {
           </Section>
 
           <Section title="Events by day">
-            <DateStrip days={DAYS} counts={COUNTS} value={day ?? ''} today={today} onChange={d => setQuery({ day: d })} />
-            {day ? (
-              <>
+            {/* Held at the top of the screen while a day's events go by (New Year's Eve lists two dozen), so another day is one tap away. */}
+            <div ref={held} className="sticky top-[env(safe-area-inset-top)] z-5 -mx-5 bg-ground px-5">
+              <DateStrip
+                days={DAYS}
+                counts={COUNTS}
+                value={day ?? ''}
+                today={today}
+                onChange={d => {
+                  setQuery({ day: d })
+                  // Picked while held up there, the new day starts from its first event, not part way down its list.
+                  const el = held.current
+                  const above = el?.previousElementSibling?.getBoundingClientRect().bottom
+                  if (el && above !== undefined && above < el.getBoundingClientRect().top - 1) window.scrollBy(0, above - el.getBoundingClientRect().top)
+                }}
+              />
+              {day ? (
                 <h3 className="border-b-[1.5px] border-line pb-2 text-sm font-bold">
                   {fmtDay(day)}, {count(onDay.length, 'event')}
                 </h3>
+              ) : null}
+            </div>
+            {day ? (
+              <>
                 {onDay.length ? (
-                  <ul role="list" className="divide-y-[1.5px] divide-line">
+                  // Another day's events are new content, not this list moved: the browser is not to hold the scroll to them.
+                  <ul role="list" className="divide-y-[1.5px] divide-line [overflow-anchor:none]">
                     {onDay.map(event => (
                       <li key={event.id}>
                         {/* Read at noon of the chosen day, so a row gives its date only when the event began on another day. */}
