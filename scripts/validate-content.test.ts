@@ -110,6 +110,28 @@ describe('validateContent', () => {
       'https://www.reddit.com/r/goa/comments/ghi789/views/',
     ])).toBe('')
   })
+  it('flags a duplicate area id', () => {
+    const c = sample()
+    expect(errorsAfter(x => { x.areas.push({ ...x.areas[0] }) })).toBe(`area ${c.areas[0].id}: duplicate id`)
+  })
+  it('flags an area whose centre is outside Goa', () => {
+    const outside = `area ${sample().areas[0].id}: centre outside Goa`
+    expect(errorsAfter(c => { c.areas[0].lat = 19.07 })).toBe(outside)
+    expect(errorsAfter(c => { c.areas[0].lng = 72.87 })).toBe(outside)
+  })
+  it('flags an event in an unknown area', () => {
+    expect(errorsAfter(c => { c.events[0].area = 'nowhere' })).toBe(`event ${GIG}: unknown area "nowhere"`)
+  })
+  it('flags an event outside Goa', () => {
+    expect(errorsAfter(c => { c.events[0].lat = 19.07 })).toBe(`event ${GIG}: coordinates outside Goa`)
+    expect(errorsAfter(c => { c.events[0].lng = 72.87 })).toBe(`event ${GIG}: coordinates outside Goa`)
+  })
+  it('flags a duplicate list id', () => {
+    expect(errorsAfter(c => { c.lists.push({ ...c.lists[0] }) })).toBe('list sample-award-list: duplicate id')
+  })
+  it('flags a duplicate guide id', () => {
+    expect(errorsAfter(c => { c.guides.push({ ...c.guides[0] }) })).toBe('guide getting-around: duplicate id')
+  })
   it('flags duplicate ids across places and events', () => {
     expect(errorsAfter(c => { c.places.push(c.places[0]) })).toMatch(/duplicate id/)
     expect(errorsAfter(c => { c.events[0].id = c.places[0].id })).toMatch(/duplicate id/)

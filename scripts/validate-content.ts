@@ -15,7 +15,12 @@ const addDays = (date: string, n: number) => {
 /** Cross-file rules. Returns one message per problem; an empty list means the content is sound. */
 export function validateContent(c: Content): string[] {
   const errors: string[] = []
-  const areaIds = new Set(c.areas.map(a => a.id))
+  const areaIds = new Set<string>()
+  for (const a of c.areas) {
+    if (areaIds.has(a.id)) errors.push(`area ${a.id}: duplicate id`)
+    areaIds.add(a.id)
+    if (!inBox(a.lat, a.lng)) errors.push(`area ${a.id}: centre outside Goa`)
+  }
   const placeIds = new Set(c.places.map(p => p.id))
   const seen = new Set<string>()
   const unique = (id: string, what: string) => {
