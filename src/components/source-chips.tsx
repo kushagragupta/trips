@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import { ArrowUpRightIcon } from '@phosphor-icons/react/dist/ssr'
 import { SOURCE_LABEL } from '@/lib/labels'
 import type { Mention } from '@/lib/schema'
@@ -18,11 +18,15 @@ export function Chip({ href, className = '', children }: { href: string; classNa
   )
 }
 
-/** Where a claim came from, as small links set right beside it. */
+/**
+ * Where a claim came from, as small links set right beside it.
+ * Each chip follows a plain space, not a margin, so a chip that wraps starts flush with the text.
+ */
 export function SourceChips({ mentions, max }: { mentions: Mention[]; max?: number }) {
   return mentions.slice(0, max).map((m, i) => (
-    <Chip key={i} href={m.url} className="ml-1.5">
-      {SOURCE_LABEL[m.source]}
-    </Chip>
+    <Fragment key={i}>
+      {' '}
+      <Chip href={m.url}>{SOURCE_LABEL[m.source]}</Chip>
+    </Fragment>
   ))
 }
