@@ -35,24 +35,30 @@ export function useDetail(item: Item): Detail {
   }
 }
 
+/** Back to the screen the visitor came from. Opened from a shared link there is nothing to go back to, so it leads to `to`. */
+export function BackButton({ to = '/goa/' }: { to?: string }) {
+  const router = useRouter()
+  return (
+    <button
+      type="button"
+      className={`${PILL.sm} ${PILL.line} gap-1.5 pl-2.5`}
+      onClick={() => (window.history.length > 1 ? router.back() : router.push(to))}
+    >
+      <ArrowLeftIcon aria-hidden size={15} weight="bold" />
+      Back
+    </button>
+  )
+}
+
 /** The page top: the item as one tide-table line, when on the left and its name on the right. */
 export function DetailHeader({ item, title, now, mine, row, children }: Detail & { item: Item; title: string; children: ReactNode }) {
-  const router = useRouter()
   // Red is for a time that can be acted on: not one that is over, called off, or only rumoured.
   const off = !!mine.done || ('status' in item && (item.status === 'cancelled' || item.status === 'rumoured'))
   return (
     <>
       <Notices />
       <div className="px-5 pt-2.5">
-        <button
-          type="button"
-          className={`${PILL.sm} ${PILL.line} gap-1.5 pl-2.5`}
-          // Opened from a shared link there is nothing to go back to, so Back leads to the Now screen.
-          onClick={() => (window.history.length > 1 ? router.back() : router.push('/goa/'))}
-        >
-          <ArrowLeftIcon aria-hidden size={15} weight="bold" />
-          Back
-        </button>
+        <BackButton />
       </div>
       <header className="grid min-h-[4.75rem] grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5 px-5 pt-4">
         {now ? (
