@@ -13,27 +13,45 @@ export function useClock(): Date | null {
     // The one deliberate set-on-mount: the server frame has no clock, the first client frame gets one.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setNow(new Date())
-    const id = setInterval(() => setNow(new Date()), 60_000)
-    return () => clearInterval(id)
+    return everyMinute(() => setNow(new Date()))
   }, [])
   return now
+}
+
+/** Calls `tick` as each minute turns, until the returned stop is called. Timed afresh each minute, so it never drifts. */
+export function everyMinute(tick: () => void): () => void {
+  let id: ReturnType<typeof setTimeout>
+  const next = () => {
+    id = setTimeout(() => {
+      tick()
+      next()
+    }, 60_000 - (Date.now() % 60_000))
+  }
+  next()
+  return () => clearTimeout(id)
+}
+
+/** Reports whether the browser refuses location for this site, now and on each change, until the returned stop is called. */
+export function watchBlocked(report: (blocked: boolean) => void): () => void {
+  let live = true
+  let status: PermissionStatus | undefined
+  const read = () => status && report(status.state === 'denied')
+  navigator.permissions?.query({ name: 'geolocation' }).then(p => {
+    if (!live) return
+    status = p
+    read()
+    p.addEventListener('change', read)
+  }, () => {})
+  return () => {
+    live = false
+    status?.removeEventListener('change', read)
+  }
 }
 
 /** True once the browser has refused location for this site. Only read after the visitor has asked for it. */
 export function useLocationBlocked(asking: boolean) {
   const [blocked, setBlocked] = useState(false)
-  useEffect(() => {
-    if (!asking) return
-    let live = true
-    navigator.permissions?.query({ name: 'geolocation' }).then(p => {
-      const read = () => live && setBlocked(p.state === 'denied')
-      read()
-      p.onchange = read
-    }, () => {})
-    return () => {
-      live = false
-    }
-  }, [asking])
+  useEffect(() => (asking ? watchBlocked(setBlocked) : undefined), [asking])
   return blocked
 }
 
