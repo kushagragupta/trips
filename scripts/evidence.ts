@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import type { Tier } from '../src/lib/schema'
 import { CATEGORIES } from '../src/lib/vocab'
+import { canonicalUrl } from './url'
 
 export const EvidenceSchema = z
   .object({
@@ -38,7 +39,7 @@ export function scoreCandidates(lines: Evidence[]): Scored[] {
 
   const out: Scored[] = []
   for (const [key, rows] of groups) {
-    const mentions = [...new Map(rows.map(r => [r.url, r])).values()]
+    const mentions = [...new Map(rows.map(r => [canonicalUrl(r.url), r])).values()]
     const good = mentions.filter(m => m.sentiment !== 'neg')
     const negatives = mentions.length - good.length
     let score = 0

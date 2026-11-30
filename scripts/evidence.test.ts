@@ -21,6 +21,17 @@ describe('evidence', () => {
     const same = 'https://example.com/same'
     expect(score([line({ source: 'reddit', url: same }), line({ source: 'reddit', url: same })])).toBe(2)
   })
+  it('counts three spellings of one link as one mention, and keeps the link as written', () => {
+    const [row] = scoreCandidates([
+      line({ source: 'reddit', url: 'https://www.reddit.com/r/goa/comments/abc123/best_food/' }),
+      line({ source: 'reddit', url: 'https://reddit.com/r/goa/comments/abc123/best_food?utm_source=share' }),
+      line({ source: 'reddit', url: 'https://Reddit.com/r/goa/comments/abc123/best_food#comment-2' }),
+    ])
+    expect(row.score).toBe(2)
+    expect(row.independent).toBe(1)
+    expect(row.mentions).toHaveLength(1)
+    expect(row.mentions[0].url).toMatch(/^https:\/\/(www\.)?reddit\.com\/r\/goa\/comments\/abc123\/best_food/i)
+  })
   it('caps how many mentions count per source', () => {
     expect(score(Array.from({ length: 5 }, () => line({ source: 'reddit' })))).toBe(6)
     expect(score(Array.from({ length: 5 }, () => line({ source: 'web' })))).toBe(3)

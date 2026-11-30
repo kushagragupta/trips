@@ -1,4 +1,5 @@
 import type { Content } from '../src/lib/schema'
+import { canonicalUrl } from './url'
 
 export const GOA_BOX = { latMin: 14.85, latMax: 15.85, lngMin: 73.6, lngMax: 74.4 }
 
@@ -28,7 +29,7 @@ export function validateContent(c: Content): string[] {
     if (!p.outsideGoa && !inBox(p.lat, p.lng)) errors.push(`place ${p.id}: coordinates outside Goa`)
     if (p.tier === 1) {
       if (!p.verified.sources.location) errors.push(`place ${p.id}: tier 1 needs a confirmed location source`)
-      if (new Set(p.signal.mentions.map(m => m.url)).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
+      if (new Set(p.signal.mentions.map(m => canonicalUrl(m.url))).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
     }
   }
 

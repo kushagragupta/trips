@@ -16,6 +16,12 @@ const errorsAfter = (change: (c: Content) => void) => {
   change(c)
   return validateContent(c).join('\n')
 }
+const placeById = (c: Content, id: string) => c.places.find(p => p.id === id)!
+const eventById = (c: Content, id: string) => c.events.find(e => e.id === id)!
+const SUNSET = 'sample-sunset-point-vagator' // tier 1, three mentions, no hours, no price
+const DINNER = 'sample-dinner-assagao' // hours, price with a note, phone and whatsapp
+const GIG = 'sample-gig-anjuna-dec-26' // confirmed
+const MARKET_NIGHT = 'sample-market-night-dec-27' // rumoured, no end
 
 describe('schema', () => {
   const place = () => sample().places[0]
@@ -81,6 +87,28 @@ describe('validateContent', () => {
   })
   it('requires proof for tier 1', () => {
     expect(errorsAfter(c => { c.places[0].tier = 1 })).toMatch(/tier 1/)
+  })
+  it('requires a location source for tier 1', () => {
+    const errors = errorsAfter(c => { delete placeById(c, SUNSET).verified.sources.location })
+    expect(errors).toMatch(/place sample-sunset-point-vagator: tier 1 needs a confirmed location source/)
+    expect(errors).not.toMatch(/independent mentions/)
+  })
+  it('requires three mentions for tier 1', () => {
+    const errors = errorsAfter(c => { placeById(c, SUNSET).signal.mentions.pop() })
+    expect(errors).toBe('place sample-sunset-point-vagator: tier 1 needs 3 independent mentions')
+  })
+  it('counts three spellings of one link as one tier 1 mention', () => {
+    const spell = (urls: string[]) => errorsAfter(c => { placeById(c, SUNSET).signal.mentions.forEach((m, i) => { m.url = urls[i] }) })
+    expect(spell([
+      'https://www.reddit.com/r/goa/comments/abc123/sunset/',
+      'https://reddit.com/r/goa/comments/abc123/sunset?utm_source=share',
+      'https://Reddit.com/r/goa/comments/abc123/sunset#comment-2',
+    ])).toBe('place sample-sunset-point-vagator: tier 1 needs 3 independent mentions')
+    expect(spell([
+      'https://www.reddit.com/r/goa/comments/abc123/sunset/',
+      'https://www.reddit.com/r/goa/comments/def456/hilltop/',
+      'https://www.reddit.com/r/goa/comments/ghi789/views/',
+    ])).toBe('')
   })
   it('flags duplicate ids across places and events', () => {
     expect(errorsAfter(c => { c.places.push(c.places[0]) })).toMatch(/duplicate id/)
