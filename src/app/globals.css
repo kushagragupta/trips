@@ -10,6 +10,7 @@
   --go: #d7261e; /* flag red: the primary action and the next time */
   --on-go: #ffffff;
   --sun: #ffc400; /* flag yellow: the sun and elapsed daylight only */
+  --scrim: rgb(11 60 73 / 0.55); /* behind a sheet: deep sea, thinned */
 }
 
 /* Dark --go is lighter than the sketch's #ff6b5e so red text also passes AA on --raised (4.6:1). */
@@ -23,6 +24,7 @@
   --go: #ff776b;
   --on-go: #062a34;
   --sun: #ffc400;
+  --scrim: rgb(1 16 21 / 0.72);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -36,6 +38,7 @@
     --go: #ff776b;
     --on-go: #062a34;
     --sun: #ffc400;
+    --scrim: rgb(1 16 21 / 0.72);
   }
 }
 
@@ -48,6 +51,7 @@
   --color-go: var(--go);
   --color-on-go: var(--on-go);
   --color-sun: var(--sun);
+  --color-scrim: var(--scrim);
   --font-sans: var(--font-sofia), system-ui, sans-serif;
   --font-display: var(--font-sofia-condensed), var(--font-sofia), sans-serif;
 }

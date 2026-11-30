@@ -1,8 +1,12 @@
 import { CheckCircleIcon, CircleIcon } from '@phosphor-icons/react/dist/ssr'
+import type { ItemState } from '@/lib/store'
 
 export type MarkState = 'none' | 'saved' | 'booked' | 'done'
 
 const LABEL: Record<MarkState, string> = { none: 'Not saved', saved: 'Saved', booked: 'Booked', done: 'Done' }
+
+/** Which mark an item's stored state earns: done outranks booked, booked outranks saved. */
+export const markOf = (mine?: ItemState): MarkState => (mine?.done ? 'done' : mine?.booking ? 'booked' : mine?.saved ? 'saved' : 'none')
 
 /**
  * The one status mark an item carries on its row, its map pin and its Saved row.

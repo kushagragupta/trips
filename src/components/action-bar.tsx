@@ -1,43 +1,43 @@
 'use client'
 import Link from 'next/link'
+import { useState } from 'react'
 import { getGuide } from '@/lib/data'
 import { directionsUrl, mapPath, telUrl } from '@/lib/links'
+import { setPending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setDone, toggleSaved } from '@/lib/store'
 import { tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
+import { BookingSheet } from './booking-sheet'
+import { PILL } from './pill'
 
-const BASE = 'relative inline-flex shrink-0 items-center justify-center rounded-full border-[1.5px] font-semibold whitespace-nowrap'
-
-/** The one button shape. `sm` is 36 pixels tall to the eye and 44 to the finger. */
-export const PILL = {
-  lg: `${BASE} h-11 px-4 text-sm`,
-  sm: `${BASE} h-9 px-3 text-[0.84375rem] after:absolute after:inset-x-0 after:-inset-y-1`,
-  line: 'border-ink hover:bg-ink/5 active:bg-ink/10',
-  on: 'border-ink bg-ink text-ground',
-  go: 'border-go bg-go text-on-go hover:brightness-95 active:brightness-90',
-}
+export { PILL }
 
 type Primary = 'directions' | 'tickets' | 'book'
+type Action = { key: string; label: string; href?: string; out?: boolean; books?: boolean; sheet?: boolean }
 
 /**
  * The actions an item supports, and nothing else: an action whose link is missing from the data is not rendered.
  * With `primary` that action leads, larger and in red, falling back to Directions when its link is missing.
+ * WhatsApp opens the booking sheet first; Book and Tickets leave a note so the visitor is asked "Mark as booked?" on return.
  * `withStatus` adds Save and Done; pages that show status controls of their own leave it off.
  */
 export function ActionBar({ item, primary, withStatus }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean }) {
   const mine = useStore().items[item.id]
+  const [sheet, setSheet] = useState(false)
   const place = 'name' in item ? item : null
   const event = 'name' in item ? null : item
 
-  const all = [
-    { key: 'tickets', label: 'Tickets', href: event?.ticketUrl, out: true },
-    { key: 'book', label: 'Book', href: place?.links.booking, out: true },
+  const every: Action[] = [
+    { key: 'tickets', label: 'Tickets', href: event?.ticketUrl, out: true, books: true },
+    { key: 'book', label: 'Book', href: place?.links.booking, out: true, books: true },
+    { key: 'whatsapp', label: 'WhatsApp', sheet: !!place?.links.whatsapp },
     { key: 'directions', label: 'Directions', href: directionsUrl(item), out: true },
     { key: 'call', label: 'Call', href: place?.links.phone && telUrl(place.links.phone) },
     { key: 'cab', label: 'Cab', href: getGuide('getting-around') && '/goa/guides/getting-around/' },
     { key: 'map', label: 'Map', href: mapPath(item.id) },
-  ].filter(a => a.href)
+  ]
+  const all = every.filter(a => a.href || a.sheet)
   const lead = primary && (all.find(a => a.key === primary) ?? all.find(a => a.key === 'directions'))
   const actions = lead ? [lead, ...all.filter(a => a !== lead)] : all
 
@@ -46,12 +46,27 @@ export function ActionBar({ item, primary, withStatus }: { item: Place | GoaEven
       {actions.map(a => {
         const className = a === lead ? `${PILL.lg} ${PILL.go}` : `${PILL.sm} ${PILL.line}`
         const mark = a === lead ? { 'data-primary-action': '' } : null
-        return a.href!.startsWith('/') ? (
-          <Link key={a.key} href={a.href!} className={className} {...mark}>
+        if (!a.href) {
+          return (
+            <button key={a.key} type="button" className={className} onClick={() => setSheet(true)}>
+              {a.label}
+            </button>
+          )
+        }
+        return a.href.startsWith('/') ? (
+          <Link key={a.key} href={a.href} className={className} {...mark}>
             {a.label}
           </Link>
         ) : (
-          <a key={a.key} href={a.href} className={className} {...mark} {...(a.out ? { target: '_blank', rel: 'noopener noreferrer' } : null)}>
+          <a
+            key={a.key}
+            href={a.href}
+            className={className}
+            {...mark}
+            {...(a.out ? { target: '_blank', rel: 'noopener noreferrer' } : null)}
+            // Already booked: there is nothing left to ask on the way back.
+            onClick={a.books && !mine?.booking ? () => setPending({ id: item.id }) : undefined}
+          >
             {a.label}
           </a>
         )
@@ -71,6 +86,7 @@ export function ActionBar({ item, primary, withStatus }: { item: Place | GoaEven
           </button>
         </span>
       ) : null}
+      <BookingSheet item={item} open={sheet} via="whatsapp" onClose={() => setSheet(false)} />
     </div>
   )
 }

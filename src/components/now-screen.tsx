@@ -1,17 +1,17 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
-import { InfoIcon, WarningIcon } from '@phosphor-icons/react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
 import { bookAhead, rankNow, type Mode } from '@/lib/now'
 import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase, slotAt, sunFor, tripDay } from '@/lib/time'
 import { useClock, useWhere } from '@/lib/use-now'
-import { useSaveFailed, useStore } from '@/lib/use-store'
+import { useStore } from '@/lib/use-store'
 import { PILL } from './action-bar'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
+import { Notices } from './notices'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
@@ -75,7 +75,6 @@ const ListLabel = ({ children }: { children: ReactNode }) => (
 export function NowScreen() {
   const state = useStore()
   const now = useClock()
-  const failed = useSaveFailed()
   const [mode, setMode] = useState<Mode>('now')
   const [asked, setAsked] = useState(false)
   const [more, setMore] = useState(false)
@@ -83,22 +82,7 @@ export function NowScreen() {
   const where = useWhere(state, now, asking)
   const blocked = useLocationBlocked(asking)
 
-  const notices = (
-    <>
-      {META.sample ? (
-        <p role="note" className="flex items-center gap-2 border-b-[1.5px] border-line bg-raised px-5 py-2 text-[0.8125rem] leading-[1.3] font-semibold">
-          <InfoIcon aria-hidden size={16} weight="bold" className="shrink-0" />
-          Sample data. Real places arrive when research lands.
-        </p>
-      ) : null}
-      {failed ? (
-        <p role="alert" className="sticky top-0 z-10 flex gap-2 border-y-[1.5px] border-go bg-raised px-5 py-2.5 text-sm leading-[1.35] font-bold">
-          <WarningIcon aria-hidden size={18} weight="fill" className="shrink-0 text-go" />
-          Could not save on this device. Your changes will be lost when you close the app.
-        </p>
-      ) : null}
-    </>
-  )
+  const notices = <Notices />
 
   if (!now) {
     return (
