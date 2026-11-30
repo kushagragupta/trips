@@ -31,19 +31,13 @@ export function dayRange(day: string, meta: Meta): { from: number; to: number } 
   }
 }
 
-/** The trip day an instant belongs to, by `dayRange`: as `tripDay`, but the first day starts at midnight, so its small hours are its own. */
-export function tripDayOf(d: Date, meta: Meta): string {
-  const day = tripDay(d)
-  return day < meta.window.start && d.getTime() >= dayRange(meta.window.start, meta).from ? meta.window.start : day
-}
-
 /**
- * The calendar date of a wall time on trip day `day`: the next date when the time comes before the day starts (03:00,
- * or midnight on the first day). ponytail: so on the first day 00:00 to 02:59 is that morning, and the same hours that
- * night cannot be entered; a 27-hour day has more instants than dates times clock times.
+ * The calendar date of a wall time on trip day `day`: a time before 03:00 is that night, on the next date. ponytail: the
+ * first day too, though `dayRange` starts it at midnight, so its first night can be booked; the arrival morning's 00:00
+ * to 02:59 cannot be entered, and a booking or event already there opens on the day before, which the Date field
+ * refuses. Give the first day a separate "this morning" choice if a booking ever needs those hours.
  */
-export const dateOf = (day: string, hhmm: string, meta: Meta) =>
-  goaInstant(day, hhmm).getTime() < dayRange(day, meta).from ? addDays(day, 1) : day
+export const dateOf = (day: string, hhmm: string) => (toMin(hhmm) < DAY_STARTS_MIN ? addDays(day, 1) : day)
 
 /** An event's stretch as epoch ms. With no end it is taken to last 3 hours, or until its trip day closes at 03:00 if that comes first. */
 export function eventSpan(e: { start: string; end?: string }): { start: number; end: number } {

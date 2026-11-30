@@ -29,28 +29,28 @@ describe('the booking sheet reads its date as the evening a night out starts on'
   })
 })
 
-describe('the first trip day starts at midnight (dayRange), so its small hours are its own', () => {
-  it('keeps a time before 03:00 on the first day on that date', () => {
-    expect(bookingAt('2026-12-20', '00:00')).toBe('2026-12-20T00:00:00+05:30')
-    expect(bookingAt('2026-12-20', '02:00')).toBe('2026-12-20T02:00:00+05:30')
-    expect(bookingAt('2026-12-20', '02:59')).toBe('2026-12-20T02:59:00+05:30')
+describe('the first trip day is read like every other, so its first night can be booked', () => {
+  it('puts a time before 03:00 on the first day on the next date, that first night', () => {
+    expect(bookingAt('2026-12-20', '00:00')).toBe('2026-12-21T00:00:00+05:30')
+    expect(bookingAt('2026-12-20', '01:00')).toBe('2026-12-21T01:00:00+05:30')
+    expect(bookingAt('2026-12-20', '02:59')).toBe('2026-12-21T02:59:00+05:30')
     expect(bookingAt('2026-12-20', '03:00')).toBe('2026-12-20T03:00:00+05:30')
   })
   it('still puts the last night after midnight on the next date', () => {
     expect(bookingAt('2027-01-03', '01:00')).toBe('2027-01-04T01:00:00+05:30')
   })
-  it('opens a booking or an event in those hours on the first day, a date the Date field accepts', () => {
+  it('opens a booking or an event on the first night on the first day, so saving it again does not move it', () => {
     const dinner = getPlace('sample-dinner-assagao')!
-    const state = { ...EMPTY, items: { [dinner.id]: { booking: { at: '2026-12-20T01:00:00+05:30', partySize: 2 } } } }
+    const state = { ...EMPTY, items: { [dinner.id]: { booking: { at: '2026-12-21T01:00:00+05:30', partySize: 2 } } } }
     const form = defaults(dinner, state)
     expect(form).toMatchObject({ date: '2026-12-20', time: '01:00' })
-    expect(bookingAt(form.date, form.time)).toBe('2026-12-20T01:00:00+05:30')
+    expect(bookingAt(form.date, form.time)).toBe('2026-12-21T01:00:00+05:30')
     const gig = getEvent('sample-gig-anjuna-dec-26')!
-    expect(defaults({ ...gig, start: '2026-12-20T00:30:00+05:30' }, EMPTY)).toMatchObject({ date: '2026-12-20', time: '00:30' })
+    expect(defaults({ ...gig, start: '2026-12-21T00:30:00+05:30' }, EMPTY)).toMatchObject({ date: '2026-12-20', time: '00:30' })
   })
-  it('the message names that morning, not a night', () => {
+  it('the message names the first night', () => {
     expect(bookingMessage({ name: '', partySize: 2, date: '2026-12-20', time: '01:00' }))
-      .toBe("Hi, I'd like to book for 2 people on Sun 20 Dec at 1:00 am. Please confirm, thank you.")
+      .toBe("Hi, I'd like to book for 2 people on the night of Sun 20 Dec, at 1:00 am. Please confirm, thank you.")
   })
 })
 
