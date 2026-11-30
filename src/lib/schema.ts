@@ -4,12 +4,23 @@ import { CATEGORIES, SLOTS, TAGS } from './vocab'
 export { CATEGORIES, SLOTS, TAGS }
 
 const Slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'must be a lowercase slug')
-const IsoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD')
+/** True when the leading YYYY-MM-DD is a day on the calendar. JS rolls 02-30 over to March, so compare the round trip. */
+const onCalendar = (s: string) => {
+  const day = s.slice(0, 10)
+  const d = new Date(`${day}T00:00:00Z`)
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === day
+}
+const NO_SUCH_DATE = 'must be a date that exists'
+const IsoDate = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, { error: 'must be YYYY-MM-DD', abort: true })
+  .refine(onCalendar, NO_SUCH_DATE)
 const Clock = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, 'must be HH:MM')
 const GoaDateTime = z
   .string()
-  .regex(/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d\+05:30$/, 'must be an ISO datetime ending +05:30')
-const Url = z.string().url()
+  .regex(/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d\+05:30$/, { error: 'must be an ISO datetime ending +05:30', abort: true })
+  .refine(onCalendar, NO_SUCH_DATE)
+const Url = z.url({ protocol: /^https?$/, error: 'must be an http or https link' })
 const Tier = z.union([z.literal(1), z.literal(2), z.literal(3)])
 
 export const AreaSchema = z
@@ -43,7 +54,7 @@ export const VerifiedSchema = z
         dates: Url.optional(),
       })
       .strict(),
-    unconfirmed: z.array(z.string()),
+    unconfirmed: z.array(z.enum(['location', 'hours', 'contact', 'price', 'dates'])), // facts that could not be confirmed
   })
   .strict()
 

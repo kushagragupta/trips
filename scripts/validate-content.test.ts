@@ -1,6 +1,8 @@
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { PlaceSchema, type Content } from '../src/lib/schema'
+import {
+  EventSchema, GuideSchema, ListSchema, MentionSchema, MetaSchema, PlaceSchema, VerifiedSchema, type Content,
+} from '../src/lib/schema'
 import { loadContent } from './load-content'
 import { validateContent } from './validate-content'
 
@@ -21,6 +23,48 @@ describe('schema', () => {
     expect(PlaceSchema.safeParse({ ...place(), extra: 1 }).success).toBe(false)
     expect(PlaceSchema.safeParse({ ...place(), why: 'x'.repeat(141) }).success).toBe(false)
     expect(PlaceSchema.safeParse({ ...place(), tags: ['not-a-tag'] }).success).toBe(false)
+  })
+
+  const ok = (schema: { safeParse: (v: unknown) => { success: boolean } }, value: unknown) => schema.safeParse(value).success
+  const verified = (over: object = {}) => ({ on: '2026-11-30', sources: {}, unconfirmed: [], ...over })
+
+  it.each(['javascript:alert(1)', 'tel:+910000000000', 'htps://example.com', 'ftp://example.com/file'])('rejects the link %s in every URL field', bad => {
+    const c = sample()
+    const [p, e, l, g] = [c.places[0], c.events[0], c.lists[0], c.guides[0]]
+    expect(ok(MentionSchema, { source: 'web', url: bad })).toBe(false)
+    expect(ok(VerifiedSchema, verified({ sources: { location: bad } }))).toBe(false)
+    for (const key of ['maps', 'booking', 'website', 'instagram']) {
+      expect(ok(PlaceSchema, { ...p, links: { ...p.links, [key]: bad } })).toBe(false)
+    }
+    expect(ok(EventSchema, { ...e, ticketUrl: bad })).toBe(false)
+    expect(ok(EventSchema, { ...e, sourceUrl: bad })).toBe(false)
+    expect(ok(ListSchema, { ...l, source: { ...l.source, url: bad } })).toBe(false)
+    expect(ok(GuideSchema, { ...g, steps: [{ text: 'step', link: { label: 'label', url: bad } }] })).toBe(false)
+  })
+  it('accepts http and https links', () => {
+    expect(ok(MentionSchema, { source: 'web', url: 'http://example.com/a' })).toBe(true)
+    expect(ok(MentionSchema, { source: 'web', url: 'https://example.com/a?b=1#c' })).toBe(true)
+  })
+
+  it.each(['2026-12-32', '2026-02-30', '2027-02-29', '2026-13-01', '2026-00-10'])('rejects the date %s, which does not exist', bad => {
+    const c = sample()
+    expect(ok(VerifiedSchema, verified({ on: bad }))).toBe(false)
+    expect(ok(MetaSchema, { ...c.meta, window: { ...c.meta.window, end: bad } })).toBe(false)
+    expect(ok(MetaSchema, { ...c.meta, generatedOn: bad })).toBe(false)
+    expect(ok(MetaSchema, { ...c.meta, sun: [{ ...c.meta.sun[0], date: bad }] })).toBe(false)
+    expect(ok(EventSchema, { ...c.events[0], start: `${bad}T22:30:00+05:30` })).toBe(false)
+    expect(ok(EventSchema, { ...c.events[0], end: `${bad}T23:30:00+05:30` })).toBe(false)
+  })
+  it('accepts real dates, leap day included', () => {
+    expect(ok(VerifiedSchema, verified({ on: '2028-02-29' }))).toBe(true)
+    expect(ok(EventSchema, { ...sample().events[0], start: '2026-12-31T23:59:59+05:30', end: undefined })).toBe(true)
+  })
+
+  it('takes unconfirmed only from the five fact names', () => {
+    expect(ok(VerifiedSchema, verified({ unconfirmed: ['location', 'hours', 'contact', 'price', 'dates'] }))).toBe(true)
+    expect(ok(VerifiedSchema, verified({ unconfirmed: ['opening times'] }))).toBe(false)
+    expect(ok(VerifiedSchema, verified({ unconfirmed: ['Hours'] }))).toBe(false)
+    expect(ok(VerifiedSchema, verified({ unconfirmed: 'hours' }))).toBe(false)
   })
 })
 
