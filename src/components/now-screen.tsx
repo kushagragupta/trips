@@ -17,6 +17,7 @@ import { BookedPrompt, handOver, refocus } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
+const AHEAD = 6 // book-ahead rows shown before the trip until Show more is tapped
 
 function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) {
   return (
@@ -140,6 +141,8 @@ function Now() {
   if (stage === 'before') {
     const days = Math.round((Date.parse(META.window.start) - Date.parse(clock.date)) / 86_400_000)
     const ahead = bookAhead(PLACES, EVENTS, state)
+    // Most important first, so the top of the list is what to book; the rest waits for a tap, as on the trip's own Now.
+    const hidden = more ? 0 : Math.max(0, ahead.length - AHEAD)
     return (
       <>
         {notices}
@@ -148,7 +151,8 @@ function Now() {
           Trip starts in <span className="text-go">{days === 1 ? '1 day' : `${days} days`}</span>
         </p>
         <ListLabel>Book ahead</ListLabel>
-        {ahead.length ? <Rows rows={ahead} now={now} lead label="Book ahead" /> : <Empty>Nothing left to book ahead.</Empty>}
+        {ahead.length ? <Rows ref={list} rows={hidden ? ahead.slice(0, AHEAD) : ahead} now={now} lead label="Book ahead" /> : <Empty>Nothing left to book ahead.</Empty>}
+        {hidden ? <ShowMore n={hidden} onClick={() => setView({ mode, more: true })} reveal={() => list.current?.querySelectorAll('h2 a')[AHEAD]} /> : null}
       </>
     )
   }
@@ -258,21 +262,25 @@ function Now() {
       ) : (
         <Empty>Nothing fits right now.</Empty>
       )}
-      {!more && rest > 0 ? (
-        <div className="mx-5 border-t-[1.5px] border-line pt-3.5">
-          <button
-            type="button"
-            className={`${PILL.lg} ${PILL.line} w-full`}
-            onClick={() => {
-              setView({ mode, more: true })
-              // The button goes once it is used, so focus moves to the first row it revealed.
-              refocus(() => list.current?.querySelectorAll('h2 a')[3])
-            }}
-          >
-            Show {rest} more
-          </button>
-        </div>
-      ) : null}
+      {!more && rest > 0 ? <ShowMore n={rest} onClick={() => setView({ mode, more: true })} reveal={() => list.current?.querySelectorAll('h2 a')[3]} /> : null}
     </>
+  )
+}
+
+/** The pill under a shortened list. It goes once it is used, so focus moves to the first row it revealed. */
+function ShowMore({ n, onClick, reveal }: { n: number; onClick(): void; reveal(): Element | null | undefined }) {
+  return (
+    <div className="mx-5 border-t-[1.5px] border-line pt-3.5">
+      <button
+        type="button"
+        className={`${PILL.lg} ${PILL.line} w-full`}
+        onClick={() => {
+          onClick()
+          refocus(reveal)
+        }}
+      >
+        Show {n} more
+      </button>
+    </div>
   )
 }

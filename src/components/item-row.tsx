@@ -8,7 +8,6 @@ import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, openState, opensAt, phase, t
 import { useStore } from '@/lib/use-store'
 import { ActionBar } from './action-bar'
 import { Flag, Mark, markOf } from './mark'
-import { SourceChips } from './source-chips'
 
 /**
  * What a row needs to know. `Ranked` and `Ahead` from `now.ts` both fit, and a screen can build one from an id.
@@ -82,7 +81,8 @@ export function WhenColumn({ row, item, mine, now, lead }: { row: Row; item: Pla
 
 /**
  * One item as a tide-table line: when on the left, then the mark, the name, why, and what can be done about it.
- * On Now the lead carries the lifeguard flag in place of its mark, and each row keeps two actions beside Done; Save and Map are on the item's page.
+ * On Now the lead carries the lifeguard flag in place of its mark, and each row keeps two actions beside Done; Save, Map
+ * and the sources are on the item's page.
  * `onMap`: shown under the map, with its full set of actions and the mark its pin carries.
  */
 export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?: boolean; onMap?: boolean }) {
@@ -92,7 +92,6 @@ export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?:
 
   const place = 'name' in item ? item : null
   const event = 'name' in item ? null : item
-  const mentions = event ? announced(event) : (place?.signal.mentions ?? [])
   const primary = !lead ? undefined : mine.booking ? 'directions' : event ? 'tickets' : place?.bookAhead ? 'book' : 'directions'
   const actions = <ActionBar item={item} primary={primary} withStatus onMap={onMap} few={!onMap} />
   // As in the sketch, the lead's actions run the full width; on Now the rows under it keep theirs under their own text.
@@ -116,11 +115,16 @@ export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?:
             </Link>
           </h2>
         </div>
-        <p className="mt-1 text-sm leading-normal font-semibold">
-          {item.why}
-          <SourceChips mentions={mentions} max={2} />
-        </p>
-        {row.pinned && row.leaveBy ? <p className="mt-1 text-sm font-bold">Leave by {fmtTime(new Date(row.leaveBy))}</p> : null}
+        {/* Two lines, so three rows fit above the tab bar. The whole of it, and where it came from, are on the item's page. */}
+        <p className="mt-1 line-clamp-2 text-sm leading-normal font-semibold">{item.why}</p>
+        {row.pinned && row.leaveBy ? (
+          // Once the time to leave has gone by, the row says so: a far booking can be late the moment it is pinned.
+          Date.parse(row.leaveBy) > now.getTime() ? (
+            <p className="mt-1 text-sm font-bold">Leave by {fmtTime(new Date(row.leaveBy))}</p>
+          ) : (
+            <p className="mt-1 text-sm font-bold text-go">Leave now</p>
+          )
+        ) : null}
         {under ? null : <div className="mt-2.5">{actions}</div>}
       </div>
       {under ? <div className="col-span-2 mt-3">{actions}</div> : null}
