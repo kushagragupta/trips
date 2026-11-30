@@ -1,0 +1,100 @@
+import type { Hours, Meta, Slot } from './schema'
+
+const IST_MS = 330 * 60_000
+const DAY_STARTS_MIN = 180 // a trip day runs 03:00 to 03:00
+
+export type GoaClock = { date: string; minutes: number; dow: number }
+
+/** Goa wall-clock parts for an instant. Never reads the device time zone. */
+export function goaClock(d: Date): GoaClock {
+  const g = new Date(d.getTime() + IST_MS)
+  return { date: g.toISOString().slice(0, 10), minutes: g.getUTCHours() * 60 + g.getUTCMinutes(), dow: g.getUTCDay() }
+}
+
+/** The instant of a Goa wall time. */
+export const goaInstant = (date: string, hhmm: string) => new Date(`${date}T${hhmm}:00+05:30`)
+
+/** The trip day an instant belongs to: late nights count toward the evening they started. */
+export const tripDay = (d: Date) => goaClock(new Date(d.getTime() - DAY_STARTS_MIN * 60_000)).date
+
+export function addDays(date: string, n: number): string {
+  const d = new Date(`${date}T00:00:00Z`)
+  d.setUTCDate(d.getUTCDate() + n)
+  return d.toISOString().slice(0, 10)
+}
+
+export const toMin = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5))
+
+export function fmtMin(min: number): string {
+  const m = ((min % 1440) + 1440) % 1440
+  const h = Math.floor(m / 60)
+  return `${h % 12 === 0 ? 12 : h % 12}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`
+}
+
+/** Clock text for an instant, in Goa time. */
+export const fmtTime = (d: Date) => fmtMin(goaClock(d).minutes)
+
+const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+export function fmtDay(date: string): string {
+  const d = new Date(`${date}T00:00:00Z`)
+  return `${DOW[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`
+}
+
+export function phase(d: Date, meta: Meta): 'before' | 'during' | 'after' {
+  const day = tripDay(d)
+  if (day < meta.window.start) return 'before'
+  if (day > meta.window.end) return 'after'
+  return 'during'
+}
+
+/** Sunrise and sunset in minutes for a trip day. Outside the table, the nearest row is used. */
+export function sunFor(day: string, meta: Meta): { sunrise: number; sunset: number } {
+  const row = meta.sun.find(r => r.date === day) ?? (day < meta.sun[0].date ? meta.sun[0] : meta.sun[meta.sun.length - 1])
+  return { sunrise: toMin(row.sunrise), sunset: toMin(row.sunset) }
+}
+
+/** Slot windows for one trip day, in minutes from that day's midnight. Late runs past 24:00. */
+export function slotWindows(sunset: number): [Slot, number, number][] {
+  return [
+    ['breakfast', 420, 660],
+    ['day', 660, 990],
+    ['sunset', sunset - 90, sunset + 20],
+    ['dinner', 1140, 1350],
+    ['late', 1350, 1620],
+  ]
+}
+
+export type SlotInfo = { current: Slot | null; next: Slot; nextInMin: number }
+
+export function slotAt(d: Date, meta: Meta): SlotInfo {
+  const day = tripDay(d)
+  const c = goaClock(d)
+  const m = c.date === day ? c.minutes : c.minutes + 1440 // 00:00 to 02:59 belongs to the evening before
+  const windows = slotWindows(sunFor(day, meta).sunset)
+  const current = windows.find(([, start, end]) => m >= start && m < end)?.[0] ?? null
+  const upcoming = windows.find(([, start]) => start > m)
+  if (upcoming) return { current, next: upcoming[0], nextInMin: upcoming[1] - m }
+  return { current, next: 'breakfast', nextInMin: 1440 + 420 - m }
+}
+
+export type OpenState = 'open' | 'soon' | 'closed' | 'unknown'
+
+/** Open now, opening within 45 minutes, closed, or unknown when hours were never confirmed. */
+export function openState(hours: Hours | null, d: Date): OpenState {
+  if (!hours) return 'unknown'
+  const { minutes: m, dow } = goaClock(d)
+  const day = (n: number) => hours[String((n + 7) % 7) as keyof Hours]
+  for (const [open, close] of day(dow - 1)) {
+    if (toMin(close) <= toMin(open) && m < toMin(close)) return 'open' // yesterday's range, past midnight
+  }
+  let soon = false
+  for (const [o, c] of day(dow)) {
+    const open = toMin(o)
+    const close = toMin(c) <= open ? toMin(c) + 1440 : toMin(c)
+    if (m >= open && m < close) return 'open'
+    if (open > m && open - m <= 45) soon = true
+  }
+  return soon ? 'soon' : 'closed'
+}
