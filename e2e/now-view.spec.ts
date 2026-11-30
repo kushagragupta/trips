@@ -38,3 +38,46 @@ test('Done on a Now row moves focus to the row after it, which stays on the page
   await expect(rows.filter({ hasText: 'Sample Sunset Point' })).toHaveCount(0)
   await expect(page.getByRole('link', { name: next, exact: true })).toBeFocused()
 })
+
+test.describe('before the browser has been asked for location', () => {
+  test.use({ permissions: [] })
+
+  test('Near me in the address asks for location only once it is tapped', async ({ page }) => {
+    // Counts the requests the page makes; none of them is answered.
+    await page.addInitScript(() => {
+      const w = window as unknown as { asked: number }
+      w.asked = 0
+      navigator.geolocation.watchPosition = () => ++w.asked
+      navigator.geolocation.clearWatch = () => {}
+    })
+    const asked = () => page.evaluate(() => (window as unknown as { asked: number }).asked)
+    await page.goto('/goa/?show=near')
+    await expect(page.getByRole('radio', { name: 'Near me' })).toBeChecked()
+    await expect(page.getByTestId('now-row').first()).toBeVisible()
+    expect(await asked()).toBe(0)
+
+    // Back onto it from a row's page does not ask either
+    await page.getByTestId('now-row').first().getByRole('heading').getByRole('link').click()
+    await expect(page).toHaveURL(/\/goa\/(place|event)\//)
+    await page.goBack()
+    await expect(page.getByRole('radio', { name: 'Near me' })).toBeChecked()
+    expect(await asked()).toBe(0)
+
+    // A tap does
+    await page.locator('header').filter({ hasText: 'Next up' }).getByRole('button', { name: 'Use my location' }).click()
+    await expect.poll(asked).toBe(1)
+  })
+
+  test('a tap on Near me asks for location', async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { asked: number }
+      w.asked = 0
+      navigator.geolocation.watchPosition = () => ++w.asked
+      navigator.geolocation.clearWatch = () => {}
+    })
+    await page.goto('/goa/')
+    await expect(page.getByTestId('now-row').first()).toBeVisible()
+    await page.getByRole('radio', { name: 'Near me' }).check()
+    await expect.poll(() => page.evaluate(() => (window as unknown as { asked: number }).asked)).toBe(1)
+  })
+})

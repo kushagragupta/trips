@@ -118,10 +118,11 @@ function Now() {
   const state = useStore()
   const now = useClock()
   const [{ mode, more }, setView] = useView()
-  const [asked, setAsked] = useState(false)
+  // Location is asked for on a tap, on Near me or Use my location. Near me from the address (a load, Back, a saved
+  // link) uses it only where the browser already allows it, so it never asks unbidden.
+  const [asking, setAsking] = useState(false)
   const list = useRef<HTMLElement>(null)
   const locating = useRef<HTMLSpanElement>(null)
-  const asking = mode === 'near' || asked
   const where = useWhere(state, now, asking)
   const blocked = useLocationBlocked(asking)
 
@@ -216,7 +217,7 @@ function Now() {
                 type="button"
                 className="relative block font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-[0.8125rem]"
                 onClick={() => {
-                  setAsked(true)
+                  setAsking(true)
                   refocus(() => locating.current) // the button gives way to what the location is doing
                 }}
               >
@@ -235,7 +236,13 @@ function Now() {
       </Header>
       <SunArc sunrise={sun.sunrise} sunset={sun.sunset} nowMin={nowMin} pins={pins} />
       <div className="mx-5 mb-1">
-        <ModeSwitch value={mode} onChange={m => setView({ mode: m, more: false })} />
+        <ModeSwitch
+          value={mode}
+          onChange={m => {
+            setView({ mode: m, more: false })
+            if (m === 'near') setAsking(true)
+          }}
+        />
       </div>
       {shown.length ? (
         <Rows ref={list} rows={shown} now={rowNow} lead />
