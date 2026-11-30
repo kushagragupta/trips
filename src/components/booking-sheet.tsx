@@ -6,7 +6,7 @@ import { bookingMessage, whatsappUrl } from '@/lib/links'
 import { setPending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setProfile, type UserState } from '@/lib/store'
-import { addDays, fmtDay, goaInstant, slotMinute, sunFor, tripDay } from '@/lib/time'
+import { dateOf, fmtDay, slotMinute, sunFor, tripDayOf } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { PILL } from './pill'
 
@@ -25,12 +25,9 @@ const hhmm = (min: number) => `${String(Math.floor(min / 60) % 24).padStart(2, '
 
 /**
  * The instant a booking is for. The date field holds the trip day, the evening a night out starts on, so a time before
- * 03:00 is that night, on the next calendar date (spec 7.2).
+ * 03:00 is that night, on the next calendar date (spec 7.2). The first trip day starts at midnight, so its small hours stay on it.
  */
-export function bookingAt(day: string, hhmm: string): string {
-  const date = tripDay(goaInstant(day, hhmm)) === day ? day : addDays(day, 1)
-  return `${date}T${hhmm}:00+05:30`
-}
+export const bookingAt = (day: string, hhmm: string) => `${dateOf(day, hhmm, META)}T${hhmm}:00+05:30`
 
 /**
  * An existing booking first, then an event's own start, then today when today is a trip day. A time is shown on its
@@ -41,8 +38,8 @@ export function defaults(item: Place | GoaEvent, state: UserState): Form {
   const booking = state.items[item.id]?.booking
   const at = booking?.at ?? ('name' in item ? undefined : item.start) // both are written as Goa wall time
   const { start, end } = META.window
-  const today = tripDay(new Date())
-  const date = at ? tripDay(new Date(at)) : today >= start && today <= end ? today : start
+  const today = tripDayOf(new Date(), META)
+  const date = at ? tripDayOf(new Date(at), META) : today >= start && today <= end ? today : start
   return {
     date,
     time: at?.slice(11, 16) ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),

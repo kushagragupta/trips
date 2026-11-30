@@ -18,6 +18,19 @@ test('a time after midnight is saved on the night it belongs to', async ({ page 
   await expect(page.getByTestId('now-row').first()).toContainText('Leave by')
 })
 
+test('on the first trip day, which starts at midnight, a time before 03:00 is that same night', async ({ page }) => {
+  // Just landed: half past midnight on the first day
+  await page.clock.setFixedTime(new Date('2026-12-20T00:30:00+05:30'))
+  await page.goto('/goa/place/sample-dinner-assagao/')
+  await page.getByRole('button', { name: 'Mark booked' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Your booking' })
+  await expect(sheet.getByLabel('Date')).toHaveValue('2026-12-20')
+  await sheet.getByLabel('Time').fill('02:00')
+  await expect(sheet).not.toContainText('After midnight')
+  await sheet.getByRole('button', { name: 'Save booking' }).click()
+  await expect(page.getByText('Booked Sun 20 Dec, 2:00 am, 2 people')).toBeVisible()
+})
+
 test('when this tab cannot keep the booking to ask about later, the sheet says so and offers to save it', async ({ page, context }) => {
   await context.route(/^https:\/\/wa\.me\//, route => route.fulfill({ body: '' }))
   await page.clock.setFixedTime(new Date('2026-12-26T17:00:00+05:30'))
