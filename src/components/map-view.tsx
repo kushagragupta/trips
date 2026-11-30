@@ -57,6 +57,12 @@ const RANK: Record<MarkState, number> = { none: 0, done: 1, saved: 2, booked: 3 
 const REACH = 22 // pixels: a tap this close to a pin picks it, which makes each pin a 44 pixel target
 const STILL = { animate: false } // nothing on this screen moves on its own
 
+/**
+ * A pin's radius and ring at a zoom. All of Goa at once holds four hundred places, which full-size marks pile into one
+ * blot, so they shrink to dots until the map is close enough to tell them apart. The tap reach stays 22 pixels.
+ */
+const size = (zoom: number) => (zoom >= 13 ? { radius: 9, weight: 2.5, rim: 2 } : zoom >= 11 ? { radius: 6, weight: 2, rim: 1.5 } : { radius: 4, weight: 1.5, rim: 1 })
+
 type Props = {
   pins: Pin[]
   homes: LatLng[]
@@ -76,6 +82,7 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
   const made = useRef<{ L: Leaflet; map: LeafletMap; layer: LayerGroup; Shape: ReturnType<typeof shapes> } | null>(null)
   const drawn = useRef<string | null>(null) // the ids last drawn
   const [ready, setReady] = useState(false)
+  const [zoom, setZoom] = useState(0)
 
   useEffect(() => {
     let live = true
@@ -101,6 +108,7 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
       // The row under the map opens and closes, and the map gives up or takes back that room.
       sizes = new ResizeObserver(() => map?.invalidateSize())
       sizes.observe(el.current)
+      map.on('zoomend', () => setZoom(map!.getZoom()))
       made.current = { L, map, layer: L.layerGroup().addTo(map), Shape: shapes(L) }
       setReady(true)
     })().catch(() => onTiles(false))
@@ -122,14 +130,19 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
 
     layer.clearLayers()
     for (const home of homes) new Shape(home, { ...base, shape: 'square', radius: 8, color: ground, fillColor: ink }).addTo(layer)
+    // Read here, not from `zoom`: the first draw comes before the map has reported a zoom. `zoom` only asks for the redraw.
+    const dot = size(map.getZoom())
     for (const pin of [...pins].sort((a, b) => Number(a.id === focus) - Number(b.id === focus) || RANK[a.state] - RANK[b.state])) {
       const solid = pin.state === 'saved' || pin.state === 'booked'
+      const { radius, weight, rim } = pin.id === focus ? { radius: 13, weight: 2.5, rim: 2 } : dot
       new Shape(pin, {
         ...base,
-        shape: pin.state === 'done' ? 'tick' : undefined,
-        radius: pin.id === focus ? 13 : 9,
+        weight,
+        // A dot too small to hold a tick is drawn hollow; the tick comes back once the map is close.
+        shape: pin.state === 'done' && radius >= 9 ? 'tick' : undefined,
+        radius,
         // A solid mark keeps a rim of the ground colour, so it stands clear of the map under it.
-        ...(solid ? { weight: 2, color: ground, fillColor: pin.state === 'booked' ? go : ink } : null),
+        ...(solid ? { weight: rim, color: ground, fillColor: pin.state === 'booked' ? go : ink } : null),
       }).addTo(layer)
     }
     if (me) {
@@ -164,7 +177,7 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
     return () => {
       map.off('click', tap)
     }
-  }, [ready, pins, homes, me, focus, onPick])
+  }, [ready, zoom, pins, homes, me, focus, onPick])
 
   const target = pins.find(p => p.id === focus)
   const [lat, lng] = [target?.lat, target?.lng]

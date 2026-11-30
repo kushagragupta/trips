@@ -20,7 +20,14 @@ export function HoursTable({ hours, now }: { hours: Hours; now: Date | null }) {
                 {key === today ? `${label}, today` : label}
               </th>
               <td className={`py-2 ${weight}`}>
-                {hours[key].length ? hours[key].map(([open, close]) => `${fmtMin(toMin(open))} to ${fmtMin(toMin(close))}`).join(', ') : 'Closed'}
+                {/* A day served in two sittings gives each its own line, so a range never breaks across two. */}
+                {hours[key].length
+                  ? hours[key].map(([open, close], i) => (
+                      <span key={open} className="block">
+                        {`${fmtMin(toMin(open))} to ${fmtMin(toMin(close))}${i < hours[key].length - 1 ? ',' : ''}`}
+                      </span>
+                    ))
+                  : 'Closed'}
               </td>
             </tr>
           )

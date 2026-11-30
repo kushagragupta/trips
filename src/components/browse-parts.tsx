@@ -96,7 +96,8 @@ export function FigureLine({ figure, unit, href, title, line }: { figure: number
             {title}
           </Link>
         </h3>
-        {line ? <p className="mt-1 text-sm leading-[1.35] font-semibold">{line}</p> : null}
+        {/* Two lines at most: a guide's summary runs to eight, and is read in full at the top of the guide. */}
+        {line ? <p className="mt-1 line-clamp-2 text-sm leading-[1.35] font-semibold">{line}</p> : null}
       </div>
     </div>
   )
