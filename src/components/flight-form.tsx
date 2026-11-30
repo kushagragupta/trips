@@ -5,7 +5,7 @@ import { upsertFlight, type Flight } from '@/lib/store'
 import { update } from '@/lib/use-store'
 import { Field } from './booking-sheet'
 import { Segmented } from './mode-switch'
-import { FormShell, LABEL, PAIR } from './trip-parts'
+import { FormShell, LABEL, PAIR, newId } from './trip-parts'
 
 export const AIRPORT = { GOI: 'Dabolim (GOI)', GOX: 'Mopa (GOX)' } as const
 
@@ -14,7 +14,7 @@ const usualDate = (dir: Flight['dir']) => (dir === 'in' ? META.window.start : ME
 
 /** Adds a flight, or edits the one given. `dir` is the direction a new flight starts with. */
 export function FlightForm({ flight, dir = 'in', onClose }: { flight?: Flight; dir?: Flight['dir']; onClose(): void }) {
-  const [form, setForm] = useState<Flight>(() => flight ?? { id: crypto.randomUUID(), dir, airport: 'GOI', number: '', date: usualDate(dir), time: '', pnr: '' })
+  const [form, setForm] = useState<Flight>(() => flight ?? { id: newId(), dir, airport: 'GOI', number: '', date: usualDate(dir), time: '', pnr: '' })
   const [tried, setTried] = useState(false)
 
   const errors = {

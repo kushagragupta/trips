@@ -7,7 +7,7 @@ import { update } from '@/lib/use-store'
 import { Field } from './booking-sheet'
 import { AreaOptions } from './browse-parts'
 import { PILL } from './pill'
-import { FormShell, PAIR, SelectField } from './trip-parts'
+import { FormShell, PAIR, SelectField, newId } from './trip-parts'
 
 const HERE = 'here' // the select's value while the location is a position, not an area's centre
 const isDate = (s: string) => /^\d{4}-\d\d-\d\d$/.test(s)
@@ -15,7 +15,7 @@ const isDate = (s: string) => /^\d{4}-\d\d-\d\d$/.test(s)
 /** Adds a stay, or edits the one given. `from` and `to` are the dates a new stay starts with. */
 export function StayForm({ stay, from, to, onClose }: { stay?: Stay; from: string; to: string; onClose(): void }) {
   const [form, setForm] = useState(() => ({
-    id: stay?.id ?? crypto.randomUUID(),
+    id: stay?.id ?? newId(),
     name: stay?.name ?? '',
     address: stay?.address ?? '',
     from: stay?.from ?? from,
