@@ -108,6 +108,33 @@ describe('rankNow', () => {
     expect(ids({ now: at('12:00'), events })).toEqual([])
     expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['tomorrow'])
   })
+  it('counts an event toward every day it overlaps in Tomorrow', () => {
+    const events = [
+      event({ id: 'festival', start: '2026-12-25T16:00:00+05:30', end: '2026-12-28T23:00:00+05:30' }),
+      event({ id: 'into-dawn', start: '2026-12-26T22:30:00+05:30', end: '2026-12-27T05:00:00+05:30' }),
+      event({ id: 'over-by-three', start: '2026-12-26T22:30:00+05:30', end: '2026-12-27T03:00:00+05:30' }),
+      event({ id: 'day-after', start: '2026-12-28T03:00:00+05:30' }),
+    ]
+    expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['festival', 'into-dawn'])
+  })
+  it('starts the first trip day at midnight in Tomorrow, and every other day at 03:00', () => {
+    const smallHours = (date: string) => [event({ id: 'small-hours', start: `${date}T01:00:00+05:30`, end: `${date}T02:00:00+05:30` })]
+    expect(ids({ now: at('12:00', '2026-12-19'), mode: 'tomorrow', events: smallHours('2026-12-20') })).toEqual(['small-hours'])
+    expect(ids({ now: at('12:00', '2026-12-25'), mode: 'tomorrow', events: smallHours('2026-12-26') })).toEqual([])
+    const state = setBooking(EMPTY, 'p', { at: '2026-12-20T01:00:00+05:30' })
+    expect(rank({ now: at('12:00', '2026-12-19'), mode: 'tomorrow', places: [place({})], state })[0].pinned).toBe(true)
+  })
+  it('keeps a Tonight booking pinned for 30 minutes after it starts, but not before 18:00', () => {
+    const pinnedAt = (now: string, bookedFor: string) =>
+      rank({
+        now: at(now), mode: 'tonight', places: [place({ id: 'booked', slots: ['dinner'] })],
+        state: setBooking(EMPTY, 'booked', { at: `2026-12-26T${bookedFor}:00+05:30` }),
+      })[0].pinned
+    expect(pinnedAt('21:01', '21:00')).toBe(true)
+    expect(pinnedAt('21:29', '21:00')).toBe(true)
+    expect(pinnedAt('21:31', '21:00')).toBe(false)
+    expect(pinnedAt('18:10', '17:50')).toBe(false) // inside the grace, but before the evening starts
+  })
   it('scores Tonight against dinner and late', () => {
     const places = [place({ id: 'cafe', slots: ['breakfast'], tier: 1 }), place({ id: 'bar', slots: ['late'] })]
     expect(ids({ now: at('12:00'), mode: 'tonight', places })).toEqual(['bar', 'cafe'])

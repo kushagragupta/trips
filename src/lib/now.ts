@@ -1,7 +1,7 @@
 import { haversineKm, travelMin, type LatLng } from './geo'
 import type { GoaEvent, Meta, Place, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, goaInstant, openState, slotAt, tripDay } from './time'
+import { addDays, dayRange, eventSpan, goaInstant, openState, slotAt, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -26,17 +26,17 @@ const WEIGHT: Record<Mode, { slot: number; km: number }> = {
 }
 const OPEN_BONUS = { open: 15, soon: 15, unknown: 5, closed: 0 }
 
+const GRACE = 30 * MIN // a booking stays pinned this long after it starts
+
 /** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned. */
-export function modeWindow(mode: Mode, now: Date): { from: number; to: number } {
+export function modeWindow(mode: Mode, now: Date, meta: Meta): { from: number; to: number } {
   const today = tripDay(now)
   const t = now.getTime()
   if (mode === 'tonight') {
-    return { from: Math.max(t, goaInstant(today, '18:00').getTime()), to: goaInstant(addDays(today, 1), '03:00').getTime() }
+    return { from: Math.max(t - GRACE, goaInstant(today, '18:00').getTime()), to: goaInstant(addDays(today, 1), '03:00').getTime() }
   }
-  if (mode === 'tomorrow') {
-    return { from: goaInstant(addDays(today, 1), '03:00').getTime(), to: goaInstant(addDays(today, 2), '03:00').getTime() }
-  }
-  return { from: t - 30 * MIN, to: t + 3 * HOUR }
+  if (mode === 'tomorrow') return dayRange(addDays(today, 1), meta)
+  return { from: t - GRACE, to: t + 3 * HOUR }
 }
 
 function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
@@ -46,15 +46,13 @@ function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
   return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
 }
 
-function eventFits(e: GoaEvent, mode: Mode, now: Date): boolean {
-  const start = Date.parse(e.start)
-  const end = e.end ? Date.parse(e.end) : start + 3 * HOUR
+function eventFits(e: GoaEvent, mode: Mode, now: Date, meta: Meta): boolean {
+  const { start, end } = eventSpan(e)
   const t = now.getTime()
-  const w = modeWindow(mode, now)
-  if (mode === 'tomorrow') return start >= w.from && start < w.to
   if (end <= t) return false
-  if (mode === 'tonight') return start < w.to && end > w.from
-  return start - t <= 6 * HOUR
+  if (mode === 'now' || mode === 'near') return start - t <= 6 * HOUR
+  const w = modeWindow(mode, now, meta)
+  return start < w.to && end > Math.max(t, w.from) // overlaps what is left of the window; the pin grace does not apply
 }
 
 export function rankNow(input: {
@@ -63,7 +61,7 @@ export function rankNow(input: {
 }): Ranked[] {
   const { now, pos, mode, state, meta } = input
   const weight = WEIGHT[mode]
-  const pin = modeWindow(mode, now)
+  const pin = modeWindow(mode, now, meta)
   const live = mode === 'now' || mode === 'near'
   const t = now.getTime()
   const pinned: Ranked[] = []
@@ -98,7 +96,7 @@ export function rankNow(input: {
   }
   for (const e of input.events) {
     if (e.status === 'cancelled') continue // never pinned or ranked, even when booked
-    const fits = eventFits(e, mode, now)
+    const fits = eventFits(e, mode, now, meta)
     consider(e.id, 'event', e, {
       fits, tier: e.tier, signal: 0, start: e.start,
       hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
