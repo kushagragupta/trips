@@ -1,0 +1,109 @@
+[
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 1,
+    "name": "Lovefools by the Sea",
+    "area": "utorda",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "lovefools-by-the-sea",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 3,
+    "name": "Ninety 7",
+    "area": "parra",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "ninety7",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 4,
+    "name": "Kesar Bagh by Azaan Qureshi",
+    "area": "assagao",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "kesar-bagh",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 8,
+    "name": "Prana Palate",
+    "area": "aldona",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "prana-palate",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 10,
+    "name": "Spillhouse",
+    "area": "siolim",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "spillhouse",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-new-restaurants-goa-2026",
+    "position": 11,
+    "name": "Las Hermanas",
+    "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+    "existingKey": "las-hermanas",
+    "category": "eat"
+  },
+  {
+    "list": "time-out-best-things-to-do-north-goa-2026",
+    "position": 2,
+    "name": "A Saligao Passai (Soul Travelling)",
+    "area": "saligao",
+    "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+    "existingKey": null,
+    "category": "culture"
+  },
+  {
+    "list": "time-out-best-things-to-do-north-goa-2026",
+    "position": 3,
+    "name": "Colours of Earth Workshop (Mati Earth)",
+    "area": "mandrem",
+    "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+    "existingKey": null,
+    "category": "culture"
+  },
+  {
+    "list": "time-out-best-things-to-do-north-goa-2026",
+    "position": 4,
+    "name": "Mulgao Folk Village and Coconut Farming Experience (Make It Happen)",
+    "area": "mulgao",
+    "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+    "existingKey": null,
+    "category": "culture"
+  },
+  {
+    "list": "time-out-best-things-to-do-north-goa-2026",
+    "position": 6,
+    "name": "Making of Poee Breadmaking Experience (Soul Travelling)",
+    "area": "moira",
+    "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+    "existingKey": null,
+    "category": "culture"
+  },
+  {
+    "list": "rough-guides-best-beaches-goa-2025",
+    "position": 7,
+    "name": "Anjuna Beach",
+    "area": "anjuna",
+    "url": "https://www.roughguides.com/india/best-beaches-goa/",
+    "existingKey": "anjuna-beach",
+    "category": "beach"
+  },
+  {
+    "list": "rough-guides-best-beaches-goa-2025",
+    "position": 12,
+    "name": "Vagator",
+    "area": "vagator",
+    "url": "https://www.roughguides.com/india/best-beaches-goa/",
+    "existingKey": "vagator-beach",
+    "category": "beach"
+  }
+]

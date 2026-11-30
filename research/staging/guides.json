@@ -1,0 +1,906 @@
+[
+  {
+    "id": "getting-around",
+    "title": "Getting around Goa",
+    "summary": "Only two taxi apps run in Goa, GoaMiles and Goa Taxi. Beyond them you have tourist and ordinary taxis at agreed fares, motorcycle pilots, Kadamba buses and river ferries that are free on foot or on a two-wheeler.",
+    "steps": [
+      {
+        "text": "Only two taxi-booking apps operate in Goa, GoaMiles and Goa Taxi, the state Transport Minister told the Assembly in March 2026. Rules for other ride-hailing apps were still a draft then, and the draft admits only Goa-registered taxis with valid permits and drivers with a Goa public-service badge.",
+        "link": {
+          "label": "Goa Assembly answer on taxi apps, 9 Mar 2026",
+          "url": "https://static.goavidhansabha.gov.in/goalpub/docs/question_docs/file_44a6d0db-3ac6-41a6-adf4-f66bfa1c2c4c.pdf"
+        }
+      },
+      {
+        "text": "Install GoaMiles before you land. It is an app-taxi service set up as an initiative of the state tourism corporation (GTDC), and it has you load money into an in-app wallet before you ride.",
+        "link": {
+          "label": "GoaMiles",
+          "url": "https://www.goamiles.com/"
+        }
+      },
+      {
+        "text": "Also install Goa Taxi, the state-owned app (developer: Goa Electronics Ltd). Try it when GoaMiles shows no car.",
+        "link": {
+          "label": "Goa Taxi on the App Store",
+          "url": "https://apps.apple.com/in/app/goa-taxi/id6450746238"
+        }
+      },
+      {
+        "text": "Sources disagree on how dependable the apps are. Goa Taxi's store listing promises rides anywhere in Goa, while reviews on the same page describe cabs that never came and wallet money that was not refunded. Load only small wallet amounts and keep a local taxi's number as a backup.",
+        "link": {
+          "label": "Goa Taxi listing and reviews",
+          "url": "https://apps.apple.com/in/app/goa-taxi/id6450746238"
+        }
+      },
+      {
+        "text": "For a street taxi, fix the fare for the whole trip before you get in. All-white cars are tourist taxis, found at the airport, stations and big hotels; black cars with yellow roofs are ordinary taxis.",
+        "link": {
+          "label": "Goa Tourism: getting around",
+          "url": "https://goatourism.gov.in/within-goa/"
+        }
+      },
+      {
+        "text": "Pilots are motorcycle taxis that carry one passenger, marked by yellow mudguards and a yellow number plate. They wait at their own stands in towns; agree the price before you set off.",
+        "link": {
+          "label": "Goa Tourism: getting around",
+          "url": "https://goatourism.gov.in/within-goa/"
+        }
+      },
+      {
+        "text": "Kadamba (KTCL), the state bus company, runs point-to-point shuttles linking Panaji, Margao, Vasco, Mapusa, Ponda and other towns, plus air-conditioned shuttles from both airports.",
+        "link": {
+          "label": "KTCL citizen charter 2026",
+          "url": "https://ktclgoa.com/wp-content/uploads/2026/03/citizen-charter-2026.pdf"
+        }
+      },
+      {
+        "text": "Using buses a lot? From 1 November 2026 a KTCL Smart Transit Card takes 20% off fares on KTCL buses. You can apply online on KTCL's cashless portal.",
+        "link": {
+          "label": "KTCL smart card discount, 30 Oct 2026",
+          "url": "https://dip.goa.gov.in/ktcl-announces-20-discount-on-smart-transit-cards-from-november-01-2026/"
+        }
+      },
+      {
+        "text": "State ferries cross Goa's rivers on 19 routes, many of them serving river islands. People on foot and on two-wheelers ride free; cars pay a small toll.",
+        "link": {
+          "label": "River Navigation Department",
+          "url": "https://www.goa.gov.in/department/river-navigation/"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "airport-transfer",
+    "title": "From the airport to your stay",
+    "summary": "Goa has two airports: Mopa (GOX) in the north and Dabolim (GOI) beside Vasco. Check which one is on your ticket, then use a taxi counter, a taxi app or the Kadamba airport bus.",
+    "steps": [
+      {
+        "text": "Check the code on your ticket. GOI is Dabolim airport, next to Vasco da Gama. GOX is Manohar International Airport at Mopa, in the north; its buses head south through Mapusa to Panaji and Margao.",
+        "link": {
+          "label": "AAI: Goa (Dabolim) airport",
+          "url": "https://www.aai.aero/en/airports/goa"
+        }
+      },
+      {
+        "text": "Both airports have taxi counters given to local taxi associations: the United Taximen Association at Dabolim, and the Blue Cab and Shiv Warrior associations at Mopa. Ask the fare at the counter before you leave the terminal.",
+        "link": {
+          "label": "Goa Assembly answer, 9 Mar 2026",
+          "url": "https://static.goavidhansabha.gov.in/goalpub/docs/question_docs/file_44a6d0db-3ac6-41a6-adf4-f66bfa1c2c4c.pdf"
+        }
+      },
+      {
+        "text": "At Mopa you can also book at the counter of Goa Taxi, the state's app, which charges fixed rates to places across Goa.",
+        "link": {
+          "label": "Mopa airport: taxi services",
+          "url": "https://www.miagoaairport.com/taxi-service"
+        }
+      },
+      {
+        "text": "GoaMiles lists airport transfers among its services. Book in the app once you have your bags.",
+        "link": {
+          "label": "GoaMiles",
+          "url": "https://www.goamiles.com/"
+        }
+      },
+      {
+        "text": "Mopa by bus: the Kadamba (KTCL) stop is right outside the terminal, and tickets are sold at a KTCL counter beside it.",
+        "link": {
+          "label": "Mopa airport: intercity buses",
+          "url": "https://www.miagoaairport.com/services/intercity-bus"
+        }
+      },
+      {
+        "text": "Mopa bus fares run ₹150–400 (KTCL fare list, checked 2026-11-30): ₹150 to Mapusa, ₹200 to Calangute or Panaji, ₹400 to Margao.",
+        "link": {
+          "label": "KTCL citizen charter 2026",
+          "url": "https://ktclgoa.com/wp-content/uploads/2026/03/citizen-charter-2026.pdf"
+        }
+      },
+      {
+        "text": "Departures from Mopa listed by the airport: Calangute 08:30, 10:00, 11:00, 14:30, 17:30, 20:30; Panaji via Mapusa 09:00, 11:30, 13:30; Margao bus stand 10:30, 19:15; Margao railway station 12:30, 16:00, 21:30; Thivim railway station 10:15, 13:00, 17:00. The page carries no date, so confirm at the counter.",
+        "link": {
+          "label": "Mopa airport: bus routes",
+          "url": "https://www.miagoaairport.com/bus-routes"
+        }
+      },
+      {
+        "text": "Dabolim by bus: KTCL's air-conditioned shuttle costs ₹150 to Panaji and ₹200 to Calangute (KTCL fare list, checked 2026-11-30).",
+        "link": {
+          "label": "KTCL citizen charter 2026",
+          "url": "https://ktclgoa.com/wp-content/uploads/2026/03/citizen-charter-2026.pdf"
+        }
+      },
+      {
+        "text": "Ignore touts. Book at a taxi counter, in an app or on the bus.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Flying out on 31 December or 1 January? Book your ride a day ahead and leave extra time."
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "scooter-and-car-rental",
+    "title": "Renting a scooter or car",
+    "summary": "A hired scooter is a cheap way around Goa, but the road rules are enforced: helmets for rider and passenger, licence and passport on you, a vehicle registered for hire, and no driving after a drink.",
+    "steps": [
+      {
+        "text": "Carry your driving licence and passport whenever you drive. Traffic keeps to the left.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Visiting from abroad? Before you fly, ask the body that issued your licence whether you need an International Driving Permit for India, and make sure any permit covers motorcycles if you plan to ride a scooter."
+      },
+      {
+        "text": "Rent only a vehicle registered for hire. Under national rules a rent-a-cab car carries a black number plate with yellow characters; black-on-white plates belong to private vehicles.",
+        "link": {
+          "label": "Number-plate colours notification, 2020",
+          "url": "https://cgtransport.gov.in/GadgetPDF_File/14072020_mark-compressed14-07-2020.pdf"
+        }
+      },
+      {
+        "text": "Goa Tourism says rental shops usually want a deposit or your passport. You need your passport on you when you drive, so offer a cash deposit instead. Film the vehicle all round and check the brakes, lights and fuel before you ride off.",
+        "link": {
+          "label": "Goa Tourism: getting around",
+          "url": "https://goatourism.gov.in/within-goa/"
+        }
+      },
+      {
+        "text": "Goa Tourism puts a day's bike hire at ₹200–400 (checked 2026-11-30), but its page is undated, so compare a few shops. Book ahead for 24 December–1 January.",
+        "link": {
+          "label": "Goa Tourism: getting around",
+          "url": "https://goatourism.gov.in/within-goa/"
+        }
+      },
+      {
+        "text": "Wear a helmet and give your passenger one: the law covers everyone over four years old on a motorcycle. Riding without one means a ₹1,000 fine and three months' licence disqualification.",
+        "link": {
+          "label": "Motor Vehicles (Amendment) Act 2019, sections 129 and 194D",
+          "url": "https://egazette.gov.in/WriteReadData/2019/210413.pdf"
+        }
+      },
+      {
+        "text": "Never drive after drinking. A first offence can bring up to six months in jail, a ₹10,000 fine, or both, and a licence suspension of at least three months.",
+        "link": {
+          "label": "Goa Traffic Police enforcement drive",
+          "url": "https://dip.goa.gov.in/goa-traffic-police-steps-up-enforcement-drive/"
+        }
+      },
+      {
+        "text": "Two-wheelers are banned on the elevated corridor at Guirim, near Mapusa. Riding towards Panaji, take the compulsory two-wheeler exit before the Ticlo petrol pump.",
+        "link": {
+          "label": "PWD traffic advisory, 24 Nov 2026",
+          "url": "https://dip.goa.gov.in/advisory-for-traffic-movement/"
+        }
+      },
+      {
+        "text": "Never drive onto the sand: driving any vehicle on a beach is an offence.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dudhsagar",
+    "title": "Dudhsagar waterfall day trip",
+    "summary": "The falls sit on the Goa–Karnataka border inside the Bhagwan Mahaveer sanctuary near Mollem. Cars stop at the Collem gate, where Forest Department jeeps take visitors in, and GTDC also books guided treks. The department's published rules are old, so check this season's hours before you go.",
+    "steps": [
+      {
+        "text": "Only jeeps registered with the Goa Forest Department may enter from the Collem gate; private cars and two-wheelers stop there, and each jeep takes at most seven adults. These rules come from the department's public notice, written for the 2015–16 season and still the one on its website.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
+        "text": "The falls are on the Goa–Karnataka border in the Western Ghats, and Collem, the jeep base, is near Mollem. It is a long drive inland from the coast, so set off soon after sunrise.",
+        "link": {
+          "label": "Goa government: Dudhsagar",
+          "url": "https://www.goa.gov.in/places/dudhsagar-waterfalls/"
+        }
+      },
+      {
+        "text": "Jeep trips are capped each day and handed out first come, first served. The last published notice set entry from 8:30 am to 3:30 pm and a cap of 225 trips; no newer order is on the department's site, so call the Mollem wildlife range office (0832-2612211) for this season's hours.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
+        "text": "To walk in instead, book a guided trek online with GTDC, which runs the booking with the state's forest development corporation under a daily cap. Bring photo ID.",
+        "link": {
+          "label": "GTDC: Dudhsagar trek booking",
+          "url": "https://goa-tourism.com/news/goa-launches-online-booking-platform-to-enhance-dudhsagar-falls-trekking-experience/"
+        }
+      },
+      {
+        "text": "Hire a life jacket at the start: the Forest Department lets no one into the falls area without one.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
+        "text": "Don't approach the falls along the railway line; the Forest Department bars entry from the track.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
+        "text": "Drishti lifesavers are posted at Dudhsagar. Swim only where they say it is safe.",
+        "link": {
+          "label": "Drishti Marine",
+          "url": "https://drishtimarine.com/"
+        }
+      },
+      {
+        "text": "Pack water in a refillable bottle, photo ID, cash, sun cover, a change of clothes and shoes that grip wet rock. GTDC's trek rules ban alcohol and plastics and advise leaving valuables behind.",
+        "link": {
+          "label": "GTDC: Dudhsagar trek rules",
+          "url": "https://goa-tourism.com/news/goa-launches-online-booking-platform-to-enhance-dudhsagar-falls-trekking-experience/"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": [
+        "hours",
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "beach-safety",
+    "title": "Staying safe on the beach",
+    "summary": "Drishti lifesavers, appointed by the state, watch 58 beach stretches from 7 am to sunset. Read the flags, swim only in the marked zone, and stay out of the sea after dark and after a drink.",
+    "steps": [
+      {
+        "text": "Swim only between 7 am and sunset, when beaches are open and lifesavers are on duty. Goa Tourism treats beaches as closed to swimmers from sunset until 7 am.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Red-and-yellow flags, set about 100 m apart, mark the swim zone. Stay between them and go no deeper than your chest.",
+        "link": {
+          "label": "Drishti: safety flags",
+          "url": "https://drishtimarine.com/safety/safety-flags"
+        }
+      },
+      {
+        "text": "A red flag marks danger from rough currents: don't go in there. A yellow flag on its own warns of rough undercurrents, so go no deeper than your knees.",
+        "link": {
+          "label": "Drishti: safety flags",
+          "url": "https://drishtimarine.com/safety/safety-flags"
+        }
+      },
+      {
+        "text": "Black-and-white flags mark water-sports areas. Don't swim inside them.",
+        "link": {
+          "label": "Drishti: safety flags",
+          "url": "https://drishtimarine.com/safety/safety-flags"
+        }
+      },
+      {
+        "text": "Rip currents, narrow streams of water running away from the shore, can form on any beach, sandy or rocky. Ask the lifesaver on duty where they are before you go in.",
+        "link": {
+          "label": "Drishti: rip currents",
+          "url": "https://drishtimarine.com/safety/rip-currents-rip-tides"
+        }
+      },
+      {
+        "text": "Alcohol, drugs and smoking are banned on all beaches and can bring a fine, jail or both. Don't swim after even one drink.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Keep off wet rocks where waves break, and never dive or leap off rocks into the sea.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Keep children close all the time they are on the beach.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Lifesaver emergency line: 1800-833-1511 (Drishti).",
+        "link": {
+          "label": "Drishti Marine: contact",
+          "url": "https://drishtimarine.com/"
+        }
+      },
+      {
+        "text": "Any other emergency: call 112, India's single emergency number.",
+        "link": {
+          "label": "Ministry of Home Affairs: 112",
+          "url": "https://www.mha.gov.in/emergency-response-support-system-erss"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "money",
+    "title": "Cash, cards and UPI",
+    "summary": "UPI, India's scan-to-pay system, is taken widely, but visitors without an Indian bank account need a special prepaid wallet to use it. Bring a card and keep some rupees in cash.",
+    "steps": [
+      {
+        "text": "UPI lets you pay by scanning a shop's QR code. In 2023 the Reserve Bank counted more than five crore merchant outlets taking it.",
+        "link": {
+          "label": "RBI: UPI for inbound travellers",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55263"
+        }
+      },
+      {
+        "text": "Without an Indian bank account you need a prepaid UPI wallet. The RBI opened these to inbound travellers in 2023, starting with visitors from G20 countries at the Bengaluru, Mumbai and Delhi airports. Before you fly, ask an issuer whether you qualify; if not, rely on cash and cards.",
+        "link": {
+          "label": "RBI: UPI for inbound travellers",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55263"
+        }
+      },
+      {
+        "text": "Keep some cash in small notes for pilots, buses and tips."
+      },
+      {
+        "text": "Change money only at banks, authorised money changers or your hotel, and ask for a receipt.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "At an ATM, check that nothing extra is fitted to the card slot or keypad, and shield the keypad with your other hand as you type your PIN.",
+        "link": {
+          "label": "RBI: BE(A)WARE booklet",
+          "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+        }
+      },
+      {
+        "text": "GoaMiles runs on a wallet you load in its app. Top it up the day before you need a ride.",
+        "link": {
+          "label": "GoaMiles",
+          "url": "https://www.goamiles.com/"
+        }
+      },
+      {
+        "text": "Leave spare cash and cards in the hotel locker.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Friday 25 December 2026 is a public holiday in Goa, so draw cash and finish any bank errands before then.",
+        "link": {
+          "label": "Goa public holidays 2026",
+          "url": "https://www.goa.gov.in/wp-content/uploads/2025/10/GOVT-NOTIFIES-PUBLIC-HOLIDAYS.pdf"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "mobile-and-maps",
+    "title": "Phone, data and maps",
+    "summary": "Get data working before you need a taxi, save the emergency numbers, and keep an offline map for the hills and back roads.",
+    "steps": [
+      {
+        "text": "An Indian SIM for a foreign national needs your passport and visa plus a local reference who backs it with documents; Vi lists the local reference as mandatory. Buy at the operator's own store.",
+        "link": {
+          "label": "Vi: documents for foreign nationals",
+          "url": "https://www.myvi.in/help-support/proof-of-address-and-identity-foreign-nationals"
+        }
+      },
+      {
+        "text": "Or sort out roaming or a travel eSIM with your home provider before you fly, so the taxi apps work as soon as you land."
+      },
+      {
+        "text": "Download GoaMiles (and Goa Taxi) on Wi-Fi before you arrive.",
+        "link": {
+          "label": "GoaMiles on the App Store",
+          "url": "https://apps.apple.com/in/app/goamiles/id1414383690"
+        }
+      },
+      {
+        "text": "Save Goa as an offline map in Google Maps (tap your profile picture, then Offline maps). Driving directions then work without signal; walking and transit directions still need data.",
+        "link": {
+          "label": "Google Maps: offline maps",
+          "url": "https://support.google.com/maps/answer/6291838?hl=en"
+        }
+      },
+      {
+        "text": "Save these numbers now: 112 police and emergencies, 108 ambulance, 101 fire, 1091 women's helpline.",
+        "link": {
+          "label": "Goa government helplines",
+          "url": "https://www.goa.gov.in/"
+        }
+      },
+      {
+        "text": "Also save 1364, the state tourism helpline. It runs 24×7 in English, Hindi, Marathi and Konkani and can put you through to the authorities in an emergency.",
+        "link": {
+          "label": "Goa Tourism helpline 1364",
+          "url": "https://goatourism.gov.in/blog-list/goa-strengthens-visitor-safety-with-a-comprehensive-tourism-assistance-network/"
+        }
+      },
+      {
+        "text": "Lost your phone? File a police report first; with a copy of it you can have the handset blocked on every Indian network through the government's Sanchar Saathi portal.",
+        "link": {
+          "label": "Sanchar Saathi",
+          "url": "https://www.sancharsaathi.gov.in/"
+        }
+      },
+      {
+        "text": "Before New Year's Eve, share live location with your group and agree a fixed meeting point."
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "book-ahead",
+    "title": "What to book before you arrive",
+    "summary": "Christmas and New Year are Goa's peak season. Book these before you arrive; train seats for the whole trip are already on sale.",
+    "steps": [
+      {
+        "text": "Trains: Indian Railways now opens bookings 60 days ahead, so seats for every date of the trip, including a 3 January 2027 return, are already on sale. Book now.",
+        "link": {
+          "label": "PIB: railway reservation reforms",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202686945401.pdf"
+        }
+      },
+      {
+        "text": "Rooms, scooters and cars: reserve now for 24 December–1 January."
+      },
+      {
+        "text": "New Year's Eve parties: buy passes only from the venue or its official ticket seller."
+      },
+      {
+        "text": "Christmas Eve and New Year's Eve dinners: book the restaurant directly, a week or more ahead."
+      },
+      {
+        "text": "Dudhsagar: jeep trips are capped each day and handed out first come, first served at the Collem gate, so get there early. Guided treks can be booked online through GTDC.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
+        "text": "Airport rides on 31 December or 1 January: book a fixed pickup a day ahead."
+      },
+      {
+        "text": "Sunburn is not in Goa this year: its 2026 festival has moved to Mahalaxmi Racecourse in Mumbai.",
+        "link": {
+          "label": "Sunburn",
+          "url": "https://sunburn.in/"
+        }
+      },
+      {
+        "text": "Buy rail, air and bus tickets only from official counters or sites, never from strangers.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "new-years-eve",
+    "title": "New Year's Eve in Goa",
+    "summary": "Pick a party you can walk home from, leave the scooter parked if you're drinking, and know that loudspeakers must stop at midnight.",
+    "steps": [
+      {
+        "text": "Choose a party within walking distance of your bed, or fix your ride home before you go out."
+      },
+      {
+        "text": "Park only in marked lots. For the 2024–25 season the North Goa District Magistrate set temporary car parks around Calangute, Baga and Candolim, including near Calangute bus stand and at Baga, with separate lots for tourist buses. Watch for this season's order.",
+        "link": {
+          "label": "District Magistrate parking order, Dec 2024",
+          "url": "https://www.goa.gov.in/wp-content/uploads/2024/12/TEMPORARY-PARKING.pdf"
+        }
+      },
+      {
+        "text": "Loudspeakers may play past 10 pm, up to midnight, on each night from 26 to 31 December 2026, and only where a permit has been granted. After midnight they must stop.",
+        "link": {
+          "label": "Loudspeaker permission for 2026",
+          "url": "https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/"
+        }
+      },
+      {
+        "text": "Don't drive or ride after drinking. A first offence can bring up to six months in jail, a ₹10,000 fine, or both, and a licence suspension of at least three months.",
+        "link": {
+          "label": "Goa Traffic Police enforcement drive",
+          "url": "https://dip.goa.gov.in/goa-traffic-police-steps-up-enforcement-drive/"
+        }
+      },
+      {
+        "text": "Carry ID: licensed sellers may not serve alcohol to anyone who looks under 21.",
+        "link": {
+          "label": "Goa Excise Duty Act, section 19",
+          "url": "https://prsindia.org/files/bills_acts/acts_states/goa/1964/1964GOA5.pdf"
+        }
+      },
+      {
+        "text": "Don't drink out on the open beach; Goa Tourism lists it as an offence. Drink in a licensed venue instead.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Stay out of the sea after dark: Goa Tourism closes beaches to swimmers from sunset until 7 am.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Flying on 1 January? Book the ride a day ahead and allow extra time."
+      },
+      {
+        "text": "If something goes wrong, call 112. Goa's tourism helpline, 1364, also answers around the clock.",
+        "link": {
+          "label": "Goa Tourism helpline 1364",
+          "url": "https://goatourism.gov.in/blog-list/goa-strengthens-visitor-safety-with-a-comprehensive-tourism-assistance-network/"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "christmas-in-goa",
+    "title": "Christmas in Goa",
+    "summary": "Christmas in Goa centres on packed midnight Masses, village cribs and kuswar sweets, followed by a public holiday on Friday 25 December.",
+    "steps": [
+      {
+        "text": "Friday 25 December 2026 is a public holiday in Goa. Government offices close, so sort out errands before.",
+        "link": {
+          "label": "Goa public holidays 2026",
+          "url": "https://www.goa.gov.in/wp-content/uploads/2025/10/GOVT-NOTIFIES-PUBLIC-HOLIDAYS.pdf"
+        }
+      },
+      {
+        "text": "Midnight Mass on 24 December draws huge crowds, above all at the Basilica of Bom Jesus in Old Goa and Our Lady of the Immaculate Conception in Panaji. Arrive early for a place.",
+        "link": {
+          "label": "All India Radio: Christmas in Goa 2025",
+          "url": "https://newsonair.gov.in/goa-transforms-into-festive-landscape-of-faith-and-tradition-for-christmas-2025/"
+        }
+      },
+      {
+        "text": "Dress modestly for church, with no beachwear, and check whether photos are allowed before you take any.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Want to see Bom Jesus quietly? It is open 9:00–18:30 on weekdays and from 10:30 on Sundays; go on another day, not Christmas night.",
+        "link": {
+          "label": "Goa government: Basilica of Bom Jesus",
+          "url": "https://www.goa.gov.in/places/basilica-church-for-churches/"
+        }
+      },
+      {
+        "text": "Loudspeakers may play until midnight on 24 and 25 December where a permit has been granted.",
+        "link": {
+          "label": "Loudspeaker permission for 2026",
+          "url": "https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/"
+        }
+      },
+      {
+        "text": "Look for village cribs (nativity scenes). Ribandar's crib, one of the first with life-size figures, began about 35 years ago and still draws visitors from all over Goa.",
+        "link": {
+          "label": "All India Radio: Christmas in Goa 2025",
+          "url": "https://newsonair.gov.in/goa-transforms-into-festive-landscape-of-faith-and-tradition-for-christmas-2025/"
+        }
+      },
+      {
+        "text": "Try kuswar, the name Goans give to the spread of traditional Christmas sweets.",
+        "link": {
+          "label": "All India Radio: Christmas in Goa 2025",
+          "url": "https://newsonair.gov.in/goa-transforms-into-festive-landscape-of-faith-and-tradition-for-christmas-2025/"
+        }
+      },
+      {
+        "text": "Book Christmas Eve dinner and Christmas lunch ahead, and check the restaurant is open on the 25th."
+      },
+      {
+        "text": "From 26 December the focus moves to New Year: permits can allow loudspeakers until midnight every night through the 31st.",
+        "link": {
+          "label": "Loudspeaker permission for 2026",
+          "url": "https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "north-or-south",
+    "title": "North or South Goa?",
+    "summary": "The state tourism corporation pitches the north as the party side and the south as the quieter one, with Panaji and Old Goa in between. Let your airport and your New Year's Eve plans decide.",
+    "steps": [
+      {
+        "text": "Busy north: Candolim, Calangute and Baga get so crowded over Christmas and New Year that the district sets temporary parking for them.",
+        "link": {
+          "label": "District Magistrate parking order, Dec 2024",
+          "url": "https://www.goa.gov.in/wp-content/uploads/2024/12/TEMPORARY-PARKING.pdf"
+        }
+      },
+      {
+        "text": "GTDC calls Baga a party hub with the area's liveliest nights, and describes Morjim and Mandrem, further north, as calmer stretches.",
+        "link": {
+          "label": "GTDC: beaches of North Goa",
+          "url": "https://goa-tourism.com/siteseeing/beaches-of-north-goa/"
+        }
+      },
+      {
+        "text": "South Goa: GTDC rates Colva, Benaulim and Mobor, down to quieter Agonda, as the best of the south, and pitches the area as calmer than the busy north.",
+        "link": {
+          "label": "GTDC: South Goa",
+          "url": "https://goa-tourism.com/siteseeing/activities-in-south-goa/"
+        }
+      },
+      {
+        "text": "In between: Panaji, the capital, and Old Goa, whose Basilica of Bom Jesus is a World Heritage monument.",
+        "link": {
+          "label": "Goa government: Basilica of Bom Jesus",
+          "url": "https://www.goa.gov.in/places/basilica-church-for-churches/"
+        }
+      },
+      {
+        "text": "Your airport matters: Kadamba's airport shuttles run from Mopa to Mapusa, Calangute, Panaji and Margao, and from Dabolim to Panaji and Calangute.",
+        "link": {
+          "label": "KTCL citizen charter 2026",
+          "url": "https://ktclgoa.com/wp-content/uploads/2026/03/citizen-charter-2026.pdf"
+        }
+      },
+      {
+        "text": "Dudhsagar falls are inland, on the Goa–Karnataka border in the Western Ghats, whichever side you stay on.",
+        "link": {
+          "label": "Goa government: Dudhsagar",
+          "url": "https://www.goa.gov.in/places/dudhsagar-waterfalls/"
+        }
+      },
+      {
+        "text": "Allow for road time: GTDC puts Panaji to Margao at about 35 km, roughly an hour when there is traffic.",
+        "link": {
+          "label": "GTDC: South Goa",
+          "url": "https://goa-tourism.com/siteseeing/activities-in-south-goa/"
+        }
+      },
+      {
+        "text": "Want both? One option is to stay north for New Year's Eve and south for quieter days before or after."
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "health-and-help",
+    "title": "Health, emergencies and help",
+    "summary": "Save 112 and 108, know where the government hospitals are, and use the 24-hour tourism helpline. There are pharmacies in every town.",
+    "steps": [
+      {
+        "text": "Any emergency: call 112, India's single emergency number.",
+        "link": {
+          "label": "Ministry of Home Affairs: 112",
+          "url": "https://www.mha.gov.in/emergency-response-support-system-erss"
+        }
+      },
+      {
+        "text": "Other numbers: police 100, ambulance 108, fire 101, women's helpline 1091, child helpline 1098.",
+        "link": {
+          "label": "Goa government helplines",
+          "url": "https://www.goa.gov.in/"
+        }
+      },
+      {
+        "text": "Trouble at the beach: Drishti lifesavers, 1800-833-1511.",
+        "link": {
+          "label": "Drishti Marine: contact",
+          "url": "https://drishtimarine.com/"
+        }
+      },
+      {
+        "text": "Goa's tourism helpline, 1364, answers 24×7 in four languages and can reach the authorities for you.",
+        "link": {
+          "label": "Goa Tourism helpline 1364",
+          "url": "https://goatourism.gov.in/blog-list/goa-strengthens-visitor-safety-with-a-comprehensive-tourism-assistance-network/"
+        }
+      },
+      {
+        "text": "Goa Medical College and Hospital, the state's teaching hospital, is at Bambolim.",
+        "link": {
+          "label": "Goa Medical College and Hospital",
+          "url": "https://www.goa.gov.in/department/goa-medical-college-and-hospital/"
+        }
+      },
+      {
+        "text": "Nearer the beaches: North Goa District Hospital in Mapusa and South Goa District Hospital in Margao. Sub-district hospitals at Ponda and Chicalim work 24×7.",
+        "link": {
+          "label": "Directorate of Health Services",
+          "url": "https://www.goa.gov.in/department/health-services/"
+        }
+      },
+      {
+        "text": "Government hospitals run casualty and emergency care 24×7.",
+        "link": {
+          "label": "Health Services citizen charter",
+          "url": "https://www.goa.gov.in/wp-content/uploads/2020/09/Citizen-Charter-DHS.pdf"
+        }
+      },
+      {
+        "text": "There are pharmacies in every town and tourist area, and many medicines are sold over the counter. Bring your prescriptions, with the generic drug names.",
+        "link": {
+          "label": "Goa Tourism: medical help",
+          "url": "https://goatourism.gov.in/medical-help/"
+        }
+      },
+      {
+        "text": "After a road accident, Goa Tourism's own advice is that a taxi or private car is the quickest way to hospital.",
+        "link": {
+          "label": "Goa Tourism: medical help",
+          "url": "https://goatourism.gov.in/medical-help/"
+        }
+      },
+      {
+        "text": "Lost your passport or documents? Report it at the nearest police station first.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "drinking-and-the-law",
+    "title": "Drinking, smoking and the law",
+    "summary": "Know the rules before you raise a glass: no drinking on the beach, no sales to anyone who looks under 21, and heavy penalties for drink-driving and drugs.",
+    "steps": [
+      {
+        "text": "Licensed sellers may not sell alcohol to anyone who looks under 21, so carry ID.",
+        "link": {
+          "label": "Goa Excise Duty Act, section 19",
+          "url": "https://prsindia.org/files/bills_acts/acts_states/goa/1964/1964GOA5.pdf"
+        }
+      },
+      {
+        "text": "Drinking, drugs and smoking are all banned on Goa's beaches; offenders face a fine, jail or both.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Smoking is also banned in public places and vehicles, and so is spitting.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Goa Tourism warns that drug offences can mean 10 years' rigorous imprisonment and a ₹1,00,000 fine.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Drink-driving: a first offence can bring up to six months in jail, a ₹10,000 fine, or both, and a licence suspension of at least three months.",
+        "link": {
+          "label": "Goa Traffic Police enforcement drive",
+          "url": "https://dip.goa.gov.in/goa-traffic-police-steps-up-enforcement-drive/"
+        }
+      },
+      {
+        "text": "Don't swim after drinking, even a little, and don't take food or drinks from strangers.",
+        "link": {
+          "label": "Goa Tourism do's and don'ts",
+          "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/Tourism-Department-Updated-Do-and-Donts.pdf"
+        }
+      },
+      {
+        "text": "Liquor sales stop on election polling and counting days in the areas that vote. In December 2025, for example, licensed premises in zilla panchayat areas closed on the 19th, 20th and 22nd, and bar-restaurants could serve food only. Such orders come about a week ahead, so watch local news.",
+        "link": {
+          "label": "Dry days, December 2025",
+          "url": "https://dip.goa.gov.in/dry-day-on-dec-19-20-22/"
+        }
+      }
+    ],
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {},
+      "unconfirmed": []
+    }
+  }
+]
