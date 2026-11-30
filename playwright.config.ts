@@ -11,7 +11,8 @@ export default defineConfig({
     serviceWorkers: 'block',
   },
   webServer: {
-    command: 'python3 -m http.server 4173 --directory out',
+    // Keep-alive: one connection per request overflows the server's backlog once several tests load pages at once.
+    command: 'python3 -m http.server 4173 --directory out --protocol HTTP/1.1',
     url: 'http://localhost:4173/goa/',
     reuseExistingServer: true,
   },
