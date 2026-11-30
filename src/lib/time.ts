@@ -88,6 +88,9 @@ export function slotWindows(sunset: number): [Slot, number, number][] {
   ]
 }
 
+/** The minute a slot is about: the sunset itself for the sunset slot, the start for the rest. */
+export const slotMinute = (slot: Slot, sunset: number) => (slot === 'sunset' ? sunset : slotWindows(sunset).find(([s]) => s === slot)![1])
+
 export type SlotInfo = { current: Slot | null; next: Slot; nextInMin: number }
 
 export function slotAt(d: Date, meta: Meta): SlotInfo {

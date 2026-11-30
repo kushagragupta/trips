@@ -3,7 +3,7 @@ import { useState, type ReactNode } from 'react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
-import { bookAhead, rankNow, type Mode } from '@/lib/now'
+import { bookAhead, rankNow, slotTime, type Mode } from '@/lib/now'
 import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase, slotAt, sunFor, tripDay } from '@/lib/time'
 import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
@@ -16,7 +16,7 @@ import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
 
-function Header({ line, children }: { line?: string; children?: ReactNode }) {
+function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) {
   return (
     <header className="flex items-end justify-between gap-3 px-5 pt-[1.125rem]">
       <div>
@@ -66,7 +66,7 @@ export function NowScreen() {
           </p>
           <div className="mt-1 aspect-[390/124]" />
           <div className="mx-5 h-11 rounded-full border-[1.5px] border-line" />
-          <div className="mx-5 mt-11 divide-y-[1.5px] divide-line">
+          <div className="mx-5 mt-1 divide-y-[1.5px] divide-line">
             {[0, 1, 2].map(i => (
               <div key={i} className="grid grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5 py-3.5">
                 <div className="h-9 w-16 rounded-full bg-ink/10" />
@@ -124,12 +124,17 @@ export function NowScreen() {
   const slot = slotAt(now, META)
   const area = [...AREAS].sort((a, b) => haversineKm(where.pos, a) - haversineKm(where.pos, b))[0]
   const ranked = rankNow({ now, pos: where.pos, mode, places: PLACES, events: EVENTS, state, meta: META })
-  const shown = ranked.slice(0, more ? 6 : 3)
   const rest = Math.min(3, ranked.length - 3)
   // A row describes the moment its mode is about: tomorrow's rows are read at the start of tomorrow, so "opens" and "Closed" are tomorrow's.
   const rowNow = mode === 'tomorrow' ? new Date(dayRange(addDays(day, 1), META).from) : now
+  // Each ride says where it is measured from, unless that is where the visitor stands. A place whose slot is coming round leads with its time.
+  const rideFrom = where.source === 'gps' ? undefined : WHERE_LABEL[where.source]
+  const shown = ranked.slice(0, more ? 6 : 3).map((r): Row => {
+    const place = r.kind === 'place' && !r.pinned ? getPlace(r.id) : undefined
+    return { ...r, from: rideFrom, ...(place && slotTime(place, rowNow, META)) }
+  })
 
-  // Today's plans on the arc: what is booked, what was done at a known time, and the timed events in the rows below.
+  // Today's plans on the arc: what is booked, what was done at a known time, and the timed rows below.
   const { from, to } = dayRange(day, META)
   const midnight = goaInstant(day, '00:00').getTime()
   const pins: ArcPin[] = []
@@ -145,14 +150,31 @@ export function NowScreen() {
     else if (!mine.done) pin(mine.booking?.at, label, 'booked')
   }
   for (const row of shown) {
-    const event = row.kind === 'event' && !row.pinned && !state.items[row.id]?.booking ? getEvent(row.id) : undefined
-    if (event) pin(event.start, event.title, 'next')
+    const label = getPlace(row.id)?.name ?? getEvent(row.id)?.title
+    if (label && !row.pinned && !state.items[row.id]?.booking) pin(row.at, label, 'next')
   }
 
   return (
     <>
       {notices}
-      <Header line={[fmtDay(day), area?.name].filter(Boolean).join(', ')}>
+      <Header
+        line={
+          <>
+            {[fmtDay(day), area?.name].filter(Boolean).join(', ')}
+            {where.source === 'gps' ? null : asking ? (
+              <span className="block">{blocked ? 'Location is blocked for this site.' : 'Waiting for a location in Goa.'}</span>
+            ) : (
+              <button
+                type="button"
+                className="relative block font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-[0.8125rem]"
+                onClick={() => setAsked(true)}
+              >
+                Use my location
+              </button>
+            )}
+          </>
+        }
+      >
         <p className={`${DISPLAY} text-right`}>
           {fmtTime(now)}
           <span className="mt-1 block font-sans text-[0.8125rem] leading-[1.3] font-bold text-go">
@@ -161,7 +183,7 @@ export function NowScreen() {
         </p>
       </Header>
       <SunArc sunrise={sun.sunrise} sunset={sun.sunset} nowMin={nowMin} pins={pins} />
-      <div className="mx-5">
+      <div className="mx-5 mb-1">
         <ModeSwitch
           value={mode}
           onChange={m => {
@@ -169,17 +191,6 @@ export function NowScreen() {
             setMore(false)
           }}
         />
-      </div>
-      <div className="mx-5 flex min-h-11 items-center justify-between gap-3 text-sm leading-[1.3] font-semibold">
-        <p className="py-1.5">
-          Distances from {WHERE_LABEL[where.source]}
-          {where.source !== 'gps' && asking ? (blocked ? '. Location is blocked for this site.' : '. Waiting for a location in Goa.') : null}
-        </p>
-        {where.source !== 'gps' && !asking ? (
-          <button type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setAsked(true)}>
-            Use my location
-          </button>
-        ) : null}
       </div>
       {shown.length ? (
         <Rows rows={shown} now={rowNow} lead />

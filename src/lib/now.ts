@@ -1,7 +1,7 @@
 import { haversineKm, travelMin, type LatLng } from './geo'
-import type { GoaEvent, Meta, Place, Tier } from './schema'
+import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, dayRange, eventSpan, goaInstant, openState, slotAt, tripDay } from './time'
+import { addDays, dayRange, eventSpan, goaClock, goaInstant, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -107,6 +107,25 @@ export function rankNow(input: {
   pinned.sort((a, b) => a.at!.localeCompare(b.at!))
   scored.sort((a, b) => b.score - a.score || b.signal - a.signal || a.id.localeCompare(b.id))
   return [...pinned, ...scored.map(({ signal: _signal, ...r }) => r)]
+}
+
+/**
+ * The time a place's row leads with and its pin on the arc: when one of its slots comes round in the next 90 minutes
+ * (a sunset spot at sunset, anything else as its slot begins), unless its hours say it is shut then.
+ */
+export function slotTime(p: Place, now: Date, meta: Meta): { at: string; slot: Slot } | null {
+  const day = tripDay(now)
+  const c = goaClock(now)
+  const m = c.date === day ? c.minutes : c.minutes + 1440 // 00:00 to 02:59 belongs to the evening before
+  const { sunset } = sunFor(day, meta)
+  const midnight = goaInstant(day, '00:00').getTime()
+  for (const [slot] of slotWindows(sunset)) {
+    const min = slotMinute(slot, sunset)
+    if (!p.slots.includes(slot) || min < m || min - m > 90) continue
+    const at = new Date(midnight + min * MIN)
+    if (openState(p.hours, at) !== 'closed') return { at: at.toISOString(), slot }
+  }
+  return null
 }
 
 export type Ahead = { id: string; kind: 'place' | 'event'; tier: Tier; at?: string }

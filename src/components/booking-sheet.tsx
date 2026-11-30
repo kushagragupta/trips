@@ -6,7 +6,7 @@ import { bookingMessage, whatsappUrl } from '@/lib/links'
 import { setPending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setProfile, type UserState } from '@/lib/store'
-import { fmtDay, tripDay } from '@/lib/time'
+import { fmtDay, slotMinute, sunFor, tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { PILL } from './pill'
 
@@ -21,15 +21,21 @@ export function BookingSheet({ open, ...rest }: Props) {
   return open ? <Sheet {...rest} /> : null
 }
 
-/** An existing booking first, then an event's own start, then today when today is a trip day. */
+const hhmm = (min: number) => `${String(Math.floor(min / 60) % 24).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`
+
+/**
+ * An existing booking first, then an event's own start, then today when today is a trip day.
+ * A place's time starts at its first slot (sunset for a sunset spot, 7 pm for dinner), so the field never shows a blank "--:--".
+ */
 function defaults(item: Place | GoaEvent, state: UserState): Form {
   const booking = state.items[item.id]?.booking
   const at = booking?.at ?? ('name' in item ? undefined : item.start) // both are written as Goa wall time
   const { start, end } = META.window
   const today = tripDay(new Date())
+  const date = at?.slice(0, 10) ?? (today >= start && today <= end ? today : start)
   return {
-    date: at?.slice(0, 10) ?? (today >= start && today <= end ? today : start),
-    time: at?.slice(11, 16) ?? '',
+    date,
+    time: at?.slice(11, 16) ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
     people: String(booking?.partySize ?? state.profile.partySize),
     name: state.profile.name,
   }

@@ -142,7 +142,7 @@ export function ExploreScreen() {
         </>
       ) : (
         <>
-          <Section title="Categories">
+          <Section title="Places by category">
             <ul role="list" className="grid grid-cols-2">
               {CATEGORIES.map(category => {
                 const n = placesIn(category).length

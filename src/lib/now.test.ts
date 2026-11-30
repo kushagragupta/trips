@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
-import { bookAhead, rankNow, type Mode } from './now'
+import { bookAhead, rankNow, slotTime, type Mode } from './now'
 import { EMPTY, setBooking, setDone, toggleSaved, type UserState } from './store'
 import { goaInstant } from './time'
 
@@ -248,5 +248,18 @@ describe('bookAhead', () => {
     ]
     const state = setDone(setDone(EMPTY, 'been', '2026-12-21'), 'seen', '2026-12-21')
     expect(bookAhead(places, events, state).map(r => r.id)).toEqual(['on', 'table'])
+  })
+})
+
+describe('slotTime', () => {
+  it('gives a sunset spot the sunset, and nothing once it has passed or is over 90 minutes off', () => {
+    const p = place({ slots: ['sunset'] })
+    expect(slotTime(p, at('17:00'), meta)).toEqual({ at: at('18:11').toISOString(), slot: 'sunset' })
+    expect(slotTime(p, at('16:30'), meta)).toBeNull()
+    expect(slotTime(p, at('18:20'), meta)).toBeNull()
+  })
+  it('gives any other slot its start, unless the place is shut then', () => {
+    expect(slotTime(place({ slots: ['dinner'] }), at('18:00'), meta)).toEqual({ at: at('19:00').toISOString(), slot: 'dinner' })
+    expect(slotTime(place({ slots: ['dinner'], hours: daily('20:00', '23:00') }), at('18:00'), meta)).toBeNull()
   })
 })

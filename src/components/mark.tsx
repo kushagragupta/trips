@@ -22,3 +22,16 @@ export function Mark({ state }: { state: MarkState }) {
     </span>
   )
 }
+
+/** The lifeguard flag, red over yellow: what leads on Now. It stands in the mark's place, and still says the item's state to a screen reader. */
+export function Flag({ state }: { state: MarkState }) {
+  return (
+    <span className="inline-flex shrink-0">
+      <svg aria-hidden viewBox="0 0 22 14" className="mt-[0.15em] h-[0.7em] w-[1.1em]">
+        <rect width="22" height="7" className="fill-go" />
+        <rect y="7" width="22" height="7" className="fill-sun" />
+      </svg>
+      <span className="sr-only">{LABEL[state]}</span>
+    </span>
+  )
+}

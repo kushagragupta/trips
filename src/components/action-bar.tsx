@@ -22,8 +22,10 @@ type Action = { key: string; label: string; href?: string; out?: boolean; books?
  * WhatsApp opens the booking sheet first; Book and Tickets leave a note so the visitor is asked "Mark as booked?" on return.
  * `withStatus` adds Save and Done; pages that show status controls of their own leave it off.
  * `onMap` leaves out Map: the row is already on it.
+ * `few` is a Now row: the lead and one more beside Done, so three rows fit on a phone. Save and Map are on the item's page,
+ * and once it is booked, booking it again is not offered.
  */
-export function ActionBar({ item, primary, withStatus, onMap }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean; onMap?: boolean }) {
+export function ActionBar({ item, primary, withStatus, onMap, few }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean; onMap?: boolean; few?: boolean }) {
   const mine = useStore().items[item.id]
   const [sheet, setSheet] = useState(false)
   const place = 'name' in item ? item : null
@@ -36,11 +38,11 @@ export function ActionBar({ item, primary, withStatus, onMap }: { item: Place | 
     { key: 'directions', label: 'Directions', href: directionsUrl(item), out: true },
     { key: 'call', label: 'Call', href: place?.links.phone && telUrl(place.links.phone) },
     { key: 'cab', label: 'Cab', href: getGuide('getting-around') && '/goa/guides/getting-around/' },
-    { key: 'map', label: 'Map', href: onMap ? undefined : mapPath(item.id) },
+    { key: 'map', label: 'Map', href: onMap || few ? undefined : mapPath(item.id) },
   ]
-  const all = every.filter(a => a.href || a.sheet)
+  const all = every.filter(a => (a.href || a.sheet) && !(few && mine?.booking && (a.books || a.sheet)))
   const lead = primary && (all.find(a => a.key === primary) ?? all.find(a => a.key === 'directions'))
-  const actions = lead ? [lead, ...all.filter(a => a !== lead)] : all
+  const actions = (lead ? [lead, ...all.filter(a => a !== lead)] : all).slice(0, few ? 2 : undefined)
 
   return (
     <div className="flex flex-wrap items-center gap-x-1.5 gap-y-2">
@@ -74,9 +76,11 @@ export function ActionBar({ item, primary, withStatus, onMap }: { item: Place | 
       })}
       {withStatus ? (
         <span className="flex gap-x-1.5">
-          <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line}`} onClick={() => update(s => toggleSaved(s, item.id))}>
-            {mine?.saved ? 'Saved' : 'Save'}
-          </button>
+          {few ? null : (
+            <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line}`} onClick={() => update(s => toggleSaved(s, item.id))}>
+              {mine?.saved ? 'Saved' : 'Save'}
+            </button>
+          )}
           <button
             type="button"
             aria-pressed={!!mine?.done}
