@@ -1,1 +1,278 @@
-[]
+[
+  {
+    "id": "cnt-top-restaurant-awards-2026",
+    "title": "Condé Nast Traveller x District Top Restaurant Awards 2026",
+    "source": {
+      "name": "Condé Nast Traveller India x District",
+      "url": "https://www.district.in/blog/conde-nast-district-top-restaurants-awards-2026",
+      "year": 2026
+    },
+    "note": "The 2026 edition, the seventh, of a jury-voted ranking of India's 50 best restaurants. Goa has 13 places on it, at ranks 6, 8, 16, 18, 23, 25, 26, 27, 28, 31, 41, 45 and 49.",
+    "items": [
+      "izumi-assagao",
+      "bomras",
+      "second-house",
+      "praca-prazeres",
+      "cavatina",
+      "larder-and-folk",
+      "padaria-prazeres",
+      "hosa",
+      "grumps",
+      "petisco",
+      "jamun",
+      "mister-merchants",
+      "for-the-record"
+    ]
+  },
+  {
+    "id": "culinary-culture-ultimate-restaurant-ratings-2026",
+    "title": "Culinary Culture Ultimate Restaurant Ratings 2025-2026",
+    "source": {
+      "name": "Culinary Culture",
+      "url": "https://www.culinaryculture.co/engage/restaurant/",
+      "year": 2026
+    },
+    "note": "Annual star ratings from anonymous inspectors, shown alphabetically for Goa: Cavatina, Hosa and Praça Prazeres hold four stars and the other eight hold three.",
+    "items": [
+      "bomras",
+      "cavatina",
+      "grumps",
+      "hosa",
+      "izumi-assagao",
+      "jamun",
+      "mister-merchants",
+      "petisco",
+      "praca-prazeres",
+      "slow-tide",
+      "second-house"
+    ]
+  },
+  {
+    "id": "tatler-best-20-restaurants-india-2026",
+    "title": "Tatler Best 20 Restaurants in India 2026",
+    "source": {
+      "name": "Tatler Asia",
+      "url": "https://www.tatlerasia.com/dining/food/tatler-best-20-restaurants-india-2026",
+      "year": 2026
+    },
+    "note": "Tatler's first India guide picks 20 restaurants nationwide, unranked and alphabetical, three of them in Goa.",
+    "items": [
+      "bomras",
+      "cavatina",
+      "hosa"
+    ]
+  },
+  {
+    "id": "tatler-best-20-bars-india-2026",
+    "title": "Tatler Best 20 Bars in India 2026",
+    "source": {
+      "name": "Tatler Asia",
+      "url": "https://www.tatlerasia.com/dining/food/tatler-best-20-bars-india-2026",
+      "year": 2026
+    },
+    "note": "Tatler's first India guide picks 20 bars nationwide, unranked and alphabetical, three of them in Goa.",
+    "items": [
+      "bar-outrigger",
+      "boilermaker",
+      "hideaway-vagator"
+    ]
+  },
+  {
+    "id": "time-out-best-bars-goa-2026",
+    "title": "Time Out India: The best bars in Goa",
+    "source": {
+      "name": "Time Out India",
+      "url": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+      "year": 2026
+    },
+    "note": "A Time Out critic's numbered pick of ten Goa bars, published October 2026.",
+    "items": [
+      "bar-outrigger",
+      "for-the-record",
+      "boilermaker",
+      "wineyard",
+      "grumps",
+      "treize",
+      "mtw",
+      "bar-cold-drinks",
+      "hideaway-vagator",
+      "elephant-and-co"
+    ]
+  },
+  {
+    "id": "time-out-best-new-restaurants-goa-2026",
+    "title": "Time Out India: The best new restaurants in Goa in 2026",
+    "source": {
+      "name": "Time Out India",
+      "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+      "year": 2026
+    },
+    "note": "A Time Out critic's numbered pick of twelve Goa openings from 2026, published late October.",
+    "items": [
+      "lovefools-by-the-sea",
+      "bloody-dangerous",
+      "ninety7",
+      "kesar-bagh",
+      "bar-stoned-pig",
+      "verre",
+      "feni-house",
+      "prana-palate",
+      "doolally-goa",
+      "spillhouse",
+      "chafe-braz"
+    ]
+  },
+  {
+    "id": "time-out-best-things-to-do-north-goa-2026",
+    "title": "Time Out India: The best things to do in North Goa",
+    "source": {
+      "name": "Time Out India",
+      "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+      "year": 2026
+    },
+    "note": "A Time Out writer's seven guided experiences in North Goa, from mangrove paddling to village walks, published October 2026.",
+    "items": [
+      "beatroute-explorers-mangrove-kayaking",
+      "mati-earth-mandrem",
+      "socorro-plateau-trail"
+    ]
+  },
+  {
+    "id": "rough-guides-best-beaches-goa-2025",
+    "title": "Rough Guides: Best beaches to visit in Goa",
+    "source": {
+      "name": "Rough Guides",
+      "url": "https://www.roughguides.com/india/best-beaches-goa/",
+      "year": 2025
+    },
+    "note": "A guidebook writer's numbered pick of Goa beaches, south and north, last updated May 2025.",
+    "items": [
+      "palolem-beach",
+      "colva-beach",
+      "agonda-beach",
+      "patnem-beach",
+      "rajbag-beach",
+      "arambol-beach",
+      "anjuna-beach",
+      "ashwem-beach",
+      "morjim-beach",
+      "calangute-beach",
+      "baga-beach",
+      "vagator-beach",
+      "mandrem-beach",
+      "cola-beach",
+      "butterfly-beach"
+    ]
+  },
+  {
+    "id": "reddit-favourites",
+    "title": "Reddit favourites",
+    "source": {
+      "name": "Compiled from research",
+      "url": "https://www.reddit.com/r/goatravel/comments/1sb65kw/",
+      "year": 2026
+    },
+    "note": "The 15 places recommended most often on Reddit among their five strongest mentions, ties broken by score.",
+    "items": [
+      "divar-island",
+      "mangeshi-temple",
+      "juna",
+      "hammerzz",
+      "zantyes-cashew",
+      "raeeth",
+      "shiva-valley",
+      "mojigao",
+      "kokum-curry",
+      "snip-salon-spa",
+      "caravela",
+      "goan-spice",
+      "tattva-spa",
+      "avos-kitchen",
+      "don-robs"
+    ]
+  },
+  {
+    "id": "book-ahead",
+    "title": "Book ahead",
+    "source": {
+      "name": "Compiled from research",
+      "url": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+      "year": 2026
+    },
+    "note": "Every place whose own page, or at least two sources, say it fills up in peak season.",
+    "items": [
+      "cavatina",
+      "petisco",
+      "copperleaf",
+      "martins-corner",
+      "southern-deck",
+      "kokni-kanteen",
+      "bar-outrigger",
+      "pisco-by-the-beach",
+      "cazulo-feni",
+      "treize",
+      "thalassa-siolim",
+      "soho-calangute",
+      "dudhsagar-jeep-safari",
+      "280-siolim-savio-jon",
+      "ranji-moira",
+      "palacio-do-deao",
+      "make-it-happen-walks",
+      "soul-travelling"
+    ]
+  },
+  {
+    "id": "best-sunsets",
+    "title": "Best sunsets",
+    "source": {
+      "name": "Compiled from research",
+      "url": "https://www.roughguides.com/india/best-beaches-goa/",
+      "year": 2026
+    },
+    "note": "The 15 highest-scoring places that are good at sunset and have a sunset view.",
+    "items": [
+      "bar-outrigger",
+      "slow-tide",
+      "mandrem-beach",
+      "agonda-beach",
+      "morjim-beach",
+      "kakolem-beach",
+      "palolem-beach",
+      "querim-beach",
+      "talpona-beach",
+      "cabo-de-rama-fort",
+      "rajbag-beach",
+      "pisco-by-the-beach",
+      "palolem-sea-kayaking",
+      "aguada-jail-museum",
+      "ashwem-beach"
+    ]
+  },
+  {
+    "id": "hidden-gems",
+    "title": "Hidden gems",
+    "source": {
+      "name": "Compiled from research",
+      "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+      "year": 2026
+    },
+    "note": "The 15 highest-scoring tier 2 and 3 places with three or more independent mentions and on no published list.",
+    "items": [
+      "benaulim-beach",
+      "cavelossim-beach",
+      "shantadurga-temple-kavlem",
+      "arossim-beach",
+      "cabo-de-rama-beach",
+      "ozran-beach",
+      "varca-beach",
+      "asi-museum-old-goa",
+      "museum-of-christian-art",
+      "rice-mill",
+      "betalbatim-beach",
+      "betul-beach",
+      "kalacha-beach",
+      "majorda-beach",
+      "mobor-beach"
+    ]
+  }
+]

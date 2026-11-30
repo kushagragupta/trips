@@ -1,12 +1,11 @@
 {
   "destination": "goa",
-  "sample": true,
   "window": {
     "start": "2026-12-20",
     "end": "2027-01-03"
   },
-  "generatedOn": "2026-11-30",
-  "eventsRefreshedOn": "2026-11-30",
+  "generatedOn": "2026-12-01",
+  "eventsRefreshedOn": "2026-12-01",
   "sun": [
     {
       "date": "2026-12-20",

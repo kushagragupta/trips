@@ -3256,5 +3256,149 @@
         "price"
       ]
     }
+  },
+  {
+    "id": "anjuna-beach",
+    "name": "Anjuna Beach",
+    "category": "beach",
+    "tags": [
+      "tourist-classic",
+      "crowded",
+      "sunset-view"
+    ],
+    "area": "anjuna",
+    "lat": 15.5761,
+    "lng": 73.74018,
+    "tier": 3,
+    "why": "Red cliffs and rock shelves frame the beach where Goa's party scene began; busy, but it calms down in the late afternoon.",
+    "tips": [
+      "Wednesday flea-market days and party nights bring the biggest crowds.",
+      "Visitors find it calmer after about 5pm; at high tide the sand can disappear.",
+      "Over New Year, traffic jams the Anjuna-Vagator lanes from early evening, so plan to walk."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Beach%2C%20Anjuna%2C%20Goa"
+    },
+    "signal": {
+      "score": 3,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides lists it for its red cliffs, rocks and party past, warning of crowds on flea-market days and party nights."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y4593c/bikinifriendly_beaches_in_goa_our_experiences/",
+          "note": "A woman commenter felt at ease in swimwear here; people left her alone."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nvffgb/urgent_its_my_last_day_in_north_goawanted_to_know/",
+          "note": "A poster after a clean, empty swim did not like Anjuna or Vagator."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/gridlock-noise-and-enforcement-gaps-mark-new-year’s-eve-in-north-goa/141290.html",
+          "note": "Local paper on New Year 2025: evening gridlock, parked cars blocking lanes and days of loud club music around Anjuna and Vagator."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Reviews say it is quieter after 5pm, though stalls crowd the paths and high tide can cover the sand."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/128565248"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "vagator-beach",
+    "name": "Vagator Beach",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "tourist-classic",
+      "crowded"
+    ],
+    "area": "vagator",
+    "lat": 15.60228,
+    "lng": 73.73375,
+    "tier": 3,
+    "why": "A broad beach under red cliffs and Chapora Fort, known for its sunsets; day-trip coaches keep it busy.",
+    "tips": [
+      "Come for sunset, when the red cliffs light up.",
+      "Stay off the wet rocks at the water's edge; lifeguards say that is where visitors get into trouble.",
+      "Around New Year the main road jams from early evening, so arrive early or on foot."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%2C%20Vagator%2C%20Goa"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides likes the broad beach below Chapora Fort and its sunsets, but warns coach parties make it a poor pick for quiet."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Reviewers call it clean and fine for families, with gentle water, parking and cafes."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/spotlight/drowning-deaths-lifeguards-blame-risky-behaviour-not-waves/150273.html",
+          "note": "A Vagator lifeguard says visitors climb the wave-washed rocks for photos and ignore warnings to move back."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/gridlock-noise-and-enforcement-gaps-mark-new-year’s-eve-in-north-goa/141290.html",
+          "note": "Local paper on New Year 2025: a long queue on Vagator's main road by 7pm and loud club noise all week."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1873984036915327487",
+          "note": "A visitor over New Year 2024 found Vagator fine while Calangute and Baga were packed."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/90307703"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
   }
 ]

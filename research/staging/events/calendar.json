@@ -1,0 +1,256 @@
+[
+  {
+    "id": "se-cathedral-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, Se Cathedral",
+    "type": "religious",
+    "placeId": "se-cathedral",
+    "venueName": "Sé Cathedral",
+    "area": "old-goa",
+    "lat": 15.50373,
+    "lng": 73.91219,
+    "start": "2026-12-24T23:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.gomantaktimes.com/my-goa/art-culture/christmas-week-schedule-at-some-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "The Cardinal leads the Christmas Eve service at Goa's cathedral; it began at 11:30pm in 2022, and 2026 times are not out yet.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/201243945" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "se-cathedral-christmas-day-mass-1225",
+    "title": "Christmas Day masses, Se Cathedral",
+    "type": "religious",
+    "placeId": "se-cathedral",
+    "venueName": "Sé Cathedral",
+    "area": "old-goa",
+    "lat": 15.50373,
+    "lng": 73.91219,
+    "start": "2026-12-25T07:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.gomantaktimes.com/my-goa/art-culture/christmas-week-schedule-at-some-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Morning Christmas Day masses at the cathedral, held at 7:30am and 10am in 2022; check the 2026 times nearer the day.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/201243945" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "se-cathedral-new-years-eve-service-1231",
+    "title": "New Year's Eve adoration and service, Se Cathedral",
+    "type": "religious",
+    "placeId": "se-cathedral",
+    "venueName": "Sé Cathedral",
+    "area": "old-goa",
+    "lat": 15.50373,
+    "lng": 73.91219,
+    "start": "2026-12-31T23:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.gomantaktimes.com/my-goa/art-culture/christmas-week-schedule-at-some-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "A quiet way to see in the year: Eucharistic adoration and a service at the cathedral, from 11pm in 2022; 2026 time not out.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/201243945" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "se-cathedral-new-years-day-mass-0101",
+    "title": "New Year's Day masses, Se Cathedral",
+    "type": "religious",
+    "placeId": "se-cathedral",
+    "venueName": "Sé Cathedral",
+    "area": "old-goa",
+    "lat": 15.50373,
+    "lng": 73.91219,
+    "start": "2027-01-01T07:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.gomantaktimes.com/my-goa/art-culture/christmas-week-schedule-at-some-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Masses for the 1 January feast of Mary, Mother of God, at 7:30am and 10am in 2022; the 2026 schedule is not published yet.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/201243945" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "archbishops-house-christmas-eve-mass-1224",
+    "title": "Christmas Eve open-air mass, Archbishop's House",
+    "type": "religious",
+    "placeId": "archbishops-house-midnight-mass",
+    "venueName": "Archbishop's House, Altinho",
+    "area": "panjim",
+    "lat": 15.49178,
+    "lng": 73.82609,
+    "start": "2026-12-24T23:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.thegoan.net/goa-news/festivity-grips-goa-midnight-services-usher-in-christmas/140996.html",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Christmas Eve service in the Archbishop's House courtyard; in 2025 prayers began at 11:30pm, ahead of mass at midnight.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/156471651" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "bom-jesus-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, Basilica of Bom Jesus",
+    "type": "religious",
+    "placeId": "basilica-of-bom-jesus",
+    "venueName": "Basilica of Bom Jesus",
+    "area": "old-goa",
+    "lat": 15.5007,
+    "lng": 73.9117,
+    "start": "2026-12-24T23:00:00+05:30",
+    "end": "2026-12-25T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://lbb.in/goa/best-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Christmas Eve mass at the shrine of St Francis Xavier; a guide puts such masses at about 11pm to 1am. It draws big crowds.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/relation/3569663" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "immaculate-conception-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, Immaculate Conception Church",
+    "type": "religious",
+    "placeId": "immaculate-conception-church-panjim",
+    "venueName": "Our Lady of the Immaculate Conception Church",
+    "area": "panjim",
+    "lat": 15.49853,
+    "lng": 73.82974,
+    "start": "2026-12-24T23:00:00+05:30",
+    "end": "2026-12-25T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://lbb.in/goa/best-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Panjim's landmark church fills for its Konkani Christmas Eve mass; a guide puts these masses at about 11pm to 1am.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/429448104" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "mae-de-deus-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, Mae de Deus Church",
+    "type": "religious",
+    "venueName": "Mae de Deus Church, Saligao",
+    "area": "saligao",
+    "lat": 15.54706,
+    "lng": 73.78515,
+    "start": "2026-12-24T23:00:00+05:30",
+    "end": "2026-12-25T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://lbb.in/goa/best-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "A guide picks Saligao's Mae de Deus church for Christmas midnight mass; such masses usually run from about 11pm to 1am.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/1498099420" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "st-alex-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, St Alex Church",
+    "type": "religious",
+    "venueName": "St Alex Church, Calangute",
+    "area": "calangute",
+    "lat": 15.54158,
+    "lng": 73.76803,
+    "start": "2026-12-24T23:00:00+05:30",
+    "end": "2026-12-25T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://lbb.in/goa/best-churches-in-goa",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "A guide picks Calangute's St Alex church for Christmas midnight mass; such masses usually run from about 11pm to 1am.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/1349824974" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "don-bosco-panjim-christmas-eve-mass-1224",
+    "title": "Christmas Eve open-air mass in English, Don Bosco Panjim",
+    "type": "religious",
+    "placeId": "don-bosco-panjim-midnight-mass",
+    "venueName": "Don Bosco High School, Panjim",
+    "area": "panjim",
+    "lat": 15.49704,
+    "lng": 73.8213,
+    "start": "2026-12-24T18:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.reddit.com/r/goatravel/comments/1xp9kvz/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "An open-air Christmas Eve mass in English that locals point visitors to; held late at night. Start time not announced.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/1020178831" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "guirim-hilltop-christmas-eve-mass-1224",
+    "title": "Christmas Eve hilltop mass in English, Monte Guirim",
+    "type": "religious",
+    "placeId": "guirim-hilltop-midnight-mass",
+    "venueName": "Monte Guirim hilltop church",
+    "area": "saligao",
+    "lat": 15.56306,
+    "lng": 73.80036,
+    "start": "2026-12-24T18:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.reddit.com/r/goatravel/comments/1xp9kvz/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Open-air English mass on a hilltop that locals rate for its setting; held late at night. Start time not announced.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/node/9417116298" },
+      "unconfirmed": ["dates", "price"]
+    }
+  },
+  {
+    "id": "reis-magos-christmas-eve-mass-1224",
+    "title": "Christmas Eve open-air mass, Reis Magos Church",
+    "type": "religious",
+    "placeId": "reis-magos-church",
+    "venueName": "Reis Magos Church, Verem",
+    "area": "panjim",
+    "lat": 15.4978,
+    "lng": 73.80895,
+    "start": "2026-12-24T18:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.reddit.com/r/goatravel/comments/1xp9kvz/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Locals suggest the outdoor Konkani Christmas Eve mass at this old Verem church; held late at night. Start time not announced.",
+    "verified": {
+      "on": "2026-12-01",
+      "sources": { "location": "https://www.openstreetmap.org/way/618726579" },
+      "unconfirmed": ["dates", "price"]
+    }
+  }
+]

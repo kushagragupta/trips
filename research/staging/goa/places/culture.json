@@ -3890,5 +3890,62 @@
         "contact"
       ]
     }
+  },
+  {
+    "id": "mati-earth-mandrem",
+    "name": "Mati Earth (Colours of Earth workshop)",
+    "category": "culture",
+    "tags": [
+      "nature",
+      "hidden-gem",
+      "solo",
+      "couples"
+    ],
+    "area": "mandrem",
+    "lat": 15.67286,
+    "lng": 73.71754,
+    "tier": 3,
+    "why": "A day-long class at a Mandrem earth studio: forage soil and rock, grind them into paint, then use it in a guided painting session.",
+    "tips": [
+      "Lunch from the studio's vegetarian home kitchen is included, and you take home a set of pigments.",
+      "Wear clothes you do not mind staining.",
+      "It runs only on set dates, so check the booking page for sessions in your week."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 360,
+    "hours": null,
+    "price": 4,
+    "priceNote": "Rs 3,200 per person, materials and lunch included.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mati%20Earth%20Initiatives%2C%20Junaswada%2C%20Mandrem%2C%20Goa",
+      "phone": "+918468890544",
+      "booking": "https://www.matiearth.com/service-page/colours-of-earth",
+      "website": "https://www.matiearth.com/"
+    },
+    "signal": {
+      "score": 0,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+          "note": "No. 3 on Time Out's best things to do in North Goa: a day making earth pigments and painting with them."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.matiearth.com/service-page/colours-of-earth",
+        "contact": "https://www.matiearth.com/service-page/colours-of-earth",
+        "price": "https://www.matiearth.com/service-page/colours-of-earth"
+      },
+      "unconfirmed": [
+        "hours",
+        "dates"
+      ]
+    }
   }
 ]

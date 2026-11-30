@@ -1,0 +1,229 @@
+[
+ {
+  "id": "extra-01",
+  "category": "mixed",
+  "items": [
+   {
+    "key": "teja-vagator",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Teja restaurant",
+     "Teja seafood restaurant"
+    ],
+    "areaHints": [
+     "vagator",
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "lovefools-by-the-sea",
+    "category": "eat",
+    "names": [
+     "Lovefools by the Sea"
+    ],
+    "areaHints": [
+     "utorda"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 1
+    }
+   },
+   {
+    "key": "ninety7",
+    "category": "eat",
+    "names": [
+     "Ninety 7"
+    ],
+    "areaHints": [
+     "parra"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 3
+    }
+   },
+   {
+    "key": "kesar-bagh",
+    "category": "eat",
+    "names": [
+     "Kesar Bagh by Azaan Qureshi"
+    ],
+    "areaHints": [
+     "assagao"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 4
+    }
+   },
+   {
+    "key": "prana-palate",
+    "category": "eat",
+    "names": [
+     "Prana Palate"
+    ],
+    "areaHints": [
+     "aldona"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 8
+    }
+   },
+   {
+    "key": "spillhouse",
+    "category": "eat",
+    "names": [
+     "Spillhouse"
+    ],
+    "areaHints": [
+     "siolim"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 10
+    }
+   },
+   {
+    "key": "las-hermanas",
+    "category": "eat",
+    "names": [
+     "Las Hermanas"
+    ],
+    "areaHints": [],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "time-out-best-new-restaurants-goa-2026",
+     "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+     "position": 11
+    }
+   },
+   {
+    "key": null,
+    "category": "culture",
+    "names": [
+     "A Saligao Passai (Soul Travelling)"
+    ],
+    "areaHints": [
+     "saligao"
+    ],
+    "tier": 3,
+    "score": 0,
+    "publishedList": {
+     "list": "time-out-best-things-to-do-north-goa-2026",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+     "position": 2
+    },
+    "note": "No research evidence under this name. The published list is its only mention: one \"list\" mention with the list page. If an operator that already has a record (soul-travelling, make-it-happen-walks) runs it, skip it with reason \"duplicate\" and name that operator in your notes instead."
+   },
+   {
+    "key": null,
+    "category": "culture",
+    "names": [
+     "Colours of Earth Workshop (Mati Earth)"
+    ],
+    "areaHints": [
+     "mandrem"
+    ],
+    "tier": 3,
+    "score": 0,
+    "publishedList": {
+     "list": "time-out-best-things-to-do-north-goa-2026",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+     "position": 3
+    },
+    "note": "No research evidence under this name. The published list is its only mention: one \"list\" mention with the list page. If an operator that already has a record (soul-travelling, make-it-happen-walks) runs it, skip it with reason \"duplicate\" and name that operator in your notes instead."
+   },
+   {
+    "key": null,
+    "category": "culture",
+    "names": [
+     "Mulgao Folk Village and Coconut Farming Experience (Make It Happen)"
+    ],
+    "areaHints": [
+     "mulgao"
+    ],
+    "tier": 3,
+    "score": 0,
+    "publishedList": {
+     "list": "time-out-best-things-to-do-north-goa-2026",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+     "position": 4
+    },
+    "note": "No research evidence under this name. The published list is its only mention: one \"list\" mention with the list page. If an operator that already has a record (soul-travelling, make-it-happen-walks) runs it, skip it with reason \"duplicate\" and name that operator in your notes instead."
+   },
+   {
+    "key": null,
+    "category": "culture",
+    "names": [
+     "Making of Poee Breadmaking Experience (Soul Travelling)"
+    ],
+    "areaHints": [
+     "moira"
+    ],
+    "tier": 3,
+    "score": 0,
+    "publishedList": {
+     "list": "time-out-best-things-to-do-north-goa-2026",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+     "position": 6
+    },
+    "note": "No research evidence under this name. The published list is its only mention: one \"list\" mention with the list page. If an operator that already has a record (soul-travelling, make-it-happen-walks) runs it, skip it with reason \"duplicate\" and name that operator in your notes instead."
+   },
+   {
+    "key": "anjuna-beach",
+    "category": "beach",
+    "names": [
+     "Anjuna Beach"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "tier": 3,
+    "score": 3,
+    "publishedList": {
+     "list": "rough-guides-best-beaches-goa-2025",
+     "url": "https://www.roughguides.com/india/best-beaches-goa/",
+     "position": 7
+    }
+   },
+   {
+    "key": "vagator-beach",
+    "category": "beach",
+    "names": [
+     "Vagator"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "tier": 3,
+    "score": 2,
+    "publishedList": {
+     "list": "rough-guides-best-beaches-goa-2025",
+     "url": "https://www.roughguides.com/india/best-beaches-goa/",
+     "position": 12
+    }
+   }
+  ]
+ }
+]

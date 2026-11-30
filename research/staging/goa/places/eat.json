@@ -10738,6 +10738,106 @@
     }
   },
   {
+    "id": "teja-vagator",
+    "name": "Teja Restaurant",
+    "category": "eat",
+    "tags": [
+      "goan",
+      "seafood",
+      "budget"
+    ],
+    "area": "vagator",
+    "lat": 15.6005,
+    "lng": 73.75243,
+    "tier": 2,
+    "why": "A plain, cheap local eatery near St Anthony's hospital that Goa Reddit regulars point to for a fish thali.",
+    "tips": [
+      "Order the fish thali, which is what it gets recommended for.",
+      "It sits on the Mapusa-Anjuna-Chapora road near the petrol pump, round the corner from St Anthony's hospital."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ]
+    },
+    "price": 1,
+    "priceNote": "About Rs 200 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Teja%20Restaurant%2C%20Vagator%2C%20Goa",
+      "phone": "+919881289599"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1rmb7kl/best_fish_thali_ive_ever_had/",
+          "note": "In a 2026 fish-thali thread, a commenter calls Teja in Vagator a must-try."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1g41bw1/where_can_i_find_the_best_authentic_goan_cuisine/",
+          "note": "Suggested for authentic Goan food: a good seafood place round the corner from St Anthony's hospital."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/teja-restaurant-vagator",
+        "hours": "https://www.district.in/dining/goa/teja-restaurant-vagator",
+        "contact": "https://www.district.in/dining/goa/teja-restaurant-vagator",
+        "price": "https://www.district.in/dining/goa/teja-restaurant-vagator"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
     "id": "cafe-ritz-panjim",
     "name": "Café Ritz Restaurant and Bar",
     "category": "eat",
@@ -12820,6 +12920,421 @@
         "hours": "https://lbb.in/goa/must-visit-restaurants-in-goa",
         "price": "https://lbb.in/goa/must-visit-restaurants-in-goa",
         "contact": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "lovefools-by-the-sea",
+    "name": "LoveFools by the Sea",
+    "category": "eat",
+    "tags": [
+      "beachfront",
+      "sunset-view",
+      "goan",
+      "cocktails",
+      "couples"
+    ],
+    "area": "majorda",
+    "lat": 15.31932,
+    "lng": 73.89909,
+    "tier": 3,
+    "why": "A Mumbai supper-club team's new shack on Utorda beach, cooking Goan-leaning dishes with a modern twist; Time Out's top 2026 opening.",
+    "tips": [
+      "Time Out's pick is the mushroom bebinca; the Goa on a Plate thali is the traditional choice.",
+      "Get there before sunset to watch the sky change over the beach.",
+      "Listings disagree on its weekly day off (Time Out says Tuesday), so check before going."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=LoveFools%20by%20the%20Sea%2C%20Utorda%2C%20Goa",
+      "phone": "+917058053999"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "No. 1 on Time Out's best new Goa restaurants of 2026: a beach shack serving Goan-spirited modern food and cocktails."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/lovefools-by-the-sea-majorda",
+        "contact": "https://www.district.in/dining/goa/lovefools-by-the-sea-majorda"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "ninety7",
+    "name": "Ninety7",
+    "category": "eat",
+    "tags": [
+      "cafe",
+      "breakfast",
+      "brunch"
+    ],
+    "area": "mapusa",
+    "lat": 15.57236,
+    "lng": 73.79134,
+    "tier": 3,
+    "why": "A Parra cafe from a record label, with a listening room, hand-rolled pasta and matcha drinks a Time Out critic rated highly.",
+    "tips": [
+      "Order the NYC matcha; the reviewer also liked the vodka fettuccine and bebinca French toast.",
+      "Most dishes contain dairy, so ask the kitchen about allergens.",
+      "Time Out lists it closed on Wednesdays while District shows it open daily; check before going."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 75,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Ninety7%2C%20Parra%2C%20Goa",
+      "phone": "+917020990587"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "No. 3 on Time Out's best new Goa restaurants of 2026: cafe, listening room and record shop with coffee, matcha and pasta."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/ninety-7-mapusa",
+        "contact": "https://www.district.in/dining/goa/ninety-7-mapusa"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "kesar-bagh",
+    "name": "Kesar Bagh",
+    "category": "eat",
+    "tags": [
+      "fine-dining",
+      "splurge",
+      "couples",
+      "groups"
+    ],
+    "area": "assagao",
+    "lat": 15.59698,
+    "lng": 73.78895,
+    "tier": 3,
+    "why": "Slow-cooked Awadhi dum dishes from Chef Azaan Qureshi, served in a restored 200-year-old house in Assagao.",
+    "tips": [
+      "Time Out's pick is the Samundari Rattan, slow-cooked crabmeat balls; the Kakori kebab is the house signature.",
+      "Leave room for a stop at the paan counter after the meal."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "23:45"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About Rs 4,800 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps?cid=2182709103341852087",
+      "phone": "+919175579895",
+      "booking": "https://kesarbagh.in/reservation",
+      "website": "https://kesarbagh.in/",
+      "instagram": "https://www.instagram.com/kesarbagh_/"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "No. 4 on Time Out's best new Goa restaurants of 2026: Awadhi kebabs and dum dishes in a restored Goan house."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://kesarbagh.in/",
+        "hours": "https://kesarbagh.in/",
+        "contact": "https://kesarbagh.in/",
+        "price": "https://www.district.in/dining/goa/kesar-bagh-by-azaan-qureshi-assagao"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "prana-palate",
+    "name": "Prana Palate",
+    "category": "eat",
+    "tags": [
+      "vegetarian",
+      "cafe"
+    ],
+    "area": "chorao",
+    "lat": 15.60127,
+    "lng": 73.87385,
+    "tier": 3,
+    "why": "A plant-based, all-day kitchen in an old family home in inland Aldona, with seasonal bowls, soups and full-moon dinners.",
+    "tips": [
+      "Time Out's pick is the Konkan curry bowl.",
+      "On full-moon nights it hosts a communal-table dinner.",
+      "Closed on Mondays."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 75,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:30"
+        ],
+        [
+          "18:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,600 for two, per Time Out.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Prana%20Palate%2C%20Mabel%20House%2C%20Quitula%2C%20Aldona%2C%20Goa"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "No. 8 on Time Out's best new Goa restaurants of 2026: plant-based food in an old Goan home, with full-moon communal dinners."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10728060836",
+        "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+        "price": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+      },
+      "unconfirmed": [
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "spillhouse",
+    "name": "Spillhouse",
+    "category": "eat",
+    "tags": [
+      "cafe",
+      "breakfast",
+      "brunch"
+    ],
+    "area": "siolim",
+    "lat": 15.62249,
+    "lng": 73.76156,
+    "tier": 3,
+    "why": "A Siolim coffee house built around single-origin pours and a long cold-brew list, with an all-day kitchen that leans Goan.",
+    "tips": [
+      "Time Out's pick is the Mont Blanc cold brew; there are barrel-aged brews too.",
+      "The all-day menu mixes global plates with Goan touches such as a prawn curry and a poi sandwich."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "priceNote": "About Rs 1,400 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Spillhouse%2C%20Vadi%20Road%2C%20Siolim%2C%20Goa",
+      "phone": "+919818048194"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
+          "note": "No. 10 on Time Out's best new Goa restaurants of 2026: a craft coffee house with cold brews and all-day food."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-01",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/spillhouse-siolim",
+        "hours": "https://www.district.in/dining/goa/spillhouse-siolim",
+        "contact": "https://www.district.in/dining/goa/spillhouse-siolim",
+        "price": "https://www.district.in/dining/goa/spillhouse-siolim"
       },
       "unconfirmed": []
     }
