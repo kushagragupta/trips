@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Goa, what next">
+  <!-- Sunset Clock: the day's arc over the foam ground, the sun on it. Every mark sits inside the maskable safe circle (r 205). -->
+  <rect width="512" height="512" fill="#f5fafa"/>
+  <g transform="translate(0 13)">
+    <line x1="84" y1="322" x2="428" y2="322" stroke="#0b3c49" stroke-width="12" stroke-linecap="round"/>
+    <path d="M106 322 A150 124 0 0 1 406 322" fill="none" stroke="#0b3c49" stroke-width="12"/>
+    <path d="M106 322 A150 124 0 0 1 307.3 205.5" fill="none" stroke="#ffc400" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="307.3" cy="205.5" r="40" fill="#ffc400" stroke="#d7261e" stroke-width="14"/>
+  </g>
+</svg>
