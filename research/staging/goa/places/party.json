@@ -451,8 +451,8 @@
       "groups"
     ],
     "area": "vagator",
-    "lat": 15.59251,
-    "lng": 73.74235,
+    "lat": 15.59113,
+    "lng": 73.73421,
     "tier": 1,
     "why": "Hilltop lounge in Vagator that turns into a big open-air techno and EDM party after dark, with touring techno acts on its calendar.",
     "tips": [
@@ -548,7 +548,7 @@
     "verified": {
       "on": "2026-12-01",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/2349835663",
+        "location": "https://exa.ai/library/place/yb8hxxq346c",
         "hours": "https://lbb.in/goa/best-night-clubs-in-goa/"
       },
       "unconfirmed": [
@@ -816,8 +816,7 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Shiva%20Valley%2C%20Anjuna%2C%20Goa",
-      "phone": "+919689628008",
-      "instagram": "https://www.instagram.com/shivavalleyrecords/"
+      "phone": "+919689628008"
     },
     "signal": {
       "score": 8,
