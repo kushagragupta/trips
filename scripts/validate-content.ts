@@ -1,10 +1,6 @@
+import { inGoa } from '../src/lib/geo'
 import type { Content } from '../src/lib/schema'
 import { canonicalUrl } from './url'
-
-export const GOA_BOX = { latMin: 14.85, latMax: 15.85, lngMin: 73.6, lngMax: 74.4 }
-
-const inBox = (lat: number, lng: number) =>
-  lat >= GOA_BOX.latMin && lat <= GOA_BOX.latMax && lng >= GOA_BOX.lngMin && lng <= GOA_BOX.lngMax
 
 const addDays = (date: string, n: number) => {
   const d = new Date(`${date}T00:00:00Z`)
@@ -19,7 +15,7 @@ export function validateContent(c: Content): string[] {
   for (const a of c.areas) {
     if (areaIds.has(a.id)) errors.push(`area ${a.id}: duplicate id`)
     areaIds.add(a.id)
-    if (!inBox(a.lat, a.lng)) errors.push(`area ${a.id}: centre outside Goa`)
+    if (!inGoa(a)) errors.push(`area ${a.id}: centre outside Goa`)
   }
   const placeIds = new Set(c.places.map(p => p.id))
   const seen = new Set<string>()
@@ -31,7 +27,7 @@ export function validateContent(c: Content): string[] {
   for (const p of c.places) {
     unique(p.id, 'place')
     if (!areaIds.has(p.area)) errors.push(`place ${p.id}: unknown area "${p.area}"`)
-    if (!p.outsideGoa && !inBox(p.lat, p.lng)) errors.push(`place ${p.id}: coordinates outside Goa`)
+    if (!p.outsideGoa && !inGoa(p)) errors.push(`place ${p.id}: coordinates outside Goa`)
     if (p.tier === 1) {
       if (!p.verified.sources.location) errors.push(`place ${p.id}: tier 1 needs a confirmed location source`)
       if (new Set(p.signal.mentions.map(m => canonicalUrl(m.url))).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
@@ -61,7 +57,7 @@ export function validateContent(c: Content): string[] {
   for (const e of c.events) {
     unique(e.id, 'event')
     if (!areaIds.has(e.area)) errors.push(`event ${e.id}: unknown area "${e.area}"`)
-    if (!inBox(e.lat, e.lng)) errors.push(`event ${e.id}: coordinates outside Goa`)
+    if (!inGoa(e)) errors.push(`event ${e.id}: coordinates outside Goa`)
     if (e.placeId && !placeIds.has(e.placeId)) errors.push(`event ${e.id}: unknown place "${e.placeId}"`)
     const begins = Date.parse(e.start)
     const finishes = e.end ? Date.parse(e.end) : begins + 3 * 3_600_000 // an event with no end lasts 3 hours
