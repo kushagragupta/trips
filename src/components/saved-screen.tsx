@@ -2,7 +2,7 @@
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useState, type ReactNode } from 'react'
 import { CheckIcon } from '@phosphor-icons/react'
-import { AREAS, LISTS, getArea, getEvent, getPlace, listProgress } from '@/lib/data'
+import { AREAS, LISTS, getArea, getEvent, getPlace, listProgress, venueArea } from '@/lib/data'
 import { CATEGORY_LABEL } from '@/lib/labels'
 import { savedViews, type Kept } from '@/lib/saved'
 import type { GoaEvent, Place } from '@/lib/schema'
@@ -40,7 +40,7 @@ function Row({ entry: { item, mine }, left, grouped, tick }: { entry: Entry; lef
       href={`/goa/${place ? 'place' : 'event'}/${item.id}/`}
       title={titleOf(item)}
       left={left}
-      where={(place ? [area, CATEGORY_LABEL[item.category]] : [item.venueName, area]).filter(Boolean).join(', ')}
+      where={(place ? [area, CATEGORY_LABEL[item.category]] : [item.venueName, grouped ? undefined : venueArea(item)]).filter(Boolean).join(', ')}
       aside={
         tick ? (
           // Drawn from the tokens: the browser's own box is grey on grey in the dark theme. The label is its 44 pixel target,

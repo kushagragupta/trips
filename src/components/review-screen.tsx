@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { WarningIcon } from '@phosphor-icons/react'
-import { EVENTS, PLACES, getArea, getEvent, getPlace } from '@/lib/data'
+import { EVENTS, PLACES, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
 import { CATEGORY_LABEL, TIER_LABEL } from '@/lib/labels'
 import { needsReview, tierOneShare, type ReviewRow } from '@/lib/review'
 import { fmtDay } from '@/lib/time'
@@ -37,7 +37,7 @@ function Line({ row }: { row: ReviewRow }) {
             {row.name}
           </Link>
         </h3>
-        <p className="mt-1 text-sm leading-[1.35] font-bold">{(event ? [event.venueName, area] : [area]).filter(Boolean).join(', ')}</p>
+        <p className="mt-1 text-sm leading-[1.35] font-bold">{(event ? [event.venueName, venueArea(event)] : [area]).filter(Boolean).join(', ')}</p>
         <ul className="mt-1.5 text-sm leading-normal font-semibold">
           {row.reasons.map(reason => (
             <li key={reason}>{reason}</li>

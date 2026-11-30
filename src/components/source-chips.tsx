@@ -19,11 +19,13 @@ export function Chip({ href, className = '', children }: { href: string; classNa
 }
 
 /**
- * Where a claim came from, as small links set right beside it.
+ * Where a claim came from, as small links set right beside it: one chip for each kind of source, so two lists read
+ * "List", not "List List". Every mention is listed under Sources on the item's page.
  * Each chip follows a plain space, not a margin, so a chip that wraps starts flush with the text.
  */
 export function SourceChips({ mentions, max }: { mentions: Mention[]; max?: number }) {
-  return mentions.slice(0, max).map((m, i) => (
+  const kinds = mentions.filter((m, i) => mentions.findIndex(n => n.source === m.source) === i)
+  return kinds.slice(0, max).map((m, i) => (
     <Fragment key={i}>
       {' '}
       <Chip href={m.url}>{SOURCE_LABEL[m.source]}</Chip>

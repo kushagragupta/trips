@@ -40,6 +40,12 @@ export const getList = (id: string) => lists.get(id)
 export const getGuide = (id: string) => guides.get(id)
 export const placesIn = (category: Category) => PLACES.filter(p => p.category === category)
 
+/** An event's area, to follow its venue's name: left out when the venue already names it ("Gate No. 3, Vagator"). */
+export function venueArea(event: GoaEvent): string | undefined {
+  const area = getArea(event.area)?.name
+  return area && !event.venueName.toLowerCase().includes(area.toLowerCase()) ? area : undefined
+}
+
 /** The events overlapping a trip day, so a multi-day event is listed on each of its days. */
 export function eventsOnDay(list: GoaEvent[], day: string, meta: Meta): GoaEvent[] {
   const { from, to } = dayRange(day, meta)

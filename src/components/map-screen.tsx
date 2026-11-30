@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { RecordIcon, SquareIcon } from '@phosphor-icons/react'
-import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace } from '@/lib/data'
+import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
 import { haversineKm, travelMin } from '@/lib/geo'
 import { CATEGORY_LABEL, WHERE_LABEL } from '@/lib/labels'
 import type { GoaEvent, Place } from '@/lib/schema'
@@ -177,7 +177,7 @@ export function MapScreen() {
       <section aria-label="Picked on the map" className="border-t-[1.5px] border-ink bg-raised px-5">
         <div className="flex items-center justify-between gap-3 pt-2">
           <p className="min-w-0 text-sm leading-[1.3] font-bold">
-            <span className="block truncate">{('name' in picked ? [area, CATEGORY_LABEL[picked.category]] : [picked.venueName, area]).filter(Boolean).join(', ')}</span>
+            <span className="block truncate">{('name' in picked ? [area, CATEGORY_LABEL[picked.category]] : [picked.venueName, venueArea(picked)]).filter(Boolean).join(', ')}</span>
             {here > 1 ? <span className="block font-semibold">{here} here. Tap the pin again for the next.</span> : null}
           </p>
           <button type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => pick(null)}>

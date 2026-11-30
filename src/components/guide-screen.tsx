@@ -2,7 +2,7 @@
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useState } from 'react'
 import { ArrowUpRightIcon, CheckIcon, CopyIcon } from '@phosphor-icons/react'
-import { getArea, getEvent, getPlace } from '@/lib/data'
+import { getArea, getEvent, getPlace, venueArea } from '@/lib/data'
 import type { Guide } from '@/lib/schema'
 import { fmtDay } from '@/lib/time'
 import { BackButton, Unconfirmed } from './detail-parts'
@@ -18,7 +18,7 @@ function Destination() {
   const [said, setSaid] = useState('')
   const item = id ? (getPlace(id) ?? getEvent(id)) : undefined
   if (!item) return null
-  const text = ['name' in item ? item.name : item.venueName, getArea(item.area)?.name].filter(Boolean).join(', ')
+  const text = ('name' in item ? [item.name, getArea(item.area)?.name] : [item.venueName, venueArea(item)]).filter(Boolean).join(', ')
   const copy = () =>
     // The clipboard is missing outside https, and a browser may refuse it: then the name is selected whole by a long press.
     Promise.resolve()

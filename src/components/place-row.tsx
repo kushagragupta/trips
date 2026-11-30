@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { META, getArea } from '@/lib/data'
+import { META, getArea, venueArea } from '@/lib/data'
 import { TIER_LABEL } from '@/lib/labels'
 import type { GoaEvent, Mention, Place } from '@/lib/schema'
 import { toggleSaved } from '@/lib/store'
@@ -97,7 +97,7 @@ export function EventRow({ event, now }: { event: GoaEvent; now: Date | null }) 
       id={event.id}
       href={`/goa/event/${event.id}/`}
       title={event.title}
-      where={[event.venueName, getArea(event.area)?.name].filter(Boolean).join(', ')}
+      where={[event.venueName, venueArea(event)].filter(Boolean).join(', ')}
       why={event.why}
       mentions={announced(event)}
       left={

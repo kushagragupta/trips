@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { AREAS, EVENTS, PLACES, eventsOn, eventsOnDay, getEvent, getPlace, listProgress, placesIn } from './data'
+import { AREAS, EVENTS, PLACES, eventsOn, eventsOnDay, getEvent, getPlace, listProgress, placesIn, venueArea } from './data'
 import type { GoaEvent, Meta } from './schema'
 
 const meta: Meta = {
@@ -55,6 +55,10 @@ describe('data', () => {
     const events = [event('to-three', '2026-12-26T22:00', '2026-12-27T03:00'), event('from-three', '2026-12-27T03:00')]
     expect(on('2026-12-26', events)).toEqual(['to-three'])
     expect(on('2026-12-27', events)).toEqual(['from-three'])
+  })
+  it('names an event area only when its venue does not already', () => {
+    expect(venueArea(event('plain', '2026-12-26T22:00'))).toBe('Vagator')
+    expect(venueArea({ ...event('named', '2026-12-26T22:00'), venueName: 'Gate No. 3, vagator' })).toBeUndefined()
   })
   it('gives the first trip day the small hours before it', () => {
     expect(on('2026-12-20', [event('landing-night', '2026-12-20T01:00', '2026-12-20T02:00')])).toEqual(['landing-night'])

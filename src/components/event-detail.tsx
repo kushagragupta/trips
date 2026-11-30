@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { WarningIcon } from '@phosphor-icons/react'
-import { getArea, getPlace } from '@/lib/data'
+import { getPlace, venueArea } from '@/lib/data'
 import type { GoaEvent } from '@/lib/schema'
 import { fmtDay, fmtTime, goaClock, tripDay } from '@/lib/time'
 import { ActionBar } from './action-bar'
@@ -28,7 +28,7 @@ function span(event: GoaEvent): string {
 /** One event: when and where, how sure the date is, the actions, then why, who plays, the visitor's status and the proof. */
 export function EventDetail({ event }: { event: GoaEvent }) {
   const detail = useDetail(event)
-  const area = getArea(event.area)
+  const area = venueArea(event)
   const venue = event.placeId ? getPlace(event.placeId) : undefined
   const proof = announced(event)
   // Red is kept for a next step that can be trusted: a ticket for a confirmed event, or the way there once it is booked.
@@ -51,7 +51,7 @@ export function EventDetail({ event }: { event: GoaEvent }) {
           ) : (
             event.venueName
           )}
-          {area ? `, ${area.name}` : null}
+          {area ? `, ${area}` : null}
         </p>
       </DetailHeader>
 
