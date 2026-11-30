@@ -18,6 +18,8 @@ import { SelectField } from './trip-parts'
 const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
 const LINE = 'mt-1 text-sm leading-[1.35] font-semibold'
 const NOTE = 'py-3.5 text-base font-semibold'
+/** Edit and Add while another form is open: opening a second form would throw away what was typed in the first. */
+const HELD = 'disabled:border-line disabled:bg-transparent disabled:text-ink-2'
 
 const nights = (stay: Stay) => Math.round((Date.parse(stay.to) - Date.parse(stay.from)) / 86_400_000)
 /** Puts focus back on a control once the form or row that held it has gone. */
@@ -51,7 +53,7 @@ function Row({ id, big, small, title, actions, children }: { id: string; big: st
  * Edit and Remove for one row, with any links of its own before them. Remove asks first, in place:
  * the answer sits where the question was, and Keep is the one in focus.
  */
-function Actions({ what, row, onEdit, onRemove, children }: { what: string; row: string; onEdit(): void; onRemove(): void; children?: ReactNode }) {
+function Actions({ what, row, held, onEdit, onRemove, children }: { what: string; row: string; held: boolean; onEdit(): void; onRemove(): void; children?: ReactNode }) {
   // null until Remove has been tapped, then whether its question is showing.
   const [asking, setAsking] = useState<boolean | null>(null)
   return asking ? (
@@ -67,7 +69,7 @@ function Actions({ what, row, onEdit, onRemove, children }: { what: string; row:
   ) : (
     <div key="rest" className="flex flex-wrap gap-x-1.5 gap-y-2">
       {children}
-      <button type="button" id={`edit-${row}`} aria-describedby={row} className={`${PILL.sm} ${PILL.line}`} onClick={onEdit}>
+      <button type="button" id={`edit-${row}`} aria-describedby={row} disabled={held} className={`${PILL.sm} ${PILL.line} ${HELD}`} onClick={onEdit}>
         Edit
       </button>
       <button type="button" autoFocus={asking === false} aria-describedby={row} className={`${PILL.sm} ${PILL.line}`} onClick={() => setAsking(true)}>
@@ -150,6 +152,7 @@ export function TripScreen() {
                         <Actions
                           what="flight"
                           row={row}
+                          held={!!open}
                           onEdit={() => setOpen({ kind: 'flight', id: flight.id })}
                           onRemove={() => {
                             update(s => removeFlight(s, flight.id))
@@ -172,7 +175,13 @@ export function TripScreen() {
           // The first flight added is the way in, the next one the way out.
           <FlightForm dir={flights.some(f => f.dir === 'in') ? 'out' : 'in'} onClose={close('add-flight')} />
         ) : (
-          <button type="button" id="add-flight" className={`${PILL.lg} ${PILL.line} ${flights.length ? 'mt-3.5' : ''}`} onClick={() => setOpen({ kind: 'flight' })}>
+          <button
+            type="button"
+            id="add-flight"
+            disabled={!!open}
+            className={`${PILL.lg} ${PILL.line} ${HELD} ${flights.length ? 'mt-3.5' : ''}`}
+            onClick={() => setOpen({ kind: 'flight' })}
+          >
             Add flight
           </button>
         )}
@@ -199,6 +208,7 @@ export function TripScreen() {
                         <Actions
                           what="stay"
                           row={row}
+                          held={!!open}
                           onEdit={() => setOpen({ kind: 'stay', id: stay.id })}
                           onRemove={() => {
                             update(s => removeStay(s, stay.id))
@@ -235,7 +245,13 @@ export function TripScreen() {
           // A second stay starts the day the one before it ends.
           <StayForm from={lastOut} to={lastOut < end ? end : lastOut} onClose={close('add-stay')} />
         ) : (
-          <button type="button" id="add-stay" className={`${PILL.lg} ${PILL.line} ${stays.length ? 'mt-3.5' : ''}`} onClick={() => setOpen({ kind: 'stay' })}>
+          <button
+            type="button"
+            id="add-stay"
+            disabled={!!open}
+            className={`${PILL.lg} ${PILL.line} ${HELD} ${stays.length ? 'mt-3.5' : ''}`}
+            onClick={() => setOpen({ kind: 'stay' })}
+          >
             Add stay
           </button>
         )}
