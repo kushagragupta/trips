@@ -126,7 +126,10 @@ export function StatusControls({ item }: { item: Item }) {
         <span aria-hidden className="mt-px text-lg leading-none">
           <Mark state={markOf(mine)} />
         </span>
-        {facts.length ? facts.join('. ') : mine.saved ? 'Saved' : 'Not saved'}
+        <span>
+          {facts.length ? facts.join('. ') : mine.saved ? 'Saved' : 'Not saved'}
+          {mine.booking?.note ? <span className="mt-0.5 block text-sm leading-normal font-semibold">Note: {mine.booking.note}</span> : null}
+        </span>
       </p>
       <div className="mt-2.5 flex flex-wrap gap-x-1.5 gap-y-2">
         <button type="button" className={`${PILL.sm} ${mine.saved ? PILL.on : PILL.line}`} onClick={() => update(s => toggleSaved(s, item.id))}>

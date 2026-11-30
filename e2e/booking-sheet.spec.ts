@@ -41,3 +41,23 @@ test('when this tab cannot keep the booking to ask about later, the sheet says s
   await expect(sheet).toBeHidden()
   await expect(page.getByText('Booked Sat 26 Dec, 9:00 pm, 2 people')).toBeVisible()
 })
+
+test('a booking takes an optional note, shown under Your status', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-26T17:00:00+05:30'))
+  await page.goto('/goa/place/sample-dinner-assagao/')
+  await page.getByRole('button', { name: 'Mark booked' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Your booking' })
+  await sheet.getByLabel('Time').fill('19:00')
+  await sheet.getByLabel('Note').fill('Table 4, deposit paid')
+  await sheet.getByRole('button', { name: 'Save booking' }).click()
+  await expect(page.getByText('Booked Sat 26 Dec, 7:00 pm, 2 people')).toBeVisible()
+  await expect(page.getByText('Note: Table 4, deposit paid')).toBeVisible()
+
+  // Change opens with it, and an emptied note is not kept
+  await page.getByRole('button', { name: 'Change' }).click()
+  await expect(sheet.getByLabel('Note')).toHaveValue('Table 4, deposit paid')
+  await sheet.getByLabel('Note').fill('  ')
+  await sheet.getByRole('button', { name: 'Save booking' }).click()
+  await expect(page.getByText('Booked Sat 26 Dec, 7:00 pm, 2 people')).toBeVisible()
+  await expect(page.getByText(/^Note:/)).toHaveCount(0)
+})

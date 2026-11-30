@@ -11,7 +11,7 @@ import { update, useStore } from '@/lib/use-store'
 import { PILL } from './pill'
 
 type Props = { item: Place | GoaEvent; open: boolean; via: 'whatsapp' | 'manual'; onClose(): void }
-type Form = { date: string; time: string; people: string; name: string }
+type Form = { date: string; time: string; people: string; name: string; note: string }
 
 /**
  * The small sheet that asks when. `whatsapp` composes the message and opens the chat; `manual` records a booking made elsewhere.
@@ -48,6 +48,7 @@ export function defaults(item: Place | GoaEvent, state: UserState): Form {
     time: at?.slice(11, 16) ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
     people: String(booking?.partySize ?? state.profile.partySize),
     name: state.profile.name,
+    note: booking?.note ?? '',
   }
 }
 
@@ -93,7 +94,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
   const number = 'name' in item ? item.links.whatsapp : undefined
   const { start, end } = META.window
   const people = Number(form.people)
-  const errors = {
+  const errors: Partial<Record<keyof Form, string>> = {
     date: form.date >= start && form.date <= end ? '' : `Pick a date from ${fmtDay(start)} to ${fmtDay(end)}.`,
     time: /^\d\d:\d\d/.test(form.time) ? '' : 'Pick a time.',
     people: Number.isInteger(people) && people >= 1 ? '' : 'At least 1.',
@@ -107,7 +108,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
     name: key,
     value: form[key],
     onChange: (e: { target: { value: string } }) => setForm(f => ({ ...f, [key]: e.target.value })),
-    error: tried && key !== 'name' ? errors[key] : undefined,
+    error: tried ? errors[key] : undefined,
   })
 
   function submit(e: FormEvent<HTMLFormElement>) {
@@ -118,6 +119,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
       return
     }
     const name = form.name.trim()
+    const note = form.note.trim()
     const at = bookingAt(form.date, form.time.slice(0, 5))
     if (name !== state.profile.name || people !== state.profile.partySize) update(s => setProfile(s, { name, partySize: people }))
     if (opens && number && message) {
@@ -128,7 +130,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
         return
       }
     } else {
-      update(s => setBooking(s, item.id, { at, partySize: people }))
+      update(s => setBooking(s, item.id, { at, partySize: people, ...(note ? { note } : null) }))
     }
     dialog.current?.close()
   }
@@ -157,6 +159,11 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
           <Field label="People" type="number" inputMode="numeric" min={1} step={1} required {...field('people')} />
           <Field label="Name" type="text" autoComplete="name" enterKeyHint="done" {...field('name')} />
         </div>
+        {via === 'manual' ? (
+          <div className="mt-3.5">
+            <Field label="Note (optional)" type="text" maxLength={140} enterKeyHint="done" {...field('note')} />
+          </div>
+        ) : null}
 
         {via === 'whatsapp' ? (
           <div className="mt-4 border-t-[1.5px] border-line pt-3">
