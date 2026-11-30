@@ -11,9 +11,13 @@ async function main() {
   if (content) errors.push(...validateContent(content))
   if (content && args.includes('--no-sample')) {
     if (content.meta.sample) errors.push('meta.sample is true: sample data must not ship')
-    for (const id of [...content.places, ...content.events].map(x => x.id).filter(id => id.startsWith('sample-'))) {
-      errors.push(`${id}: sample entry must not ship`)
-    }
+    const leftovers = [
+      ...[...content.places, ...content.events].filter(x => x.id.startsWith('sample-')).map(x => x.id),
+      ...content.lists.filter(l => l.id.startsWith('sample-')).map(l => `list ${l.id}`),
+      ...content.watchlist.filter(w => w.handle.startsWith('sample')).map(w => `watchlist ${w.handle}`),
+      ...content.guides.filter(g => g.summary.startsWith('Sample')).map(g => `guide ${g.id}`),
+    ]
+    for (const what of leftovers) errors.push(`${what}: sample entry must not ship`)
   }
   if (content && !errors.length && args.includes('--links')) {
     const report = await checkLinks(content)
