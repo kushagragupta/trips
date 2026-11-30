@@ -250,6 +250,16 @@ Pills, confident and tappable.
 
 ### Tide-table row (signature)
 The unit of every list. The when column carries one large condensed figure (a clock time, a date, "Open", or a tier word) and small bold lines under it. The figure is red only on the lead row and only when it is a clock time. Beside it: the status mark, the item name as a link with a stretched hit area, a semibold why-line with source chips, and the actions.
+- **On Now and under the map** the why-line holds two lines and carries no chips, so three rows fit above the tab bar; the whole line and its sources are on the item's page. A pinned booking whose time to leave has passed says "Leave now" in red.
+- **Source chips** are one per kind of source ("List", "Reddit"), never the same label twice; every mention is listed under Sources on the page.
+- **Count-led lines** (lists, guides) hold their line under the title to two lines.
+- **Long lists are cut, not paged:** before the trip Now shows six book-ahead rows, then a full-width line pill, "Show N more", as the trip's own Now shows three.
+
+### Date strip
+The trip's days in one scrolling row: weekday, condensed day number, and the day's count in a chip, the chosen day filled with ink. On Explore it is held at the top of the screen with the day's heading and its hairline while that day's events scroll by, on the ground colour, so another day is one tap away; a day picked there starts from its first event.
+
+### Map pins
+The status marks, drawn on the map. With all of Goa in view they shrink to dots (4px, then 6px at town zoom) so four hundred places read as a coastline rather than a blot; from street zoom they are full size and carry the tick. The picked pin is always full size, and every pin keeps a 44px tap reach.
 
 ### Status mark
 One mark carries an item's state on its row, its map pin and its arc pin: a hollow circle (not saved), solid ink (saved), solid red (booked), a ticked circle (done), sized to the text beside it. On Now the lead row carries the lifeguard flag instead: a red band over a yellow band, still announcing the item's state to a screen reader.
