@@ -20,11 +20,14 @@ for (const file of fs.readdirSync(inDir).filter(f => f.endsWith('.jsonl')).sort(
       return
     }
     const r = EvidenceSchema.safeParse(raw)
-    if (r.success) lines.push(r.data)
-    else {
+    if (!r.success) {
       console.error(`${file}:${i + 1}: ${r.error.issues.map(x => `${x.path.join('.')}: ${x.message}`).join('; ')}`)
       bad++
-    }
+    } else if (`${r.data.category}.jsonl` !== file) {
+      // tiers are shared out per file, so a stray line would be ranked against the wrong category
+      console.error(`${file}:${i + 1}: category "${r.data.category}" does not match the file`)
+      bad++
+    } else lines.push(r.data)
   })
   const scored = scoreCandidates(lines)
   const tiers = assignTiers(scored)
