@@ -103,7 +103,23 @@ export function TripScreen() {
     if (!navigator.onLine) return setChecking('You are offline. Connect and try again.')
     setChecking('Checking for updates.')
     try {
-      await (await navigator.serviceWorker?.getRegistration())?.update()
+      const reg = await navigator.serviceWorker?.getRegistration()
+      // No worker: the page came from the server, so a reload is all it takes.
+      if (!reg) return window.location.reload()
+      await reg.update()
+      // Each build has its own worker, so a new one means new content. It may have been found already, and be waiting.
+      const next = reg.installing ?? reg.waiting
+      if (!next) return setChecking('No updates. You have the latest data.')
+      setChecking('Downloading the update.')
+      await new Promise<void>((done, fail) => {
+        const step = () => {
+          if (next.state === 'installed') next.postMessage({ type: 'skip' })
+          else if (next.state === 'activated') done()
+          else if (next.state === 'redundant') fail(new Error('The update did not install.'))
+        }
+        next.addEventListener('statechange', step)
+        step()
+      })
       window.location.reload()
     } catch {
       setChecking('Could not check for updates. Try again when you have signal.')

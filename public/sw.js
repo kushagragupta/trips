@@ -1,8 +1,21 @@
-// ponytail: cache-first for same-origin GETs with a background refresh, plus a warm-up list sent by the page.
-// No per-file versioning: bump CACHE to drop everything. Swap in a precaching library if finer control is needed.
-const CACHE = 'goa-v1'
+// ponytail: one cache per build, filled whole before its worker takes over, then served cache-first.
+// scripts/precache.mjs stamps a hash of the built files into CACHE, so any new build is a new worker.
+const CACHE = 'goa-dev'
 
-self.addEventListener('install', () => self.skipWaiting())
+// Every file the build lists, fresh from the server. One that fails fails the install, and the old build stays in use.
+self.addEventListener('install', event => {
+  event.waitUntil(
+    fetch('precache.json', { cache: 'no-cache' })
+      .then(res => res.json())
+      .then(urls => caches.open(CACHE).then(cache => cache.addAll(urls.map(url => new Request(url, { cache: 'no-cache' }))))),
+  )
+})
+
+// A new build waits, so an open page never loses the files it was built with. It takes over once the app is closed,
+// or at once when "Check for updates" asks, which then reloads the page.
+self.addEventListener('message', event => {
+  if (event.data?.type === 'skip') self.skipWaiting()
+})
 
 self.addEventListener('activate', event => {
   event.waitUntil(
@@ -13,31 +26,8 @@ self.addEventListener('activate', event => {
   )
 })
 
-self.addEventListener('message', event => {
-  if (event.data?.type !== 'warm') return
-  event.waitUntil(
-    caches.open(CACHE).then(async cache => {
-      for (const url of event.data.urls) {
-        if (!(await cache.match(url))) await cache.add(url).catch(() => {})
-      }
-    }),
-  )
-})
-
 self.addEventListener('fetch', event => {
   const req = event.request
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return
-  event.respondWith(
-    caches.open(CACHE).then(async cache => {
-      const hit = await cache.match(req, { ignoreSearch: true })
-      const fresh = fetch(req)
-        .then(res => {
-          if (res.ok) cache.put(req, res.clone())
-          return res
-        })
-        .catch(() => hit ?? Response.error())
-      if (hit) event.waitUntil(fresh.then(() => undefined))
-      return hit ?? fresh
-    }),
-  )
+  event.respondWith(caches.match(req, { cacheName: CACHE, ignoreSearch: true }).then(hit => hit ?? fetch(req)))
 })
