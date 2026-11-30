@@ -17,3 +17,27 @@ test('a time after midnight is saved on the night it belongs to', async ({ page 
   await expect(page.getByTestId('now-row').first()).toContainText('Sample Dinner House')
   await expect(page.getByTestId('now-row').first()).toContainText('Leave by')
 })
+
+test('when this tab cannot keep the booking to ask about later, the sheet says so and offers to save it', async ({ page, context }) => {
+  await context.route(/^https:\/\/wa\.me\//, route => route.fulfill({ body: '' }))
+  await page.clock.setFixedTime(new Date('2026-12-26T17:00:00+05:30'))
+  await page.addInitScript(() => {
+    const set = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key: string, value: string) {
+      if (this === window.sessionStorage && key === 'goa.pending') throw new DOMException('full', 'QuotaExceededError')
+      return set.call(this, key, value)
+    }
+  })
+  await page.goto('/goa/place/sample-dinner-assagao/')
+  await page.getByRole('button', { name: 'WhatsApp' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Book on WhatsApp' })
+  await sheet.getByLabel('Time').fill('21:00')
+  const popup = page.waitForEvent('popup')
+  await sheet.getByRole('button', { name: 'Open WhatsApp' }).click()
+  await (await popup).close()
+
+  await expect(sheet.getByRole('alert')).toContainText('could not keep this booking')
+  await sheet.getByRole('button', { name: 'Save booking' }).click()
+  await expect(sheet).toBeHidden()
+  await expect(page.getByText('Booked Sat 26 Dec, 9:00 pm, 2 people')).toBeVisible()
+})

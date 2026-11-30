@@ -82,6 +82,9 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
   const titleId = useId()
   const [form, setForm] = useState(() => defaults(item, state))
   const [tried, setTried] = useState(false)
+  // This tab refused to keep the booking, so "Mark as booked?" cannot come on the way back: the sheet saves it instead.
+  const [unkept, setUnkept] = useState(false)
+  const opens = via === 'whatsapp' && !unkept
 
   useEffect(() => {
     if (!dialog.current?.open) dialog.current?.showModal()
@@ -117,9 +120,13 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
     const name = form.name.trim()
     const at = bookingAt(form.date, form.time.slice(0, 5))
     if (name !== state.profile.name || people !== state.profile.partySize) update(s => setProfile(s, { name, partySize: people }))
-    if (via === 'whatsapp' && number && message) {
-      setPending({ id: item.id, at, partySize: people })
+    if (opens && number && message) {
+      const kept = setPending({ id: item.id, at, partySize: people })
       window.open(whatsappUrl(number, message), '_blank', 'noopener,noreferrer')
+      if (!kept) {
+        setUnkept(true) // the sheet stays open, with what was typed, to be saved once the venue confirms
+        return
+      }
     } else {
       update(s => setBooking(s, item.id, { at, partySize: people }))
     }
@@ -158,9 +165,16 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
           </div>
         ) : null}
 
+        {unkept ? (
+          <p role="alert" className="mt-4 flex gap-2 text-sm leading-[1.35] font-bold">
+            <WarningIcon aria-hidden size={18} weight="fill" className="shrink-0 text-go" />
+            This device could not keep this booking to ask about it later. Once the venue confirms, tap Save booking.
+          </p>
+        ) : null}
+
         <div className="mt-5 flex gap-2">
           <button type="submit" className={`${PILL.lg} ${PILL.go} flex-1`}>
-            {via === 'whatsapp' ? 'Open WhatsApp' : 'Save booking'}
+            {opens ? 'Open WhatsApp' : 'Save booking'}
           </button>
           <button type="button" className={`${PILL.lg} ${PILL.line}`} onClick={() => dialog.current?.close()}>
             Cancel
