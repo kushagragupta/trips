@@ -11,6 +11,7 @@
   --on-go: #ffffff;
   --sun: #ffc400; /* flag yellow: the sun and elapsed daylight only */
   --scrim: rgb(11 60 73 / 0.55); /* behind a sheet: deep sea, thinned */
+  --tiles: none; /* the map's tiles are drawn for daylight and shown as they come */
 }
 
 /* Dark --go is lighter than the sketch's #ff6b5e so red text also passes AA on --raised (4.6:1). */
@@ -25,6 +26,7 @@
   --on-go: #062a34;
   --sun: #ffc400;
   --scrim: rgb(1 16 21 / 0.72);
+  --tiles: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88); /* the same tiles, turned for the night */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -39,6 +41,7 @@
     --on-go: #062a34;
     --sun: #ffc400;
     --scrim: rgb(1 16 21 / 0.72);
+    --tiles: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88);
   }
 }
 
@@ -78,6 +81,35 @@ body {
     outline: 2px solid var(--ink);
     outline-offset: 2px;
   }
+}
+
+/*
+ * Leaflet's own surfaces, from the palette. Its sheet loads after this one and is not layered,
+ * so each rule here is anchored to :root to outrank it.
+ */
+:root .leaflet-container {
+  background: var(--raised);
+  font: inherit;
+  outline-offset: -2px;
+}
+
+:root .leaflet-tile-pane {
+  filter: var(--tiles);
+}
+
+:root .leaflet-container .leaflet-control-attribution {
+  background: var(--raised);
+  color: var(--ink);
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+:root .leaflet-container .leaflet-control-attribution a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {

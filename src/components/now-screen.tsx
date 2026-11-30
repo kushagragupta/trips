@@ -1,11 +1,11 @@
 'use client'
-import { useEffect, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
 import { bookAhead, rankNow, type Mode } from '@/lib/now'
 import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase, slotAt, sunFor, tripDay } from '@/lib/time'
-import { useClock, useWhere } from '@/lib/use-now'
+import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { PILL } from './action-bar'
 import { Empty } from './browse-parts'
@@ -15,24 +15,6 @@ import { Notices } from './notices'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
-
-/** True once the browser has refused location for this site. Only read after the visitor has asked for it. */
-function useLocationBlocked(asking: boolean) {
-  const [blocked, setBlocked] = useState(false)
-  useEffect(() => {
-    if (!asking) return
-    let live = true
-    navigator.permissions?.query({ name: 'geolocation' }).then(p => {
-      const read = () => live && setBlocked(p.state === 'denied')
-      read()
-      p.onchange = read
-    }, () => {})
-    return () => {
-      live = false
-    }
-  }, [asking])
-  return blocked
-}
 
 function Header({ line, children }: { line?: string; children?: ReactNode }) {
   return (

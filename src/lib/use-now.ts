@@ -19,6 +19,24 @@ export function useClock(): Date | null {
   return now
 }
 
+/** True once the browser has refused location for this site. Only read after the visitor has asked for it. */
+export function useLocationBlocked(asking: boolean) {
+  const [blocked, setBlocked] = useState(false)
+  useEffect(() => {
+    if (!asking) return
+    let live = true
+    navigator.permissions?.query({ name: 'geolocation' }).then(p => {
+      const read = () => live && setBlocked(p.state === 'denied')
+      read()
+      p.onchange = read
+    }, () => {})
+    return () => {
+      live = false
+    }
+  }, [asking])
+  return blocked
+}
+
 /**
  * Position for ranking: GPS when it is inside Goa, else the current stay, else Panjim.
  * Location is only requested once `ask` is true, or silently when permission was granted before.

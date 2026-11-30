@@ -1,0 +1,202 @@
+'use client'
+import 'leaflet/dist/leaflet.css'
+import type { CircleMarker, CircleMarkerOptions, LayerGroup, LeafletMouseEvent, Map as LeafletMap } from 'leaflet'
+import { useEffect, useRef, useState } from 'react'
+import { MinusIcon, PlusIcon } from '@phosphor-icons/react'
+import { GOA_BOX, type LatLng } from '@/lib/geo'
+import type { MarkState } from './mark'
+
+/** Where the tiles come from. The one place to change when another provider takes over. */
+export const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+
+export type Pin = LatLng & { id: string; state: MarkState }
+
+type Leaflet = typeof import('leaflet')
+type ShapeOptions = CircleMarkerOptions & { shape?: 'square' | 'tick' }
+
+/** What Leaflet's canvas renderer hands a path while it draws. The same across 1.x, but not in its published types. */
+type Drawn = {
+  options: ShapeOptions
+  _point: { x: number; y: number }
+  _radius: number
+  _empty(): boolean
+  _renderer: {
+    _ctx: CanvasRenderingContext2D
+    _drawing: boolean
+    _updateCircle(layer: Drawn): void
+    _fillStroke(ctx: CanvasRenderingContext2D, layer: Drawn): void
+  }
+}
+
+/** A circle marker that can also be drawn as a square (a stay) or carry a tick (done), on the same canvas as the rest. */
+function shapes(L: Leaflet) {
+  return L.CircleMarker.extend({
+    _updatePath(this: Drawn) {
+      const { _renderer: canvas, _point: at, _radius: r, options } = this
+      if (options.shape !== 'square') canvas._updateCircle(this)
+      if (!options.shape || !canvas._drawing || this._empty()) return
+      const ctx = canvas._ctx
+      ctx.beginPath()
+      if (options.shape === 'square') {
+        ctx.rect(at.x - r, at.y - r, r * 2, r * 2)
+        canvas._fillStroke(ctx, this)
+      } else {
+        // The tick takes the ring's colour and weight, which drawing the circle left set on the canvas.
+        ctx.moveTo(at.x - r * 0.42, at.y + r * 0.04)
+        ctx.lineTo(at.x - r * 0.12, at.y + r * 0.34)
+        ctx.lineTo(at.x + r * 0.44, at.y - r * 0.3)
+        ctx.stroke()
+      }
+    },
+  }) as unknown as new (at: LatLng, options: ShapeOptions) => CircleMarker
+}
+
+const GOA: [number, number][] = [[GOA_BOX.latMin, GOA_BOX.lngMin], [GOA_BOX.latMax, GOA_BOX.lngMax]]
+// Drawn in this order, so what the visitor has acted on is never hidden under what they have not.
+const RANK: Record<MarkState, number> = { none: 0, done: 1, saved: 2, booked: 3 }
+const REACH = 22 // pixels: a tap this close to a pin picks it, which makes each pin a 44 pixel target
+const STILL = { animate: false } // nothing on this screen moves on its own
+
+type Props = {
+  pins: Pin[]
+  homes: LatLng[]
+  me: LatLng | null
+  focus?: string
+  onPick(id: string): void
+  /** Whether the tiles are arriving: false when the first of them fails, or the map itself could not be fetched. */
+  onTiles(ok: boolean): void
+}
+
+/**
+ * The map. Every pin is the item's own mark, drawn on one canvas: hollow, solid, red or ticked.
+ * A stay is a square and the visitor is a ringed dot. The map is made once; pins are redrawn when they change.
+ */
+export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
+  const el = useRef<HTMLDivElement>(null)
+  const made = useRef<{ L: Leaflet; map: LeafletMap; layer: LayerGroup; Shape: ReturnType<typeof shapes> } | null>(null)
+  const drawn = useRef<string | null>(null) // the ids last drawn
+  const [ready, setReady] = useState(false)
+
+  useEffect(() => {
+    let live = true
+    let map: LeafletMap | undefined
+    let sizes: ResizeObserver | undefined
+    ;(async () => {
+      const L = (await import('leaflet')).default // Leaflet reads `window` as it loads, so it is fetched here
+      if (!live || !el.current) return
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      map = L.map(el.current, { preferCanvas: true, zoomControl: false, zoomAnimation: !calm, fadeAnimation: !calm, inertia: !calm }).fitBounds(GOA, STILL)
+      map.attributionControl.setPrefix(false)
+      let arrived = false
+      L.tileLayer(TILE_URL, { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' })
+        .on('tileload', () => {
+          arrived = true
+          onTiles(true)
+        })
+        // One tile lost on a map that is otherwise arriving is not worth taking the map away for.
+        .on('tileerror', () => arrived || onTiles(false))
+        .addTo(map)
+      // The row under the map opens and closes, and the map gives up or takes back that room.
+      sizes = new ResizeObserver(() => map?.invalidateSize())
+      sizes.observe(el.current)
+      made.current = { L, map, layer: L.layerGroup().addTo(map), Shape: shapes(L) }
+      setReady(true)
+    })().catch(() => onTiles(false))
+    return () => {
+      live = false
+      sizes?.disconnect()
+      map?.remove()
+      made.current = null
+    }
+  }, [onTiles])
+
+  useEffect(() => {
+    if (!made.current) return
+    const { L, map, layer, Shape } = made.current
+    // Read at each draw, so the pins follow the theme.
+    const css = getComputedStyle(document.documentElement)
+    const [ink, ground, go] = ['--ink', '--ground', '--go'].map(name => css.getPropertyValue(name).trim())
+    const base = { interactive: false, fillOpacity: 1, weight: 2.5, color: ink, fillColor: ground }
+
+    layer.clearLayers()
+    for (const home of homes) new Shape(home, { ...base, shape: 'square', radius: 8, color: ground, fillColor: ink }).addTo(layer)
+    for (const pin of [...pins].sort((a, b) => Number(a.id === focus) - Number(b.id === focus) || RANK[a.state] - RANK[b.state])) {
+      const solid = pin.state === 'saved' || pin.state === 'booked'
+      new Shape(pin, {
+        ...base,
+        shape: pin.state === 'done' ? 'tick' : undefined,
+        radius: pin.id === focus ? 13 : 9,
+        // A solid mark keeps a rim of the ground colour, so it stands clear of the map under it.
+        ...(solid ? { weight: 2, color: ground, fillColor: pin.state === 'booked' ? go : ink } : null),
+      }).addTo(layer)
+    }
+    if (me) {
+      L.circleMarker(me, { ...base, radius: 10 }).addTo(layer)
+      L.circleMarker(me, { ...base, radius: 4, stroke: false, fillColor: ink }).addTo(layer)
+    }
+
+    const ids = pins.map(p => p.id).join()
+    if (ids !== drawn.current) {
+      const first = drawn.current === null
+      drawn.current = ids
+      const target = first ? pins.find(p => p.id === focus) : undefined
+      if (target) map.setView(target, 15, STILL)
+      // A new set of pins is brought into view only when the visitor would otherwise be looking at none of them.
+      else if (pins.length && (first || !pins.some(p => map.getBounds().contains(p)))) {
+        map.fitBounds(L.latLngBounds(pins), { ...STILL, padding: [32, 32], maxZoom: 15 })
+      }
+    }
+
+    // Leaflet's own hit test takes the pin drawn last, not the nearest, so taps are settled here.
+    const tap = (e: LeafletMouseEvent) => {
+      const near = pins
+        .map(p => ({ id: p.id, px: map.latLngToContainerPoint(p).distanceTo(e.containerPoint) }))
+        .filter(p => p.px <= REACH)
+        .sort((a, b) => a.px - b.px)
+      if (!near.length) return
+      // Pins on the same spot: a tap on the one already picked moves to the next of them.
+      const stack = near.filter(p => p.px - near[0].px < 4)
+      onPick(stack[(stack.findIndex(p => p.id === focus) + 1) % stack.length].id)
+    }
+    map.on('click', tap)
+    return () => {
+      map.off('click', tap)
+    }
+  }, [ready, pins, homes, me, focus, onPick])
+
+  const target = pins.find(p => p.id === focus)
+  const [lat, lng] = [target?.lat, target?.lng]
+  useEffect(() => {
+    if (lat !== undefined && lng !== undefined) made.current?.map.panTo([lat, lng], STILL)
+  }, [ready, lat, lng])
+
+  return (
+    <div className="relative isolate flex-1 bg-raised">
+      <div
+        ref={el}
+        role="region"
+        aria-label="Map. Arrow keys move it. The same places are listed in Explore."
+        className="absolute inset-0 z-0"
+      />
+      {ready ? (
+        <div className="absolute right-3 bottom-9 z-10 flex flex-col overflow-hidden rounded-full border-[1.5px] border-ink bg-raised">
+          <button type="button" aria-label="Zoom in" className="grid size-11 place-items-center -outline-offset-2 hover:bg-ink/5 active:bg-ink/10" onClick={() => made.current?.map.zoomIn()}>
+            <PlusIcon aria-hidden size={18} weight="bold" />
+          </button>
+          <button
+            type="button"
+            aria-label="Zoom out"
+            className="grid size-11 place-items-center border-t-[1.5px] border-ink -outline-offset-2 hover:bg-ink/5 active:bg-ink/10"
+            onClick={() => made.current?.map.zoomOut()}
+          >
+            <MinusIcon aria-hidden size={18} weight="bold" />
+          </button>
+        </div>
+      ) : (
+        <p role="status" className="absolute inset-0 grid place-items-center text-sm font-semibold">
+          Loading the map
+        </p>
+      )}
+    </div>
+  )
+}

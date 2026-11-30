@@ -82,8 +82,8 @@ export function WhenColumn({ row, item, mine, now, lead }: { row: Row; item: Pla
   )
 }
 
-/** One item as a tide-table line: when on the left, then the mark, the name, why, and what can be done about it. */
-export function ItemRow({ row, now, lead }: { row: Row; now: Date; lead?: boolean }) {
+/** One item as a tide-table line: when on the left, then the mark, the name, why, and what can be done about it. `onMap`: shown under the map. */
+export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?: boolean; onMap?: boolean }) {
   const mine = useStore().items[row.id] ?? {}
   const item = row.kind === 'place' ? getPlace(row.id) : getEvent(row.id)
   if (!item) return null
@@ -118,7 +118,7 @@ export function ItemRow({ row, now, lead }: { row: Row; now: Date; lead?: boolea
         {row.pinned && row.leaveBy ? <p className="mt-1 text-sm font-bold">Leave by {fmtTime(new Date(row.leaveBy))}</p> : null}
       </div>
       <div className="col-span-2 mt-3">
-        <ActionBar item={item} primary={primary} withStatus />
+        <ActionBar item={item} primary={primary} withStatus onMap={onMap} />
       </div>
       <BookedPrompt item={item} />
     </article>

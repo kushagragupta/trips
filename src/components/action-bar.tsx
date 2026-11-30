@@ -21,8 +21,9 @@ type Action = { key: string; label: string; href?: string; out?: boolean; books?
  * With `primary` that action leads, larger and in red, falling back to Directions when its link is missing.
  * WhatsApp opens the booking sheet first; Book and Tickets leave a note so the visitor is asked "Mark as booked?" on return.
  * `withStatus` adds Save and Done; pages that show status controls of their own leave it off.
+ * `onMap` leaves out Map: the row is already on it.
  */
-export function ActionBar({ item, primary, withStatus }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean }) {
+export function ActionBar({ item, primary, withStatus, onMap }: { item: Place | GoaEvent; primary?: Primary; withStatus?: boolean; onMap?: boolean }) {
   const mine = useStore().items[item.id]
   const [sheet, setSheet] = useState(false)
   const place = 'name' in item ? item : null
@@ -35,7 +36,7 @@ export function ActionBar({ item, primary, withStatus }: { item: Place | GoaEven
     { key: 'directions', label: 'Directions', href: directionsUrl(item), out: true },
     { key: 'call', label: 'Call', href: place?.links.phone && telUrl(place.links.phone) },
     { key: 'cab', label: 'Cab', href: getGuide('getting-around') && '/goa/guides/getting-around/' },
-    { key: 'map', label: 'Map', href: mapPath(item.id) },
+    { key: 'map', label: 'Map', href: onMap ? undefined : mapPath(item.id) },
   ]
   const all = every.filter(a => a.href || a.sheet)
   const lead = primary && (all.find(a => a.key === primary) ?? all.find(a => a.key === 'directions'))
