@@ -3,14 +3,14 @@ import { ArrowUpRightIcon } from '@phosphor-icons/react/dist/ssr'
 import { SOURCE_LABEL } from '@/lib/labels'
 import type { Mention } from '@/lib/schema'
 
-/** One small outbound link. The tap area is taller than the chip. */
+/** One small outbound link. The tap area is taller than the chip, and at least 44 pixels wide even when the chip reads only "X". */
 export function Chip({ href, className = '', children }: { href: string; className?: string; children: ReactNode }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`relative inline-flex h-5 items-center gap-0.5 rounded-full bg-ink/10 px-2 align-middle text-[0.78125rem] leading-none font-bold whitespace-nowrap after:absolute after:-inset-x-0.5 after:-inset-y-3 hover:bg-ink/20 active:bg-ink/25 ${className}`}
+      className={`relative inline-flex h-5 items-center gap-0.5 rounded-full bg-ink/10 px-2 align-middle text-[0.78125rem] leading-none font-bold whitespace-nowrap after:absolute after:inset-x-[min(-0.125rem,50%_-_1.375rem)] after:-inset-y-3 hover:bg-ink/20 active:bg-ink/25 ${className}`}
     >
       {children}
       <ArrowUpRightIcon aria-hidden size={11} weight="bold" />

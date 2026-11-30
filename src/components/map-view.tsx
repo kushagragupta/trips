@@ -56,6 +56,7 @@ const GOA: [number, number][] = [[GOA_BOX.latMin, GOA_BOX.lngMin], [GOA_BOX.latM
 const RANK: Record<MarkState, number> = { none: 0, done: 1, saved: 2, booked: 3 }
 const REACH = 22 // pixels: a tap this close to a pin picks it, which makes each pin a 44 pixel target
 const STILL = { animate: false } // nothing on this screen moves on its own
+const CREDIT = 'relative after:absolute after:-inset-x-1 after:-top-7 after:-bottom-1'
 
 type Props = {
   pins: Pin[]
@@ -88,7 +89,10 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
       map = L.map(el.current, { preferCanvas: true, zoomControl: false, zoomAnimation: !calm, fadeAnimation: !calm, inertia: !calm }).fitBounds(GOA, STILL)
       map.attributionControl.setPrefix(false)
       let arrived = false
-      L.tileLayer(TILE_URL, { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' })
+      // The credit opens beside the app, not in place of it, and its tap area rises over the map to 44 pixels: the map's
+      // edge clips anything below it.
+      const credit = `<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" class="${CREDIT}">OpenStreetMap</a>`
+      L.tileLayer(TILE_URL, { maxZoom: 19, attribution: `&copy; ${credit} contributors` })
         .on('tileload', () => {
           arrived = true
           onTiles(true)
