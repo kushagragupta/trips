@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import {
-  EMPTY, KEY, currentStay, load, migrate, save, setBooking, setDone, setProfile, toggleSaved, upsertStay, removeStay,
-  type Stay,
+  EMPTY, KEY, currentStay, load, migrate, removeFlight, removeStay, save, setBooking, setDone, setProfile, setTheme,
+  toggleSaved, upsertFlight, upsertStay,
+  type Flight, type Stay, type UserState,
 } from './store'
 
 const memory = (initial: Record<string, string> = {}) => {
@@ -9,6 +10,11 @@ const memory = (initial: Record<string, string> = {}) => {
   return { data, getItem: (k: string) => data[k] ?? null, setItem: (k: string, v: string) => { data[k] = v } }
 }
 const stay = (over: Partial<Stay>): Stay => ({ id: 's1', name: 'Stay', address: 'Addr', from: '2026-12-20', to: '2026-12-27', ...over })
+const flight = (over: Partial<Flight>): Flight => ({ id: 'f1', dir: 'in', airport: 'GOX', number: 'AI 1', date: '2026-12-20', time: '00:40', ...over })
+const deepFreeze = <T>(x: T): T => {
+  if (x && typeof x === 'object') Object.values(Object.freeze(x)).forEach(deepFreeze)
+  return x
+}
 
 describe('store', () => {
   it('loads the empty state from nothing, from junk and from an unknown version', () => {
@@ -51,6 +57,40 @@ describe('store', () => {
     expect(s.items.a).toEqual({ saved: true, booking: { at: '2026-12-26T21:00:00+05:30', partySize: 4 }, done: '2026-12-26' })
     s = setBooking(setDone(s, 'a', null), 'a', null)
     expect(s.items.a).toEqual({ saved: true })
+  })
+  it('never writes to the state it is given', () => {
+    const booking = { at: '2026-12-26T21:00:00+05:30', partySize: 4 }
+    const s: UserState = deepFreeze({
+      v: 1, profile: { name: 'Sam', partySize: 2 }, theme: 'dark',
+      stays: [stay({}), stay({ id: 's2', from: '2026-12-27', to: '2027-01-03' })],
+      flights: [flight({}), flight({ id: 'f2', dir: 'out', date: '2027-01-03' })],
+      items: { a: { saved: true, done: '2026-12-25', booking }, b: { saved: true } },
+    })
+    const before = JSON.stringify(s)
+    const updates: Record<string, () => UserState> = {
+      saveNew: () => toggleSaved(s, 'c'),
+      unsave: () => toggleSaved(s, 'a'),
+      unsaveLast: () => toggleSaved(s, 'b'),
+      done: () => setDone(s, 'b', '2026-12-26'),
+      undone: () => setDone(s, 'a', null),
+      book: () => setBooking(s, 'b', deepFreeze({ ...booking })),
+      unbook: () => setBooking(s, 'a', null),
+      editStay: () => upsertStay(s, deepFreeze(stay({ name: 'Renamed' }))),
+      addStay: () => upsertStay(s, deepFreeze(stay({ id: 's3' }))),
+      removeStay: () => removeStay(s, 's1'),
+      editFlight: () => upsertFlight(s, deepFreeze(flight({ number: 'AI 2' }))),
+      addFlight: () => upsertFlight(s, deepFreeze(flight({ id: 'f3' }))),
+      removeFlight: () => removeFlight(s, 'f1'),
+      profile: () => setProfile(s, deepFreeze({ name: 'Alex', partySize: 3 })),
+      theme: () => setTheme(s, 'light'),
+    }
+    for (const [name, update] of Object.entries(updates)) {
+      expect(update, name).not.toThrow()
+      expect(update(), name).not.toEqual(s)
+    }
+    expect(() => currentStay(s, '2026-12-27')).not.toThrow()
+    expect(() => migrate(s)).not.toThrow()
+    expect(JSON.stringify(s)).toBe(before)
   })
   it('picks the stay being checked into on a changeover day, whatever order they were added in', () => {
     const first = stay({})
