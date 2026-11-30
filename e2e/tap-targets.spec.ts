@@ -41,3 +41,25 @@ test('the map credit opens in a new tab and is 44 pixels to the finger', async (
   expect(across).toBeGreaterThanOrEqual(44)
   expect(down).toBeGreaterThanOrEqual(44)
 })
+
+test('the map credit takes no taps from the map beyond its own pill', async ({ page }) => {
+  const tile = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64')
+  await page.route('https://tile.openstreetmap.org/**', route => route.fulfill({ contentType: 'image/png', body: tile }))
+  await page.goto('/goa/map/')
+  const credit = page.getByRole('link', { name: 'OpenStreetMap' })
+  await expect(credit).toBeVisible()
+  // A pin drawn just over the credit must still be picked: points above what is drawn there, past the few pixels any
+  // pill's hit area adds (36 pixels to the eye, 44 to the finger), belong to the map.
+  const stolen = await credit.evaluate(el => {
+    const drawn = el.closest('.leaflet-control')!.getBoundingClientRect()
+    const link = el.getBoundingClientRect()
+    const x = link.left + link.width / 2
+    const taken: number[] = []
+    for (let up = 6; up <= 40; up++) {
+      const at = document.elementFromPoint(x, drawn.top - up)
+      if (at && el.contains(at)) taken.push(up)
+    }
+    return taken
+  })
+  expect(stolen).toEqual([])
+})

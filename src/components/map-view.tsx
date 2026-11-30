@@ -56,7 +56,6 @@ const GOA: [number, number][] = [[GOA_BOX.latMin, GOA_BOX.lngMin], [GOA_BOX.latM
 const RANK: Record<MarkState, number> = { none: 0, done: 1, saved: 2, booked: 3 }
 const REACH = 22 // pixels: a tap this close to a pin picks it, which makes each pin a 44 pixel target
 const STILL = { animate: false } // nothing on this screen moves on its own
-const CREDIT = 'relative after:absolute after:-inset-x-1 after:-top-7 after:-bottom-1'
 
 type Props = {
   pins: Pin[]
@@ -87,11 +86,10 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
       if (!live || !el.current) return
       const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       map = L.map(el.current, { preferCanvas: true, zoomControl: false, zoomAnimation: !calm, fadeAnimation: !calm, inertia: !calm }).fitBounds(GOA, STILL)
-      map.attributionControl.setPrefix(false)
+      // The credit is a pill (globals.css) in the corner the zoom buttons leave free, and opens beside the app, not in place of it.
+      map.attributionControl.setPrefix(false).setPosition('bottomleft')
       let arrived = false
-      // The credit opens beside the app, not in place of it, and its tap area rises over the map to 44 pixels: the map's
-      // edge clips anything below it.
-      const credit = `<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" class="${CREDIT}">OpenStreetMap</a>`
+      const credit = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>'
       L.tileLayer(TILE_URL, { maxZoom: 19, attribution: `&copy; ${credit} contributors` })
         .on('tileload', () => {
           arrived = true
@@ -183,7 +181,7 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
         className="absolute inset-0 z-0"
       />
       {ready ? (
-        <div className="absolute right-3 bottom-9 z-10 flex flex-col overflow-hidden rounded-full border-[1.5px] border-ink bg-raised">
+        <div className="absolute right-3 bottom-3 z-10 flex flex-col overflow-hidden rounded-full border-[1.5px] border-ink bg-raised">
           <button type="button" aria-label="Zoom in" className="grid size-11 place-items-center -outline-offset-2 hover:bg-ink/5 active:bg-ink/10" onClick={() => made.current?.map.zoomIn()}>
             <PlusIcon aria-hidden size={18} weight="bold" />
           </button>
