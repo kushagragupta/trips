@@ -23,6 +23,20 @@ export function addDays(date: string, n: number): string {
   return d.toISOString().slice(0, 10)
 }
 
+/** A trip day as epoch ms [from, to): 03:00 to 03:00, except the first trip day, which starts at midnight. */
+export function dayRange(day: string, meta: Meta): { from: number; to: number } {
+  return {
+    from: goaInstant(day, day === meta.window.start ? '00:00' : '03:00').getTime(),
+    to: goaInstant(addDays(day, 1), '03:00').getTime(),
+  }
+}
+
+/** An event's stretch as epoch ms. With no end it is taken to last 3 hours. */
+export function eventSpan(e: { start: string; end?: string }): { start: number; end: number } {
+  const start = Date.parse(e.start)
+  return { start, end: e.end ? Date.parse(e.end) : start + 3 * 3_600_000 }
+}
+
 export const toMin = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5))
 
 export function fmtMin(min: number): string {
@@ -42,15 +56,18 @@ export function fmtDay(date: string): string {
   return `${DOW[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`
 }
 
+/** During runs from midnight on the first day (a flight can land in the small hours) until 03:00 after the last. */
 export function phase(d: Date, meta: Meta): 'before' | 'during' | 'after' {
-  const day = tripDay(d)
-  if (day < meta.window.start) return 'before'
-  if (day > meta.window.end) return 'after'
+  const t = d.getTime()
+  if (t < dayRange(meta.window.start, meta).from) return 'before'
+  if (t >= dayRange(meta.window.end, meta).to) return 'after'
   return 'during'
 }
 
 /** Sunrise and sunset in minutes for a trip day. Outside the table, the nearest row is used. */
 export function sunFor(day: string, meta: Meta): { sunrise: number; sunset: number } {
+  // The validator forbids an empty table; if one ever ships, mid-trip Panjim times beat a crash.
+  if (!meta.sun.length) return { sunrise: toMin('07:00'), sunset: toMin('18:10') }
   const row = meta.sun.find(r => r.date === day) ?? (day < meta.sun[0].date ? meta.sun[0] : meta.sun[meta.sun.length - 1])
   return { sunrise: toMin(row.sunrise), sunset: toMin(row.sunset) }
 }
@@ -95,6 +112,9 @@ export function openState(hours: Hours | null, d: Date): OpenState {
     const close = toMin(c) <= open ? toMin(c) + 1440 : toMin(c)
     if (m >= open && m < close) return 'open'
     if (open > m && open - m <= 45) soon = true
+  }
+  for (const [o] of day(dow + 1)) {
+    if (toMin(o) + 1440 - m <= 45) soon = true // tomorrow's range, opening just after midnight
   }
   return soon ? 'soon' : 'closed'
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { fmtDay, fmtMin, goaClock, goaInstant, openState, phase, slotAt, tripDay } from './time'
+import { dayRange, eventSpan, fmtDay, fmtMin, goaClock, goaInstant, openState, phase, slotAt, sunFor, tripDay } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -46,6 +46,32 @@ describe('time', () => {
     expect(openState(hours, at('17:30'))).toBe('soon')
     expect(openState(hours, at('12:00'))).toBe('closed')
     expect(openState(null, at('12:00'))).toBe('unknown')
+  })
+  it('runs the trip from midnight on the first day until 03:00 after the last', () => {
+    expect(phase(at('23:59', '2026-12-19'), meta)).toBe('before')
+    expect(phase(at('00:00', '2026-12-20'), meta)).toBe('during')
+    expect(phase(at('02:59', '2027-01-04'), meta)).toBe('during')
+    expect(phase(at('03:00', '2027-01-04'), meta)).toBe('after')
+  })
+  it('gives a trip day its 03:00 to 03:00 range, and the first day its small hours too', () => {
+    expect(dayRange('2026-12-26', meta)).toEqual({ from: at('03:00').getTime(), to: at('03:00', '2026-12-27').getTime() })
+    expect(dayRange('2026-12-20', meta)).toEqual({ from: at('00:00', '2026-12-20').getTime(), to: at('03:00', '2026-12-21').getTime() })
+  })
+  it('takes an event with no end to last 3 hours', () => {
+    const start = '2026-12-26T22:30:00+05:30'
+    expect(eventSpan({ start })).toEqual({ start: at('22:30').getTime(), end: at('01:30', '2026-12-27').getTime() })
+    expect(eventSpan({ start, end: '2026-12-27T05:00:00+05:30' })).toEqual({ start: at('22:30').getTime(), end: at('05:00', '2026-12-27').getTime() })
+  })
+  it('survives an empty sun table with fixed times', () => {
+    const bare = { ...meta, sun: [] }
+    expect(sunFor('2026-12-26', bare)).toEqual({ sunrise: 7 * 60, sunset: 18 * 60 + 10 })
+    expect(slotAt(at('12:00'), bare).current).toBe('day')
+  })
+  it('sees a range that opens just after midnight as opening soon', () => {
+    const sunday = week({ '0': [['00:00', '04:00']] })
+    expect(openState(sunday, at('23:30'))).toBe('soon') // Saturday 26 Dec, 30 minutes before
+    expect(openState(sunday, at('23:15'))).toBe('soon') // 45 minutes before
+    expect(openState(sunday, at('23:14'))).toBe('closed') // 46 minutes before
   })
   it('formats times and days plainly', () => {
     expect(fmtMin(18 * 60 + 11)).toBe('6:11 pm')
