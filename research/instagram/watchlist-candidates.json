@@ -1,0 +1,468 @@
+[
+  {
+    "handle": "whatsupgoa.official",
+    "kind": "listing",
+    "name": "What's Up Goa",
+    "priority": 1,
+    "foundAt": "https://www.whatsupgoa.com/",
+    "note": "Goa guide running since 2010 with a month-by-month events calendar; the site footer links this account."
+  },
+  {
+    "handle": "goa",
+    "kind": "listing",
+    "name": "Goa.me",
+    "priority": 1,
+    "foundAt": "https://www.goa.me/post/goa-music-festivals-december-2026",
+    "note": "Goa.me publishes fortnightly what's-on posts and a December 2026 festival guide; its site header links instagram.com/goa."
+  },
+  {
+    "handle": "ravist.in",
+    "kind": "listing",
+    "name": "ravist",
+    "priority": 1,
+    "foundAt": "https://ravist.in/goa",
+    "note": "Electronic-music listing covering Goa plus three other cities; had about 45 dated Goa events between 18 Dec and 3 Jan when checked."
+  },
+  {
+    "handle": "partyhunt",
+    "kind": "listing",
+    "name": "PartyHunt",
+    "priority": 1,
+    "foundAt": "https://partyhunt.com/",
+    "note": "Ticket seller for House of Chapora, Ocean Pirates, DPedro, Salud and Twice in Nature nights in the window."
+  },
+  {
+    "handle": "madvibes_official",
+    "kind": "listing",
+    "name": "Madvibes",
+    "priority": 1,
+    "foundAt": "https://www.pixnoy.com/profile/madvibes_official/",
+    "note": "Psytrance ticket shop selling Hilltop NYE, SeptOM and DPedro events. Handle seen only as a search-result title for a profile mirror (not opened); Madvibes' own site shows no Instagram link."
+  },
+  {
+    "handle": "southgoalife",
+    "kind": "listing",
+    "name": "South Goa Life",
+    "priority": 1,
+    "foundAt": "https://southgoalife.in/events/",
+    "note": "South Goa event calendar (Palolem, Agonda, Patnem) with event pages updated late Nov 2026."
+  },
+  {
+    "handle": "whatshappening365_goa",
+    "kind": "listing",
+    "name": "WhatsHappening365 Goa",
+    "priority": 1,
+    "foundAt": "https://docentpro.com/featured/goas-newest-cafes-bars-and-patisseries_76268312-6073-4884-bebd-dc7d2859f9de",
+    "note": "Goa round-up account (markets, bars, new openings). Seen in web-search extracts only; the cited page blocked a direct fetch, so treat as unconfirmed."
+  },
+  {
+    "handle": "nichoexperience",
+    "kind": "promoter",
+    "name": "Nicho Experience",
+    "priority": 1,
+    "foundAt": "https://nichoexperience.com/Zamna-in-goa",
+    "note": "Promoter behind the Gate No 3 Vagator run: BLOND:ISH 28 Dec, Korolova 29 Dec, Omiki 30 Dec, Massano NYE, Zamna 2-3 Jan. No handle found for the venue itself."
+  },
+  {
+    "handle": "homefestival.in",
+    "kind": "promoter",
+    "name": "HOME Festival",
+    "priority": 1,
+    "foundAt": "https://www.news18.com/movies/music/arijit-singh-karan-aujla-to-headline-new-goa-festival-home-this-december-deets-inside-ws-kl-10403650.html",
+    "note": "Two-day festival at Vagator Hills, 29-30 Dec 2026. Handle appears in an embedded-post credit in the article text returned by search."
+  },
+  {
+    "handle": "anamcarafestival",
+    "kind": "promoter",
+    "name": "Anam Cara Festival",
+    "priority": 1,
+    "foundAt": "https://anamcarafestival.com/",
+    "note": "Goa trance festival listed for 24-26 Dec 2026 in Vagator; own site links this account."
+  },
+  {
+    "handle": "septomgathering",
+    "kind": "promoter",
+    "name": "SeptOM Festival",
+    "priority": 1,
+    "foundAt": "https://www.technoairlines.com/festival/septom-festival-vagator-goa-india-2026",
+    "note": "Psytrance festival at Hilltop, 27-29 Dec 2026 (one listing says 26-28)."
+  },
+  {
+    "handle": "satellitebeachside",
+    "kind": "promoter",
+    "name": "Satellite Beachside",
+    "priority": 1,
+    "foundAt": "https://starngage.com/plus/en-us/brands/instagram/satellitebeachside",
+    "note": "Tenth-anniversary edition on 2-3 Jan 2027; Thalassa Beach lists it at Ashwem, ravist lists an Anjuna site. Handle seen as a search-result title for an analytics page (not opened)."
+  },
+  {
+    "handle": "thegoacollectivebazaar",
+    "kind": "promoter",
+    "name": "The Goa Collective Bazaar",
+    "priority": 1,
+    "foundAt": "https://lbb.in/delhi/flea-markets-in-goa-25b8c8",
+    "note": "Friday night market at Hilltop, Vagator, usually late Nov to April; 2026-27 dates not confirmed on the web.",
+    "evidenceKey": "goa-collective-bazaar",
+    "category": "party"
+  },
+  {
+    "handle": "serendipityartsfestival",
+    "kind": "promoter",
+    "name": "Serendipity Arts Festival",
+    "priority": 1,
+    "foundAt": "https://archive2025.serendipityartsfestival.com/faqs",
+    "note": "Panjim arts festival, 13-20 Dec 2026; only its last day overlaps the trip.",
+    "evidenceKey": "serendipity-arts-festival",
+    "category": "culture"
+  },
+  {
+    "handle": "hilltopgoa",
+    "kind": "venue",
+    "name": "Hilltop, Vagator",
+    "priority": 1,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Enter The Void NYE gathering 30 Dec-1 Jan, SeptOM 27-29 Dec and a Christmas Eve night are on sale. Was shut for two months in early 2026 over noise rules.",
+    "evidenceKey": "hilltop-vagator",
+    "category": "party"
+  },
+  {
+    "handle": "thalassabeachgoa",
+    "kind": "venue",
+    "name": "Thalassa Beach Boutique Resort, Ashwem",
+    "priority": 1,
+    "foundAt": "https://thalassabeachgoa.com/blog/goa-events-202627-a-season-to-remember-at-thalassa-beach-boutique-resort",
+    "note": "Its season post lists Outer Space Festival 28 Dec, Anjunadeep Open Air 31 Dec and Satellite Beachside 2-3 Jan. Separate account from the Siolim taverna.",
+    "evidenceKey": "thalassa-ashwem",
+    "category": "party"
+  },
+  {
+    "handle": "houseofchapora",
+    "kind": "venue",
+    "name": "House of Chapora",
+    "priority": 1,
+    "foundAt": "https://www.houseofchapora.co.in/",
+    "note": "Psytrance club with ticketed nights on 25, 26, 27, 30, 31 Dec and 1 Jan.",
+    "evidenceKey": "house-of-chapora",
+    "category": "party"
+  },
+  {
+    "handle": "oceanpiratescafe",
+    "kind": "venue",
+    "name": "Ocean Pirates Cafe, Anjuna",
+    "priority": 1,
+    "foundAt": "https://www.whatsupgoa.com/place/ocean-pirates-cafe",
+    "note": "Anjuna psy venue: full-moon night 23 Dec, Christmas night 25 Dec, NYE gathering 31 Dec.",
+    "evidenceKey": "ocean-pirate-cafe",
+    "category": "party"
+  },
+  {
+    "handle": "rrovgoa",
+    "kind": "venue",
+    "name": "RROV, Anjuna/Vagator",
+    "priority": 1,
+    "foundAt": "https://www.dizko.app/rrov-goa",
+    "note": "Club with Joris Voorn 28 Dec, Goom Gum 30 Dec and an Innellea NYE listed.",
+    "evidenceKey": "rrov",
+    "category": "party"
+  },
+  {
+    "handle": "dynamo.goa",
+    "kind": "venue",
+    "name": "Dynamo, Vagator",
+    "priority": 1,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Open-air techno venue with dated nights on 18 Dec (Krank weekender), 25 Dec and 3 Jan.",
+    "evidenceKey": "dynamo",
+    "category": "party"
+  },
+  {
+    "handle": "saludgoa",
+    "kind": "venue",
+    "name": "Salud, Vagator",
+    "priority": 1,
+    "foundAt": "https://dutchculture.nl/en/organisation/salud-goa",
+    "note": "HEYA! Christmas edition listed for 25-27 Dec. Was ordered shut for two months in early 2026; now selling nights again.",
+    "evidenceKey": "salud",
+    "category": "party"
+  },
+  {
+    "handle": "echo.goa",
+    "kind": "venue",
+    "name": "Echo Arena, Vagator",
+    "priority": 1,
+    "foundAt": "https://www.whatshot.in/videos/eco-music-festival-goa-2023-w-1079",
+    "note": "Large Vagator arena; Hugel India tour stop listed for 27 Dec 2026. Source page is from 2023."
+  },
+  {
+    "handle": "budxloft",
+    "kind": "venue",
+    "name": "The Loft Goa (at Anamiva, Anjuna)",
+    "priority": 1,
+    "foundAt": "https://www.technoairlines.com/club/the-loft-goa-goa",
+    "note": "Techno club with dated guest nights in December; also linked from its Dizko venue page.",
+    "evidenceKey": "the-loft-anjuna",
+    "category": "party"
+  },
+  {
+    "handle": "junagoa",
+    "kind": "venue",
+    "name": "JUNA, Anjuna",
+    "priority": 1,
+    "foundAt": "https://picmany.com/junagoa",
+    "note": "Courtyard club with a sound room and regular label nights. Handle seen as a search-result title for a profile mirror (not opened); junagoa.in shows no link.",
+    "evidenceKey": "juna",
+    "category": "party"
+  },
+  {
+    "handle": "titliegoa",
+    "kind": "venue",
+    "name": "Titlie, Vagator",
+    "priority": 1,
+    "foundAt": "https://www.whatsupgoa.com/place/titlie",
+    "note": "Beach bar with ticketed 'Titlie Presents' DJ nights most weekends; ran Christmas and 27 Dec nights last year.",
+    "evidenceKey": "titlie",
+    "category": "party"
+  },
+  {
+    "handle": "thericemill",
+    "kind": "venue",
+    "name": "The Rice Mill, Morjim",
+    "priority": 1,
+    "foundAt": "https://lbb.in/goa/live-music-in-goa",
+    "note": "Jazz and live-music bar in an old mill; gig nights fill up, so dates matter.",
+    "evidenceKey": "the-rice-mill-morjim",
+    "category": "party"
+  },
+  {
+    "handle": "museumofgoa",
+    "kind": "venue",
+    "name": "Museum of Goa (MOG), Pilerne",
+    "priority": 1,
+    "foundAt": "https://museumofgoa.com/",
+    "note": "Arts venue with ticketed talks, shows and exhibitions; appears on District for Goa.",
+    "evidenceKey": "museum-of-goa",
+    "category": "culture"
+  },
+  {
+    "handle": "sunaparanta_goa",
+    "kind": "venue",
+    "name": "Sunaparanta Goa Centre for the Arts",
+    "priority": 1,
+    "foundAt": "https://www.sgcfa.org/",
+    "note": "Panjim arts centre with exhibitions, screenings and talks.",
+    "evidenceKey": "sunaparanta",
+    "category": "culture"
+  },
+  {
+    "handle": "team.innovation",
+    "kind": "promoter",
+    "name": "Team Innovation",
+    "priority": 2,
+    "foundAt": "https://teaminnovation.in/",
+    "note": "National promoter producing HOME Festival (29-30 Dec); posts cover other cities too."
+  },
+  {
+    "handle": "goasunsplash",
+    "kind": "promoter",
+    "name": "Goa Sunsplash",
+    "priority": 2,
+    "foundAt": "https://goasunsplash.com/",
+    "note": "Reggae festival on 16-17 Jan 2027 at Thalassa Beach, after the trip; may run warm-up nights."
+  },
+  {
+    "handle": "feira.goa",
+    "kind": "promoter",
+    "name": "Feira Bazaar",
+    "priority": 2,
+    "foundAt": "https://lbb.in/goa/best-flea-markets",
+    "note": "Pop-up bazaar curator that ran a Christmas market in Dec 2023; no 2026 date found."
+  },
+  {
+    "handle": "soul.travelling",
+    "kind": "promoter",
+    "name": "Soul Travelling",
+    "priority": 2,
+    "foundAt": "https://www.soultravelling.in/",
+    "note": "Heritage walk and local-experience company with dated public walks and festive events.",
+    "evidenceKey": "soul-travelling",
+    "category": "culture"
+  },
+  {
+    "handle": "twice_in_nature_arambol",
+    "kind": "venue",
+    "name": "Twice in Nature, Arambol",
+    "priority": 2,
+    "foundAt": "https://www.pixnoy.com/profile/twice_in_nature_arambol/",
+    "note": "Arambol venue with weekly reggae and psy nights on PartyHunt. Handle seen as a search-result title for a profile mirror (not opened).",
+    "evidenceKey": "twice-in-nature",
+    "category": "party"
+  },
+  {
+    "handle": "w_goa",
+    "kind": "venue",
+    "name": "W Goa, Vagator",
+    "priority": 2,
+    "foundAt": "https://www.whatsupgoa.com/place/w-goa",
+    "note": "Hotel hosting Casa Bacardi on 19 Dec; usually runs ticketed Christmas and NYE parties."
+  },
+  {
+    "handle": "artjunagoa",
+    "kind": "venue",
+    "name": "Artjuna, Anjuna",
+    "priority": 2,
+    "foundAt": "https://www.artjuna.com/",
+    "note": "Garden cafe with live gigs, karaoke and eco pop-up markets.",
+    "evidenceKey": "artjuna",
+    "category": "eat"
+  },
+  {
+    "handle": "mocagoaofficial",
+    "kind": "venue",
+    "name": "Museum of Christian Art, Old Goa",
+    "priority": 2,
+    "foundAt": "https://museumofchristianart.com/whatsOn_detailed_view/carols-hill2",
+    "note": "Runs Carols on the Hill with a Christmas pop-up market each December; 2026 dates not shown on the page.",
+    "evidenceKey": "museum-of-christian-art",
+    "category": "culture"
+  },
+  {
+    "handle": "cohibagoa",
+    "kind": "venue",
+    "name": "Cohiba, Candolim",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Candolim live-music bar with gigs most nights; also linked from cohibagoa.com.",
+    "evidenceKey": "cohiba",
+    "category": "party"
+  },
+  {
+    "handle": "cavalagoa",
+    "kind": "venue",
+    "name": "Cavala, Baga",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Baga resort bar with live bands most nights, Friday the main one.",
+    "evidenceKey": "cavala",
+    "category": "party"
+  },
+  {
+    "handle": "hammerzznightclub",
+    "kind": "venue",
+    "name": "Hammerzz",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Big commercial club; the group's D-Dropp site in Vagator has an NYE 2027 night on District.",
+    "evidenceKey": "hammerzz",
+    "category": "party"
+  },
+  {
+    "handle": "clubtitosgoaofficial",
+    "kind": "venue",
+    "name": "Club Tito's, Baga",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Baga club with a Titos NYE 2027 night listed on AllEvents.",
+    "evidenceKey": "titos-baga",
+    "category": "party"
+  },
+  {
+    "handle": "thalassagreektaverna",
+    "kind": "venue",
+    "name": "Thalassa, Siolim",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Siolim taverna with nightly shows and guest DJs; the beach resort events are on a separate account.",
+    "evidenceKey": "thalassa-siolim",
+    "category": "party"
+  },
+  {
+    "handle": "raeethgoa",
+    "kind": "venue",
+    "name": "Raeeth, Vagator",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Vagator lounge-club with guest DJs Thu-Sun; active on ticket sites this season.",
+    "evidenceKey": "raeeth",
+    "category": "party"
+  },
+  {
+    "handle": "shivavalleyrecords",
+    "kind": "venue",
+    "name": "Shiva Valley, Anjuna",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Anjuna shack known for its Tuesday trance party.",
+    "evidenceKey": "shiva-valley",
+    "category": "party"
+  },
+  {
+    "handle": "leopardvalleygoa",
+    "kind": "venue",
+    "name": "Leopard Valley, Palolem",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "South Goa club near Palolem with Friday techno nights and weekend parties.",
+    "evidenceKey": "leopard-valley",
+    "category": "party"
+  },
+  {
+    "handle": "ftr_vinylbar",
+    "kind": "venue",
+    "name": "For The Record, Panjim",
+    "priority": 2,
+    "foundAt": "research/evidence/drink.jsonl",
+    "note": "Fontainhas vinyl listening bar; hosts selector nights.",
+    "evidenceKey": "for-the-record",
+    "category": "drink"
+  },
+  {
+    "handle": "soro_goa",
+    "kind": "venue",
+    "name": "Soro, Assagao",
+    "priority": 2,
+    "foundAt": "research/evidence/drink.jsonl",
+    "note": "Assagao pub with live bands some nights and Sunday salsa.",
+    "evidenceKey": "soro",
+    "category": "drink"
+  },
+  {
+    "handle": "sinqnightclub",
+    "kind": "venue",
+    "name": "SinQ, Candolim",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Candolim club with Bollywood Saturdays; LBB's current page shows a different handle (sinqhospitality).",
+    "evidenceKey": "sinq",
+    "category": "party"
+  },
+  {
+    "handle": "mayan.beachclub",
+    "kind": "venue",
+    "name": "Mayan Beach Club, Anjuna",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Anjuna beach club with live music early and DJs later; had a ticketed weekender in Oct 2026.",
+    "evidenceKey": "mayan-beach-club",
+    "category": "party"
+  },
+  {
+    "handle": "lpkwaterfront",
+    "kind": "venue",
+    "name": "LPK Waterfront, Nerul",
+    "priority": 2,
+    "foundAt": "research/evidence/party.jsonl",
+    "note": "Riverside club in Nerul; sold an NYE night last year.",
+    "evidenceKey": "lpk-waterfront",
+    "category": "party"
+  },
+  {
+    "handle": "firefly_goan_bistro_bar",
+    "kind": "venue",
+    "name": "Firefly, Benaulim",
+    "priority": 2,
+    "foundAt": "research/evidence/drink.jsonl",
+    "note": "Benaulim bar known for live blues, rock and jazz nights; one of few South Goa options.",
+    "evidenceKey": "firefly-benaulim",
+    "category": "drink"
+  }
+]
