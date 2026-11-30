@@ -1,0 +1,105 @@
+{
+  "planPath": "docs/superpowers/plans/2026-11-30-goa-research.md",
+  "tasks": [
+    {
+      "id": 0,
+      "subject": "Task 0: Preflight and access record",
+      "status": "pending",
+      "description": "**Goal:** Know, before any research runs, which sources are readable today, and record it.\n\n**Files:**\n- Create: `research/ACCESS.md`\n\n**Acceptance Criteria:**\n- [ ] `pnpm validate` runs (the app plan's Task 2 is in place)\n- [ ] `research/ACCESS.md` states works, partial or blocked for Web, YouTube, X, Reddit (Arctic Shift), Reddit (public web) and Instagram, with the date and the command used\n- [ ] If Instagram is blocked, the file says so and the owner has been told in one line what is needed\n\n**Verify:** `pnpm validate && test -s research/ACCESS.md && echo ok` \u2192 `content ok ...` then `ok`\n\n```json:metadata\n{\"files\": [\"research/ACCESS.md\"], \"verifyCommand\": \"`pnpm validate && test -s research/ACCESS.md && echo ok` \\u2192 `content ok ...` then `ok`\", \"acceptanceCriteria\": [\"`pnpm validate` runs (the app plan's Task 2 is in place)\", \"`research/ACCESS.md` states works, partial or blocked for Web, YouTube, X, Reddit (Arctic Shift), Reddit (public web) and Instagram, with the date and the command used\", \"If Instagram is blocked, the file says so and the owner has been told in one line what is needed\"]}\n```"
+    },
+    {
+      "id": 1,
+      "subject": "Task 1: Link checker",
+      "status": "pending",
+      "description": "**Goal:** `pnpm validate --links` fails on dead links and warns on sites that block automated checks.\n\n**Files:**\n- Create: `scripts/check-links.ts`\n- Modify: `scripts/validate-data.ts`\n- Test: `scripts/check-links.test.ts`\n\n**Acceptance Criteria:**\n- [ ] 404, 410 and unresolvable hosts are errors\n- [ ] Any other failure (403, 429, 5xx, timeout) is a warning, not an error\n- [ ] A server that rejects HEAD is retried with GET\n- [ ] Each distinct URL is requested once\n- [ ] Without `--links`, the validator makes no network calls\n\n**Verify:** `pnpm test scripts/check-links.test.ts` \u2192 4 passed; `pnpm validate --links` \u2192 `content ok ...` with a warnings count\n\n```json:metadata\n{\"files\": [\"scripts/check-links.test.ts\", \"scripts/check-links.ts\", \"scripts/validate-data.ts\"], \"verifyCommand\": \"`pnpm test scripts/check-links.test.ts` \\u2192 4 passed; `pnpm validate --links` \\u2192 `content ok ...` with a warnings count\", \"acceptanceCriteria\": [\"404, 410 and unresolvable hosts are errors\", \"Any other failure (403, 429, 5xx, timeout) is a warning, not an error\", \"A server that rejects HEAD is retried with GET\", \"Each distinct URL is requested once\", \"Without `--links`, the validator makes no network calls\"]}\n```",
+      "blockedBy": [
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "subject": "Task 2: Evidence format, scoring and tiers",
+      "status": "pending",
+      "description": "**Goal:** A fixed shape for evidence and a deterministic score, so the same evidence always produces the same ranking.\n\n**Files:**\n- Create: `scripts/evidence.ts`, `scripts/score-evidence.ts`\n- Modify: `package.json` (scripts)\n- Test: `scripts/evidence.test.ts`\n\n**Scoring rule (this is the spec for the code):**\n- Count each distinct link once per candidate.\n- A non-negative mention is worth: award or critic list 3, Reddit 2, YouTube 1.5, Instagram 1, X 1, Quora 1, other web 1.\n- At most this many mentions count per source type: list 2, Reddit 3, YouTube 2, Instagram 3, X 2, Quora 2, web 3.\n- Subtract 2 per negative mention, at most 2 of them.\n- Add 1 if any mention is dated 2025-01-01 or later.\n\n**Tier rule, per category:** tier 1 is the top 15 percent by score (rounded down, at least 1 once a category has 7 or more candidates) and needs 3 or more non-negative mentions. Tier 2 is a score of 4 or more. Tier 3 is a score of 2 or more. Below 2 is dropped.\n\n**Acceptance Criteria:**\n- [ ] One test per bullet of the scoring rule and per tier boundary\n- [ ] `pnpm score` reads `research/evidence/*.jsonl`, rejects malformed lines with file and line number, and writes `research/scores/<category>.json`\n\n**Verify:** `pnpm test scripts/evidence.test.ts` \u2192 6 passed\n\n```json:metadata\n{\"files\": [\"package.json\", \"research/evidence/*.jsonl\", \"research/scores/<category>.json\", \"scripts/evidence.test.ts\", \"scripts/evidence.ts\", \"scripts/score-evidence.ts\"], \"verifyCommand\": \"`pnpm test scripts/evidence.test.ts` \\u2192 6 passed\", \"acceptanceCriteria\": [\"One test per bullet of the scoring rule and per tier boundary\", \"`pnpm score` reads `research/evidence/*.jsonl`, rejects malformed lines with file and line number, and writes `research/scores/<category>.json`\"]}\n```",
+      "blockedBy": [
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "subject": "Task 3: The method and the briefs",
+      "status": "pending",
+      "description": "**Goal:** Written instructions that any research agent can run again later and get comparable evidence.\n\n**Files:**\n- Create: `research/briefs/_method.md` and 13 briefs: `eat.md`, `drink.md`, `party.md`, `beach.md`, `adventure.md`, `daytrip.md`, `shop.md`, `culture.md`, `wellness.md`, `events.md`, `lists.md`, `guides.md`, `areas.md`\n\n**Acceptance Criteria:**\n- [ ] `_method.md` contains the text below\n- [ ] Each category brief contains its row from the table below, expanded into the brief template\n- [ ] No brief names a place as a fact; places appear only as search seeds marked \"check\"\n\n**Verify:** `ls research/briefs | wc -l` \u2192 `14`\n\n```json:metadata\n{\"files\": [\"_method.md\", \"adventure.md\", \"areas.md\", \"beach.md\", \"culture.md\", \"daytrip.md\", \"drink.md\", \"eat.md\", \"events.md\", \"guides.md\", \"lists.md\", \"party.md\", \"research/briefs/_method.md\", \"shop.md\", \"wellness.md\"], \"verifyCommand\": \"`ls research/briefs | wc -l` \\u2192 `14`\", \"acceptanceCriteria\": [\"`_method.md` contains the text below\", \"Each category brief contains its row from the table below, expanded into the brief template\", \"No brief names a place as a fact; places appear only as search seeds marked \\\"check\\\"\"]}\n```",
+      "blockedBy": [
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "subject": "Task 4: Areas and the sun table",
+      "status": "pending",
+      "description": "**Goal:** Real areas with confirmed centres, and a sun table checked against a published one.\n\n**Files:**\n- Modify: `data/goa/areas.json`, `data/goa/meta.json`\n\n**Acceptance Criteria:**\n- [ ] 25 to 40 areas, each centre confirmed, ordered north to south\n- [ ] The eight sample areas keep their ids, so the sample places still validate\n- [ ] The sun table matches a published sunrise and sunset table for Panjim within 3 minutes on 20 December, 26 December and 3 January\n\n**Verify:** `pnpm validate` \u2192 `content ok`\n\n```json:metadata\n{\"files\": [\"data/goa/areas.json\", \"data/goa/meta.json\"], \"verifyCommand\": \"`pnpm validate` \\u2192 `content ok`\", \"acceptanceCriteria\": [\"25 to 40 areas, each centre confirmed, ordered north to south\", \"The eight sample areas keep their ids, so the sample places still validate\", \"The sun table matches a published sunrise and sunset table for Panjim within 3 minutes on 20 December, 26 December and 3 January\"]}\n```",
+      "blockedBy": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "subject": "Task 5: Harvest",
+      "status": "pending",
+      "description": "**Goal:** Evidence for all nine categories.\n\n**Files:**\n- Create: `research/evidence/<category>.jsonl` (nine files), `research/scores/<category>.json` (nine files)\n\n**Acceptance Criteria:**\n- [ ] Each category meets its brief's minimum of distinct candidates\n- [ ] `pnpm score` exits 0\n- [ ] Every category has evidence from at least three source types\n- [ ] Each agent's report is saved under `research/reports/harvest-<category>.md`\n\n**Verify:** `pnpm score` \u2192 nine lines, each `<category>.json: N lines, M candidates, K kept`, exit 0\n\n```json:metadata\n{\"files\": [\"research/evidence/<category>.jsonl\", \"research/reports/harvest-<category>.md\", \"research/scores/<category>.json\"], \"verifyCommand\": \"`pnpm score` \\u2192 nine lines, each `<category>.json: N lines, M candidates, K kept`, exit 0\", \"acceptanceCriteria\": [\"Each category meets its brief's minimum of distinct candidates\", \"`pnpm score` exits 0\", \"Every category has evidence from at least three source types\", \"Each agent's report is saved under `research/reports/harvest-<category>.md`\"]}\n```",
+      "blockedBy": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 6,
+      "subject": "Task 6: Draft and fact-check the places",
+      "status": "pending",
+      "description": "**Goal:** Place records for every kept candidate, with each fact confirmed or marked unconfirmed.\n\n**Files:**\n- Modify: `data/goa/places/<category>.json` (nine files)\n\n**Acceptance Criteria:**\n- [ ] Every candidate with a tier in `research/scores/` has a record, unless it has closed (say so in the report)\n- [ ] Every record has confirmed coordinates and `verified.sources.location`\n- [ ] At most 15 percent of places are tier 1, and each has three or more mentions\n- [ ] Between 300 and 450 places in total\n- [ ] `pnpm validate` passes with the sample places still present\n\n**Verify:** `pnpm validate` \u2192 `content ok: N places ...` with N between 307 and 457 (the 7 sample places are still there)\n\n**Record rules (binding):**\n\n| Field | Rule |\n|---|---|\n| `id` | The evidence `key`. |\n| `name` | The place's own spelling, from its own page or listing. |\n| `tier`, `signal.score` | From `research/scores/<category>.json`. Never adjusted by hand. |\n| `signal.mentions` | The five strongest by source weight, each with an own-words note. |\n| `why` | One sentence, at most 140 characters, own words, saying what makes it worth the trip. No superlatives without a reason. |\n| `tips` | Up to three: what to order or do, drawn from what several sources repeat. |\n| `tags` | Only from `TAGS` in `src/lib/vocab.ts`. If a needed tag is missing, add it there in the same commit. |\n| `slots` | When it is actually good to go: `breakfast`, `day`, `sunset`, `dinner`, `late`. |\n| `durationMin` | A realistic visit length. |\n| `lat`, `lng` | From the place's map listing or Nominatim. `verified.sources.location` is that page. |\n| `hours` | From the place's own page or listing, as seven day keys. `null` and `unconfirmed: [\"hours\"]` if not found. Closed day: `[]`. Past midnight: close earlier than open. |\n| `price`, `priceNote` | Band 1 to 4. Food and drink, for two: 1 under 500 rupees, 2 up to 1,500, 3 up to 3,000, 4 above. Activities, per person, same bands. `null` if not confirmed. |\n| `bookAhead` | `true` only when the place's own page or at least two sources say it fills up in peak season. Say how in `bookAheadNote`. |\n| `links.maps` | The map listing if found, else `https://www.google.com/maps/search/?api=1&query=<name>, <area>, Goa`, URL-encoded. |\n| `links.phone`, `whatsapp`, `booking`, `website`, `instagram` | Only from the place's own page or listing. Phone as `+91...`, WhatsApp as digits with country code. |\n| `verified.on` | Today's date. |\n\n```json:metadata\n{\"files\": [\"data/goa/places/<category>.json\", \"research/scores/\", \"research/scores/<category>.json\", \"src/lib/vocab.ts\"], \"verifyCommand\": \"`pnpm validate` \\u2192 `content ok: N places ...` with N between 307 and 457 (the 7 sample places are still there)\", \"acceptanceCriteria\": [\"Every candidate with a tier in `research/scores/` has a record, unless it has closed (say so in the report)\", \"Every record has confirmed coordinates and `verified.sources.location`\", \"At most 15 percent of places are tier 1, and each has three or more mentions\", \"Between 300 and 450 places in total\", \"`pnpm validate` passes with the sample places still present\"]}\n```",
+      "blockedBy": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 7,
+      "subject": "Task 7: Lists and guides",
+      "status": "pending",
+      "description": "**Goal:** Curated lists and how-to guides, each sourced.\n\n**Files:**\n- Modify: `data/goa/lists.json`, `data/goa/guides.json`, evidence files where a list names a new place\n\n**Acceptance Criteria:**\n- [ ] 8 to 12 lists, at least 4 of them published lists with their page and year\n- [ ] The Cond\u00e9 Nast Traveller list's real Goa count is reported to the owner\n- [ ] 12 to 15 guides; `getting-around` exists; every factual step has a source\n- [ ] `pnpm validate` passes\n\n**Verify:** `pnpm validate` \u2192 `content ok: ... N lists, M guides` with N from 9 to 13 and M from 13 to 16 (one sample of each remains)\n\n```json:metadata\n{\"files\": [\"data/goa/guides.json\", \"data/goa/lists.json\"], \"verifyCommand\": \"`pnpm validate` \\u2192 `content ok: ... N lists, M guides` with N from 9 to 13 and M from 13 to 16 (one sample of each remains)\", \"acceptanceCriteria\": [\"8 to 12 lists, at least 4 of them published lists with their page and year\", \"The Cond\\u00e9 Nast Traveller list's real Goa count is reported to the owner\", \"12 to 15 guides; `getting-around` exists; every factual step has a source\", \"`pnpm validate` passes\"]}\n```",
+      "blockedBy": [
+        6
+      ]
+    },
+    {
+      "id": 8,
+      "subject": "Task 8: The Instagram watchlist and the events",
+      "status": "pending",
+      "description": "**Goal:** A watchlist of accounts that announce gigs, and every event that can be found for the trip window.\n\n**Files:**\n- Modify: `data/goa/instagram-watchlist.json`, `data/goa/events.json`, `data/goa/meta.json`\n\n**Acceptance Criteria:**\n- [ ] The watchlist has 40 or more handles, each confirmed to exist, each linked to its place where there is one\n- [ ] 60 or more events, or a report explaining why fewer were findable on the day\n- [ ] Every venue in `party.json` and `drink.json` was checked for a 31 December event\n- [ ] `meta.eventsRefreshedOn` is today\n- [ ] If Instagram was blocked, the watchlist is still built from handles in the evidence and on venue pages, and the report says events from Instagram were not read\n\n**Verify:** `pnpm validate` \u2192 `content ok: ... N events ...`\n\n```json:metadata\n{\"files\": [\"data/goa/events.json\", \"data/goa/instagram-watchlist.json\", \"data/goa/meta.json\", \"drink.json\", \"party.json\"], \"verifyCommand\": \"`pnpm validate` \\u2192 `content ok: ... N events ...`\", \"acceptanceCriteria\": [\"The watchlist has 40 or more handles, each confirmed to exist, each linked to its place where there is one\", \"60 or more events, or a report explaining why fewer were findable on the day\", \"Every venue in `party.json` and `drink.json` was checked for a 31 December event\", \"`meta.eventsRefreshedOn` is today\", \"If Instagram was blocked, the watchlist is still built from handles in the evidence and on venue pages, and the report says events from Instagram were not read\"]}\n```",
+      "blockedBy": [
+        6
+      ]
+    },
+    {
+      "id": 9,
+      "subject": "Task 9: Ship the data",
+      "status": "pending",
+      "description": "**Goal:** The sample set gone, every link checked, the owner's review done.\n\n**Files:**\n- Modify: every file under `data/goa/`\n\n**Acceptance Criteria:**\n- [ ] No id starts with `sample-`; `meta.sample` is removed; `meta.generatedOn` is today\n- [ ] `pnpm validate --links --no-sample` exits 0\n- [ ] The owner has looked at the review page and their corrections are applied\n- [ ] `pnpm test` still passes, with tests that used sample ids updated to real ones\n\n**Verify:** `pnpm validate --links --no-sample && pnpm test && pnpm build` \u2192 all pass\n\n```json:metadata\n{\"files\": [\"data/goa/\"], \"verifyCommand\": \"`pnpm validate --links --no-sample && pnpm test && pnpm build` \\u2192 all pass\", \"acceptanceCriteria\": [\"No id starts with `sample-`; `meta.sample` is removed; `meta.generatedOn` is today\", \"`pnpm validate --links --no-sample` exits 0\", \"The owner has looked at the review page and their corrections are applied\", \"`pnpm test` still passes, with tests that used sample ids updated to real ones\"]}\n```",
+      "blockedBy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 10,
+      "subject": "Task 10: The refresh procedure",
+      "status": "pending",
+      "description": "**Goal:** A written procedure, proven once, for \"refresh events\".\n\n**Files:**\n- Create: `research/REFRESH.md`\n\n**Acceptance Criteria:**\n- [ ] `research/REFRESH.md` contains the procedure below\n- [ ] It has been run once end to end and the result committed\n\n**Verify:** `test -s research/REFRESH.md && pnpm validate --links --no-sample` \u2192 exits 0\n\n```json:metadata\n{\"files\": [\"research/REFRESH.md\"], \"verifyCommand\": \"`test -s research/REFRESH.md && pnpm validate --links --no-sample` \\u2192 exits 0\", \"acceptanceCriteria\": [\"`research/REFRESH.md` contains the procedure below\", \"It has been run once end to end and the result committed\"]}\n```",
+      "blockedBy": [
+        9
+      ]
+    }
+  ],
+  "lastUpdated": "2026-11-30T19:55:03+05:30"
+}

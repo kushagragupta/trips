@@ -1,0 +1,174 @@
+{
+  "planPath": "docs/superpowers/plans/2026-11-30-goa-app.md",
+  "tasks": [
+    {
+      "id": 0,
+      "subject": "Task 0: Repository and toolchain",
+      "status": "pending",
+      "description": "**Goal:** A git repo with a Next.js 16 static-export app that builds, and a test runner that runs.\n\n**Files:**\n- Create: everything the scaffold emits, `vitest.config.ts`\n- Modify: `next.config.ts`, `tsconfig.json`, `package.json`, `.gitignore`\n\n**Acceptance Criteria:**\n- [ ] `pnpm build` writes `out/index.html`\n- [ ] `pnpm test` exits 0\n- [ ] `git log` shows one commit containing the scaffold, `PRODUCT.md` and `docs/`\n\n**Verify:** `pnpm build && ls out/index.html && pnpm test` \u2192 prints `out/index.html`, vitest exits 0\n\n```json:metadata\n{\"files\": [\"PRODUCT.md\", \"next.config.ts\", \"package.json\", \"tsconfig.json\", \"vitest.config.ts\"], \"verifyCommand\": \"`pnpm build && ls out/index.html && pnpm test` \\u2192 prints `out/index.html`, vitest exits 0\", \"acceptanceCriteria\": [\"`pnpm build` writes `out/index.html`\", \"`pnpm test` exits 0\", \"`git log` shows one commit containing the scaffold, `PRODUCT.md` and `docs/`\"]}\n```"
+    },
+    {
+      "id": 1,
+      "subject": "Task 1: Sunrise and sunset maths",
+      "status": "pending",
+      "description": "**Goal:** A pure function that returns sunrise and sunset for a date and place, so the app never needs a network call for the arc.\n\n**Files:**\n- Create: `src/lib/sun.ts`\n- Test: `src/lib/sun.test.ts`\n\n**Acceptance Criteria:**\n- [ ] For Panjim on 2026-12-26, sunrise falls between 06:50 and 07:10 IST and sunset between 18:02 and 18:22 IST\n- [ ] Day length grows from 26 December to 3 January\n\n**Verify:** `pnpm test src/lib/sun.test.ts` \u2192 2 passed\n\n```json:metadata\n{\"files\": [\"src/lib/sun.test.ts\", \"src/lib/sun.ts\"], \"verifyCommand\": \"`pnpm test src/lib/sun.test.ts` \\u2192 2 passed\", \"acceptanceCriteria\": [\"For Panjim on 2026-12-26, sunrise falls between 06:50 and 07:10 IST and sunset between 18:02 and 18:22 IST\", \"Day length grows from 26 December to 3 January\"]}\n```",
+      "blockedBy": [
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "subject": "Task 2: Content schema, sample data and the validator",
+      "status": "pending",
+      "description": "**Goal:** The data contract both plans share: typed schemas, a sample data set that passes them, and a validator that gates the build.\n\n**Files:**\n- Create: `src/lib/vocab.ts`, `src/lib/schema.ts`, `scripts/load-content.ts`, `scripts/validate-content.ts`, `scripts/validate-data.ts`, `scripts/make-sun.ts`\n- Create: `data/goa/meta.json`, `areas.json`, `events.json`, `lists.json`, `guides.json`, `instagram-watchlist.json`, `places/*.json` (nine files)\n- Modify: `package.json` (scripts)\n- Test: `scripts/validate-content.test.ts`\n\n**Acceptance Criteria:**\n- [ ] `pnpm validate` prints `content ok` for the sample data and exits 0\n- [ ] `pnpm validate --no-sample` exits 1 because `meta.sample` is true\n- [ ] Each cross-file rule in spec section 6.2 stage 5 (except link checks, which the research plan adds) has a failing-case test\n- [ ] `pnpm build` runs the validator first\n\n**Verify:** `pnpm test scripts/validate-content.test.ts && pnpm validate` \u2192 all passed, then `content ok`\n\n```json:metadata\n{\"files\": [\"areas.json\", \"data/goa/meta.json\", \"events.json\", \"guides.json\", \"instagram-watchlist.json\", \"lists.json\", \"package.json\", \"scripts/load-content.ts\", \"scripts/make-sun.ts\", \"scripts/validate-content.test.ts\", \"scripts/validate-content.ts\", \"scripts/validate-data.ts\", \"src/lib/schema.ts\", \"src/lib/vocab.ts\"], \"verifyCommand\": \"`pnpm test scripts/validate-content.test.ts && pnpm validate` \\u2192 all passed, then `content ok`\", \"acceptanceCriteria\": [\"`pnpm validate` prints `content ok` for the sample data and exits 0\", \"`pnpm validate --no-sample` exits 1 because `meta.sample` is true\", \"Each cross-file rule in spec section 6.2 stage 5 (except link checks, which the research plan adds) has a failing-case test\", \"`pnpm build` runs the validator first\"]}\n```",
+      "blockedBy": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "subject": "Task 3: The Goa clock",
+      "status": "pending",
+      "description": "**Goal:** One module that turns an instant into Goa wall time, the trip day, the current slot and an open-or-closed answer, independent of the phone's time zone.\n\n**Files:**\n- Create: `src/lib/time.ts`\n- Test: `src/lib/time.test.ts`\n\n**Acceptance Criteria:**\n- [ ] All results are the same whatever time zone the tests run in\n- [ ] 00:00 to 02:59 belongs to the previous trip day\n- [ ] Slot windows match spec section 7.2, including the gaps between them\n- [ ] Hours that run past midnight read as open after midnight\n\n**Verify:** `TZ=America/New_York pnpm test src/lib/time.test.ts && TZ=Asia/Kolkata pnpm test src/lib/time.test.ts` \u2192 8 passed, twice\n\n```json:metadata\n{\"files\": [\"src/lib/time.test.ts\", \"src/lib/time.ts\"], \"verifyCommand\": \"`TZ=America/New_York pnpm test src/lib/time.test.ts && TZ=Asia/Kolkata pnpm test src/lib/time.test.ts` \\u2192 8 passed, twice\", \"acceptanceCriteria\": [\"All results are the same whatever time zone the tests run in\", \"00:00 to 02:59 belongs to the previous trip day\", \"Slot windows match spec section 7.2, including the gaps between them\", \"Hours that run past midnight read as open after midnight\"]}\n```",
+      "blockedBy": [
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "subject": "Task 4: User state",
+      "status": "pending",
+      "description": "**Goal:** The shape of everything stored on the phone, with load, save, migration and pure update functions. No React here.\n\n**Files:**\n- Create: `src/lib/store.ts`\n- Test: `src/lib/store.test.ts`\n\n**Acceptance Criteria:**\n- [ ] Corrupt or missing storage loads as the empty state without throwing\n- [ ] A failed write returns `false` instead of throwing\n- [ ] Clearing the last flag on an item removes its entry\n- [ ] Update functions never mutate their input\n\n**Verify:** `pnpm test src/lib/store.test.ts` \u2192 7 passed\n\n```json:metadata\n{\"files\": [\"src/lib/store.test.ts\", \"src/lib/store.ts\"], \"verifyCommand\": \"`pnpm test src/lib/store.test.ts` \\u2192 7 passed\", \"acceptanceCriteria\": [\"Corrupt or missing storage loads as the empty state without throwing\", \"A failed write returns `false` instead of throwing\", \"Clearing the last flag on an item removes its entry\", \"Update functions never mutate their input\"]}\n```",
+      "blockedBy": [
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "subject": "Task 5: Ranking for the Now screen",
+      "status": "pending",
+      "description": "**Goal:** Pure functions that turn a clock, a position, the content and the user state into the ordered list the Now screen shows.\n\n**Files:**\n- Create: `src/lib/geo.ts`, `src/lib/now.ts`\n- Test: `src/lib/now.test.ts`\n\n**Acceptance Criteria:**\n- [ ] One test per rule in spec section 7.2 passes\n- [ ] Done items never appear; cancelled and sold-out events never rank\n- [ ] A booking inside the mode's window is pinned first with a leave-by time\n- [ ] `rankNow` and `bookAhead` make no network calls and read no globals\n\n**Interpretations locked here (the spec leaves them open):**\n- A booking stays pinned for 30 minutes after its time, so it does not vanish the moment it starts.\n- In Tonight and Tomorrow, the pinned window is that evening or that day, not the next 3 hours.\n- The open-now bonus applies only in For now and Near me.\n- An event with no end time is treated as lasting 3 hours.\n\n**Verify:** `pnpm test src/lib/now.test.ts` \u2192 15 passed\n\n```json:metadata\n{\"files\": [\"src/lib/geo.ts\", \"src/lib/now.test.ts\", \"src/lib/now.ts\"], \"verifyCommand\": \"`pnpm test src/lib/now.test.ts` \\u2192 15 passed\", \"acceptanceCriteria\": [\"One test per rule in spec section 7.2 passes\", \"Done items never appear; cancelled and sold-out events never rank\", \"A booking inside the mode's window is pinned first with a leave-by time\", \"`rankNow` and `bookAhead` make no network calls and read no globals\"]}\n```",
+      "blockedBy": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 6,
+      "subject": "Task 6: Outbound links and the booking message",
+      "status": "pending",
+      "description": "**Goal:** One module that builds every link that leaves the app.\n\n**Files:**\n- Create: `src/lib/links.ts`\n- Test: `src/lib/links.test.ts`\n\n**Acceptance Criteria:**\n- [ ] The WhatsApp link survives spaces, apostrophes, ampersands and line breaks in the message\n- [ ] The message reads naturally for one person and for several\n\n**Verify:** `pnpm test src/lib/links.test.ts` \u2192 3 passed\n\n```json:metadata\n{\"files\": [\"src/lib/links.test.ts\", \"src/lib/links.ts\"], \"verifyCommand\": \"`pnpm test src/lib/links.test.ts` \\u2192 3 passed\", \"acceptanceCriteria\": [\"The WhatsApp link survives spaces, apostrophes, ampersands and line breaks in the message\", \"The message reads naturally for one person and for several\"]}\n```",
+      "blockedBy": [
+        3
+      ]
+    },
+    {
+      "id": 7,
+      "subject": "Task 7: Content access",
+      "status": "pending",
+      "description": "**Goal:** The single module that imports the JSON content, so a database or API can replace it later without touching a screen.\n\n**Files:**\n- Create: `src/lib/data.ts`\n- Test: `src/lib/data.test.ts`\n\n**Acceptance Criteria:**\n- [ ] No file outside `src/lib/data.ts` imports from `@data/`\n- [ ] Events are sorted by start; areas are sorted north to south\n- [ ] `eventsOn` groups a 01:00 event with the evening before\n\n**Verify:** `pnpm test src/lib/data.test.ts && ! grep -rn \"@data/\" src --include='*.ts' --include='*.tsx' | grep -v \"src/lib/data.ts\"` \u2192 3 passed, grep prints nothing\n\n```json:metadata\n{\"files\": [\"src/lib/data.test.ts\", \"src/lib/data.ts\"], \"verifyCommand\": \"`pnpm test src/lib/data.test.ts && ! grep -rn \\\"@data/\\\" src --include='*.ts' --include='*.tsx' | grep -v \\\"src/lib/data.ts\\\"` \\u2192 3 passed, grep prints nothing\", \"acceptanceCriteria\": [\"No file outside `src/lib/data.ts` imports from `@data/`\", \"Events are sorted by start; areas are sorted north to south\", \"`eventsOn` groups a 01:00 event with the evening before\"]}\n```",
+      "blockedBy": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 8,
+      "subject": "Task 8: Design foundation and the app shell",
+      "status": "pending",
+      "description": "**Goal:** The Sunset Clock direction recorded as an Impeccable contract, the tokens and fonts in place, the React bindings for state and time, and a shell with a working tab bar.\n\n**Files:**\n- Create: `src/lib/use-store.ts`, `src/lib/use-now.ts`, `src/lib/labels.ts`, `src/components/tab-bar.tsx`, `src/components/theme-sync.tsx`, `src/components/mark.tsx`, `src/app/goa/layout.tsx`, `src/app/goa/page.tsx` (placeholder heading only, replaced in Task 9)\n- Modify: `src/app/layout.tsx`, `src/app/page.tsx`, `src/app/globals.css`, `src/lib/geo.ts`, `scripts/validate-content.ts`\n- Create via Impeccable: the surface brief holding the direction contract\n\n**Acceptance Criteria:**\n- [ ] The surface brief contains all six contract blocks and the seed reference\n- [ ] `/` sends the visitor to `/goa/`\n- [ ] The tab bar shows Now, Explore, Map, Saved, Trip; the current tab has `aria-current=\"page\"`\n- [ ] Light and dark both render from tokens; no colour literal appears outside `globals.css`\n- [ ] State written through `update()` survives a reload\n\n**Verify:** `pnpm test && pnpm build` \u2192 all pass; then `pnpm dev` and capture `/goa/` at 390x844 in both themes with the `impeccable shot` command above\n\n```json:metadata\n{\"files\": [\"scripts/validate-content.ts\", \"src/app/globals.css\", \"src/app/goa/layout.tsx\", \"src/app/goa/page.tsx\", \"src/app/layout.tsx\", \"src/app/page.tsx\", \"src/components/mark.tsx\", \"src/components/tab-bar.tsx\", \"src/components/theme-sync.tsx\", \"src/lib/geo.ts\", \"src/lib/labels.ts\", \"src/lib/use-now.ts\", \"src/lib/use-store.ts\"], \"verifyCommand\": \"`pnpm test && pnpm build` \\u2192 all pass; then `pnpm dev` and capture `/goa/` at 390x844 in both themes with the `impeccable shot` command above\", \"acceptanceCriteria\": [\"The surface brief contains all six contract blocks and the seed reference\", \"`/` sends the visitor to `/goa/`\", \"The tab bar shows Now, Explore, Map, Saved, Trip; the current tab has `aria-current=\\\"page\\\"`\", \"Light and dark both render from tokens; no colour literal appears outside `globals.css`\", \"State written through `update()` survives a reload\"]}\n```",
+      "blockedBy": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 9,
+      "subject": "Task 9: The Now screen",
+      "status": "pending",
+      "description": "**Goal:** The opening screen: the sun arc, the four-way switch, and the ranked rows with their actions, plus the before-trip and after-trip states.\n\n**Files:**\n- Create: `src/lib/arc.ts`, `src/components/sun-arc.tsx`, `src/components/mode-switch.tsx`, `src/components/item-row.tsx`, `src/components/action-bar.tsx`, `src/components/source-chips.tsx`, `src/components/now-screen.tsx`\n- Modify: `src/app/goa/page.tsx`\n- Test: `src/lib/arc.test.ts`\n\n**Acceptance Criteria:**\n- [ ] At 390x844 the header, arc, switch and the first row with its primary action are visible without scrolling\n- [ ] Rows come from `rankNow`; three show, \"Show 3 more\" reveals three more\n- [ ] Switching mode re-ranks without a reload; choosing Near me asks for location\n- [ ] A pinned row shows its booking time and \"Leave by\" with the time\n- [ ] One line states where distances are measured from\n- [ ] Before the trip window: a countdown and the Book ahead list. After it: the done list\n- [ ] While `META.sample` is true a visible banner says the content is sample data\n- [ ] Loading, empty and save-failed states exist\n\n**Accessible names (binding):** heading `Next up`; each row has `data-testid=\"now-row\"`; row buttons `Directions`, `Cab`, `Map`, `Save` or `Saved`, `Done`, `Tickets`, `Call`; the arc `<svg>` has `data-arc`; the first row's primary button has `data-primary-action`.\n\n**Verify:** `pnpm test src/lib/arc.test.ts` \u2192 4 passed; then `~/.claude/skills/impeccable/scripts/impeccable first-viewport http://localhost:3000/goa/ --thesis '[data-arc]' --action '[data-primary-action]' --capture .impeccable/review` \u2192 passes the fold and dead-action checks\n\n```json:metadata\n{\"files\": [\"src/app/goa/page.tsx\", \"src/components/action-bar.tsx\", \"src/components/item-row.tsx\", \"src/components/mode-switch.tsx\", \"src/components/now-screen.tsx\", \"src/components/source-chips.tsx\", \"src/components/sun-arc.tsx\", \"src/lib/arc.test.ts\", \"src/lib/arc.ts\"], \"verifyCommand\": \"`pnpm test src/lib/arc.test.ts` \\u2192 4 passed; then `~/.claude/skills/impeccable/scripts/impeccable first-viewport http://localhost:3000/goa/ --thesis '[data-arc]' --action '[data-primary-action]' --capture .impeccable/review` \\u2192 passes the fold and dead-action checks\", \"acceptanceCriteria\": [\"At 390x844 the header, arc, switch and the first row with its primary action are visible without scrolling\", \"Rows come from `rankNow`; three show, \\\"Show 3 more\\\" reveals three more\", \"Switching mode re-ranks without a reload; choosing Near me asks for location\", \"A pinned row shows its booking time and \\\"Leave by\\\" with the time\", \"One line states where distances are measured from\", \"Before the trip window: a countdown and the Book ahead list. After it: the done list\", \"While `META.sample` is true a visible banner says the content is sample data\", \"Loading, empty and save-failed states exist\"]}\n```",
+      "blockedBy": [
+        8
+      ]
+    },
+    {
+      "id": 10,
+      "subject": "Task 10: Place and event pages, with booking",
+      "status": "pending",
+      "description": "**Goal:** A page per place and per event where actions come first, and the WhatsApp booking flow with a booked status that feeds the Now screen.\n\n**Files:**\n- Create: `src/app/goa/place/[id]/page.tsx`, `src/app/goa/event/[id]/page.tsx`, `src/components/place-detail.tsx`, `src/components/event-detail.tsx`, `src/components/booking-sheet.tsx`, `src/components/status-controls.tsx`, `src/components/hours-table.tsx`\n- Modify: `src/components/action-bar.tsx` (adds WhatsApp)\n\n**Acceptance Criteria:**\n- [ ] Every place id and event id has a statically exported page with its own title and description\n- [ ] Page order: actions, why and tips, your status, sources, fact check date, unconfirmed fields, hours, price, nearby\n- [ ] A button whose link is missing from the data is not rendered\n- [ ] WhatsApp opens with the prefilled message built from the sheet and the profile\n- [ ] After returning from WhatsApp, Book or Tickets the app asks once \"Mark as booked?\"\n- [ ] A booked item shows its time and can be changed or cleared\n- [ ] Unconfirmed fields are named as not confirmed and never shown as facts\n- [ ] A cancelled, sold-out or rumoured event shows that status plainly\n\n**Accessible names (binding):** buttons `Save` or `Saved`, `Mark booked`, `Done`, `WhatsApp`, `Book`, `Call`, `Directions`, `Tickets`; in the booking sheet, inputs labelled `Date`, `Time`, `People`, `Name`, and buttons `Open WhatsApp`, `Save booking`, `Cancel`.\n\n**Verify:** `pnpm build && ls out/goa/place/sample-dinner-assagao/index.html out/goa/event/sample-gig-anjuna-dec-26/index.html` \u2192 both listed; capture both pages at 390x844 in both themes\n\n```json:metadata\n{\"files\": [\"src/app/goa/event/[id]/page.tsx\", \"src/app/goa/place/[id]/page.tsx\", \"src/components/action-bar.tsx\", \"src/components/booking-sheet.tsx\", \"src/components/event-detail.tsx\", \"src/components/hours-table.tsx\", \"src/components/place-detail.tsx\", \"src/components/status-controls.tsx\"], \"verifyCommand\": \"`pnpm build && ls out/goa/place/sample-dinner-assagao/index.html out/goa/event/sample-gig-anjuna-dec-26/index.html` \\u2192 both listed; capture both pages at 390x844 in both themes\", \"acceptanceCriteria\": [\"Every place id and event id has a statically exported page with its own title and description\", \"Page order: actions, why and tips, your status, sources, fact check date, unconfirmed fields, hours, price, nearby\", \"A button whose link is missing from the data is not rendered\", \"WhatsApp opens with the prefilled message built from the sheet and the profile\", \"After returning from WhatsApp, Book or Tickets the app asks once \\\"Mark as booked?\\\"\", \"A booked item shows its time and can be changed or cleared\", \"Unconfirmed fields are named as not confirmed and never shown as facts\", \"A cancelled, sold-out or rumoured event shows that status plainly\"]}\n```",
+      "blockedBy": [
+        9
+      ]
+    },
+    {
+      "id": 11,
+      "subject": "Task 11: Explore, categories and lists",
+      "status": "pending",
+      "description": "**Goal:** Browsing: nine categories, curated lists, events by date, search and filters.\n\n**Files:**\n- Create: `src/lib/browse.ts`, `src/app/goa/explore/page.tsx`, `src/app/goa/explore/[category]/page.tsx`, `src/app/goa/lists/[id]/page.tsx`, `src/components/explore-screen.tsx`, `src/components/category-screen.tsx`, `src/components/list-screen.tsx`, `src/components/date-strip.tsx`, `src/components/place-row.tsx`\n- Test: `src/lib/browse.test.ts`\n\n**Acceptance Criteria:**\n- [ ] Explore shows the nine categories with counts, every list, a date strip from 20 December to 3 January with event counts, and a search box\n- [ ] Search matches name, area name and tags, and needs every typed word\n- [ ] A category page filters by area, open now, price and tier; the filters live in the URL\n- [ ] A list page shows items in the source's order with \"N of M done\"\n- [ ] Empty results say so and offer to clear the filters\n\n**Verify:** `pnpm test src/lib/browse.test.ts` \u2192 3 passed; `pnpm build && ls out/goa/explore/shop/index.html out/goa/lists/sample-award-list/index.html`\n\n```json:metadata\n{\"files\": [\"src/app/goa/explore/[category]/page.tsx\", \"src/app/goa/explore/page.tsx\", \"src/app/goa/lists/[id]/page.tsx\", \"src/components/category-screen.tsx\", \"src/components/date-strip.tsx\", \"src/components/explore-screen.tsx\", \"src/components/list-screen.tsx\", \"src/components/place-row.tsx\", \"src/lib/browse.test.ts\", \"src/lib/browse.ts\"], \"verifyCommand\": \"`pnpm test src/lib/browse.test.ts` \\u2192 3 passed; `pnpm build && ls out/goa/explore/shop/index.html out/goa/lists/sample-award-list/index.html`\", \"acceptanceCriteria\": [\"Explore shows the nine categories with counts, every list, a date strip from 20 December to 3 January with event counts, and a search box\", \"Search matches name, area name and tags, and needs every typed word\", \"A category page filters by area, open now, price and tier; the filters live in the URL\", \"A list page shows items in the source's order with \\\"N of M done\\\"\", \"Empty results say so and offer to clear the filters\"]}\n```",
+      "blockedBy": [
+        10
+      ]
+    },
+    {
+      "id": 12,
+      "subject": "Task 12: Saved and Trip",
+      "status": "pending",
+      "description": "**Goal:** The shortlist, booked and done views, and the place where flights, stays, profile and guides live.\n\n**Files:**\n- Create: `src/app/goa/saved/page.tsx`, `src/app/goa/trip/page.tsx`, `src/app/goa/guides/[id]/page.tsx`, `src/components/saved-screen.tsx`, `src/components/trip-screen.tsx`, `src/components/stay-form.tsx`, `src/components/flight-form.tsx`, `src/components/guide-screen.tsx`\n\n**Acceptance Criteria:**\n- [ ] Saved has three views with counts: Shortlist, Booked, Done\n- [ ] The shortlist is grouped by area in north-to-south order; each row can be ticked done\n- [ ] Booked is ordered by booking time; Done by date, newest first\n- [ ] Progress shows for every list that has at least one saved or done item\n- [ ] Trip adds, edits and removes flights and stays, and edits name and party size\n- [ ] A stay's location can be set from an area or from the current position, and becomes the fallback position for ranking\n- [ ] Trip shows both data dates, the theme choice and \"Check for updates\"\n- [ ] Each guide has a statically exported page\n- [ ] Every view has an empty state that says how to fill it\n\n**Accessible names (binding):** Saved views `Shortlist`, `Booked`, `Done`; Trip sections `Flights`, `Stays`, `Your details`, `Guides`, `Appearance`, `Data`; form buttons `Add flight`, `Add stay`, `Save`, `Remove`.\n\n**Verify:** `pnpm build && ls out/goa/saved/index.html out/goa/trip/index.html out/goa/guides/getting-around/index.html`; by hand: add a stay with a location, deny location access, and confirm Now says \"Distances from your stay\"\n\n```json:metadata\n{\"files\": [\"src/app/goa/guides/[id]/page.tsx\", \"src/app/goa/saved/page.tsx\", \"src/app/goa/trip/page.tsx\", \"src/components/flight-form.tsx\", \"src/components/guide-screen.tsx\", \"src/components/saved-screen.tsx\", \"src/components/stay-form.tsx\", \"src/components/trip-screen.tsx\"], \"verifyCommand\": \"`pnpm build && ls out/goa/saved/index.html out/goa/trip/index.html out/goa/guides/getting-around/index.html`; by hand: add a stay with a location, deny location access, and confirm Now says \\\"Distances from your stay\\\"\", \"acceptanceCriteria\": [\"Saved has three views with counts: Shortlist, Booked, Done\", \"The shortlist is grouped by area in north-to-south order; each row can be ticked done\", \"Booked is ordered by booking time; Done by date, newest first\", \"Progress shows for every list that has at least one saved or done item\", \"Trip adds, edits and removes flights and stays, and edits name and party size\", \"A stay's location can be set from an area or from the current position, and becomes the fallback position for ranking\", \"Trip shows both data dates, the theme choice and \\\"Check for updates\\\"\", \"Each guide has a statically exported page\", \"Every view has an empty state that says how to fill it\"]}\n```",
+      "blockedBy": [
+        10
+      ]
+    },
+    {
+      "id": 13,
+      "subject": "Task 13: Map",
+      "status": "pending",
+      "description": "**Goal:** Everything, or just the shortlist, as pins, with the stay as home.\n\n**Files:**\n- Create: `src/app/goa/map/page.tsx`, `src/components/map-screen.tsx`, `src/components/map-view.tsx`\n\n**Acceptance Criteria:**\n- [ ] Pins use the same four marks as rows: hollow, solid, red, ticked\n- [ ] Filters: All, Saved, Open now, Tonight\n- [ ] Tapping a pin shows that item's row with a link to its page\n- [ ] `?focus=<id>` centres on that item and opens its row\n- [ ] Each stay with a location shows as a distinct home pin; the current position shows when granted\n- [ ] OpenStreetMap attribution is visible\n- [ ] With no network, the screen says the map needs signal and that lists still work\n- [ ] The tile URL is a single exported constant\n\n**Verify:** `pnpm build && ls out/goa/map/index.html`; by hand: open `/goa/map/?focus=sample-sunset-point-vagator`, then switch the browser offline and reload\n\n```json:metadata\n{\"files\": [\"src/app/goa/map/page.tsx\", \"src/components/map-screen.tsx\", \"src/components/map-view.tsx\"], \"verifyCommand\": \"`pnpm build && ls out/goa/map/index.html`; by hand: open `/goa/map/?focus=sample-sunset-point-vagator`, then switch the browser offline and reload\", \"acceptanceCriteria\": [\"Pins use the same four marks as rows: hollow, solid, red, ticked\", \"Filters: All, Saved, Open now, Tonight\", \"Tapping a pin shows that item's row with a link to its page\", \"`?focus=<id>` centres on that item and opens its row\", \"Each stay with a location shows as a distinct home pin; the current position shows when granted\", \"OpenStreetMap attribution is visible\", \"With no network, the screen says the map needs signal and that lists still work\", \"The tile URL is a single exported constant\"]}\n```",
+      "blockedBy": [
+        10
+      ]
+    },
+    {
+      "id": 14,
+      "subject": "Task 14: Install and offline",
+      "status": "pending",
+      "description": "**Goal:** The app installs to the home screen, and lists and detail pages open with no network after one online visit.\n\n**Files:**\n- Create: `public/sw.js`, `public/manifest.webmanifest`, `public/icon.svg`, `public/icon-192.png`, `public/icon-512.png`, `scripts/precache.mjs`, `src/components/sw-register.tsx`\n- Modify: `src/app/layout.tsx`, `package.json`\n\n**Acceptance Criteria:**\n- [ ] `out/precache.json` lists every exported file except the service worker\n- [ ] After one online load and a short wait, a never-visited place page opens offline\n- [ ] The service worker is not registered in development\n- [ ] The manifest validates and the app is installable from Chrome on Android and Safari on iOS\n- [ ] All paths respect `NEXT_PUBLIC_BASE_PATH`\n\n**Verify:** `pnpm build` prints `precache: N files, X MB`; then the offline check in Step 5\n\n```json:metadata\n{\"files\": [\"package.json\", \"public/icon-192.png\", \"public/icon-512.png\", \"public/icon.svg\", \"public/manifest.webmanifest\", \"public/sw.js\", \"scripts/precache.mjs\", \"src/app/layout.tsx\", \"src/components/sw-register.tsx\"], \"verifyCommand\": \"`pnpm build` prints `precache: N files, X MB`; then the offline check in Step 5\", \"acceptanceCriteria\": [\"`out/precache.json` lists every exported file except the service worker\", \"After one online load and a short wait, a never-visited place page opens offline\", \"The service worker is not registered in development\", \"The manifest validates and the app is installable from Chrome on Android and Safari on iOS\", \"All paths respect `NEXT_PUBLIC_BASE_PATH`\"]}\n```",
+      "blockedBy": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": 15,
+      "subject": "Task 15: The review page",
+      "status": "pending",
+      "description": "**Goal:** A development-only page that lists what the owner should look at before real data ships.\n\n**Files:**\n- Create: `src/app/goa/review/page.tsx`, `src/components/review-screen.tsx`, `src/lib/review.ts`\n- Test: `src/lib/review.test.ts`\n\n**Acceptance Criteria:**\n- [ ] Without `NEXT_PUBLIC_REVIEW=1` the route renders the not-found page\n- [ ] With it, the page lists every place with unconfirmed fields, no mentions or a signal score under 3, and every event that is unconfirmed or rumoured\n- [ ] It shows the share of tier 1 places and warns above 15 percent\n\n**Verify:** `pnpm test src/lib/review.test.ts` \u2192 2 passed; `NEXT_PUBLIC_REVIEW=1 pnpm dev` and open `/goa/review/`\n\n```json:metadata\n{\"files\": [\"src/app/goa/review/page.tsx\", \"src/components/review-screen.tsx\", \"src/lib/review.test.ts\", \"src/lib/review.ts\"], \"verifyCommand\": \"`pnpm test src/lib/review.test.ts` \\u2192 2 passed; `NEXT_PUBLIC_REVIEW=1 pnpm dev` and open `/goa/review/`\", \"acceptanceCriteria\": [\"Without `NEXT_PUBLIC_REVIEW=1` the route renders the not-found page\", \"With it, the page lists every place with unconfirmed fields, no mentions or a signal score under 3, and every event that is unconfirmed or rumoured\", \"It shows the share of tier 1 places and warns above 15 percent\"]}\n```",
+      "blockedBy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 16,
+      "subject": "Task 16: End-to-end flow and the Impeccable finish",
+      "status": "pending",
+      "description": "**Goal:** One automated run through the core flow on a phone-sized screen, then the design review and the design record that Impeccable requires before the build counts as finished.\n\n**Files:**\n- Create: `playwright.config.ts`, `e2e/now-flow.spec.ts`, `DESIGN.md` and `.impeccable/design.json` (written by the Impeccable documenter)\n- Modify: `package.json`, `.gitignore`\n\n**Acceptance Criteria:**\n- [ ] `pnpm e2e` passes against the exported build, with the browser in a New York time zone\n- [ ] The Impeccable detector has run once on the changed files and its mechanical findings are fixed\n- [ ] The finish reviewer's disposition is `ship`, or its open items are listed for the owner\n- [ ] `DESIGN.md` and `.impeccable/design.json` exist and describe the built system\n\n**Verify:** `pnpm build && pnpm e2e` \u2192 1 passed\n\n```json:metadata\n{\"files\": [\"DESIGN.md\", \"e2e/now-flow.spec.ts\", \"package.json\", \"playwright.config.ts\"], \"verifyCommand\": \"`pnpm build && pnpm e2e` \\u2192 1 passed\", \"acceptanceCriteria\": [\"`pnpm e2e` passes against the exported build, with the browser in a New York time zone\", \"The Impeccable detector has run once on the changed files and its mechanical findings are fixed\", \"The finish reviewer's disposition is `ship`, or its open items are listed for the owner\", \"`DESIGN.md` and `.impeccable/design.json` exist and describe the built system\"]}\n```",
+      "blockedBy": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": 17,
+      "subject": "Task 17: Deploy",
+      "status": "pending",
+      "description": "**Goal:** The app live at a public URL the owner can open on a phone.\n\n**This task changes things outside the machine. Stop and get the owner's yes for each of: repository visibility, creating the remote, and pushing.**\n\n**Files:**\n- Create: `.github/workflows/deploy.yml`\n- Modify: `package.json` (`packageManager` field)\n\n**Acceptance Criteria:**\n- [ ] The owner has chosen public or private, and has agreed to the repository being created and pushed\n- [ ] A push to `main` runs tests, the validator with `--no-sample`, the build, and deploys\n- [ ] A manual run can deploy sample data on purpose, for a preview\n- [ ] The deployed `/goa/` loads on a phone and installs to the home screen\n\n**Verify:** the workflow run is green, and `curl -sI <pages url>/goa/ | head -1` \u2192 `HTTP/2 200`\n\n```json:metadata\n{\"files\": [\".github/workflows/deploy.yml\", \"package.json\"], \"verifyCommand\": \"the workflow run is green, and `curl -sI <pages url>/goa/ | head -1` \\u2192 `HTTP/2 200`\", \"acceptanceCriteria\": [\"The owner has chosen public or private, and has agreed to the repository being created and pushed\", \"A push to `main` runs tests, the validator with `--no-sample`, the build, and deploys\", \"A manual run can deploy sample data on purpose, for a preview\", \"The deployed `/goa/` loads on a phone and installs to the home screen\"]}\n```",
+      "blockedBy": [
+        16
+      ]
+    }
+  ],
+  "lastUpdated": "2026-11-30T19:55:03+05:30"
+}
