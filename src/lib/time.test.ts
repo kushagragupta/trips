@@ -32,6 +32,32 @@ describe('time', () => {
   it('keeps late night running to 03:00 and then points at breakfast', () => {
     expect(slotAt(at('01:00', '2026-12-27'), meta)).toEqual({ current: 'late', next: 'breakfast', nextInMin: 360 })
   })
+  it.each([
+    ['06:59', null], ['07:00', 'breakfast'],
+    ['10:59', 'breakfast'], ['11:00', 'day'],
+    ['16:29', 'day'], ['16:30', null],
+    ['16:40', null], ['16:41', 'sunset'], // 90 minutes before the 18:11 sunset
+    ['18:30', 'sunset'], ['18:31', null], // 20 minutes after it
+    ['18:59', null], ['19:00', 'dinner'],
+    ['22:29', 'dinner'], ['22:30', 'late'],
+  ])('puts %s in the right slot: %s', (hhmm, slot) => {
+    expect(slotAt(at(hhmm), meta).current).toBe(slot)
+  })
+  it('ends late night, and the trip day, at 03:00', () => {
+    expect(slotAt(at('02:59', '2026-12-27'), meta)).toEqual({ current: 'late', next: 'breakfast', nextInMin: 241 })
+    expect(slotAt(at('03:00', '2026-12-27'), meta)).toEqual({ current: null, next: 'breakfast', nextInMin: 240 })
+    expect(tripDay(at('02:59', '2026-12-27'))).toBe('2026-12-26')
+  })
+  it('uses the first sun row before the table and the last row after it', () => {
+    const table = { ...meta, sun: [
+      { date: '2026-12-20', sunrise: '06:57', sunset: '18:09' },
+      { date: '2026-12-21', sunrise: '06:58', sunset: '18:10' },
+      { date: '2026-12-22', sunrise: '06:59', sunset: '18:12' },
+    ] }
+    expect(sunFor('2026-12-21', table)).toEqual({ sunrise: 418, sunset: 1090 })
+    expect(sunFor('2026-12-01', table)).toEqual({ sunrise: 417, sunset: 1089 })
+    expect(sunFor('2027-01-09', table)).toEqual({ sunrise: 419, sunset: 1092 })
+  })
   it('knows the trip phase', () => {
     expect(phase(at('12:00', '2026-12-19'), meta)).toBe('before')
     expect(phase(at('12:00', '2026-12-20'), meta)).toBe('during')
@@ -66,6 +92,13 @@ describe('time', () => {
     const bare = { ...meta, sun: [] }
     expect(sunFor('2026-12-26', bare)).toEqual({ sunrise: 7 * 60, sunset: 18 * 60 + 10 })
     expect(slotAt(at('12:00'), bare).current).toBe('day')
+  })
+  it('calls it soon from 45 minutes before opening, not 46', () => {
+    const hours = week({ '6': [['18:00', '01:00']] })
+    expect(openState(hours, at('17:14'))).toBe('closed')
+    expect(openState(hours, at('17:15'))).toBe('soon')
+    expect(openState(hours, at('17:59'))).toBe('soon')
+    expect(openState(hours, at('18:00'))).toBe('open')
   })
   it('sees a range that opens just after midnight as opening soon', () => {
     const sunday = week({ '0': [['00:00', '04:00']] })
