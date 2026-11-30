@@ -893,8 +893,8 @@ git commit -m "data: curated lists and how-to guides"
 **Steps:**
 
 - [ ] **Step 1: Build the watchlist.** Collect every `handle` in `research/evidence/*.jsonl` and every `links.instagram` in the place records. Add gig-listing and promoter accounts found by searching for Goa gig guides. Confirm each handle resolves. Write `{ handle, kind, placeId?, note }` records.
-- [ ] **Step 2: Re-test Instagram.** `agent-reach check instagram --text`. Update `research/ACCESS.md`.
-- [ ] **Step 3: Carry out `research/briefs/events.md`.** Split the watchlist across up to three agents, two Instagram calls at once at most.
+- [ ] **Step 2: Re-test Instagram.** `scripts/ig.sh profile instagram` must print a header and 12 posts. (`agent-reach check instagram` fails even when logged in: its API calls answer 404. `scripts/ig.sh` reads the rendered page instead.) Update `research/ACCESS.md`.
+- [ ] **Step 3: Carry out `research/briefs/events.md`.** One Instagram reader at a time, under the rules in `research/ACCESS.md`. A first reading run on 2026-11-30 left its results in `research/instagram/` (`watchlist.json`, `event-candidates.jsonl`, `README.md`): start from those, add `placeId` and coordinates from the place records, and confirm dates against ticket or venue pages where one exists.
 - [ ] **Step 4:** Set `meta.eventsRefreshedOn` to today. Run `pnpm validate`. Commit:
 
 ```bash
