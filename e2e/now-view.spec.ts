@@ -27,3 +27,14 @@ test('Now keeps its mode and Show more when the visitor comes Back', async ({ pa
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Now' }).press('Enter')
   await expect(page.getByRole('radio', { name: 'For now' })).toBeChecked()
 })
+
+test('Done on a Now row moves focus to the row after it, which stays on the page', async ({ page }) => {
+  await page.goto('/goa/')
+  // The rows are ranked again once the position arrives, so it is waited for
+  await expect(page.locator('header').filter({ hasText: 'Next up' })).toContainText('Distances from your location')
+  const rows = page.getByTestId('now-row')
+  const next = (await rows.nth(1).getByRole('heading').textContent())!
+  await rows.first().getByRole('button', { name: 'Done' }).click()
+  await expect(rows.filter({ hasText: 'Sample Sunset Point' })).toHaveCount(0)
+  await expect(page.getByRole('link', { name: next, exact: true })).toBeFocused()
+})

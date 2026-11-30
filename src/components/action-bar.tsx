@@ -10,6 +10,7 @@ import { tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { BookingSheet } from './booking-sheet'
 import { PILL } from './pill'
+import { refocus } from './status-controls'
 
 export { PILL }
 
@@ -94,7 +95,15 @@ export function ActionBar({ item, primary, withStatus, onMap, few }: { item: Pla
             type="button"
             aria-pressed={!!mine?.done}
             className={`${PILL.sm} ${mine?.done ? PILL.on : PILL.line}`}
-            onClick={() => update(s => setDone(s, item.id, s.items[item.id]?.done ? null : tripDay(new Date())))}
+            onClick={e => {
+              // On Now a row marked done (or undone, on the done list) leaves the list, and this button with it:
+              // focus goes to the row after it, else the one before, so it does not fall to the page.
+              const button = e.currentTarget
+              const row = button.closest('article')
+              const [next, before] = [row?.nextElementSibling, row?.previousElementSibling].map(el => el?.querySelector('h2 a'))
+              update(s => setDone(s, item.id, s.items[item.id]?.done ? null : tripDay(new Date())))
+              if (few) refocus(() => button, () => next, () => before)
+            }}
           >
             Done
           </button>
