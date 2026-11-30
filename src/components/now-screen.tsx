@@ -88,7 +88,8 @@ function NowLoading() {
   return (
     <>
       <Notices />
-      <Header />
+      {/* Two lines kept, as the trip's header has at least the date and where distances are from. */}
+      <Header line={<span className="block whitespace-pre">{' \n '}</span>} />
       <div aria-busy="true">
         <p role="status" className="sr-only">
           Loading
@@ -119,6 +120,7 @@ function Now() {
   const [{ mode, more }, setView] = useView()
   const [asked, setAsked] = useState(false)
   const list = useRef<HTMLElement>(null)
+  const locating = useRef<HTMLSpanElement>(null)
   const asking = mode === 'near' || asked
   const where = useWhere(state, now, asking)
   const blocked = useLocationBlocked(asking)
@@ -170,11 +172,10 @@ function Now() {
   const rest = Math.min(3, ranked.length - 3)
   // A row describes the moment its mode is about: tomorrow's rows are read at the start of tomorrow, so "opens" and "Closed" are tomorrow's.
   const rowNow = mode === 'tomorrow' ? new Date(dayRange(addDays(day, 1), META).from) : now
-  // Each ride says where it is measured from, unless that is where the visitor stands. A place whose slot is coming round leads with its time.
-  const rideFrom = where.source === 'gps' ? undefined : WHERE_LABEL[where.source]
+  // Where rides are measured from is said once, under the date. A place whose slot is coming round leads with its time.
   const shown = ranked.slice(0, more ? 6 : 3).map((r): Row => {
     const place = r.kind === 'place' && !r.pinned ? getPlace(r.id) : undefined
-    return { ...r, from: rideFrom, ...(place && slotTime(place, rowNow, META)) }
+    return { ...r, ...(place && slotTime(place, rowNow, META)) }
   })
 
   // Today's plans on the arc: what is booked, what was done at a known time, and the timed rows below.
@@ -204,13 +205,20 @@ function Now() {
         line={
           <>
             {[fmtDay(day), area?.name].filter(Boolean).join(', ')}
-            {where.source === 'gps' ? null : asking ? (
-              <span className="block">{blocked ? 'Location is blocked for this site.' : 'Waiting for a location in Goa.'}</span>
+            {/* One line for every ride and time to leave below, booked rows included (spec 9). */}
+            <span className="block">Distances from {WHERE_LABEL[where.source]}</span>
+            {where.source === 'gps' ? null : where.away || asking ? (
+              <span ref={locating} role="status" tabIndex={-1} className="block">
+                {where.away ? 'Your phone is outside Goa.' : blocked ? 'Location is blocked for this site.' : 'Waiting for your location.'}
+              </span>
             ) : (
               <button
                 type="button"
                 className="relative block font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-[0.8125rem]"
-                onClick={() => setAsked(true)}
+                onClick={() => {
+                  setAsked(true)
+                  refocus(() => locating.current) // the button gives way to what the location is doing
+                }}
               >
                 Use my location
               </button>

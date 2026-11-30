@@ -4,7 +4,8 @@ import { PANJIM, inGoa, type LatLng } from './geo'
 import { currentStay, type UserState } from './store'
 import { tripDay } from './time'
 
-export type Where = { pos: LatLng; source: 'gps' | 'stay' | 'panjim' }
+/** `away`: the phone has a fix, but outside Goa, so the stay or Panjim stands in for it. */
+export type Where = { pos: LatLng; source: 'gps' | 'stay' | 'panjim'; away?: boolean }
 
 /** The current instant, refreshed each minute. Null until mounted, so the first frame matches the static HTML. */
 export function useClock(): Date | null {
@@ -82,7 +83,8 @@ export function useWhere(state: UserState, now: Date | null, ask: boolean): Wher
   }, [ask])
 
   if (gps && inGoa(gps)) return { pos: gps, source: 'gps' }
+  const away = !!gps
   const stay = now ? currentStay(state, tripDay(now)) : undefined
-  if (stay?.lat !== undefined && stay.lng !== undefined) return { pos: { lat: stay.lat, lng: stay.lng }, source: 'stay' }
-  return { pos: PANJIM, source: 'panjim' }
+  if (stay?.lat !== undefined && stay.lng !== undefined) return { pos: { lat: stay.lat, lng: stay.lng }, source: 'stay', away }
+  return { pos: PANJIM, source: 'panjim', away }
 }

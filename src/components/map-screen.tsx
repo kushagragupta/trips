@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { RecordIcon, SquareIcon } from '@phosphor-icons/react'
 import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace } from '@/lib/data'
 import { haversineKm, travelMin } from '@/lib/geo'
@@ -16,7 +16,7 @@ import { MapView } from './map-view'
 import { Mark, markOf, type MarkState } from './mark'
 import { Segmented } from './mode-switch'
 import { PILL } from './pill'
-import { BookedPrompt } from './status-controls'
+import { BookedPrompt, refocus } from './status-controls'
 
 type Item = Place | GoaEvent
 
@@ -116,6 +116,7 @@ export function MapScreen() {
   const [show, setShow] = useParam('show')
   const [focus, pick] = useParam('focus')
   const [asked, setAsked] = useState(false)
+  const locating = useRef<HTMLParagraphElement>(null)
   // False while the phone is offline, and when the map's first tiles did not arrive.
   const [signal, setSignal] = useState(() => typeof navigator === 'undefined' || navigator.onLine)
   const where = useWhere(state, now, asked)
@@ -251,12 +252,19 @@ export function MapScreen() {
         {me ? null : (
           // The pill's own fill is clear, so the room behind it is filled here: the map must not show through.
           <div className="absolute top-3 right-3 rounded-full bg-raised">
-            {asked ? (
-              <p role="status" className="flex h-9 items-center rounded-full border-[1.5px] border-line px-3 text-[0.84375rem] font-bold">
-                {blocked ? 'Location is blocked for this site' : 'Waiting for a location in Goa'}
+            {asked || where.away ? (
+              <p ref={locating} role="status" tabIndex={-1} className="flex h-9 items-center rounded-full border-[1.5px] border-line px-3 text-[0.84375rem] font-bold">
+                {where.away ? 'Your phone is outside Goa' : blocked ? 'Location is blocked for this site' : 'Waiting for your location'}
               </p>
             ) : (
-              <button type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setAsked(true)}>
+              <button
+                type="button"
+                className={`${PILL.sm} ${PILL.line}`}
+                onClick={() => {
+                  setAsked(true)
+                  refocus(() => locating.current) // the button gives way to what the location is doing
+                }}
+              >
                 Use my location
               </button>
             )}
