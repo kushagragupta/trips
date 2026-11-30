@@ -182,6 +182,7 @@ describe('never guess: a fact is sourced or it is left empty', () => {
   const dinner = (change: (p: Place) => void) => errorsAfter(c => change(placeById(c, DINNER)))
   const gig = (change: (e: GoaEvent) => void) => errorsAfter(c => change(eventById(c, GIG)))
   const at = `place ${DINNER}`
+  const nullNote = `${at}: price is null, so there must be no priceNote`
 
   it('needs a location source on every place, whatever its tier', () => {
     expect(dinner(p => { delete p.verified.sources.location })).toBe(`${at}: location needs a source in verified.sources.location`)
@@ -204,12 +205,20 @@ describe('never guess: a fact is sourced or it is left empty', () => {
     const noNote = `${at}: price is listed as unconfirmed, so there must be no priceNote`
     expect(dinner(p => { p.verified.unconfirmed.push('price') })).toBe(`${noPrice}\n${noNote}`)
     expect(dinner(p => { p.verified.unconfirmed.push('price'); delete p.priceNote })).toBe(noPrice)
-    expect(dinner(p => { p.verified.unconfirmed.push('price'); p.price = null })).toBe(noNote)
+    // Was noNote alone: a null price with a note left behind now also breaks the null-price rule.
+    expect(dinner(p => { p.verified.unconfirmed.push('price'); p.price = null })).toBe(`${noNote}\n${nullNote}`)
     expect(dinner(p => { p.verified.unconfirmed.push('price'); p.price = null; delete p.priceNote })).toBe('')
+  })
+  it('wants no priceNote on a place whose price is null', () => {
+    expect(dinner(p => { p.price = null })).toBe(nullNote)
+    expect(dinner(p => { p.price = null; delete p.priceNote })).toBe('')
+    expect(dinner(p => { delete p.priceNote })).toBe('') // a price needs no note
   })
   it('needs a price source when a price is given', () => {
     expect(dinner(p => { delete p.verified.sources.price })).toBe(`${at}: price needs a source in verified.sources.price`)
-    expect(dinner(p => { delete p.verified.sources.price; p.price = null })).toBe('')
+    // Was '': with the price gone the source is no longer missed, but the note left behind now is.
+    expect(dinner(p => { delete p.verified.sources.price; p.price = null })).toBe(nullNote)
+    expect(dinner(p => { delete p.verified.sources.price; p.price = null; delete p.priceNote })).toBe('')
   })
 
   it('wants no phone and no whatsapp when contact is listed as unconfirmed', () => {

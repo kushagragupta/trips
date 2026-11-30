@@ -46,6 +46,7 @@ export function validateContent(c: Content): string[] {
     if (p.hours && !sources.hours) bad('hours need a source in verified.sources.hours')
     if (unconfirmed.includes('price') && p.price !== null) bad('price is listed as unconfirmed, so price must be null')
     if (unconfirmed.includes('price') && p.priceNote !== undefined) bad('price is listed as unconfirmed, so there must be no priceNote')
+    if (p.price === null && p.priceNote !== undefined) bad('price is null, so there must be no priceNote')
     if (p.price !== null && !sources.price) bad('price needs a source in verified.sources.price')
     const contact = p.links.phone !== undefined || p.links.whatsapp !== undefined
     if (unconfirmed.includes('contact') && contact) bad('contact is listed as unconfirmed, so there must be no phone or whatsapp')
