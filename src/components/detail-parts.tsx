@@ -35,14 +35,25 @@ export function useDetail(item: Item): Detail {
   }
 }
 
-/** Back to the screen the visitor came from. Opened from a shared link there is nothing to go back to, so it leads to `to`. */
+/**
+ * True on the page this tab opened the app at. Whatever is before it in the history is another site, or nothing,
+ * so going back from here would leave the app. ponytail: compared by path, so the same page reached again in the
+ * app counts too, and Back then leads to `to` rather than back. The Navigation API can tell the two apart.
+ */
+function openedHere() {
+  const path = (url: string) => new URL(url, location.href).pathname.replace(/\/$/, '')
+  const first = performance.getEntriesByType('navigation')[0]?.name
+  return !first || path(first) === path(location.href)
+}
+
+/** Back to the screen the visitor came from. Opened from a shared link there is nothing in the app to go back to, so it leads to `to`. */
 export function BackButton({ to = '/goa/' }: { to?: string }) {
   const router = useRouter()
   return (
     <button
       type="button"
       className={`${PILL.sm} ${PILL.line} gap-1.5 pl-2.5`}
-      onClick={() => (window.history.length > 1 ? router.back() : router.push(to))}
+      onClick={() => (openedHere() ? router.push(to) : router.back())}
     >
       <ArrowLeftIcon aria-hidden size={15} weight="bold" />
       Back

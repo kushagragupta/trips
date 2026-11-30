@@ -25,10 +25,10 @@ const COUNTS = Object.fromEntries(DAYS.map(day => [day, eventsOn(day).length]))
 
 /**
  * The search box's text, kept in the address as `q` so Back from a result, or a reload, returns to the same results.
- * The box owns the text while it is typed. The address follows once typing pauses, and leads when something else
- * changes it: Back, or a tap on the Explore tab.
+ * The box owns the text while it is typed. The address follows once typing pauses, or at once through `flush` when
+ * the visitor leaves for a result, and leads when something else changes it: Back, or a tap on the Explore tab.
  */
-function useQueryText(inAddress: string): [string, (text: string) => void] {
+function useQueryText(inAddress: string): [string, (text: string) => void, () => void] {
   const [text, setText] = useState(inAddress)
   const [seen, setSeen] = useState(inAddress) // the address as last rendered
   const [wrote, setWrote] = useState(inAddress) // what this box last put there
@@ -46,7 +46,11 @@ function useQueryText(inAddress: string): [string, (text: string) => void] {
     }, 250)
     return () => clearTimeout(id)
   }, [text])
-  return [text, setText]
+  const flush = () => {
+    setWrote(text)
+    setQuery({ q: text.trim() && text })
+  }
+  return [text, setText, flush]
 }
 
 /** Browsing: search over everything, then the nine categories, the curated lists, and the trip's events day by day. */
@@ -54,7 +58,7 @@ export function ExploreScreen() {
   const params = useSearchParams()
   const state = useStore()
   const now = useClock()
-  const [text, setText] = useQueryText(params.get('q') ?? '')
+  const [text, setText, flush] = useQueryText(params.get('q') ?? '')
   const query = text.trim()
 
   const today = now ? tripDay(now) : undefined
@@ -105,7 +109,8 @@ export function ExploreScreen() {
       </form>
 
       {query ? (
-        <>
+        // A tap on a result puts the search in the address before the page changes, so Back returns to it.
+        <div onClickCapture={flush}>
           <p role="status" className="sr-only">
             {count(places.length, 'place')} and {count(events.length, 'event')} found
           </p>
@@ -139,7 +144,7 @@ export function ExploreScreen() {
               </button>
             </div>
           )}
-        </>
+        </div>
       ) : (
         <>
           <Section title="Places by category">
