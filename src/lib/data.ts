@@ -17,7 +17,7 @@ import shop from '@data/goa/places/shop.json'
 import wellness from '@data/goa/places/wellness.json'
 import type { Area, Category, GoaEvent, Guide, List, Meta, Place } from './schema'
 import type { ItemState } from './store'
-import { tripDay } from './time'
+import { dayRange, eventSpan } from './time'
 
 export const META = metaJson as unknown as Meta
 export const AREAS = [...(areasJson as unknown as Area[])].sort((a, b) => a.order - b.order)
@@ -39,7 +39,16 @@ export const getArea = (id: string) => areas.get(id)
 export const getList = (id: string) => lists.get(id)
 export const getGuide = (id: string) => guides.get(id)
 export const placesIn = (category: Category) => PLACES.filter(p => p.category === category)
-export const eventsOn = (day: string) => EVENTS.filter(e => tripDay(new Date(e.start)) === day)
+
+/** The events overlapping a trip day, so a multi-day event is listed on each of its days. */
+export function eventsOnDay(list: GoaEvent[], day: string, meta: Meta): GoaEvent[] {
+  const { from, to } = dayRange(day, meta)
+  return list.filter(e => {
+    const { start, end } = eventSpan(e)
+    return start < to && end > from
+  })
+}
+export const eventsOn = (day: string) => eventsOnDay(EVENTS, day, META)
 
 export function listProgress(listId: string, items: Record<string, ItemState>): { done: number; total: number } {
   const ids = getList(listId)?.items ?? []
