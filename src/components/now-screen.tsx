@@ -13,7 +13,7 @@ import { Empty, setQuery } from './browse-parts'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
 import { Notices } from './notices'
-import { BookedPrompt, refocus } from './status-controls'
+import { BookedPrompt, handOver, refocus } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
@@ -123,6 +123,7 @@ function Now() {
   const [asking, setAsking] = useState(false)
   const list = useRef<HTMLElement>(null)
   const locating = useRef<HTMLSpanElement>(null)
+  const distances = useRef<HTMLSpanElement>(null)
   const where = useWhere(state, now, asking)
   const blocked = useLocationBlocked(asking)
 
@@ -207,9 +208,12 @@ function Now() {
           <>
             {[fmtDay(day), area?.name].filter(Boolean).join(', ')}
             {/* One line for every ride and time to leave below, booked rows included (spec 9). */}
-            <span className="block">Distances from {WHERE_LABEL[where.source]}</span>
+            <span ref={distances} tabIndex={-1} className="block">
+              Distances from {WHERE_LABEL[where.source]}
+            </span>
             {where.source === 'gps' ? null : where.away || asking ? (
-              <span ref={locating} role="status" tabIndex={-1} className="block">
+              // Once a fix in Goa arrives this line goes, and focus moves to the line above, which now names it.
+              <span ref={handOver(locating, () => distances.current)} role="status" tabIndex={-1} className="block">
                 {where.away ? 'Your phone is outside Goa.' : blocked ? 'Location is blocked for this site.' : 'Waiting for your location.'}
               </span>
             ) : (

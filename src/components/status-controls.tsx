@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type RefObject } from 'react'
 import { getEvent, getPlace } from '@/lib/data'
 import { bookedSince, clearPending, readPending, type Pending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
@@ -25,6 +25,21 @@ export function refocus(...targets: (() => Element | null | undefined)[]) {
     if (found.tagName === 'H1') found.tabIndex = -1 // a title takes focus from a script, not from Tab
     found.focus()
   })
+}
+
+/**
+ * A ref for a line taken away once its news is in, such as "Waiting for your location". It fills `ref`, and if the line
+ * holds focus as it goes, focus moves on to the first of `targets` still on the page.
+ */
+export function handOver<T extends HTMLElement>(ref: RefObject<T | null>, ...targets: (() => Element | null | undefined)[]) {
+  return (el: T | null) => {
+    ref.current = el
+    // React lets go of a ref before it takes the element away, so focus is still on it here. A ref only swapped on a
+    // redraw leaves the line on the page, and focus stays where it is.
+    return () => {
+      if (document.activeElement === el) refocus(() => el, ...targets)
+    }
+  }
 }
 
 /**

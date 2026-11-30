@@ -16,7 +16,7 @@ import { MapView } from './map-view'
 import { Mark, markOf, type MarkState } from './mark'
 import { Segmented } from './mode-switch'
 import { PILL } from './pill'
-import { BookedPrompt, refocus } from './status-controls'
+import { BookedPrompt, handOver, refocus } from './status-controls'
 
 type Item = Place | GoaEvent
 
@@ -253,7 +253,8 @@ export function MapScreen() {
           // The pill's own fill is clear, so the room behind it is filled here: the map must not show through.
           <div className="absolute top-3 right-3 rounded-full bg-raised">
             {asked || where.away ? (
-              <p ref={locating} role="status" tabIndex={-1} className="flex h-9 items-center rounded-full border-[1.5px] border-line px-3 text-[0.84375rem] font-bold">
+              // Once a fix in Goa arrives the pill goes, and focus moves to the map, which now shows the visitor.
+              <p ref={handOver(locating, () => document.querySelector('.leaflet-container'))} role="status" tabIndex={-1} className="flex h-9 items-center rounded-full border-[1.5px] border-line px-3 text-[0.84375rem] font-bold">
                 {where.away ? 'Your phone is outside Goa' : blocked ? 'Location is blocked for this site' : 'Waiting for your location'}
               </p>
             ) : (

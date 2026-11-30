@@ -67,3 +67,36 @@ test.describe('with the phone outside Goa', () => {
     await expect(page.getByRole('region', { name: 'Picked on the map' })).toContainText('from Panjim')
   })
 })
+
+test.describe('when a fix in Goa arrives a moment after Use my location', () => {
+  test.use({ permissions: [] })
+
+  test.beforeEach(async ({ page }) => {
+    // The browser has not been asked before; the phone answers 800 ms after the request.
+    await page.addInitScript(() => {
+      navigator.geolocation.watchPosition = ok => {
+        setTimeout(() => ok({ coords: { latitude: 15.6, longitude: 73.73 } } as GeolocationPosition), 800)
+        return 1
+      }
+      navigator.geolocation.clearWatch = () => {}
+    })
+  })
+
+  test('on Now, focus goes from the waiting line to where distances are now from', async ({ page }) => {
+    await page.goto('/goa/')
+    const header = page.locator('header').filter({ hasText: 'Next up' })
+    await header.getByRole('button', { name: 'Use my location' }).click()
+    await expect(header).toContainText('Distances from your location')
+    await expect(header.getByText('Distances from your location')).toBeFocused()
+  })
+
+  test('on the map, focus goes from the waiting pill to the map that now shows the visitor', async ({ page }) => {
+    // One blank tile for every request, so the map stays up without the network.
+    const tile = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64')
+    await page.route('https://tile.openstreetmap.org/**', route => route.fulfill({ contentType: 'image/png', body: tile }))
+    await page.goto('/goa/map/')
+    await page.getByRole('button', { name: 'Use my location' }).click()
+    await expect(page.getByRole('list', { name: 'Key' })).toContainText('You')
+    await expect(page.getByRole('region', { name: /^Map\./ })).toBeFocused()
+  })
+})
