@@ -81,3 +81,46 @@ test.describe('before the browser has been asked for location', () => {
     await expect.poll(() => page.evaluate(() => (window as unknown as { asked: number }).asked)).toBe(1)
   })
 })
+
+test.describe('after the browser was asked and gave no location', () => {
+  test.use({ permissions: [] })
+
+  test('a dismissed prompt offers Use my location again, and Near me asks again after tapping away', async ({ page }) => {
+    // The visitor closes the browser's prompt each time: no answer either way, so the browser still says "prompt".
+    await page.addInitScript(() => {
+      const w = window as unknown as { asked: number }
+      w.asked = 0
+      const status = Object.assign(new EventTarget(), { state: 'prompt' })
+      navigator.permissions.query = () => Promise.resolve(status as unknown as PermissionStatus)
+      navigator.geolocation.watchPosition = (_ok, fail) => {
+        setTimeout(() => fail?.({ code: 1, PERMISSION_DENIED: 1, message: 'User dismissed Geolocation prompt' } as GeolocationPositionError), 100)
+        return ++w.asked
+      }
+      navigator.geolocation.clearWatch = () => {}
+    })
+    const asked = () => page.evaluate(() => (window as unknown as { asked: number }).asked)
+    const header = page.locator('header').filter({ hasText: 'Next up' })
+    await page.goto('/goa/')
+    await expect(page.getByTestId('now-row').first()).toBeVisible()
+
+    await page.getByRole('radio', { name: 'Near me' }).check()
+    await expect.poll(asked).toBe(1)
+    await expect(header).not.toContainText('Waiting for your location')
+    await header.getByRole('button', { name: 'Use my location' }).click()
+    await expect.poll(asked).toBe(2)
+
+    await expect(header.getByRole('button', { name: 'Use my location' })).toBeVisible()
+    await page.getByRole('radio', { name: 'For now' }).check()
+    await page.getByRole('radio', { name: 'Near me' }).check()
+    await expect.poll(asked).toBe(3)
+  })
+
+  test('a refusal says location is blocked, and still offers Use my location', async ({ page }) => {
+    // Without the permission the browser reports "denied" and refuses each request at once.
+    await page.goto('/goa/')
+    const header = page.locator('header').filter({ hasText: 'Next up' })
+    await page.getByRole('radio', { name: 'Near me' }).check()
+    await expect(header).toContainText('Location is blocked for this site.')
+    await expect(header.getByRole('button', { name: 'Use my location' })).toBeVisible()
+  })
+})

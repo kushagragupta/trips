@@ -22,7 +22,7 @@ export function useDetail(item: Item): Detail {
   const state = useStore()
   const now = useClock()
   // Location is never asked for here. It is used when it was granted on the Now screen.
-  const where = useWhere(state, now, false)
+  const where = useWhere(state, now, 0)
   return {
     now,
     mine: state.items[item.id] ?? {},

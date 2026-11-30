@@ -119,7 +119,7 @@ export function MapScreen() {
   const locating = useRef<HTMLParagraphElement>(null)
   // False while the phone is offline, and when the map's first tiles did not arrive.
   const [signal, setSignal] = useState(() => typeof navigator === 'undefined' || navigator.onLine)
-  const where = useWhere(state, now, asked)
+  const where = useWhere(state, now, asked ? 1 : 0)
   const blocked = useLocationBlocked(asked)
 
   useEffect(() => {

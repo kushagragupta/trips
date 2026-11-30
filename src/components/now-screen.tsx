@@ -119,13 +119,16 @@ function Now() {
   const now = useClock()
   const [{ mode, more }, setView] = useView()
   // Location is asked for on a tap, on Near me or Use my location. Near me from the address (a load, Back, a saved
-  // link) uses it only where the browser already allows it, so it never asks unbidden.
-  const [asking, setAsking] = useState(false)
+  // link) uses it only where the browser already allows it, so it never asks unbidden. Once the browser gives no
+  // location (the prompt dismissed or refused), Use my location and Near me ask again.
+  const [asks, setAsks] = useState(0)
   const list = useRef<HTMLElement>(null)
   const locating = useRef<HTMLSpanElement>(null)
   const distances = useRef<HTMLSpanElement>(null)
-  const where = useWhere(state, now, asking)
-  const blocked = useLocationBlocked(asking)
+  const where = useWhere(state, now, asks)
+  const asking = asks > 0 && !where.refused
+  const ask = () => setAsks(n => n + 1)
+  const blocked = useLocationBlocked(asks > 0)
 
   const notices = <Notices />
 
@@ -211,17 +214,19 @@ function Now() {
             <span ref={distances} tabIndex={-1} className="block">
               Distances from {WHERE_LABEL[where.source]}
             </span>
-            {where.source === 'gps' ? null : where.away || asking ? (
+            {where.source === 'gps' || (!where.away && !asks) ? null : (
+              // Kept from the first ask on, so a refusal is read out where focus already is, with Use my location under it.
               // Once a fix in Goa arrives this line goes, and focus moves to the line above, which now names it.
               <span ref={handOver(locating, () => distances.current)} role="status" tabIndex={-1} className="block">
-                {where.away ? 'Your phone is outside Goa.' : blocked ? 'Location is blocked for this site.' : 'Waiting for your location.'}
+                {where.away ? 'Your phone is outside Goa.' : blocked ? 'Location is blocked for this site.' : asking ? 'Waiting for your location.' : 'Could not get your location.'}
               </span>
-            ) : (
+            )}
+            {where.source === 'gps' || where.away || asking ? null : (
               <button
                 type="button"
                 className="relative block font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-[0.8125rem]"
                 onClick={() => {
-                  setAsking(true)
+                  ask()
                   refocus(() => locating.current) // the button gives way to what the location is doing
                 }}
               >
@@ -244,7 +249,7 @@ function Now() {
           value={mode}
           onChange={m => {
             setView({ mode: m, more: false })
-            if (m === 'near') setAsking(true)
+            if (m === 'near' && !asking) ask()
           }}
         />
       </div>

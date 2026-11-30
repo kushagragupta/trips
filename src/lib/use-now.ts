@@ -4,8 +4,11 @@ import { PANJIM, inGoa, type LatLng } from './geo'
 import { currentStay, type UserState } from './store'
 import { tripDay } from './time'
 
-/** `away`: the phone has a fix, but outside Goa, so the stay or Panjim stands in for it. */
-export type Where = { pos: LatLng; source: 'gps' | 'stay' | 'panjim'; away?: boolean }
+/**
+ * `away`: the phone has a fix, but outside Goa, so the stay or Panjim stands in for it. `refused`: the browser answered
+ * the latest ask with an error (the prompt dismissed or refused, or no fix), so it can be asked again.
+ */
+export type Where = { pos: LatLng; source: 'gps' | 'stay' | 'panjim'; away?: boolean; refused?: boolean }
 
 /** The current instant, refreshed each minute. Null until mounted, so the first frame matches the static HTML. */
 export function useClock(): Date | null {
@@ -58,10 +61,12 @@ export function useLocationBlocked(asking: boolean) {
 
 /**
  * Position for ranking: GPS when it is inside Goa, else the current stay, else Panjim.
- * Location is only requested once `ask` is true, or silently when permission was granted before.
+ * `ask` counts the visitor's asks: location is requested afresh on each, and before the first only silently, when
+ * permission was granted before.
  */
-export function useWhere(state: UserState, now: Date | null, ask: boolean): Where {
+export function useWhere(state: UserState, now: Date | null, ask: number): Where {
   const [gps, setGps] = useState<LatLng | null>(null)
+  const [failed, setFailed] = useState(0) // the ask the browser last answered with an error
   useEffect(() => {
     if (!('geolocation' in navigator)) return
     let live = true
@@ -70,7 +75,10 @@ export function useWhere(state: UserState, now: Date | null, ask: boolean): Wher
       if (!live) return
       watch = navigator.geolocation.watchPosition(
         p => setGps({ lat: p.coords.latitude, lng: p.coords.longitude }),
-        () => setGps(null),
+        () => {
+          setGps(null)
+          setFailed(ask)
+        },
         { maximumAge: 120_000, timeout: 15_000 },
       )
     }
@@ -84,7 +92,8 @@ export function useWhere(state: UserState, now: Date | null, ask: boolean): Wher
 
   if (gps && inGoa(gps)) return { pos: gps, source: 'gps' }
   const away = !!gps
+  const refused = ask > 0 && failed === ask
   const stay = now ? currentStay(state, tripDay(now)) : undefined
-  if (stay?.lat !== undefined && stay.lng !== undefined) return { pos: { lat: stay.lat, lng: stay.lng }, source: 'stay', away }
-  return { pos: PANJIM, source: 'panjim', away }
+  if (stay?.lat !== undefined && stay.lng !== undefined) return { pos: { lat: stay.lat, lng: stay.lng }, source: 'stay', away, refused }
+  return { pos: PANJIM, source: 'panjim', away, refused }
 }
