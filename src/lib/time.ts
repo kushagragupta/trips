@@ -31,10 +31,12 @@ export function dayRange(day: string, meta: Meta): { from: number; to: number } 
   }
 }
 
-/** An event's stretch as epoch ms. With no end it is taken to last 3 hours. */
+/** An event's stretch as epoch ms. With no end it is taken to last 3 hours, or until its trip day closes at 03:00 if that comes first. */
 export function eventSpan(e: { start: string; end?: string }): { start: number; end: number } {
   const start = Date.parse(e.start)
-  return { start, end: e.end ? Date.parse(e.end) : start + 3 * 3_600_000 }
+  if (e.end) return { start, end: Date.parse(e.end) }
+  const dayCloses = goaInstant(addDays(tripDay(new Date(start)), 1), '03:00').getTime()
+  return { start, end: Math.min(start + 3 * 3_600_000, dayCloses) } // a guessed end must not put the event on a second day
 }
 
 export const toMin = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5))

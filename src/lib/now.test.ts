@@ -152,7 +152,17 @@ describe('rankNow', () => {
     expect(ids({ now: at('17:00'), events })).toEqual([])
     const late = (start: string) => [event({ id: 'open-ended', start })]
     expect(ids({ mode: 'tomorrow', events: late('2026-12-27T00:00:00+05:30') })).toEqual([])
-    expect(ids({ mode: 'tomorrow', events: late('2026-12-27T00:01:00+05:30') })).toEqual(['open-ended'])
+    // Was ['open-ended']: the assumed end ran to 03:01 and put the event on a second trip day. It now stops at 03:00.
+    expect(ids({ mode: 'tomorrow', events: late('2026-12-27T00:01:00+05:30') })).toEqual([])
+  })
+  it('keeps an event with no end on the trip day it starts, over at 03:00', () => {
+    const events = [event({ id: 'open-ended', start: '2026-12-27T01:00:00+05:30' })]
+    expect(ids({ mode: 'tonight', events })).toEqual(['open-ended'])
+    expect(ids({ mode: 'tomorrow', events })).toEqual([])
+    expect(ids({ now: at('02:59', '2026-12-27'), events })).toEqual(['open-ended'])
+    expect(ids({ now: at('03:00', '2026-12-27'), events })).toEqual([])
+    const real = [event({ id: 'to-four', start: '2026-12-27T01:00:00+05:30', end: '2026-12-27T04:00:00+05:30' })]
+    expect(ids({ mode: 'tomorrow', events: real })).toEqual(['to-four']) // a real end still crosses 03:00
   })
   it('runs Tonight from 18:00 to 03:00, for bookings and for events', () => {
     const pinned = (bookedFor: string) =>

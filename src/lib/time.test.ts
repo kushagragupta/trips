@@ -88,6 +88,16 @@ describe('time', () => {
     expect(eventSpan({ start })).toEqual({ start: at('22:30').getTime(), end: at('01:30', '2026-12-27').getTime() })
     expect(eventSpan({ start, end: '2026-12-27T05:00:00+05:30' })).toEqual({ start: at('22:30').getTime(), end: at('05:00', '2026-12-27').getTime() })
   })
+  it('stops the assumed 3 hours at the 03:00 that closes the trip day the event starts on', () => {
+    const endOf = (hhmm: string, end?: string) => eventSpan({ start: `2026-12-27T${hhmm}:00+05:30`, end }).end
+    const dec27 = (hhmm: string) => at(hhmm, '2026-12-27').getTime()
+    expect(endOf('00:00')).toBe(dec27('03:00')) // three hours exactly
+    expect(endOf('00:01')).toBe(dec27('03:00')) // not 03:01
+    expect(endOf('01:00')).toBe(dec27('03:00')) // not 04:00
+    expect(endOf('02:59')).toBe(dec27('03:00'))
+    expect(endOf('03:00')).toBe(dec27('06:00')) // a new trip day, so the full three hours
+    expect(endOf('01:00', '2026-12-27T04:00:00+05:30')).toBe(dec27('04:00')) // a real end is kept as given
+  })
   it('survives an empty sun table with fixed times', () => {
     const bare = { ...meta, sun: [] }
     expect(sunFor('2026-12-26', bare)).toEqual({ sunrise: 7 * 60, sunset: 18 * 60 + 10 })

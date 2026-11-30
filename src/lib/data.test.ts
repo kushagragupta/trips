@@ -37,6 +37,14 @@ describe('data', () => {
     expect(on('2026-12-26', events)).toEqual(['after-hours'])
     expect(on('2026-12-27', events)).toEqual([])
   })
+  it('keeps an event with no end on the trip day it starts, even at 01:00', () => {
+    const events = [event('open-ended', '2026-12-27T01:00')]
+    expect(on('2026-12-26', events)).toEqual(['open-ended'])
+    expect(on('2026-12-27', events)).toEqual([])
+    const real = [event('to-four', '2026-12-27T01:00', '2026-12-27T04:00')]
+    expect(on('2026-12-26', real)).toEqual(['to-four'])
+    expect(on('2026-12-27', real)).toEqual(['to-four']) // a real end still crosses 03:00
+  })
   it('lists a three-day event on each of its days and on no other', () => {
     const events = [event('festival', '2026-12-27T16:00', '2026-12-29T23:00')]
     expect(['2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30'].map(day => on(day, events))).toEqual(
