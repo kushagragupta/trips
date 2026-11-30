@@ -82,6 +82,29 @@ describe('rankNow', () => {
     expect(first).toMatchObject({ id: 'booked', pinned: true, travelMin: 0, leaveBy: at('18:50').toISOString() })
     expect(second).toMatchObject({ id: 'sunset', pinned: false })
   })
+  it('estimates the ride at 1.4 times the straight line and 25 km/h, and leaves 10 minutes spare', () => {
+    // 4.16 km north: 13.97 minutes, so 1.3 or 1.5 for the roads, or 24 or 26 km/h, each lands on another minute.
+    const places = [place({ id: 'booked', lat: pos.lat + 0.0374 })]
+    const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T19:00:00+05:30' })
+    const [first] = rank({ places, state })
+    expect(first.km).toBeCloseTo(4.16, 2)
+    expect(first).toMatchObject({ pinned: true, travelMin: 14, at: '2026-12-26T19:00:00+05:30', leaveBy: at('18:36').toISOString() })
+  })
+  it('orders two pins soonest first', () => {
+    const places = [place({ id: 'later' }), place({ id: 'sooner' })]
+    const state = setBooking(
+      setBooking(EMPTY, 'later', { at: '2026-12-26T19:30:00+05:30' }), 'sooner', { at: '2026-12-26T18:30:00+05:30' },
+    )
+    expect(rank({ places, state }).map(r => [r.id, r.pinned])).toEqual([['sooner', true], ['later', true]])
+  })
+  it('pins a booking from 3 hours before it until 30 minutes after it starts', () => {
+    const pinnedAt = (now: string) =>
+      rank({ now: at(now), places: [place({})], state: setBooking(EMPTY, 'p', { at: '2026-12-26T19:00:00+05:30' }) })[0].pinned
+    expect(pinnedAt('15:59')).toBe(false)
+    expect(pinnedAt('16:01')).toBe(true)
+    expect(pinnedAt('19:29')).toBe(true)
+    expect(pinnedAt('19:31')).toBe(false)
+  })
   it('does not pin a booking more than 3 hours away', () => {
     const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T21:00:00+05:30' })
     expect(rank({ places: [place({ id: 'booked', slots: ['dinner'] })], state })[0].pinned).toBe(false)
@@ -107,6 +130,58 @@ describe('rankNow', () => {
     expect(ids({ now: at('18:00'), events })).toEqual(['tonight'])
     expect(ids({ now: at('12:00'), events })).toEqual([])
     expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['tomorrow'])
+  })
+  it('fits an event starting up to 6 hours ahead, not later', () => {
+    const events = [event({ id: 'e', start: '2026-12-26T22:30:00+05:30' })]
+    expect(rank({ now: at('16:30'), events })[0].score).toBe(40)
+    expect(rank({ now: at('16:29'), events })).toEqual([])
+  })
+  it('drops an event once it has ended, in every mode', () => {
+    const events = [
+      event({ id: 'ended', start: '2026-12-26T19:00:00+05:30', end: '2026-12-26T21:10:00+05:30' }),
+      event({ id: 'running', start: '2026-12-26T19:00:00+05:30', end: '2026-12-26T21:11:00+05:30' }),
+    ]
+    for (const mode of ['now', 'near', 'tonight'] as const) expect(ids({ now: at('21:10'), mode, events })).toEqual(['running'])
+    // Tomorrow can only hold a finished event in the small hours of the first trip day, when its range has already begun.
+    const landed = [event({ id: 'ended', start: '2026-12-20T00:15:00+05:30', end: '2026-12-20T01:00:00+05:30' })]
+    expect(ids({ now: at('01:30', '2026-12-20'), mode: 'tomorrow', events: landed })).toEqual([])
+  })
+  it('takes an event with no end to last 3 hours', () => {
+    const events = [event({ id: 'open-ended', start: '2026-12-26T14:00:00+05:30' })]
+    expect(ids({ now: at('16:59'), events })).toEqual(['open-ended'])
+    expect(ids({ now: at('17:00'), events })).toEqual([])
+    const late = (start: string) => [event({ id: 'open-ended', start })]
+    expect(ids({ mode: 'tomorrow', events: late('2026-12-27T00:00:00+05:30') })).toEqual([])
+    expect(ids({ mode: 'tomorrow', events: late('2026-12-27T00:01:00+05:30') })).toEqual(['open-ended'])
+  })
+  it('runs Tonight from 18:00 to 03:00, for bookings and for events', () => {
+    const pinned = (bookedFor: string) =>
+      rank({ now: at('12:00'), mode: 'tonight', places: [place({})], state: setBooking(EMPTY, 'p', { at: `${bookedFor}:00+05:30` }) })[0].pinned
+    expect(pinned('2026-12-26T17:59')).toBe(false)
+    expect(pinned('2026-12-26T18:00')).toBe(true)
+    expect(pinned('2026-12-27T02:59')).toBe(true)
+    expect(pinned('2026-12-27T03:00')).toBe(false)
+    const events = [
+      event({ id: 'over-by-six', start: '2026-12-26T16:00:00+05:30', end: '2026-12-26T18:00:00+05:30' }),
+      event({ id: 'past-six', start: '2026-12-26T16:00:00+05:30', end: '2026-12-26T18:01:00+05:30' }),
+      event({ id: 'before-three', start: '2026-12-27T02:59:00+05:30' }),
+      event({ id: 'at-three', start: '2026-12-27T03:00:00+05:30' }),
+    ]
+    expect(ids({ now: at('12:00'), mode: 'tonight', events })).toEqual(['before-three', 'past-six'])
+  })
+  it('adds the open bonus in For now and Near me only', () => {
+    const places = [
+      place({ id: 'open', slots: ['dinner'], hours: daily('10:00', '23:00') }),
+      place({ id: 'closed', slots: ['dinner'], hours: daily('19:00', '23:00'), signal: { score: 9, mentions: [] } }),
+    ]
+    const events = [event({ id: 'b-starting', start: '2026-12-26T18:30:00+05:30' }), event({ id: 'a-later', start: '2026-12-26T20:00:00+05:30' })]
+    for (const mode of ['now', 'near'] as const) {
+      expect(ids({ now: at('12:00'), mode, places })).toEqual(['open', 'closed'])
+      expect(ids({ now: at('17:45'), mode, events })).toEqual(['b-starting', 'a-later']) // starts in 45 minutes
+      expect(ids({ now: at('17:44'), mode, events })).toEqual(['a-later', 'b-starting']) // 46 minutes: no bonus, so by id
+    }
+    for (const mode of ['tonight', 'tomorrow'] as const) expect(ids({ now: at('12:00'), mode, places })).toEqual(['closed', 'open'])
+    expect(ids({ now: at('17:45'), mode: 'tonight', events })).toEqual(['a-later', 'b-starting'])
   })
   it('counts an event toward every day it overlaps in Tomorrow', () => {
     const events = [
