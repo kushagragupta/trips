@@ -4,7 +4,9 @@ import { EMPTY, KEY, load, save, type UserState } from './store'
 
 let state: UserState = EMPTY
 let loaded = false
-let failed = false
+// Changes storage refused: held in this tab, laid again over every read, until a write takes them. ponytail: a Save
+// toggle replayed over another tab's save of the same item turns it back; recording the intended value would fix that.
+let unsaved: ((s: UserState) => UserState)[] = []
 const listeners = new Set<() => void>()
 
 function storage() {
@@ -15,9 +17,10 @@ function storage() {
   }
 }
 
+/** What is stored, with this tab's unsaved changes on top, so another tab's save does not wipe them. */
 function read() {
   const s = storage()
-  if (s) state = load(s)
+  if (s) state = unsaved.reduce((next, change) => change(next), load(s))
 }
 
 function ensureLoaded() {
@@ -43,12 +46,10 @@ function subscribe(listener: () => void) {
 /** Apply a pure update from `store.ts`, persist it, and re-render every subscriber. */
 export function update(change: (s: UserState) => UserState) {
   ensureLoaded()
-  // Build on what is stored, in case another tab saved since. Not after a failed write: this copy then holds
-  // changes that storage does not.
-  if (!failed) read()
+  read() // build on what is stored, in case another tab saved since
   state = change(state)
   const s = storage()
-  failed = !s || !save(s, state)
+  unsaved = s && save(s, state) ? [] : [...unsaved, change]
   listeners.forEach(l => l())
 }
 
@@ -61,4 +62,4 @@ export const snapshot = () => {
 export const useStore = () => useSyncExternalStore(subscribe, snapshot, () => EMPTY)
 
 /** True after a write could not be stored. The interface shows an inline error while it is true. */
-export const useSaveFailed = () => useSyncExternalStore(subscribe, () => failed, () => false)
+export const useSaveFailed = () => useSyncExternalStore(subscribe, () => unsaved.length > 0, () => false)

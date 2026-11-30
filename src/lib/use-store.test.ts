@@ -7,8 +7,15 @@ type Tab = typeof import('./use-store')
 function browser() {
   const rows = new Map<string, string>()
   const heard = new Set<(e: { key: string | null }) => void>()
+  let full = false
   vi.stubGlobal('window', {
-    localStorage: { getItem: (k: string) => rows.get(k) ?? null, setItem: (k: string, v: string) => void rows.set(k, v) },
+    localStorage: {
+      getItem: (k: string) => rows.get(k) ?? null,
+      setItem: (k: string, v: string) => {
+        if (full) throw new DOMException('full', 'QuotaExceededError')
+        rows.set(k, v)
+      },
+    },
     addEventListener: (type: string, fn: (e: { key: string | null }) => void) => type === 'storage' && heard.add(fn),
     removeEventListener: (_: string, fn: (e: { key: string | null }) => void) => heard.delete(fn),
   })
@@ -22,6 +29,8 @@ function browser() {
       return tab
     },
     announce: (key: string | null) => heard.forEach(fn => fn({ key })),
+    /** Storage refuses every write while full. */
+    fill: (on: boolean) => void (full = on),
   }
 }
 
@@ -46,6 +55,21 @@ describe('two tabs', () => {
     other.update(s => toggleSaved(s, 'x'))
     b.announce(KEY)
     expect(watching.snapshot().items).toEqual({ x: { saved: true } })
+  })
+
+  it('a tab whose save failed keeps its unsaved change when another tab saves, and stores it later', async () => {
+    const b = browser()
+    const refused = await b.open()
+    const other = await b.open()
+    b.fill(true)
+    refused.update(s => toggleSaved(s, 'x')) // held only in this tab, with the save-failed notice up
+    b.fill(false)
+    other.update(s => setDone(s, 'y', '2026-12-26')) // a smaller write that fits
+    b.announce(KEY)
+    expect(refused.snapshot().items).toEqual({ x: { saved: true }, y: { done: '2026-12-26' } })
+
+    refused.update(s => toggleSaved(s, 'z')) // storage takes it now, with the change it refused before
+    expect(b.stored().items).toEqual({ x: { saved: true }, y: { done: '2026-12-26' }, z: { saved: true } })
   })
 
   it('ignores storage events for other keys', async () => {
