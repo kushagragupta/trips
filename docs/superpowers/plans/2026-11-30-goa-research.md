@@ -300,7 +300,7 @@ git commit -m "feat: link checker behind validate --links"
 - Subtract 2 per negative mention, at most 2 of them.
 - Add 1 if any mention is dated 2025-01-01 or later.
 
-**Tier rule, per category:** tier 1 is the top 15 percent by score (rounded down, at least 1 once a category has 7 or more candidates) and needs 3 or more non-negative mentions. Tier 2 is a score of 4 or more. Tier 3 is a score of 2 or more. Below 2 is dropped.
+**Tier rule, per category:** tier 1 is the top 15 percent of kept candidates by score (kept means a score of 2 or more; rounded down, at least 1, and none until 7 or more are kept) and needs 3 or more non-negative mentions. Links are compared in canonical form, so three spellings of one link count once. The recency point needs a recent mention that is not negative. (Corrected after review; `scripts/evidence.ts` is the source of truth.) Tier 2 is a score of 4 or more. Tier 3 is a score of 2 or more. Below 2 is dropped.
 
 **Acceptance Criteria:**
 - [ ] One test per bullet of the scoring rule and per tier boundary
@@ -813,6 +813,8 @@ git commit -m "data: harvested evidence for nine categories"
 | `bookAhead` | `true` only when the place's own page or at least two sources say it fills up in peak season. Say how in `bookAheadNote`. |
 | `links.maps` | The map listing if found, else `https://www.google.com/maps/search/?api=1&query=<name>, <area>, Goa`, URL-encoded. |
 | `links.phone`, `whatsapp`, `booking`, `website`, `instagram` | Only from the place's own page or listing. Phone as `+91...`, WhatsApp as digits with country code. |
+| `verified.sources` | The validator enforces this. `location` is required on every place. When you fill `hours`, `price`, or a phone or WhatsApp number, put the page that confirmed it in `verified.sources.hours`, `.price` or `.contact`; a value without its source is rejected. |
+| `verified.unconfirmed` | Only these words: `location`, `hours`, `contact`, `price`, `dates`. A field listed here must be empty: `hours: null`, `price: null` with no `priceNote`, no phone and no WhatsApp. `location` may never be listed for a place. |
 | `verified.on` | Today's date. |
 
 **Steps:**
