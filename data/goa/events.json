@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sample-gig-anjuna-dec-26", "title": "Sample Live Gig", "type": "gig",
+    "placeId": "sample-cocktail-bar-anjuna", "venueName": "Sample Cocktail Bar", "area": "anjuna", "lat": 15.5761, "lng": 73.7412,
+    "start": "2026-12-26T22:30:00+05:30", "end": "2026-12-27T01:00:00+05:30",
+    "lineup": ["Sample Artist"], "price": "Sample price", "ticketUrl": "https://example.com/tickets-1", "sourceUrl": "https://example.com/post-1",
+    "status": "confirmed", "tier": 2, "why": "Sample entry: a late gig, here to test events that cross midnight.",
+    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["price"] }
+  },
+  {
+    "id": "sample-market-night-dec-27", "title": "Sample Market Night", "type": "market",
+    "venueName": "Sample Night Market", "area": "anjuna", "lat": 15.5712, "lng": 73.7455,
+    "start": "2026-12-27T18:00:00+05:30",
+    "lineup": [], "sourceUrl": "https://example.com/post-2",
+    "status": "rumoured", "tier": 3, "why": "Sample entry: an unconfirmed event, here to test the rumoured status.",
+    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["dates"] }
+  },
+  {
+    "id": "sample-nye-party-vagator", "title": "Sample New Year's Eve Party", "type": "party",
+    "venueName": "Sample Venue", "area": "vagator", "lat": 15.6021, "lng": 73.7338,
+    "start": "2026-12-31T21:00:00+05:30", "end": "2027-01-01T03:00:00+05:30",
+    "lineup": ["Sample DJ One", "Sample DJ Two"], "price": "Sample price", "ticketUrl": "https://example.com/tickets-2", "sourceUrl": "https://example.com/post-3",
+    "status": "confirmed", "tier": 1, "why": "Sample entry: a ticketed party, here to test the book-ahead list.",
+    "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": [] }
+  }
+]

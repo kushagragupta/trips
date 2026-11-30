@@ -1,0 +1,10 @@
+[
+  { "id": "arambol", "name": "Arambol", "region": "north", "lat": 15.687, "lng": 73.704, "order": 1 },
+  { "id": "morjim", "name": "Morjim", "region": "north", "lat": 15.631, "lng": 73.739, "order": 2 },
+  { "id": "vagator", "name": "Vagator", "region": "north", "lat": 15.603, "lng": 73.734, "order": 3 },
+  { "id": "assagao", "name": "Assagao", "region": "north", "lat": 15.594, "lng": 73.769, "order": 4 },
+  { "id": "anjuna", "name": "Anjuna", "region": "north", "lat": 15.574, "lng": 73.74, "order": 5 },
+  { "id": "panjim", "name": "Panjim", "region": "central", "lat": 15.491, "lng": 73.828, "order": 6 },
+  { "id": "mollem", "name": "Mollem", "region": "south", "lat": 15.38, "lng": 74.23, "order": 7 },
+  { "id": "palolem", "name": "Palolem", "region": "south", "lat": 15.01, "lng": 74.023, "order": 8 }
+]

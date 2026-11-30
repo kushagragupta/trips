@@ -1,0 +1,70 @@
+import type { Content } from '../src/lib/schema'
+
+export const GOA_BOX = { latMin: 14.85, latMax: 15.85, lngMin: 73.6, lngMax: 74.4 }
+
+const inBox = (lat: number, lng: number) =>
+  lat >= GOA_BOX.latMin && lat <= GOA_BOX.latMax && lng >= GOA_BOX.lngMin && lng <= GOA_BOX.lngMax
+
+const addDays = (date: string, n: number) => {
+  const d = new Date(`${date}T00:00:00Z`)
+  d.setUTCDate(d.getUTCDate() + n)
+  return d.toISOString().slice(0, 10)
+}
+
+/** Cross-file rules. Returns one message per problem; an empty list means the content is sound. */
+export function validateContent(c: Content): string[] {
+  const errors: string[] = []
+  const areaIds = new Set(c.areas.map(a => a.id))
+  const placeIds = new Set(c.places.map(p => p.id))
+  const seen = new Set<string>()
+  const unique = (id: string, what: string) => {
+    if (seen.has(id)) errors.push(`${what} ${id}: duplicate id`)
+    seen.add(id)
+  }
+
+  for (const p of c.places) {
+    unique(p.id, 'place')
+    if (!areaIds.has(p.area)) errors.push(`place ${p.id}: unknown area "${p.area}"`)
+    if (!p.outsideGoa && !inBox(p.lat, p.lng)) errors.push(`place ${p.id}: coordinates outside Goa`)
+    if (p.tier === 1) {
+      if (!p.verified.sources.location) errors.push(`place ${p.id}: tier 1 needs a confirmed location source`)
+      if (new Set(p.signal.mentions.map(m => m.url)).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
+    }
+  }
+
+  const first = `${c.meta.window.start}T00:00:00+05:30`
+  const past = `${addDays(c.meta.window.end, 1)}T03:00:00+05:30` // the last night runs to 03:00
+  for (const e of c.events) {
+    unique(e.id, 'event')
+    if (!areaIds.has(e.area)) errors.push(`event ${e.id}: unknown area "${e.area}"`)
+    if (!inBox(e.lat, e.lng)) errors.push(`event ${e.id}: coordinates outside Goa`)
+    if (e.placeId && !placeIds.has(e.placeId)) errors.push(`event ${e.id}: unknown place "${e.placeId}"`)
+    if (e.start < first || e.start >= past) errors.push(`event ${e.id}: starts outside the trip window`)
+    if (e.end && e.end <= e.start) errors.push(`event ${e.id}: ends before it starts`)
+  }
+
+  const listIds = new Set<string>()
+  for (const l of c.lists) {
+    if (listIds.has(l.id)) errors.push(`list ${l.id}: duplicate id`)
+    listIds.add(l.id)
+    for (const id of l.items) if (!placeIds.has(id)) errors.push(`list ${l.id}: unknown place "${id}"`)
+  }
+
+  const guideIds = new Set<string>()
+  for (const g of c.guides) {
+    if (guideIds.has(g.id)) errors.push(`guide ${g.id}: duplicate id`)
+    guideIds.add(g.id)
+  }
+
+  for (const w of c.watchlist) {
+    if (w.placeId && !placeIds.has(w.placeId)) errors.push(`watchlist ${w.handle}: unknown place "${w.placeId}"`)
+  }
+
+  const days: string[] = []
+  for (let d = c.meta.window.start; d <= c.meta.window.end; d = addDays(d, 1)) days.push(d)
+  if (c.meta.sun.map(r => r.date).join() !== days.join()) {
+    errors.push(`meta: sun table must have one row per trip day, ${days[0]} to ${days[days.length - 1]}`)
+  }
+
+  return errors
+}
