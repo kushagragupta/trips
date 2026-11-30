@@ -1,0 +1,45 @@
+import { describe, expect, it } from 'vitest'
+import { getEvent, getPlace } from '@/lib/data'
+import { bookingMessage } from '@/lib/links'
+import { EMPTY } from '@/lib/store'
+import { bookingAt, defaults } from './booking-sheet'
+
+describe('the booking sheet reads its date as the evening a night out starts on', () => {
+  it('puts a time before 03:00 on the next calendar date', () => {
+    expect(bookingAt('2026-12-26', '00:00')).toBe('2026-12-27T00:00:00+05:30')
+    expect(bookingAt('2026-12-26', '02:00')).toBe('2026-12-27T02:00:00+05:30')
+    expect(bookingAt('2026-12-26', '02:59')).toBe('2026-12-27T02:59:00+05:30')
+  })
+  it('keeps 03:00 and later on the date picked', () => {
+    expect(bookingAt('2026-12-26', '03:00')).toBe('2026-12-26T03:00:00+05:30')
+    expect(bookingAt('2026-12-26', '19:00')).toBe('2026-12-26T19:00:00+05:30')
+    expect(bookingAt('2026-12-26', '23:59')).toBe('2026-12-26T23:59:00+05:30')
+  })
+  it('opens an existing late booking on its evening, so saving it again does not move it a day', () => {
+    const dinner = getPlace('sample-dinner-assagao')!
+    const state = { ...EMPTY, items: { [dinner.id]: { booking: { at: '2026-12-27T01:00:00+05:30', partySize: 3 } } } }
+    const form = defaults(dinner, state)
+    expect(form).toMatchObject({ date: '2026-12-26', time: '01:00', people: '3' })
+    expect(bookingAt(form.date, form.time)).toBe('2026-12-27T01:00:00+05:30')
+  })
+  it("starts an event's sheet on the evening it starts", () => {
+    const gig = getEvent('sample-gig-anjuna-dec-26')!
+    expect(defaults({ ...gig, start: '2026-12-27T00:30:00+05:30' }, EMPTY)).toMatchObject({ date: '2026-12-26', time: '00:30' })
+    expect(defaults(gig, EMPTY)).toMatchObject({ date: '2026-12-26', time: '22:30' })
+  })
+})
+
+describe('the WhatsApp message names the evening', () => {
+  it('says which night a time after midnight belongs to', () => {
+    expect(bookingMessage({ name: 'Sam', partySize: 2, date: '2026-12-26', time: '00:30' }))
+      .toBe("Hi, I'd like to book for 2 people on the night of Sat 26 Dec, at 12:30 am. Name: Sam. Please confirm, thank you.")
+    expect(bookingMessage({ name: '', partySize: 2, date: '2026-12-26', time: '02:59' }))
+      .toBe("Hi, I'd like to book for 2 people on the night of Sat 26 Dec, at 2:59 am. Please confirm, thank you.")
+  })
+  it('leaves an evening or daytime booking as it was', () => {
+    expect(bookingMessage({ name: '', partySize: 2, date: '2026-12-26', time: '03:00' }))
+      .toBe("Hi, I'd like to book for 2 people on Sat 26 Dec at 3:00 am. Please confirm, thank you.")
+    expect(bookingMessage({ name: '', partySize: 2, date: '2026-12-26', time: '23:30' }))
+      .toBe("Hi, I'd like to book for 2 people on Sat 26 Dec at 11:30 pm. Please confirm, thank you.")
+  })
+})

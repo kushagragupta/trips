@@ -6,7 +6,7 @@ import { bookingMessage, whatsappUrl } from '@/lib/links'
 import { setPending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setProfile, type UserState } from '@/lib/store'
-import { fmtDay, slotMinute, sunFor, tripDay } from '@/lib/time'
+import { addDays, fmtDay, goaInstant, slotMinute, sunFor, tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { PILL } from './pill'
 
@@ -24,15 +24,25 @@ export function BookingSheet({ open, ...rest }: Props) {
 const hhmm = (min: number) => `${String(Math.floor(min / 60) % 24).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`
 
 /**
- * An existing booking first, then an event's own start, then today when today is a trip day.
- * A place's time starts at its first slot (sunset for a sunset spot, 7 pm for dinner), so the field never shows a blank "--:--".
+ * The instant a booking is for. The date field holds the trip day, the evening a night out starts on, so a time before
+ * 03:00 is that night, on the next calendar date (spec 7.2).
  */
-function defaults(item: Place | GoaEvent, state: UserState): Form {
+export function bookingAt(day: string, hhmm: string): string {
+  const date = tripDay(goaInstant(day, hhmm)) === day ? day : addDays(day, 1)
+  return `${date}T${hhmm}:00+05:30`
+}
+
+/**
+ * An existing booking first, then an event's own start, then today when today is a trip day. A time is shown on its
+ * evening, as `bookingAt` reads it back. A place's time starts at its first slot (sunset for a sunset spot, 7 pm for
+ * dinner), so the field never shows a blank "--:--".
+ */
+export function defaults(item: Place | GoaEvent, state: UserState): Form {
   const booking = state.items[item.id]?.booking
   const at = booking?.at ?? ('name' in item ? undefined : item.start) // both are written as Goa wall time
   const { start, end } = META.window
   const today = tripDay(new Date())
-  const date = at?.slice(0, 10) ?? (today >= start && today <= end ? today : start)
+  const date = at ? tripDay(new Date(at)) : today >= start && today <= end ? today : start
   return {
     date,
     time: at?.slice(11, 16) ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
@@ -87,6 +97,9 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
   }
   const bad = (['date', 'time', 'people'] as const).find(k => errors[k])
   const message = bad ? null : bookingMessage({ name: form.name, partySize: people, date: form.date, time: form.time })
+  // A time after midnight falls on the next calendar date, said under the fields so the date picked is not misread.
+  const on = errors.date || errors.time ? undefined : bookingAt(form.date, form.time.slice(0, 5)).slice(0, 10)
+  const late = on !== form.date ? on : undefined
   const field = (key: keyof Form) => ({
     name: key,
     value: form[key],
@@ -102,7 +115,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
       return
     }
     const name = form.name.trim()
-    const at = `${form.date}T${form.time.slice(0, 5)}:00+05:30`
+    const at = bookingAt(form.date, form.time.slice(0, 5))
     if (name !== state.profile.name || people !== state.profile.partySize) update(s => setProfile(s, { name, partySize: people }))
     if (via === 'whatsapp' && number && message) {
       setPending({ id: item.id, at, partySize: people })
@@ -132,6 +145,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
           <Field label="Date" type="date" min={start} max={end} required {...field('date')} />
           <Field label="Time" type="time" required {...field('time')} />
         </div>
+        {late ? <p className="mt-1.5 text-[0.8125rem] leading-[1.3] font-bold">After midnight, so early on {fmtDay(late)}.</p> : null}
         <div className="mt-3.5 grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-3">
           <Field label="People" type="number" inputMode="numeric" min={1} step={1} required {...field('people')} />
           <Field label="Name" type="text" autoComplete="name" enterKeyHint="done" {...field('name')} />
