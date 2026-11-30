@@ -35,7 +35,8 @@ function defaults(item: Place | GoaEvent, state: UserState): Form {
   }
 }
 
-function Field({ label, error, ...input }: { label: string; error?: string } & InputHTMLAttributes<HTMLInputElement>) {
+/** One labelled input in the pill shape, with its error under it. */
+export function Field({ label, error, ...input }: { label: string; error?: string } & InputHTMLAttributes<HTMLInputElement>) {
   const id = useId()
   return (
     <div className="min-w-0">

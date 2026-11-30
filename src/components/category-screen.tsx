@@ -9,11 +9,10 @@ import { CATEGORY_LABEL, TIER_LABEL } from '@/lib/labels'
 import type { Category } from '@/lib/schema'
 import { phase } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
-import { BrowseHeader, count, setQuery } from './browse-parts'
+import { AreaOptions, BrowseHeader, count, setQuery } from './browse-parts'
 import { PILL } from './pill'
 import { PlaceRow } from './place-row'
 
-const REGIONS = [['north', 'North Goa'], ['central', 'Central Goa'], ['south', 'South Goa']] as const
 const NO_FILTERS = { area: null, open: null, price: null, tier: null }
 
 /**
@@ -85,18 +84,7 @@ export function CategoryScreen({ category }: { category: Category }) {
       <div role="group" aria-label="Filters" className="mx-5 mt-4 grid grid-cols-2 gap-2">
         <Select label="Area" value={filters.area ?? ''} onChange={area => setQuery({ area })} className={offerOpen ? '' : 'col-span-2'}>
           <option value="">All areas</option>
-          {REGIONS.map(([region, label]) => {
-            const inRegion = areas.filter(a => a.region === region)
-            return inRegion.length ? (
-              <optgroup key={region} label={label}>
-                {inRegion.map(a => (
-                  <option key={a.id} value={a.id}>
-                    {a.name}
-                  </option>
-                ))}
-              </optgroup>
-            ) : null
-          })}
+          <AreaOptions areas={areas} />
         </Select>
         {offerOpen ? (
           <button

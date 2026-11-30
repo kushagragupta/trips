@@ -1,5 +1,4 @@
 'use client'
-import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
@@ -9,6 +8,7 @@ import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase
 import { useClock, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { PILL } from './action-bar'
+import { Empty } from './browse-parts'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
 import { Notices } from './notices'
@@ -54,17 +54,6 @@ function Rows({ rows, now, lead, label }: { rows: Row[]; now: Date; lead?: boole
         <ItemRow key={row.id} row={row} now={now} lead={lead && i === 0} />
       ))}
     </section>
-  )
-}
-
-function Empty({ children }: { children: ReactNode }) {
-  return (
-    <div className="mx-5 py-6">
-      <p className="text-base font-semibold">{children}</p>
-      <Link href="/goa/explore/" className={`${PILL.lg} ${PILL.line} mt-3`}>
-        Open Explore
-      </Link>
-    </div>
   )
 }
 

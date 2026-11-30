@@ -1,6 +1,6 @@
 'use client'
 import { useRouter } from 'next/navigation'
-import type { ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
 import { ArrowLeftIcon, WarningIcon } from '@phosphor-icons/react'
 import { haversineKm, travelMin } from '@/lib/geo'
 import { SOURCE_LABEL, WHERE_LABEL } from '@/lib/labels'
@@ -81,10 +81,14 @@ export function DetailHeader({ item, title, now, mine, row, children }: Detail &
 /** The lines under a detail title. */
 export const META_LINE = 'mt-1.5 text-sm leading-[1.35] font-semibold'
 
+/** A titled stretch of a screen. The section takes its heading as its name. */
 export function Section({ title, children }: { title: string; children: ReactNode }) {
+  const id = useId()
   return (
-    <section className="mx-5 mt-7">
-      <h2 className="border-b-[1.5px] border-ink pb-2 text-sm font-bold">{title}</h2>
+    <section aria-labelledby={id} className="mx-5 mt-7">
+      <h2 id={id} className="border-b-[1.5px] border-ink pb-2 text-sm font-bold">
+        {title}
+      </h2>
       {children}
     </section>
   )
@@ -112,12 +116,17 @@ export function Sources({ mentions, verified }: { mentions: Mention[]; verified:
         {mentions.length ? null : 'No mentions recorded. '}
         Facts checked {fmtDay(verified.on)}
       </p>
-      {verified.unconfirmed.length ? (
-        <p className="mt-1 flex gap-1.5 text-sm leading-normal font-bold">
-          <WarningIcon aria-hidden size={17} weight="fill" className="mt-0.5 shrink-0 text-go" />
-          Not confirmed: {verified.unconfirmed.join(', ')}
-        </p>
-      ) : null}
+      <Unconfirmed verified={verified} />
     </Section>
   )
+}
+
+/** Which facts could not be confirmed. Nothing when all of them were. */
+export function Unconfirmed({ verified }: { verified: Place['verified'] }) {
+  return verified.unconfirmed.length ? (
+    <p className="mt-1 flex gap-1.5 text-sm leading-normal font-bold">
+      <WarningIcon aria-hidden size={17} weight="fill" className="mt-0.5 shrink-0 text-go" />
+      Not confirmed: {verified.unconfirmed.join(', ')}
+    </p>
+  ) : null
 }

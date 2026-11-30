@@ -14,11 +14,16 @@ import { SourceChips } from './source-chips'
 
 const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
 
-/** The compact tide-table line for browsing: a short left column, then the mark, the name, where, why and Save. */
-function Line({ id, href, title, left, where, why, mentions }: { id: string; href: string; title: string; left: ReactNode; where: string; why: string; mentions: Mention[] }) {
+type LineProps = { id: string; href: string; title: string; left: ReactNode; where: string; why?: string; mentions?: Mention[]; aside?: ReactNode }
+
+/**
+ * The compact tide-table line: a short left column, then the mark, the name and where.
+ * Browsing adds `why` with its sources and Save. Saved leaves those out and puts its own control in `aside`, at the right edge.
+ */
+export function Line({ id, href, title, left, where, why, mentions = [], aside }: LineProps) {
   const mine = useStore().items[id]
   return (
-    <article className="grid grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5 py-3.5">
+    <article className={`grid gap-x-2.5 py-3.5 ${aside ? 'grid-cols-[5.75rem_minmax(0,1fr)_auto]' : 'grid-cols-[5.75rem_minmax(0,1fr)]'}`}>
       <div>{left}</div>
       <div>
         <div className="flex gap-2">
@@ -32,14 +37,19 @@ function Line({ id, href, title, left, where, why, mentions }: { id: string; hre
           </h3>
         </div>
         <p className="mt-1 text-sm leading-[1.35] font-bold">{where}</p>
-        <p className="mt-1 text-sm leading-normal font-semibold">
-          {why}
-          <SourceChips mentions={mentions} max={2} />
-        </p>
-        <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line} mt-3`} onClick={() => update(s => toggleSaved(s, id))}>
-          {mine?.saved ? 'Saved' : 'Save'}
-        </button>
+        {why ? (
+          <>
+            <p className="mt-1 text-sm leading-normal font-semibold">
+              {why}
+              <SourceChips mentions={mentions} max={2} />
+            </p>
+            <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line} mt-3`} onClick={() => update(s => toggleSaved(s, id))}>
+              {mine?.saved ? 'Saved' : 'Save'}
+            </button>
+          </>
+        ) : null}
       </div>
+      {aside}
     </article>
   )
 }

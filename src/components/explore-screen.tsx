@@ -10,16 +10,13 @@ import { addDays, fmtDay, goaInstant, tripDay } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { CATEGORIES } from '@/lib/vocab'
-import { BrowseHeader, count, setQuery } from './browse-parts'
+import { BrowseHeader, FigureLine, count, setQuery } from './browse-parts'
 import { DateStrip } from './date-strip'
 import { Section } from './detail-parts'
 import { EventRow, PlaceRow } from './place-row'
 import { PILL } from './pill'
 
-const COLUMNS = 'grid grid-cols-[5.75rem_minmax(0,1fr)] gap-x-2.5'
 const FIGURE = 'font-display text-[1.875rem] leading-none font-extrabold tabular-nums'
-const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
-const ROW_LINK = 'relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3 hover:underline'
 
 // The trip's days and how many events each holds. Fixed for a build, so worked out once.
 const DAYS: string[] = []
@@ -173,21 +170,14 @@ export function ExploreScreen() {
                 {LISTS.map(list => {
                   const { done, total } = listProgress(list.id, state.items)
                   return (
-                    <li key={list.id} className={`${COLUMNS} py-3.5`}>
-                      <p className={SMALL}>
-                        <span className={`mb-1 block ${FIGURE}`}>{done}</span> of {total} done
-                      </p>
-                      <div>
-                        <h3 className="text-[1.1875rem] leading-[1.2] font-bold text-balance">
-                          <Link href={`/goa/lists/${list.id}/`} className={ROW_LINK}>
-                            {list.title}
-                          </Link>
-                        </h3>
-                        <p className="mt-1 text-sm leading-[1.35] font-semibold">
-                          {list.source.name}
-                          {list.source.year ? `, ${list.source.year}` : null}
-                        </p>
-                      </div>
+                    <li key={list.id}>
+                      <FigureLine
+                        figure={done}
+                        unit={`of ${total} done`}
+                        href={`/goa/lists/${list.id}/`}
+                        title={list.title}
+                        line={[list.source.name, list.source.year].filter(Boolean).join(', ')}
+                      />
                     </li>
                   )
                 })}
