@@ -47,6 +47,9 @@ export function fmtMin(min: number): string {
   return `${h % 12 === 0 ? 12 : h % 12}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`
 }
 
+/** A stretch of minutes as text: "31 min", "1 h", "2 h 9 min". */
+export const fmtDur = (min: number) => (min < 60 ? `${min} min` : `${Math.floor(min / 60)} h${min % 60 ? ` ${min % 60} min` : ''}`)
+
 /** Clock text for an instant, in Goa time. */
 export const fmtTime = (d: Date) => fmtMin(goaClock(d).minutes)
 
@@ -119,4 +122,16 @@ export function openState(hours: Hours | null, d: Date): OpenState {
     if (toMin(o) + 1440 - m <= 45) soon = true // tomorrow's range, opening just after midnight
   }
   return soon ? 'soon' : 'closed'
+}
+
+/**
+ * The next opening, in minutes from today's midnight (past 1440 for tomorrow). Null when hours are unknown or the
+ * next opening is a day or more away: beyond that a bare clock time would be read as today's.
+ */
+export function opensAt(hours: Hours | null, d: Date): number | null {
+  if (!hours) return null
+  const { minutes: m, dow } = goaClock(d)
+  const opens = (n: number) => hours[String(n % 7) as keyof Hours].map(([o]) => toMin(o))
+  const next = [...opens(dow).filter(o => o > m), ...opens(dow + 1).filter(o => o <= m).map(o => o + 1440)]
+  return next.length ? Math.min(...next) : null
 }

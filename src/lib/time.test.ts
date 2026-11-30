@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayRange, eventSpan, fmtDay, fmtMin, goaClock, goaInstant, openState, phase, slotAt, sunFor, tripDay } from './time'
+import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openState, opensAt, phase, slotAt, sunFor, tripDay } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -73,6 +73,16 @@ describe('time', () => {
     expect(openState(hours, at('12:00'))).toBe('closed')
     expect(openState(null, at('12:00'))).toBe('unknown')
   })
+  it('finds the next opening only when it is within a day, so the clock time cannot be misread', () => {
+    const hours = week({ '6': [['08:00', '11:00'], ['18:00', '01:00']], '0': [['09:00', '12:00']] }) // Saturday and Sunday
+    expect(opensAt(hours, at('12:00'))).toBe(18 * 60) // Saturday noon: this evening
+    expect(opensAt(hours, at('07:00'))).toBe(8 * 60) // the earliest of today's ranges still to come
+    expect(opensAt(hours, at('19:00'))).toBe(24 * 60 + 9 * 60) // nothing later today: Sunday morning, past 1440
+    expect(opensAt(hours, at('13:00', '2026-12-27'))).toBeNull() // Sunday afternoon: closed until next Saturday
+    expect(opensAt(hours, at('08:30', '2026-12-25'))).toBe(24 * 60 + 8 * 60) // Friday 08:30: Saturday 08:00 is under a day away
+    expect(opensAt(hours, at('07:30', '2026-12-25'))).toBeNull() // Friday 07:30: the same opening is over a day away
+    expect(opensAt(null, at('12:00'))).toBeNull()
+  })
   it('runs the trip from midnight on the first day until 03:00 after the last', () => {
     expect(phase(at('23:59', '2026-12-19'), meta)).toBe('before')
     expect(phase(at('00:00', '2026-12-20'), meta)).toBe('during')
@@ -120,5 +130,6 @@ describe('time', () => {
     expect(fmtMin(18 * 60 + 11)).toBe('6:11 pm')
     expect(fmtMin(0)).toBe('12:00 am')
     expect(fmtDay('2026-12-26')).toBe('Sat 26 Dec')
+    expect([31, 60, 129].map(fmtDur)).toEqual(['31 min', '1 h', '2 h 9 min'])
   })
 })
