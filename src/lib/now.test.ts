@@ -90,6 +90,18 @@ describe('rankNow', () => {
     const events = [event({ id: 'off', status: 'cancelled' }), event({ id: 'full', status: 'sold-out' }), event({ id: 'on' })]
     expect(ids({ now: at('18:00'), events })).toEqual(['on'])
   })
+  it('never pins or ranks a cancelled event, even one the user booked', () => {
+    const events = [event({ id: 'off', status: 'cancelled', start: '2026-12-26T19:00:00+05:30' })]
+    const state = setBooking(EMPTY, 'off', { at: '2026-12-26T19:00:00+05:30' })
+    expect(rank({ events, state })).toEqual([])
+    expect(rank({ mode: 'tonight', events, state })).toEqual([])
+  })
+  it('keeps a sold-out event pinned for the user who holds a ticket, and hidden otherwise', () => {
+    const events = [event({ id: 'full', status: 'sold-out', start: '2026-12-26T19:00:00+05:30' })]
+    const state = setBooking(EMPTY, 'full', { at: '2026-12-26T19:00:00+05:30' })
+    expect(rank({ events, state })).toMatchObject([{ id: 'full', pinned: true }])
+    expect(rank({ events })).toEqual([])
+  })
   it('shows events starting within 6 hours today, and tomorrow only in Tomorrow', () => {
     const events = [event({ id: 'tonight' }), event({ id: 'tomorrow', start: '2026-12-27T22:30:00+05:30' })]
     expect(ids({ now: at('18:00'), events })).toEqual(['tonight'])
@@ -113,5 +125,16 @@ describe('bookAhead', () => {
     expect(bookAhead(places, events, EMPTY).map(r => r.id)).toEqual(['nye', 'table', 'gig'])
     const state = setBooking(EMPTY, 'nye', { at: '2026-12-31T21:00:00+05:30' })
     expect(bookAhead(places, events, state).map(r => r.id)).toEqual(['table', 'gig'])
+  })
+  it('drops what is done, cancelled or sold out', () => {
+    const places = [place({ id: 'table', bookAhead: true }), place({ id: 'been', bookAhead: true })]
+    const events = [
+      event({ id: 'on', ticketUrl: 'https://example.com/t' }),
+      event({ id: 'off', ticketUrl: 'https://example.com/t', status: 'cancelled' }),
+      event({ id: 'full', ticketUrl: 'https://example.com/t', status: 'sold-out' }),
+      event({ id: 'seen', ticketUrl: 'https://example.com/t' }),
+    ]
+    const state = setDone(setDone(EMPTY, 'been', '2026-12-21'), 'seen', '2026-12-21')
+    expect(bookAhead(places, events, state).map(r => r.id)).toEqual(['on', 'table'])
   })
 })

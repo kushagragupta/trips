@@ -97,10 +97,11 @@ export function rankNow(input: {
     })
   }
   for (const e of input.events) {
+    if (e.status === 'cancelled') continue // never pinned or ranked, even when booked
     const fits = eventFits(e, mode, now)
     consider(e.id, 'event', e, {
       fits, tier: e.tier, signal: 0, start: e.start,
-      hidden: !fits || e.status === 'cancelled' || e.status === 'sold-out',
+      hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
       open: live && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
     })
   }
@@ -117,7 +118,7 @@ export function bookAhead(places: Place[], events: GoaEvent[], state: UserState)
   const open = (id: string) => !state.items[id]?.booking && !state.items[id]?.done
   const rows: Ahead[] = [
     ...events
-      .filter(e => e.ticketUrl && e.status !== 'cancelled' && open(e.id))
+      .filter(e => e.ticketUrl && e.status !== 'cancelled' && e.status !== 'sold-out' && open(e.id))
       .map(e => ({ id: e.id, kind: 'event' as const, tier: e.tier, at: e.start })),
     ...places.filter(p => p.bookAhead && open(p.id)).map(p => ({ id: p.id, kind: 'place' as const, tier: p.tier })),
   ]
