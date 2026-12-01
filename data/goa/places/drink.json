@@ -608,7 +608,7 @@
     "area": "anjuna",
     "lat": 15.57968,
     "lng": 73.73853,
-    "tier": 1,
+    "tier": 2,
     "why": "Anjuna beachfront bar on the old San Francisco shack site, known for well-made cocktails with the sun going down.",
     "tips": [
       "Time it for sunset; the sea view is the draw.",
@@ -726,7 +726,7 @@
     "area": "assagao",
     "lat": 15.60254,
     "lng": 73.76171,
-    "tier": 1,
+    "tier": 2,
     "why": "Small local bar at Badem junction with Susegado on tap, Goan bar food and a loyal crowd of regulars.",
     "tips": [
       "Order a Susegado craft beer on tap with the Goan bar snacks.",
@@ -842,7 +842,7 @@
     "area": "mapusa",
     "lat": 15.58027,
     "lng": 73.83205,
-    "tier": 1,
+    "tier": 2,
     "why": "Pablo's team's village taverna in Ucassaim: plain benches, a hand-painted sign and nine craft beer taps.",
     "tips": [
       "Try the seasonal house beer among the Susegado taps.",
@@ -953,7 +953,7 @@
     "area": "panjim",
     "lat": 15.48494,
     "lng": 73.8108,
-    "tier": 1,
+    "tier": 2,
     "why": "Miramar taproom of the Pune brewery with about a dozen taps, including mango mead, cider and a smoked beer.",
     "tips": [
       "Order the mango mead.",
@@ -1072,7 +1072,7 @@
     "area": "panjim",
     "lat": 15.49893,
     "lng": 73.83341,
-    "tier": 1,
+    "tier": 2,
     "why": "Creekside Panjim bar by the old Patto bridge with karaoke, local live sets and a mostly Goan crowd until 3am.",
     "tips": [
       "Go late; it keeps going until about 3am.",
@@ -1188,7 +1188,7 @@
     "area": "benaulim",
     "lat": 15.25,
     "lng": 73.9219,
-    "tier": 1,
+    "tier": 2,
     "why": "South Goa speakeasy with a loyal following and cocktails people single out; the address is shared on request.",
     "tips": [
       "Message them on Instagram for directions before you set out.",
@@ -1299,7 +1299,7 @@
     "area": "panjim",
     "lat": 15.4958,
     "lng": 73.82544,
-    "tier": 1,
+    "tier": 2,
     "why": "Hidden-door Panjim cocktail bar from the Nao Spirits team, built around their gin and rum.",
     "tips": [
       "Ring the bell at the unmarked door to be let in.",
@@ -1415,7 +1415,7 @@
     "area": "assagao",
     "lat": 15.59219,
     "lng": 73.77371,
-    "tier": 1,
+    "tier": 2,
     "why": "Assagao art bar full of playful installations, picked for strong cocktails late into the night.",
     "tips": [
       "It shares a building with Room One and Bloody Dangerous on the Assagao-Mapusa road, so you can try more than one.",
@@ -1481,7 +1481,7 @@
     "area": "anjuna",
     "lat": 15.57174,
     "lng": 73.74173,
-    "tier": 1,
+    "tier": 2,
     "why": "Anjuna beach bar that fills up at sunset for mango margaritas and sangria, with food regulars rate too.",
     "tips": [
       "Arrive before sunset; it is usually full by then.",
@@ -1598,7 +1598,7 @@
     "area": "assagao",
     "lat": 15.59219,
     "lng": 73.77371,
-    "tier": 1,
+    "tier": 2,
     "why": "Assagao art and cocktail bar from the Bloody Dangerous team, liked for its cocktails and bar snacks.",
     "tips": [
       "Drop Dead Sexy and Bloody Dangerous are on the same floor, so it pairs easily with either.",
@@ -1665,7 +1665,7 @@
     "area": "majorda",
     "lat": 15.36678,
     "lng": 73.8995,
-    "tier": 1,
+    "tier": 2,
     "why": "Cashew feni maker near Cansaulim whose tasting visits end at a table set in a freshwater spring.",
     "tips": [
       "Book the floating feni tasting in advance; it is an arranged visit, not a walk-in bar.",
@@ -1740,7 +1740,7 @@
     "area": "sinquerim",
     "lat": 15.49819,
     "lng": 73.77571,
-    "tier": 1,
+    "tier": 2,
     "why": "Candolim bungalow bar with live bands most nights, from salsa to retro rock, running past midnight.",
     "tips": [
       "Pick your night: salsa Wednesdays, Bollywood and fusion Fridays, retro and rock Saturdays.",
@@ -1853,7 +1853,7 @@
     "area": "benaulim",
     "lat": 15.25994,
     "lng": 73.92696,
-    "tier": 1,
+    "tier": 2,
     "why": "Benaulim neighbourhood tavern with an ever-changing feni cocktail list, fresh tap beer and pub snacks locals rate.",
     "tips": [
       "Ask what is on the feni cocktail list; it changes often.",
@@ -1962,7 +1962,7 @@
     "area": "anjuna",
     "lat": 15.58451,
     "lng": 73.75175,
-    "tier": 1,
+    "tier": 2,
     "why": "Anjuna taverna built around 24 house feni and urrak infusions, poured neat or in cocktails.",
     "tips": [
       "Try the banana-infused cashew feni.",
@@ -2072,7 +2072,7 @@
     "area": "palolem",
     "lat": 15.00693,
     "lng": 74.02872,
-    "tier": 1,
+    "tier": 2,
     "why": "Palolem beach resort cafe with live music over dinner most nights and calm sea-facing seats for sunset.",
     "tips": [
       "Come for dinner with live music; sets are said to wind down around 10.30pm.",
@@ -2145,7 +2145,7 @@
     "area": "agonda",
     "lat": 15.04148,
     "lng": 73.98875,
-    "tier": 1,
+    "tier": 2,
     "why": "Small neighbourhood bar opposite Agonda's church where the owner mixes the cocktails; where the village drinks after dark.",
     "tips": [
       "It serves drinks only, so eat before you come.",
@@ -2263,7 +2263,7 @@
     "area": "panjim",
     "lat": 15.49834,
     "lng": 73.83164,
-    "tier": 1,
+    "tier": 2,
     "why": "One-room 1970s tavern in Fontainhas, revived around feni cocktails; the tambde rosa with kokum is the drink to try.",
     "tips": [
       "Order the tambde rosa, feni mixed with kokum.",

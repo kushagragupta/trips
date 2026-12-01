@@ -1745,7 +1745,7 @@
     "area": "assagao",
     "lat": 15.58767,
     "lng": 73.76229,
-    "tier": 1,
+    "tier": 2,
     "why": "Bakery-cafe on the Anjuna-Mapusa road for strong coffee, bakes and breakfast; tasty, though some locals call it pricey.",
     "tips": [
       "Go for breakfast and the bakes.",
@@ -1857,7 +1857,7 @@
     "area": "agonda",
     "lat": 15.04321,
     "lng": 73.99797,
-    "tier": 1,
+    "tier": 2,
     "why": "Family-run local restaurant in Agonda that South Goa regulars name first for fish thali and home-style Goan food.",
     "tips": [
       "The fish thali is the order; the prawn thali is praised too.",
@@ -2001,7 +2001,7 @@
     "area": "benaulim",
     "lat": 15.25172,
     "lng": 73.93535,
-    "tier": 1,
+    "tier": 2,
     "why": "All-day Benaulim cafe-bar for breakfast, smoothie bowls and experimental cocktails; locals are split on whether it earns the hype.",
     "tips": [
       "Best used for breakfast or brunch.",
@@ -2119,7 +2119,7 @@
     "area": "panjim",
     "lat": 15.48877,
     "lng": 73.81173,
-    "tier": 1,
+    "tier": 2,
     "why": "Global-Goan cooking with a strong wine and cocktail list in a historic Campal villa; the steaks and pork ribs get named.",
     "tips": [
       "Ghee roast pork ribs and the steak are repeat orders.",
@@ -2237,7 +2237,7 @@
     "area": "panjim",
     "lat": 15.49733,
     "lng": 73.82291,
-    "tier": 1,
+    "tier": 2,
     "why": "Small Panjim room for a home-style Goan fish thali with unlimited rice and curry: much loved, much queued, and debated by locals.",
     "tips": [
       "Arrive right at the noon opening, or expect to wait 20 to 30 minutes.",
@@ -2376,7 +2376,7 @@
     "area": "panjim",
     "lat": 15.49957,
     "lng": 73.82749,
-    "tier": 1,
+    "tier": 2,
     "why": "Old Panjim cafe for a Goan breakfast: mixed bhaji with soft sweet buns, puri bhaji, samosas and chai, for very little money.",
     "tips": [
       "Order the mixed bhaji with buns, and chai.",
@@ -2492,7 +2492,7 @@
     "area": "porvorim",
     "lat": 15.53894,
     "lng": 73.81848,
-    "tier": 1,
+    "tier": 2,
     "why": "Polished Porvorim restaurant that several locals name for the best kingfish thali near Panjim.",
     "tips": [
       "A kingfish or chonak thali at lunch is the order.",
@@ -2639,7 +2639,7 @@
     "area": "majorda",
     "lat": 15.30094,
     "lng": 73.92566,
-    "tier": 1,
+    "tier": 2,
     "why": "Wooden-cottage restaurant in Betalbatim that a nearby resident rates for traditional Goan food that has never let them down.",
     "tips": [
       "Go for the traditional Goan dishes.",
@@ -2771,7 +2771,7 @@
     "area": "palolem",
     "lat": 15.01144,
     "lng": 74.02146,
-    "tier": 1,
+    "tier": 2,
     "why": "Beachfront restaurant on Palolem for the day's catch, cold beer and a straight-on sunset view.",
     "tips": [
       "Ask for the day's catch.",
@@ -2885,7 +2885,7 @@
     "area": "saligao",
     "lat": 15.546483,
     "lng": 73.783459,
-    "tier": 1,
+    "tier": 2,
     "why": "A long-running Saligao restaurant that locals keep sending visitors to for its chicken cafreal.",
     "tips": [
       "Order the chicken cafreal; locals and a national magazine both single it out.",
@@ -3016,7 +3016,7 @@
     "area": "anjuna",
     "lat": 15.586995,
     "lng": 73.743406,
-    "tier": 1,
+    "tier": 2,
     "why": "A small home-style kitchen near Starco junction serving fish thali at lunch only; commenters rank it among their best.",
     "tips": [
       "Lunch only, about 1 to 3:30pm, and closed on Mondays.",
@@ -3120,7 +3120,7 @@
     "area": "panjim",
     "lat": 15.49881,
     "lng": 73.83225,
-    "tier": 1,
+    "tier": 2,
     "why": "Fontainhas bakery-cafe ranked No. 25 on a 2026 national top-50 list, known for inventive bakes and coffee.",
     "tips": [
       "Try the hot honey fried chicken doughnut that both a guide and commenters single out.",
@@ -3221,7 +3221,7 @@
     "area": "palolem",
     "lat": 15.01106,
     "lng": 74.02783,
-    "tier": 1,
+    "tier": 2,
     "why": "A cafe in an old Goan house by Palolem that South Goa visitors keep naming for breakfast.",
     "tips": [
       "Come for breakfast; the porridge gets a specific mention.",
@@ -3337,7 +3337,7 @@
     "area": "dona-paula",
     "lat": 15.472365,
     "lng": 73.809982,
-    "tier": 1,
+    "tier": 2,
     "why": "Caranzalem bakery doing Goan and Portuguese bakes, No. 26 on a 2026 national top-50 list; known for pasteis de nata.",
     "tips": [
       "Order the pasteis de nata, which almost every recommender mentions.",
@@ -3448,7 +3448,7 @@
     "area": "margao",
     "lat": 15.29017,
     "lng": 73.96493,
-    "tier": 1,
+    "tier": 2,
     "why": "A plain Fatorda thali canteen that locals rate as a dependable place for a Goan fish thali.",
     "tips": [
       "Go at lunch for the fish thali.",
@@ -3582,7 +3582,7 @@
     "area": "assagao",
     "lat": 15.597421,
     "lng": 73.788392,
-    "tier": 1,
+    "tier": 2,
     "why": "Assagao kitchen cooking home-style Goan food, with an upmarket thali that commenters rate above the setting.",
     "tips": [
       "Add the prawn recheado to the thali.",
@@ -3726,7 +3726,7 @@
     "area": "patnem",
     "lat": 15.006984,
     "lng": 74.030694,
-    "tier": 1,
+    "tier": 2,
     "why": "Small, inexpensive Palolem cafe that South Goa regulars suggest for an Indian or English breakfast and a thali.",
     "tips": [
       "Choose between a local Indian breakfast and a full English.",
@@ -3789,7 +3789,7 @@
     "area": "morjim",
     "lat": 15.63243,
     "lng": 73.73361,
-    "tier": 1,
+    "tier": 2,
     "why": "Busy Morjim breakfast cafe facing Baba Au Rhum; several commenters single out its shakshuka.",
     "tips": [
       "Order the shakshuka.",
@@ -3895,7 +3895,7 @@
     "area": "panjim",
     "lat": 15.499773,
     "lng": 73.831659,
-    "tier": 1,
+    "tier": 2,
     "why": "Fontainhas cafe whose Western breakfasts and coffee are a steady pick, though some find the rest of the menu ordinary.",
     "tips": [
       "Go for breakfast: pancakes, the English breakfast and coffee get the praise.",
@@ -4007,7 +4007,7 @@
     "area": "panjim",
     "lat": 15.497503,
     "lng": 73.831759,
-    "tier": 1,
+    "tier": 2,
     "why": "A small Panjim trattoria that residents pick for Italian food; one calls its margherita the best they have had.",
     "tips": [
       "Order the margherita pizza.",
@@ -4111,7 +4111,7 @@
     "area": "majorda",
     "lat": 15.30884,
     "lng": 73.92633,
-    "tier": 1,
+    "tier": 2,
     "why": "Cosy Italian near Majorda from the Magic Italy team, liked for pizza, ravioli and plenty of vegetarian dishes.",
     "tips": [
       "Try the ravioli and finish with panna cotta.",
@@ -4216,7 +4216,7 @@
     "area": "agonda",
     "lat": 15.036509,
     "lng": 73.990286,
-    "tier": 1,
+    "tier": 2,
     "why": "A family-run guesthouse restaurant on Agonda's beach road that visitors return to for breakfast and Goan cooking.",
     "tips": [
       "Have breakfast here; that is what returning visitors name first.",
@@ -4323,7 +4323,7 @@
     "area": "cavelossim",
     "lat": 15.15789,
     "lng": 73.9518,
-    "tier": 1,
+    "tier": 2,
     "why": "Riverside Goan restaurant in Cavelossim with live music, known for recheado and chorizo; opinions split on value.",
     "tips": [
       "Try the mini chorizo kulcha or a prawn recheado.",
@@ -4440,7 +4440,7 @@
     "area": "dona-paula",
     "lat": 15.45665,
     "lng": 73.8033,
-    "tier": 1,
+    "tier": 2,
     "why": "A mural-filled Goan dining room near Dona Paula, loud and casual, with big family-style plates and a 14-item thali.",
     "tips": [
       "Order the special thali if you are hungry; it runs to 14 items.",
@@ -4579,7 +4579,7 @@
     "area": "assagao",
     "lat": 15.58847,
     "lng": 73.76015,
-    "tier": 1,
+    "tier": 2,
     "why": "Busy restaurant on the Anjuna-Siolim road for Goan and Indian thalis; regulars say it rarely misses.",
     "tips": [
       "Go for a fish or prawn thali.",
@@ -4695,7 +4695,7 @@
     "area": "colva",
     "lat": 15.288938,
     "lng": 73.920458,
-    "tier": 1,
+    "tier": 2,
     "why": "Modern Indian cooking near Colva from a known chef, with inventive plates such as duck bondas and good cocktails.",
     "tips": [
       "Try the duck bondas.",
@@ -4835,7 +4835,7 @@
     "area": "benaulim",
     "lat": 15.259911,
     "lng": 73.926954,
-    "tier": 1,
+    "tier": 2,
     "why": "Benaulim beach-road spot that several South Goa commenters name as their go-to Goan thali.",
     "tips": [
       "Order the thali; it is why people come.",
@@ -4960,7 +4960,7 @@
     "area": "candolim",
     "lat": 15.516084,
     "lng": 73.768534,
-    "tier": 1,
+    "tier": 2,
     "why": "Candolim restaurant for Goan and Saraswat home cooking, with a well-liked fish thali and good vegetarian dishes.",
     "tips": [
       "Have the special fish thali at lunch.",
@@ -5106,7 +5106,7 @@
     "area": "majorda",
     "lat": 15.3038,
     "lng": 73.91442,
-    "tier": 1,
+    "tier": 2,
     "why": "Betalbatim institution for Goan classics and king crab with live music, though many say it now coasts on fame.",
     "tips": [
       "Order the pork ribs, king crab in butter garlic, or chicken cafreal.",
@@ -5252,7 +5252,7 @@
     "area": "colva",
     "lat": 15.277985,
     "lng": 73.92343,
-    "tier": 1,
+    "tier": 2,
     "why": "Tiny French-style garden cafe by Colva church that South Goa regulars send people to for breakfast and brunch.",
     "tips": [
       "Breakfast or brunch is what nearly every recommender suggests.",
@@ -5361,7 +5361,7 @@
     "area": "majorda",
     "lat": 15.31255,
     "lng": 73.907051,
-    "tier": 1,
+    "tier": 2,
     "why": "Majorda restaurant that locals point to as a better, calmer meal than nearby Martin's Corner.",
     "tips": [
       "Open straight through, noon to 11pm."
@@ -5470,7 +5470,7 @@
     "area": "panjim",
     "lat": 15.49877,
     "lng": 73.83301,
-    "tier": 1,
+    "tier": 2,
     "why": "European-leaning cooking off Rua de Ourém from the Padaria Prazeres team; No. 18 on a 2026 national top-50 restaurant list.",
     "tips": [
       "Reviewers keep coming back to the chicken liver pâté, the citrus ceviche and the fish with beurre blanc.",
@@ -5608,7 +5608,7 @@
     "area": "benaulim",
     "lat": 15.25867,
     "lng": 73.91893,
-    "tier": 1,
+    "tier": 2,
     "why": "Beach bar and bistro on Benaulim sand with sea-view swings, cocktails and Goan bands at weekends; a regular South Goa sundowner pick.",
     "tips": [
       "Book days ahead for a sunset table, above all at weekends; walk-ins report waits of one to two hours.",
@@ -5685,7 +5685,7 @@
     "area": "cabo-de-rama",
     "lat": 15.09862,
     "lng": 73.92727,
-    "tier": 1,
+    "tier": 2,
     "why": "Clifftop cafe by Cabo de Rama fort with a wide, high view over the sea; people make the long drive mainly for the sunset.",
     "tips": [
       "Time it for late afternoon and stay through sunset; the view is the reason to come.",
@@ -5759,7 +5759,7 @@
     "area": "morjim",
     "lat": 15.62838,
     "lng": 73.72775,
-    "tier": 1,
+    "tier": 2,
     "why": "Beach-facing Morjim kitchen and bar with a long multi-cuisine menu that suits a group dinner; regulars rate even its simple dishes.",
     "tips": [
       "Bring a group: the menu is big, and even the plain North Indian dishes are said to be done well.",
@@ -5872,7 +5872,7 @@
     "area": "anjuna",
     "lat": 15.58072,
     "lng": 73.74759,
-    "tier": 1,
+    "tier": 2,
     "why": "Garden cafe on Anjuna's market road with Mediterranean plates, house bakes and a boutique; it opens at 7am, handy after a late night.",
     "tips": [
       "Go for breakfast: juices, eggs benedict and the in-house bakes are what people order.",
@@ -5990,7 +5990,7 @@
     "area": "vagator",
     "lat": 15.59605,
     "lng": 73.74794,
-    "tier": 1,
+    "tier": 2,
     "why": "Long-running all-vegan garden kitchen on Ozran Beach Road with a huge menu; the reference stop for plant-based eaters in Vagator.",
     "tips": [
       "Best for brunch or an unhurried lunch; vegetarian visitors rate it highly.",
@@ -6100,7 +6100,7 @@
     "area": "panjim",
     "lat": 15.49956,
     "lng": 73.82903,
-    "tier": 1,
+    "tier": 2,
     "why": "Cafe dating to 1913 by Panjim's municipal market, serving puri bhaji, patal bhaji and pao for a cheap, classic Goan breakfast.",
     "tips": [
       "Order puri bhaji or patal bhaji with pao; the banana bread gets a nod too.",
@@ -6176,7 +6176,7 @@
     "area": "arpora",
     "lat": 15.55673,
     "lng": 73.76385,
-    "tier": 1,
+    "tier": 2,
     "why": "Large open-air Goan restaurant by the Baga river, known for heaped fish thalis and kingfish recheado; a famous but divisive thali stop.",
     "tips": [
       "Order the fish thali, the prawns or the kingfish recheado; roast pork and chilli beef have fans too.",
@@ -6250,7 +6250,7 @@
     "area": "benaulim",
     "lat": 15.2599,
     "lng": 73.92727,
-    "tier": 1,
+    "tier": 2,
     "why": "Cosy Italian kitchen on Benaulim Beach Road for pizzas, pastas and tiramisu, with a snug bar and live music on Sundays.",
     "tips": [
       "Pizza is the thing to order; the house Goodfellas pizza and the tiramisu get the most praise.",
@@ -6322,7 +6322,7 @@
     "area": "assagao",
     "lat": 15.59672,
     "lng": 73.78841,
-    "tier": 1,
+    "tier": 2,
     "why": "Peninsular home cooking, from Andhra prawns to Kodava pork and Kerala beef fry, served in an old house in Assagao.",
     "tips": [
       "Order the Andhra-style prawns, the pork pandi curry, and appams or Malabar parotta.",

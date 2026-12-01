@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "goa-review",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["NEXT_PUBLIC_REVIEW=1", "pnpm", "dev"],
+      "port": 3000
+    }
+  ]
+}

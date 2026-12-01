@@ -10,7 +10,7 @@ import { BrowseHeader } from './browse-parts'
 import { Section } from './detail-parts'
 import { MEDIUM } from './item-row'
 
-const LIMIT = 15 // percent: the most of the places that may be Must-do before the word stops meaning anything
+const LIMIT = 10 // percent: the most of the places that may be Must-do before the word stops meaning anything (owner, 1 Dec 2026; scripts/retier.ts)
 const FIGURE = 'font-display text-[1.875rem] leading-none font-extrabold tabular-nums'
 const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
 

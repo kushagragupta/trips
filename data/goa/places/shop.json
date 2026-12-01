@@ -383,7 +383,7 @@
     "area": "assagao",
     "lat": 15.59753,
     "lng": 73.78771,
-    "tier": 1,
+    "tier": 2,
     "why": "Goa-born label selling organic, fair-trade cotton clothes for men, women and children from a heritage house in Assagao.",
     "tips": [
       "Look for the organic-cotton tees, dresses and sleepwear; prices run a little above the high street.",
@@ -500,7 +500,7 @@
     "area": "arambol",
     "lat": 15.68546,
     "lng": 73.71083,
-    "tier": 1,
+    "tier": 2,
     "why": "Daily run of stalls in Arambol for boho clothes, beachwear, jewellery, crystals and dreamcatchers, with more choice than lone shops.",
     "tips": [
       "Counter at about 30 to 40 percent of the first price; dresses and beachwear start around Rs 250 to 350.",
@@ -570,7 +570,7 @@
     "area": "panjim",
     "lat": 15.4948825,
     "lng": 73.8205582,
-    "tier": 1,
+    "tier": 2,
     "why": "Big Panjim bookshop that locals send visitors to for books on Goan history and culture, alongside the bestsellers.",
     "tips": [
       "Head straight for the Goa section: local history, culture and cookbooks.",
@@ -634,7 +634,7 @@
     "area": "margao",
     "lat": 15.28001,
     "lng": 73.958,
-    "tier": 1,
+    "tier": 2,
     "why": "Family-run Margao bookshop and small publisher with a deep Goa section, second-hand finds and a busy calendar of talks.",
     "tips": [
       "Ask for the Goa history, art and culture shelves, which locals rate highly.",
@@ -750,7 +750,7 @@
     "area": "panjim",
     "lat": 15.49826,
     "lng": 73.83607,
-    "tier": 1,
+    "tier": 2,
     "why": "Generations-old Goan cashew firm whose own shops are where locals send visitors for genuine nuts, plain or flavoured.",
     "tips": [
       "Buy at Zantye's own outlets; look-alike packs and imported nuts are sold elsewhere as Goan.",
@@ -825,7 +825,7 @@
     "area": "calangute",
     "lat": 15.545868,
     "lng": 73.760114,
-    "tier": 1,
+    "tier": 2,
     "why": "Everyday cluster of stalls near Calangute beach for cheap beachwear, dresses, souvenirs and shell crafts; busiest on Saturdays.",
     "tips": [
       "Bargain hard: dresses and co-ords are cheap but thin, fine for wearing on the trip.",
@@ -895,7 +895,7 @@
     "area": "candolim",
     "lat": 15.51608,
     "lng": 73.76856,
-    "tier": 1,
+    "tier": 2,
     "why": "Goan supermarket worth a stop for take-home food: locally made bebinca and sweets, Goan curry pastes and coconut feni.",
     "tips": [
       "Pick up ready Goan masala pastes: recheado, cafreal, xacuti, vindaloo, balchao.",
@@ -1005,7 +1005,7 @@
     "area": "panjim",
     "lat": 15.499723,
     "lng": 73.828776,
-    "tier": 1,
+    "tier": 2,
     "why": "Old family bakery opposite Panjim's municipal garden, the local pick for bebinca and dodol to carry home.",
     "tips": [
       "Ask for bebinca; it comes in two styles, one baked over coals.",
@@ -1133,7 +1133,7 @@
     "area": "mapusa",
     "lat": 15.58808,
     "lng": 73.81141,
-    "tier": 1,
+    "tier": 2,
     "why": "Family maker of Goan sweets that locals keep recommending for bebinca, dodol and baath; this shop is inside Mapusa market.",
     "tips": [
       "Buy bebinca, dodol or baath to eat within a few days; they beat the long-life packs.",
@@ -1204,7 +1204,7 @@
     "area": "vagator",
     "lat": 15.59251,
     "lng": 73.74235,
-    "tier": 1,
+    "tier": 2,
     "why": "Friday-night market at Hilltop, Vagator: 100-plus stalls of homegrown labels, crafts and food, with DJs and live music.",
     "tips": [
       "Fridays only, late November to April; check the organisers' page that week, as noise complaints have shut it before.",
@@ -1277,7 +1277,7 @@
     "area": "panjim",
     "lat": 15.50009,
     "lng": 73.82775,
-    "tier": 1,
+    "tier": 2,
     "why": "Shop-gallery for cartoonist Mario Miranda's busy Goan scenes: originals on show, and prints, mugs and gifts to buy.",
     "tips": [
       "Pick up a print or a mug of his crowded village and city scenes, a classic Goa souvenir.",
@@ -1381,7 +1381,7 @@
     "area": "panjim",
     "lat": 15.4992652,
     "lng": 73.83285,
-    "tier": 1,
+    "tier": 2,
     "why": "Mumbai label's shop in an old Panjim house shared with a cafe: cotton and handloom clothes, ceramics, jewellery and NGO crafts.",
     "tips": [
       "Pair it with a coffee at Mo's, the cafe in the same house.",
@@ -1447,7 +1447,7 @@
     "area": "assagao",
     "lat": 15.59683,
     "lng": 73.78556,
-    "tier": 1,
+    "tier": 2,
     "why": "Family-run concept store in an old Assagao house, packed with resort wear, textiles, masks, decor and furniture from across India and Asia.",
     "tips": [
       "Give it time: rooms and the garden keep turning up one-off clothes, jewellery and homeware.",
@@ -1565,7 +1565,7 @@
     "area": "candolim",
     "lat": 15.52387,
     "lng": 73.76661,
-    "tier": 1,
+    "tier": 2,
     "why": "Candolim villa boutique for handmade kaftans and resort wear in cotton, silk and linen, with a floor of homeware and decor.",
     "tips": [
       "The Candolim house is the flagship; smaller branches are in Assagao (by Gunpowder) and Sangolda (by Mae de Deus church).",
@@ -1681,7 +1681,7 @@
     "area": "siolim",
     "lat": 15.62065,
     "lng": 73.76144,
-    "tier": 1,
+    "tier": 2,
     "why": "A veteran Goan designer's Siolim home, archive and boutique: his coastal resort wear among antiques, crockery and old jewellery.",
     "tips": [
       "Book a slot before going; the house only opens by appointment.",

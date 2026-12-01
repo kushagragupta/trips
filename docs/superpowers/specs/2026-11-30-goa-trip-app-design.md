@@ -256,7 +256,7 @@ Reels: captions, comments, tagged locations and poster images can be read. Video
 ### 6.3 Targets
 
 - 300 to 450 places, 60 to 150 events, 12 to 15 guides, 8 to 12 lists.
-- At most 15 percent of places at tier 1, so "must-do" keeps its meaning.
+- At most 10 percent of each category's shipped places at tier 1, so "must-do" keeps its meaning: the top tenth by research score, among places with three or more mentions (`pnpm tier`). The owner lowered this from 15 percent on 1 December 2026.
 - Every tier 1 place has a confirmed location and at least three independent mentions.
 
 ### 6.4 Review

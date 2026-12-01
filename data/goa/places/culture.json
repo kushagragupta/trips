@@ -432,7 +432,7 @@
     "area": "mollem",
     "lat": 15.43904,
     "lng": 74.25254,
-    "tier": 1,
+    "tier": 2,
     "why": "Goa's oldest standing temple, a carved 12th-century basalt Shiva shrine deep in the forest of Bhagwan Mahavir sanctuary.",
     "tips": [
       "The forest drive is half the appeal; go between October and March rather than in heavy rain.",
@@ -505,7 +505,7 @@
     "area": "chandor",
     "lat": 15.21387,
     "lng": 74.07356,
-    "tier": 1,
+    "tier": 2,
     "why": "A restored 18th-century Indo-Portuguese house and garden in Quepem, shown on guided tours with home-cooked Goan-Portuguese lunches.",
     "tips": [
       "Book the Goan-Portuguese lunch in advance; it is not served to walk-ins.",
@@ -581,7 +581,7 @@
     "area": "panjim",
     "lat": 15.49651,
     "lng": 73.80913,
-    "tier": 1,
+    "tier": 2,
     "why": "A Portuguese fort from 1551 on the Mandovi across from Panjim, restored, with steep steps, dark cells and wide river views.",
     "tips": [
       "The stairs are steep and the ramparts open to the sun; bring water and a hat.",
@@ -593,13 +593,13 @@
     ],
     "durationMin": 90,
     "hours": {
-      "1": [],
       "0": [
         [
           "11:00",
           "17:30"
         ]
       ],
+      "1": [],
       "2": [
         [
           "11:00",
@@ -692,7 +692,7 @@
     "area": "sinquerim",
     "lat": 15.49162,
     "lng": 73.77626,
-    "tier": 1,
+    "tier": 2,
     "why": "The old jail below Fort Aguada, where freedom fighters were held, now an interactive museum on Goa's past with wide sea views.",
     "tips": [
       "It is a separate site from the hilltop fort; take the lower road in via Candolim.",
@@ -812,7 +812,7 @@
     "area": "vagator",
     "lat": 15.60598,
     "lng": 73.73631,
-    "tier": 1,
+    "tier": 2,
     "why": "A ruined 1717 hilltop fort above the Chapora river with sweeping views over Vagator, famous from the film Dil Chahta Hai.",
     "tips": [
       "There is no shade on top; bring water, sunscreen and a hat or umbrella.",
@@ -926,7 +926,7 @@
     "area": "benaulim",
     "lat": 15.26482,
     "lng": 73.94134,
-    "tier": 1,
+    "tier": 2,
     "why": "Victor Hugo Gomes's huge collection of old Goan farm tools, carts, palanquins and ritual objects, shown on guided tours.",
     "tips": [
       "Tours are guided and included in the ticket; the guide is what makes the visit.",
@@ -1045,7 +1045,7 @@
     "area": "panjim",
     "lat": 15.49853,
     "lng": 73.82974,
-    "tier": 1,
+    "tier": 2,
     "why": "Panjim's white landmark church above the main square, reached by zigzag stairs; first built in the 1540s and floodlit at night.",
     "tips": [
       "Treat it as a short stop: the facade and stairs are the sight, and the interior is sometimes shut.",
@@ -1118,7 +1118,7 @@
     "area": "ponda",
     "lat": 15.4449,
     "lng": 73.96641,
-    "tier": 1,
+    "tier": 2,
     "why": "A major Ponda temple that commenters call a must for temple-goers, calm and easy to pair with Old Goa on the way to Panjim.",
     "tips": [
       "Pair it with the Shantadurga temple at Kavlem; both are in Ponda taluka.",
@@ -1272,7 +1272,6 @@
     ],
     "durationMin": 45,
     "hours": {
-      "5": [],
       "0": [
         [
           "09:00",
@@ -1303,6 +1302,7 @@
           "17:00"
         ]
       ],
+      "5": [],
       "6": [
         [
           "09:00",

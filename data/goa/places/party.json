@@ -453,7 +453,7 @@
     "area": "vagator",
     "lat": 15.59113,
     "lng": 73.73421,
-    "tier": 1,
+    "tier": 2,
     "why": "Hilltop lounge in Vagator that turns into a big open-air techno and EDM party after dark, with touring techno acts on its calendar.",
     "tips": [
       "Come before sunset for the hilltop view, then stay as the party builds.",
@@ -574,7 +574,7 @@
     "area": "baga",
     "lat": 15.56507,
     "lng": 73.75082,
-    "tier": 1,
+    "tier": 2,
     "why": "Multi-level Baga superclub with big lights and sound, Bollywood, hip-hop and EDM, and a rooftop terrace over Baga creek.",
     "tips": [
       "Buy entry online; the door costs more, and stag groups can be refused on busy weekends.",
@@ -650,7 +650,7 @@
     "area": "vagator",
     "lat": 15.608,
     "lng": 73.73862,
-    "tier": 1,
+    "tier": 2,
     "why": "Old riverside house by the Chapora jetty, under the fort, hosting psytrance, techno and house nights that often run to sunrise.",
     "tips": [
       "In season, Saturday is the all-night psytrance party and Sunday runs into sunrise.",
@@ -724,7 +724,7 @@
     "area": "vagator",
     "lat": 15.59466,
     "lng": 73.73639,
-    "tier": 1,
+    "tier": 2,
     "why": "Poolside party venue on Ozran Beach Road with house and techno from guest DJs, a favourite for nights away from Bollywood.",
     "tips": [
       "Check the night's line-up and book a ride home; parties run until dawn.",
@@ -798,7 +798,7 @@
     "area": "anjuna",
     "lat": 15.56897,
     "lng": 73.74217,
-    "tier": 1,
+    "tier": 2,
     "why": "Long-running Anjuna beach shack whose Tuesday psytrance party starts at sundown and runs deep into the night.",
     "tips": [
       "Tuesday is the night; check the schedule first, as dates have shifted in some seasons.",
@@ -874,7 +874,7 @@
     "area": "sinquerim",
     "lat": 15.5013911,
     "lng": 73.7715736,
-    "tier": 1,
+    "tier": 2,
     "why": "Candolim club compound joining a nightclub, pool deck, lounge and tavern, known for better sound than the Baga clubs.",
     "tips": [
       "Friday and Saturday are the busiest nights, with Saturday leaning EDM.",
@@ -949,7 +949,7 @@
     "area": "arpora",
     "lat": 15.57076,
     "lng": 73.766667,
-    "tier": 1,
+    "tier": 2,
     "why": "Old family-run village bar in Arpora pouring feni with Goan bar snacks for a lively, local-feeling crowd.",
     "tips": [
       "Drink feni or straight pours rather than cocktails.",
@@ -1063,7 +1063,7 @@
     "area": "baga",
     "lat": 15.56146,
     "lng": 73.75262,
-    "tier": 1,
+    "tier": 2,
     "why": "Family-run Baga resort bar where live cover bands have played rock and retro for decades, getting locals and regulars dancing.",
     "tips": [
       "Friday is the big live-band night.",
@@ -1210,7 +1210,7 @@
     "area": "vagator",
     "lat": 15.603784,
     "lng": 73.741652,
-    "tier": 1,
+    "tier": 2,
     "why": "Busy bar on Chapora's main lane serving cocktails and pizza, a regular last stop on a night out along the strip.",
     "tips": [
       "Order the bubblegum martini.",
@@ -1324,7 +1324,7 @@
     "area": "vagator",
     "lat": 15.59857,
     "lng": 73.74081,
-    "tier": 1,
+    "tier": 2,
     "why": "Vagator bar and kitchen known for karaoke nights, Bollywood songs included, and a lively crowd that stays late.",
     "tips": [
       "Go on a karaoke night; Bollywood numbers are a big part of it.",

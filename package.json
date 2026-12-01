@@ -11,6 +11,7 @@
     "test": "vitest run --passWithNoTests",
     "sun": "tsx scripts/make-sun.ts",
     "score": "tsx scripts/score-evidence.ts",
+    "tier": "tsx scripts/retier.ts",
     "e2e": "playwright test"
   },
   "dependencies": {
