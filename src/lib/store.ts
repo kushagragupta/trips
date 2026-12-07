@@ -71,8 +71,9 @@ function patchItem(state: UserState, id: string, change: (item: ItemState) => It
   return { ...state, items }
 }
 
+/** Unsaving also takes the item off its day: a plan holds only what is kept. A booking stays, and still decides its own day. */
 export const toggleSaved = (s: UserState, id: string) =>
-  patchItem(s, id, ({ saved, ...rest }) => (saved ? rest : { ...rest, saved: true }))
+  patchItem(s, id, ({ saved, day, ...rest }) => (saved ? rest : { ...rest, ...(day && { day }), saved: true }))
 
 export const setDone = (s: UserState, id: string, date: string | null) =>
   patchItem(s, id, ({ done: _old, ...rest }) => (date ? { ...rest, done: date } : rest))

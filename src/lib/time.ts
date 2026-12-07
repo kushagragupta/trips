@@ -2,6 +2,7 @@ import type { GoaEvent, Hours, Meta, Slot } from './schema'
 
 const IST_MS = 330 * 60_000
 const DAY_STARTS_MIN = 180 // a trip day runs 03:00 to 03:00
+const HOUR = 3_600_000
 
 export type GoaClock = { date: string; minutes: number; dow: number }
 
@@ -51,8 +52,11 @@ export const dateOf = (day: string, hhmm: string) => (toMin(hhmm) < DAY_STARTS_M
 
 /**
  * An event's stretch as epoch ms. With no end, a party or a festival runs to the 03:00 that closes its trip day: nobody
- * announces when a party stops, and three hours in it is at its height. Any other type is taken to last 3 hours, or
- * until that 03:00 if it comes first: a guessed end must not put the event on a second day.
+ * announces when a party stops, and three hours in it is at its height. Two starts would make nonsense of that. A party
+ * that starts in the morning (03:00 to noon, a sunrise session) is given six hours, not the day and the night after it;
+ * a festival keeps its day. One that starts after midnight is given three hours, not the minutes left before 03:00.
+ * Any other type is taken to last 3 hours, or until that 03:00 if it comes first: a guessed end must not put the event
+ * on a second day.
  * Everything that asks when an event is on asks here, so no list reads a placeholder time.
  */
 export function eventSpan(e: Pick<GoaEvent, 'start'> & Partial<Pick<GoaEvent, 'end' | 'type' | 'timeTba'>>): { start: number; end: number } {
@@ -62,7 +66,10 @@ export function eventSpan(e: Pick<GoaEvent, 'start'> & Partial<Pick<GoaEvent, 'e
   if (e.end) return { start, end: Date.parse(e.end) }
   const dayCloses = goaInstant(addDays(tripDay(new Date(start)), 1), '03:00').getTime()
   const allNight = e.timeTba || e.type === 'party' || e.type === 'festival'
-  return { start, end: allNight ? dayCloses : Math.min(start + 3 * 3_600_000, dayCloses) }
+  if (!allNight) return { start, end: Math.min(start + 3 * HOUR, dayCloses) }
+  const m = goaClock(new Date(start)).minutes
+  if (m < DAY_STARTS_MIN) return { start, end: start + 3 * HOUR }
+  return { start, end: m < 12 * 60 && e.type === 'party' ? start + 6 * HOUR : dayCloses }
 }
 
 /**

@@ -768,6 +768,22 @@ describe('bookings and flights on the day (W29)', () => {
     expect(minutes(row.leaveBy!)).toBe(90 - 120 - rideMinutes(haversineKm(anjuna, DABOLIM))) // before midnight on the 2nd
     expect(flightRows(flights, at('11:00', '2027-01-03'), anjuna)).toEqual([])
   })
+  it('lists a dawn departure from the trip day of its time to leave, which is the night before (review F2)', () => {
+    const flights = [flight({ date: '2026-12-28', time: '05:00' })] // leave by about 02:10, on the night of the 27th
+    const leaveBy = (now: Date) => flightRows(flights, now, anjuna)[0]?.leaveBy
+    const due = new Date(at('03:00', '2026-12-28').getTime() - rideMinutes(haversineKm(anjuna, DABOLIM)) * 60_000).toISOString()
+    expect(flightRows(flights, at('02:59', '2026-12-27'), anjuna)).toEqual([]) // the night of the 26th
+    expect(leaveBy(at('22:00', '2026-12-27'))).toBe(due)
+    expect(leaveBy(at('01:30', '2026-12-28'))).toBe(due)
+    expect(leaveBy(at('03:01', '2026-12-28'))).toBe(due)
+    expect(flightRows(flights, at('05:30', '2026-12-28'), anjuna)).toEqual([])
+  })
+  it('still lists a flight on the morning after the last trip day', () => {
+    const flights = [flight({ date: '2027-01-04', time: '05:00' })]
+    for (const [hhmm, date] of [['22:00', '2027-01-03'], ['02:59', '2027-01-04'], ['03:01', '2027-01-04'], ['05:29', '2027-01-04']]) {
+      expect(flightRows(flights, at(hhmm, date), anjuna), `${date} ${hhmm}`).toHaveLength(1)
+    }
+  })
   it('orders the day\'s flights soonest first, and skips one it cannot read', () => {
     const flights = [flight({ id: 'late', time: '21:00' }), flight({ id: 'bad', time: '' }), flight({ id: 'early', time: '09:00' })]
     expect(flightRows(flights, at('04:00', '2027-01-03'), anjuna).map(r => r.id)).toEqual(['early', 'late'])

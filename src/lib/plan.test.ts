@@ -104,6 +104,12 @@ describe('dayPlan', () => {
     const events = [event({ id: 'tba', type: 'party', timeTba: true, start: '2026-12-26T09:00:00+05:30' })]
     expect(plan({ events, items: { tba: on(SAT) } })[0]).toMatchObject({ at: at('18:00'), timed: false })
   })
+  it('puts an event whose time is not announced after every row that has a time or a slot (review F2)', () => {
+    const events = [event({ id: 'tba', type: 'party', timeTba: true, start: '2026-12-26T09:00:00+05:30' }), event({ id: 'gig', start: '2026-12-26T20:30:00+05:30' })]
+    const places = [place({ id: 'late', slots: ['late'] }), place({ id: 'five' })]
+    const items = { tba: on(SAT), gig: on(SAT), late: on(SAT), five: booked('2026-12-26T17:00') }
+    expect(plan({ places, events, items }).map(r => r.id)).toEqual(['five', 'gig', 'late', 'tba'])
+  })
   it('leaves out an id that is in neither the places nor the events', () => {
     expect(plan({ items: { gone: on(SAT) } })).toEqual([])
   })

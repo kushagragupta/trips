@@ -158,8 +158,20 @@ describe('time', () => {
     const endOf = (type: 'party' | 'festival', start: string) => eventSpan({ type, start: `${start}:00+05:30` }).end
     expect(endOf('party', '2026-12-31T18:30')).toBe(at('03:00', '2027-01-01').getTime())
     expect(endOf('festival', '2026-12-28T10:00')).toBe(at('03:00', '2026-12-29').getTime())
-    expect(endOf('party', '2026-12-27T01:00')).toBe(at('03:00', '2026-12-27').getTime()) // after midnight: the same night
-    expect(endOf('party', '2026-12-27T03:00')).toBe(at('03:00', '2026-12-28').getTime()) // a new trip day
+  })
+  it('does not run a morning party for a day, or one after midnight for minutes (review F1)', () => {
+    const endOf = (type: 'party' | 'festival', start: string) => eventSpan({ type, start: `${start}:00+05:30` }).end
+    // A sunrise session that starts at 03:00 or 04:00 is a morning's party, six hours of it, not one that is still on at 9 pm.
+    expect(endOf('party', '2027-01-02T03:00')).toBe(at('09:00', '2027-01-02').getTime())
+    expect(endOf('party', '2026-12-20T04:00')).toBe(at('10:00', '2026-12-20').getTime())
+    expect(endOf('party', '2026-12-27T11:59')).toBe(at('17:59', '2026-12-27').getTime())
+    expect(endOf('party', '2026-12-27T12:00')).toBe(at('03:00', '2026-12-28').getTime()) // an afternoon start has the night
+    // A festival's day is its own: one that opens in the morning runs till the night closes.
+    expect(endOf('festival', '2026-12-27T04:00')).toBe(at('03:00', '2026-12-28').getTime())
+    // Was 03:00 for the 01:00 start, and the rule gave a 02:30 start half an hour: after midnight it runs three hours.
+    expect(endOf('party', '2026-12-27T01:00')).toBe(at('04:00', '2026-12-27').getTime())
+    expect(endOf('party', '2026-12-27T02:30')).toBe(at('05:30', '2026-12-27').getTime())
+    expect(endOf('festival', '2026-12-27T00:00')).toBe(at('03:00', '2026-12-27').getTime())
   })
   it('keeps three hours for any other type with no end, capped at that 03:00', () => {
     for (const type of ['gig', 'market', 'religious', 'other'] as const) {

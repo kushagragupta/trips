@@ -31,6 +31,7 @@ export type Planned = { id: string; kind: 'place' | 'event'; at: number; timed: 
 export function dayPlan(day: string, input: { places: Place[]; events: GoaEvent[]; items: Record<string, ItemState>; meta: Meta }): Planned[] {
   const { items, meta } = input
   const rows: (Planned & { name: string })[] = []
+  const tba = new Set<string>()
   const add = (id: string, kind: Planned['kind'], name: string, when: () => { at: number; timed: boolean }) => {
     const mine = items[id]
     if (!mine || plannedDay(mine) !== day) return
@@ -43,10 +44,13 @@ export function dayPlan(day: string, input: { places: Place[]; events: GoaEvent[
       // announced it sits at 18:00, where eventSpan puts it.
       const { start } = eventSpan(e)
       const { from } = dayRange(day, meta)
+      if (start >= from && e.timeTba) tba.add(e.id)
       return { at: Math.max(start, from), timed: start >= from && !e.timeTba }
     })
   }
-  return rows.sort((a, b) => a.at - b.at || a.name.localeCompare(b.name)).map(({ name: _name, ...row }) => row)
+  // An event that starts this day with no time announced has no place among the times: it follows them.
+  const last = (r: Planned) => (tba.has(r.id) && !r.mine.booking ? 1 : 0)
+  return rows.sort((a, b) => last(a) - last(b) || a.at - b.at || a.name.localeCompare(b.name)).map(({ name: _name, ...row }) => row)
 }
 
 export type Good = { place: Place; open: 'open' | 'unknown' }

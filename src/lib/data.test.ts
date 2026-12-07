@@ -32,6 +32,16 @@ describe('data', () => {
     expect(eventsOn('2026-12-25')).toEqual([])
     expect(listProgress('sample-award-list', { 'sample-dinner-assagao': { done: '2026-12-26' } })).toEqual({ done: 1, total: 2 })
   })
+  it('orders a day: what starts on it at a known time, then what has no time announced, then what runs on from earlier (review F2)', () => {
+    const events = [
+      event('festival', '2026-12-25T16:00', '2026-12-28T10:00'),
+      { ...event('void', '2026-12-26T09:00', '2026-12-29T10:00'), timeTba: true as const },
+      { ...event('tba', '2026-12-27T09:00'), timeTba: true as const },
+      event('late', '2026-12-27T22:00'),
+      event('early', '2026-12-27T17:00'),
+    ]
+    expect(on('2026-12-27', events)).toEqual(['early', 'late', 'tba', 'festival', 'void'])
+  })
   it('groups an event starting at 01:00 with the evening before', () => {
     const events = [event('after-hours', '2026-12-27T01:00', '2026-12-27T02:30')]
     expect(on('2026-12-26', events)).toEqual(['after-hours'])

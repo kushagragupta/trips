@@ -203,22 +203,25 @@ export const AIRPORT: Record<Flight['airport'], LatLng & { name: string }> = {
 export type FlightRow = Pick<Flight, 'id' | 'dir' | 'airport' | 'number'> & { at: string; travelMin?: number; leaveBy?: string }
 
 /**
- * The flights of the trip day in hand, soonest first, until half an hour after their time. Leave by is the flight time
- * less two hours at the airport less the ride there from `pos`. A 01:30 departure belongs to the night before, when the leaving is done.
+ * The flights in hand, soonest first, until half an hour after their time. Leave by is the flight time less two hours
+ * at the airport less the ride there from `pos`. A flight is listed from the trip day of what there is to do about it:
+ * its landing, or the time to leave for it. So a 01:30 departure belongs to the night before, when the leaving is done,
+ * and so does a 05:00 one, whose time to leave is before 03:00.
  */
 export function flightRows(flights: Flight[], now: Date, pos: LatLng): FlightRow[] {
   const day = tripDay(now)
   return flights
-    .map(f => ({ f, t: goaInstant(f.date, f.time).getTime() }))
-    .filter(({ t }) => !Number.isNaN(t) && tripDay(new Date(t)) === day && t > now.getTime() - GRACE) // a stored row may be unreadable
-    .sort((a, b) => a.t - b.t)
-    .map(({ f, t }) => {
+    .map(f => {
+      const t = goaInstant(f.date, f.time).getTime()
       const ride = rideMinutes(haversineKm(pos, AIRPORT[f.airport]))
-      return {
-        id: f.id, dir: f.dir, airport: f.airport, number: f.number, at: `${f.date}T${f.time}:00+05:30`,
-        ...(f.dir === 'out' && { travelMin: ride, leaveBy: new Date(t - (120 + ride) * MIN).toISOString() }),
-      }
+      return { f, t, ride, leave: f.dir === 'out' ? t - (120 + ride) * MIN : undefined }
     })
+    .filter(({ t, leave }) => !Number.isNaN(t) && tripDay(new Date(leave ?? t)) <= day && t > now.getTime() - GRACE) // a stored row may be unreadable
+    .sort((a, b) => a.t - b.t)
+    .map(({ f, ride, leave }) => ({
+      id: f.id, dir: f.dir, airport: f.airport, number: f.number, at: `${f.date}T${f.time}:00+05:30`,
+      ...(leave !== undefined && { travelMin: ride, leaveBy: new Date(leave).toISOString() }),
+    }))
 }
 
 /**

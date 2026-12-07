@@ -17,7 +17,7 @@ import shop from '@data/goa/places/shop.json'
 import wellness from '@data/goa/places/wellness.json'
 import type { Area, Category, GoaEvent, Guide, List, Meta, Place } from './schema'
 import type { ItemState } from './store'
-import { onDay } from './time'
+import { dayRange, eventSpan, onDay } from './time'
 
 export const META = metaJson as unknown as Meta
 export const AREAS = [...(areasJson as unknown as Area[])].sort((a, b) => a.order - b.order)
@@ -46,8 +46,18 @@ export function venueArea(event: GoaEvent): string | undefined {
   return area && !event.venueName.toLowerCase().includes(area.toLowerCase()) ? area : undefined
 }
 
-/** A trip day's events: those that start on it, and those still running at noon on it, so a multi-day event is listed on each of its days. */
-export const eventsOnDay = (list: GoaEvent[], day: string, meta: Meta): GoaEvent[] => list.filter(e => onDay(e, day, meta))
+/**
+ * A trip day's events: those that start on it, and those still running at noon on it, so a multi-day event is listed on
+ * each of its days. In the order the day is read: what starts on it at a known time, soonest first; then what starts on
+ * it with no time announced, which is never placed by its placeholder; then what runs on from an earlier day.
+ */
+export function eventsOnDay(list: GoaEvent[], day: string, meta: Meta): GoaEvent[] {
+  const { from } = dayRange(day, meta)
+  const group = (e: GoaEvent) => (eventSpan(e).start < from ? 2 : e.timeTba ? 1 : 0)
+  return list
+    .filter(e => onDay(e, day, meta))
+    .sort((a, b) => group(a) - group(b) || eventSpan(a).start - eventSpan(b).start || a.id.localeCompare(b.id))
+}
 export const eventsOn = (day: string) => eventsOnDay(EVENTS, day, META)
 
 export function listProgress(listId: string, items: Record<string, ItemState>): { done: number; total: number } {

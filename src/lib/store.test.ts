@@ -50,6 +50,12 @@ describe('store', () => {
     expect(toggleSaved(on, 'a').items).toEqual({})
     expect(EMPTY.items).toEqual({})
   })
+  it('takes an item off its day when it is unsaved: nothing is on a plan that is not kept (review F5)', () => {
+    const planned = setDay(EMPTY, 'a', '2026-12-27')
+    expect(toggleSaved(planned, 'a').items).toEqual({})
+    const booked = setBooking(planned, 'a', { at: '2026-12-27T20:00:00+05:30' })
+    expect(toggleSaved(booked, 'a').items).toEqual({ a: { booking: { at: '2026-12-27T20:00:00+05:30' } } })
+  })
   it('sets and clears done and booking without touching other flags', () => {
     let s = toggleSaved(EMPTY, 'a')
     s = setBooking(s, 'a', { at: '2026-12-26T21:00:00+05:30', partySize: 4 })
