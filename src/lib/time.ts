@@ -163,6 +163,9 @@ export function openState(hours: Hours | null, d: Date): OpenState {
   return soon ? 'soon' : 'closed'
 }
 
+/** Whether a place operates on a trip day at all: only on its `openDays` when it has them, whatever its hours say. */
+export const openOn = (p: { openDays?: number[] }, day: string) => !p.openDays || p.openDays.includes(weekday(day))
+
 /** Whether confirmed hours have the place open at any moment in [from, to), epoch ms. */
 export function openBetween(hours: Hours, from: number, to: number): boolean {
   // From the day before, whose last range may run past midnight into the stretch.

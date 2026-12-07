@@ -2,7 +2,7 @@ import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
+import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openOn, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -100,7 +100,7 @@ export function rankNow(input: {
 
   for (const p of input.places) {
     consider(p.id, 'place', p, {
-      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: false,
+      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: !openOn(p, day),
       open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
     })
   }
@@ -121,10 +121,11 @@ export function rankNow(input: {
 
 /**
  * The time a place's row leads with and its pin on the arc: when one of its slots comes round in the next 90 minutes
- * (a sunset spot at sunset, anything else as its slot begins), unless its hours say it is shut then.
+ * (a sunset spot at sunset, anything else as its slot begins), unless its hours or its open days say it is shut then.
  */
 export function slotTime(p: Place, now: Date, meta: Meta): { at: string; slot: Slot } | null {
   const day = tripDay(now)
+  if (!openOn(p, day)) return null
   const c = goaClock(now)
   const m = c.date === day ? c.minutes : c.minutes + 1440 // 00:00 to 02:59 belongs to the evening before
   const { sunset } = sunFor(day, meta)

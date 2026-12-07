@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { META, PLACES } from './data'
 import { PANJIM } from './geo'
 import { dayCounts, dayPlan, eventDays, goodOn, plannedDay, slotOn } from './plan'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
@@ -135,6 +136,22 @@ describe('goodOn', () => {
     expect(ids(good([place({ slots: ['late'], hours: week({ '6': [['18:00', '22:30']] }) })]).late)).toEqual([])
     // Sunday's late slot runs into Monday morning, and a Monday range that opens at 01:00 counts toward it
     expect(ids(good([place({ slots: ['late'], hours: week({ '1': [['01:00', '04:00']] }) })], { day: SUN }).late)).toEqual(['p'])
+  })
+  it('leaves out a place with open days on other weekdays, and keeps it as unknown on its own (W3)', () => {
+    const market = place({ slots: ['dinner', 'late'], openDays: [6] })
+    expect(good([market]).dinner.map(g => [g.place.id, g.open])).toEqual([['p', 'unknown']])
+    expect(ids(good([market]).late)).toEqual(['p'])
+    expect(Object.values(good([market], { day: SUN })).flat()).toEqual([])
+    // Where hours are confirmed too, both must allow the day
+    const both = place({ openDays: [6], hours: daily('10:00', '17:00') })
+    expect(ids(good([both]).day)).toEqual(['p'])
+    expect(ids(good([both], { day: SUN }).day)).toEqual([])
+  })
+  it('leaves the sample waterfall trip out on a Monday, when it does not run', () => {
+    const on = (day: string) => ids(goodOn(day, { places: PLACES, items: {}, meta: META, from: PANJIM }).day)
+    expect(on(SUN)).toContain('sample-waterfall-day-trip')
+    expect(on(MON)).not.toContain('sample-waterfall-day-trip')
+    expect(on('2026-12-21')).not.toContain('sample-waterfall-day-trip')
   })
   it('leaves out what is planned for any day, booked or done', () => {
     const places = [place({ id: 'free' }), place({ id: 'planned' }), place({ id: 'other-day' }), place({ id: 'booked' }), place({ id: 'done' })]

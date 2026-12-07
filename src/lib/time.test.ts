@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openState, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -179,5 +179,10 @@ describe('time', () => {
   it('keeps a real end on an event whose time is not announced', () => {
     const span = eventSpan({ type: 'festival', timeTba: true, start: '2026-12-28T10:00:00+05:30', end: '2026-12-30T06:00:00+05:30' })
     expect(span).toEqual({ start: at('18:00', '2026-12-28').getTime(), end: at('06:00', '2026-12-30').getTime() })
+  })
+  it('has a place with open days open on those weekdays only, and any other place on every day', () => {
+    const market = { openDays: [6, 3] } // Saturdays and Wednesdays
+    expect(['2026-12-26', '2026-12-27', '2026-12-28', '2026-12-30'].map(day => openOn(market, day))).toEqual([true, false, false, true])
+    expect(openOn({}, '2026-12-27')).toBe(true)
   })
 })

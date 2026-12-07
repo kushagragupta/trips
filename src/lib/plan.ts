@@ -1,7 +1,7 @@
 import { haversineKm, type LatLng } from './geo'
 import type { Category, GoaEvent, Meta, Place, Slot } from './schema'
 import type { ItemState } from './store'
-import { dayRange, eventSpan, goaInstant, onDay, openBetween, slotMinute, slotWindows, sunFor, tripDay, tripDays } from './time'
+import { dayRange, eventSpan, goaInstant, onDay, openBetween, openOn, slotMinute, slotWindows, sunFor, tripDay, tripDays } from './time'
 import { SLOTS } from './vocab'
 
 const MIN = 60_000
@@ -9,8 +9,9 @@ const MIN = 60_000
 /** The day an item is planned for: the trip day of its booking, so a 1 am table belongs to the night before, else the day it was given. */
 export const plannedDay = (mine: ItemState): string | undefined => (mine.booking ? tripDay(new Date(mine.booking.at)) : mine.day)
 
-/** Whether a place can be visited in a slot on a trip day. Unknown when its hours were never confirmed. */
+/** Whether a place can be visited in a slot on a trip day: not on a weekday it does not operate, and unknown when its hours were never confirmed. */
 export function slotState(p: Place, slot: Slot, day: string, meta: Meta): 'open' | 'unknown' | 'closed' {
+  if (!openOn(p, day)) return 'closed'
   if (!p.hours) return 'unknown'
   const midnight = goaInstant(day, '00:00').getTime()
   const [, from, to] = slotWindows(sunFor(day, meta).sunset).find(([s]) => s === slot)!

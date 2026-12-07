@@ -285,6 +285,30 @@ describe('rankNow and events whose time is not announced (W1)', () => {
   })
 })
 
+describe('rankNow and places that open on set weekdays (W3)', () => {
+  const market = [place({ id: 'market', category: 'shop', slots: ['dinner', 'late'], openDays: [6] })] // Saturdays
+
+  it('lists a Saturday market on Saturday, and through the small hours of Sunday', () => {
+    for (const mode of ['now', 'near', 'tonight'] as const) expect(ids({ now: at('19:00'), mode, places: market }), mode).toEqual(['market'])
+    expect(ids({ now: at('01:00', '2026-12-27'), places: market })).toEqual(['market'])
+  })
+  it('leaves it out of every mode on any other weekday', () => {
+    for (const mode of ['now', 'near', 'tonight'] as const) {
+      expect(ids({ now: at('19:00', '2026-12-27'), mode, places: market }), mode).toEqual([]) // Sunday: was second for Tonight
+      expect(ids({ now: at('19:00', '2026-12-29'), mode, places: market }), mode).toEqual([]) // Tuesday
+    }
+    expect(ids({ now: at('01:00'), places: market })).toEqual([]) // Saturday 1 am is still Friday night
+  })
+  it('lists it in Tomorrow only on the day before it opens', () => {
+    expect(ids({ now: at('12:00', '2026-12-25'), mode: 'tomorrow', places: market })).toEqual(['market'])
+    expect(ids({ now: at('12:00'), mode: 'tomorrow', places: market })).toEqual([])
+  })
+  it('gives it no slot time on a day it does not open', () => {
+    expect(slotTime(market[0], at('18:00'), meta)).toEqual({ at: at('19:00').toISOString(), slot: 'dinner' })
+    expect(slotTime(market[0], at('18:00', '2026-12-27'), meta)).toBeNull()
+  })
+})
+
 describe('rankNow with a plan', () => {
   it('lets a tier 2 place planned for today outrank an unplanned tier 1 place in the same slot', () => {
     const places = [place({ id: 'must', tier: 1 }), place({ id: 'planned', tier: 2 })]
