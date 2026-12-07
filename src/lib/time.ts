@@ -127,13 +127,17 @@ export function slotWindows(sunset: number): [Slot, number, number][] {
 /** The minute a slot is about: the sunset itself for the sunset slot, the start for the rest. */
 export const slotMinute = (slot: Slot, sunset: number) => (slot === 'sunset' ? sunset : slotWindows(sunset).find(([s]) => s === slot)![1])
 
+/** Minutes since midnight of the trip day an instant belongs to: 00:00 to 02:59 belongs to the evening before, so it reads 1440 to 1619. */
+export function dayMinute(d: Date): number {
+  const c = goaClock(d)
+  return c.date === tripDay(d) ? c.minutes : c.minutes + 1440
+}
+
 export type SlotInfo = { current: Slot | null; next: Slot; nextInMin: number }
 
 export function slotAt(d: Date, meta: Meta): SlotInfo {
-  const day = tripDay(d)
-  const c = goaClock(d)
-  const m = c.date === day ? c.minutes : c.minutes + 1440 // 00:00 to 02:59 belongs to the evening before
-  const windows = slotWindows(sunFor(day, meta).sunset)
+  const m = dayMinute(d)
+  const windows = slotWindows(sunFor(tripDay(d), meta).sunset)
   const current = windows.find(([, start, end]) => m >= start && m < end)?.[0] ?? null
   const upcoming = windows.find(([, start]) => start > m)
   if (upcoming) return { current, next: upcoming[0], nextInMin: upcoming[1] - m }

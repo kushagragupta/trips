@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -197,5 +197,8 @@ describe('time', () => {
     expect(tonight(null, '23:30')).toBe(true) // unknown hours are not a closed sign
     expect(tonight(null, '19:00', '2026-12-27', [6])).toBe(false) // but a Saturday market is not on on Sunday
     expect(tonight(null, '01:00', '2026-12-27', [6])).toBe(true) // Sunday 1 am is still Saturday night
+  })
+  it('counts the minutes of a trip day past midnight, to 03:00', () => {
+    expect([dayMinute(at('17:00')), dayMinute(at('00:30', '2026-12-27')), dayMinute(at('02:59', '2026-12-27')), dayMinute(at('03:00', '2026-12-27'))]).toEqual([1020, 1470, 1619, 180])
   })
 })

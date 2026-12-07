@@ -39,7 +39,9 @@ describe('rankNow', () => {
   })
   it('counts the next slot once it starts within 90 minutes', () => {
     const places = [place({ id: 'sunset', slots: ['sunset'] }), place({ id: 'dinner', slots: ['dinner'], tier: 1 })]
-    expect(ids({ now: at('17:40'), places })).toEqual(['dinner', 'sunset'])
+    // Was read at 17:40, where the sunset spot now leads until the sun is down (W13). At 18:15 dinner is 45 minutes off.
+    expect(ids({ now: at('18:15'), places })).toEqual(['dinner', 'sunset'])
+    expect(ids({ now: at('17:40'), places })).toEqual(['sunset', 'dinner'])
   })
   it('puts saved places first', () => {
     const places = [place({ id: 'a' }), place({ id: 'b' })]
@@ -469,6 +471,65 @@ describe('rankNow mixes the first three (W11)', () => {
     let all = EMPTY
     for (const p of eats.slice(0, 3)) all = setDay(all, p.id, '2026-12-26')
     expect(ids({ now: at('12:00'), places: eats, state: all })).toEqual(['eat-1', 'eat-2', 'eat-3', 'beach'])
+  })
+})
+
+describe('rankNow near sunset (W13)', () => {
+  // Sunset on 26 Dec is 18:11. Three open, saved Must-do places of three kinds outscore any sunset spot.
+  const km = (n: number) => pos.lat - n / 111.19
+  const open = daily('10:00', '23:00')
+  const trio = [
+    place({ id: 'eat', tier: 1, slots: ['dinner'], hours: open }),
+    place({ id: 'drink', category: 'drink', tier: 1, slots: ['dinner'], hours: open }),
+    place({ id: 'shop', category: 'shop', tier: 1, slots: ['dinner'], hours: open }),
+  ]
+  const state = trio.reduce((s, p) => toggleSaved(s, p.id), EMPTY)
+  const spot = (over: Partial<Place> = {}) => place({ id: 'spot', category: 'beach', slots: ['sunset'], lat: km(10), ...over })
+  const order = (hhmm: string, places: Place[], o: { mode?: Mode; events?: GoaEvent[]; state?: UserState } = {}) =>
+    ids({ now: at(hhmm), places: [...trio, ...places], state, ...o })
+
+  it('brings the best sunset place within 12 km into the first three from 90 minutes before sunset', () => {
+    for (const mode of ['now', 'near'] as const) {
+      expect(order('16:40', [spot()], { mode }), mode).toEqual(['drink', 'eat', 'shop', 'spot']) // 91 minutes: all three were dinner places
+      expect(order('16:41', [spot()], { mode }), mode).toEqual(['drink', 'eat', 'spot', 'shop'])
+      expect(order('17:25', [spot()], { mode }), mode).toEqual(['drink', 'eat', 'spot', 'shop'])
+    }
+  })
+  it('has it lead inside 45 minutes, until the sun is down', () => {
+    for (const mode of ['now', 'near'] as const) {
+      expect(order('17:26', [spot()], { mode }), mode).toEqual(['spot', 'drink', 'eat', 'shop'])
+      expect(order('18:10', [spot()], { mode }), mode).toEqual(['spot', 'drink', 'eat', 'shop'])
+      expect(order('18:11', [spot()], { mode }), mode).toEqual(['drink', 'eat', 'shop', 'spot'])
+    }
+  })
+  it('prefers a place tagged sunset-view to a better one without the tag', () => {
+    const places = [spot({ id: 'better', tier: 1 }), spot({ id: 'view', tags: ['sunset-view'] })]
+    expect(order('17:00', places)).toEqual(['drink', 'eat', 'view', 'shop', 'better'])
+    expect(order('17:00', [places[0]])).toEqual(['drink', 'eat', 'better', 'shop'])
+  })
+  it('takes the best of several tagged places', () => {
+    const places = [spot({ id: 'far-view', tags: ['sunset-view'], lat: km(11) }), spot({ id: 'near-view', tags: ['sunset-view'], lat: km(2) })]
+    expect(order('17:00', places).slice(0, 3)).toEqual(['drink', 'eat', 'near-view'])
+  })
+  it('looks no farther than 12 km', () => {
+    expect(order('17:30', [spot({ lat: km(13) })])).toEqual(['drink', 'eat', 'shop', 'spot'])
+    expect(order('17:30', [spot({ lat: km(11.9) })])).toEqual(['spot', 'drink', 'eat', 'shop'])
+  })
+  it('does not offer a sunset place that is shut', () => {
+    expect(order('17:30', [spot({ hours: daily('08:00', '16:00') })])).toEqual(['drink', 'eat', 'shop'])
+  })
+  it('leaves Tonight and Tomorrow as they are', () => {
+    expect(order('17:30', [spot()], { mode: 'tonight' })).toEqual(['drink', 'eat', 'shop', 'spot'])
+    expect(order('17:30', [spot()], { mode: 'tomorrow' })).toEqual(['drink', 'eat', 'shop', 'spot'])
+  })
+  it('keeps an event in the first three beside it', () => {
+    const events = [event({ id: 'gig', lat: km(5), start: '2026-12-26T18:00:00+05:30' })]
+    expect(order('17:00', [spot()], { events })).toEqual(['drink', 'gig', 'spot', 'eat', 'shop'])
+    expect(order('17:30', [spot()], { events })).toEqual(['spot', 'drink', 'gig', 'eat', 'shop'])
+  })
+  it('keeps a pinned booking ahead of it', () => {
+    const booked = setBooking(state, 'eat', { at: '2026-12-26T19:00:00+05:30' })
+    expect(order('17:30', [spot()], { state: booked })).toEqual(['eat', 'spot', 'drink', 'shop'])
   })
 })
 

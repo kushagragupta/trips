@@ -2,7 +2,7 @@ import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openOn, openState, openTonight, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
+import { addDays, dayMinute, dayRange, eventSpan, goaInstant, onDay, openOn, openState, openTonight, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -88,8 +88,9 @@ export function rankNow(input: {
 
   const consider = (
     id: string, kind: Ranked['kind'], where: LatLng,
-    // `hidden`: not for this list, unless it is on the plan. `over`: not for any list. `draw`: an event on in the mode's window.
-    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; draw?: boolean },
+    // `hidden`: not for this list, unless it is on the plan. `over`: not for any list. `draw`: an event on in the mode's
+    // window. `sun`: a place for the sunset, 2 when it is tagged for the view.
+    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; draw?: boolean; sun?: number },
   ) => {
     const mine = state.items[id] ?? {}
     if (mine.done) return
@@ -110,13 +111,14 @@ export function rankNow(input: {
       fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
     scored.push({
       id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, ...(on && { planned: true as const }),
-      signal: fact.signal, cat: fact.cat, draw: fact.draw && km <= 15,
+      signal: fact.signal, cat: fact.cat, draw: fact.draw && km <= 15, sun: km <= 12 ? fact.sun : undefined,
     })
   }
 
   for (const p of input.places) {
     consider(p.id, 'place', p, {
       fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, cat: p.category, hidden: !placeShows(p, mode, now, meta),
+      sun: p.slots.includes('sunset') ? (p.tags.includes('sunset-view') ? 2 : 1) : undefined,
       open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
     })
   }
@@ -134,17 +136,20 @@ export function rankNow(input: {
 
   pinned.sort((a, b) => a.at!.localeCompare(b.at!))
   scored.sort((a, b) => b.score - a.score || b.signal - a.signal || a.id.localeCompare(b.id))
-  return [...pinned, ...mixed(pinned, scored)].map(({ signal: _signal, cat: _cat, draw: _draw, ...r }) => r)
+  // From 90 minutes before sunset until it, the live lists offer somewhere to watch it from, and inside 45 minutes it leads.
+  const toSunset = live ? sunFor(day, meta).sunset - dayMinute(now) : 0
+  const sun = toSunset > 0 && toSunset <= 90 ? (scored.find(r => r.sun === 2) ?? scored.find(r => r.sun)) : undefined
+  return [...pinned, ...mixed(pinned, scored, sun, toSunset <= 45)].map(({ signal: _signal, cat: _cat, draw: _draw, sun: _sun, ...r }) => r)
 }
 
-type Scored = Ranked & { signal: number; cat: string; draw?: boolean }
+type Scored = Ranked & { signal: number; cat: string; draw?: boolean; sun?: number }
 
 /**
- * The scored rows with the first three of the whole list mixed: at most two of one category (events are one), and at
- * least one event when one within 15 km is on in the mode's window. Pinned rows count toward the three and stay put,
- * and a planned row never gives way.
+ * The scored rows with the first three of the whole list mixed: at most two of one category (events are one), the
+ * sunset place `sun` when there is one, and at least one event when one within 15 km is on in the mode's window.
+ * Pinned rows count toward the three and stay put, and a planned row never gives way.
  */
-function mixed(pinned: Scored[], scored: Scored[]): Scored[] {
+function mixed(pinned: Scored[], scored: Scored[], sun: Scored | undefined, sunLeads: boolean): Scored[] {
   const top = pinned.slice(0, 3)
   const room = 3 - top.length
   const head: Scored[] = []
@@ -154,13 +159,15 @@ function mixed(pinned: Scored[], scored: Scored[]): Scored[] {
 
   /** Brings a row into the first three, in place of the lowest row there that may give way. */
   const bring = (r: Scored | undefined) => {
-    const out = head.findLastIndex(x => !x.planned)
+    const out = head.findLastIndex(x => !x.planned && x !== sun)
     if (!r || head.includes(r) || (head.length >= room && out < 0)) return
     tail.splice(tail.indexOf(r), 1)
     if (head.length < room) head.push(r)
     else tail.unshift(...head.splice(out, 1, r))
   }
+  bring(sun)
   if (![...top, ...head].some(r => r.kind === 'event')) bring(scored.find(r => r.draw))
+  if (sun && sunLeads && head.includes(sun)) head.unshift(...head.splice(head.indexOf(sun), 1))
   return [...head, ...tail]
 }
 
@@ -171,8 +178,7 @@ function mixed(pinned: Scored[], scored: Scored[]): Scored[] {
 export function slotTime(p: Place, now: Date, meta: Meta): { at: string; slot: Slot } | null {
   const day = tripDay(now)
   if (!openOn(p, day)) return null
-  const c = goaClock(now)
-  const m = c.date === day ? c.minutes : c.minutes + 1440 // 00:00 to 02:59 belongs to the evening before
+  const m = dayMinute(now)
   const { sunset } = sunFor(day, meta)
   const midnight = goaInstant(day, '00:00').getTime()
   for (const [slot] of slotWindows(sunset)) {
