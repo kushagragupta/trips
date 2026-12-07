@@ -20,7 +20,7 @@ function fakeCache(held: string[] = [], broken: string[] = []) {
   }
 }
 
-describe('the offline copy of place and event pages (W26)', () => {
+describe('the offline copy of pages (W26)', () => {
   it('groups the files by the page they belong to', () => {
     expect(pagesOf(rest)).toEqual([page('a'), page('b'), page('c')])
   })
@@ -60,11 +60,11 @@ describe('the offline copy of place and event pages (W26)', () => {
 
 describe('what Trip says about the offline copy (W26)', () => {
   it('gives how many of how many, then ready', () => {
-    expect(offlineLine({ state: 'saving', done: 120, total: 547 })).toBe('Saving for offline use: 120 of 547 place and event pages.')
+    expect(offlineLine({ state: 'saving', done: 120, total: 547 })).toBe('Saving for offline use: 120 of 547 pages.')
     expect(offlineLine({ state: 'ready', done: 547, total: 547 })).toBe('Ready for offline use.')
   })
   it('says where a failed batch left it and that it carries on', () => {
-    expect(offlineLine({ state: 'paused', done: 120, total: 547 })).toBe('Offline copy paused at 120 of 547 place and event pages. It carries on the next time the app is open with signal.')
+    expect(offlineLine({ state: 'paused', done: 120, total: 547 })).toBe('Offline copy paused at 120 of 547 pages. It carries on the next time the app is open with signal.')
   })
   it('says nothing where there is no worker', () => {
     expect(offlineLine({ state: 'off', done: 0, total: 0 })).toBe('')

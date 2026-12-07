@@ -32,16 +32,16 @@ test.afterAll(() => {
   if (site) fs.rmSync(site, { recursive: true, force: true })
 })
 
-test('place and event pages are fetched after the core, a failed batch is retried on the next open, and offline the app answers for itself (W26)', async ({ page, context }) => {
+test('pages are fetched after the core, a failed batch is retried on the next open, and offline the app answers for itself (W26)', async ({ page, context }) => {
   // One place page is missing from the server, as when the signal drops part way: its batch fails.
   const lost = path.join(out, 'goa/place/sample-night-market-anjuna')
   fs.renameSync(lost, `${lost}.away`)
 
   await page.goto(`${origin}/goa/trip/`)
-  await expect(page.getByText(/Offline copy paused at \d+ of 10 place and event pages\./)).toBeVisible()
+  await expect(page.getByText(/Offline copy paused at \d+ of 10 pages\./)).toBeVisible()
 
   await context.setOffline(true)
-  // The core is held: every screen but the place and event pages.
+  // The core is held: every screen but the pages.
   for (const [address, title] of [['/goa/explore/', 'Explore'], ['/goa/saved/', 'Saved'], ['/goa/day/2026-12-26/', 'Sat 26 Dec'], ['/goa/guides/getting-around/', 'Getting around'], ['/goa/lists/sample-award-list/', 'Sample award list']]) {
     await page.goto(origin + address)
     await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible()

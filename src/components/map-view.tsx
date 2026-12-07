@@ -137,7 +137,9 @@ export function MapView({ pins, homes, me, focus, view, onPick, onTiles }: Props
     for (const home of homes) new Shape(home, { ...base, shape: 'square', radius: 8, color: ground, fillColor: ink }).addTo(layer)
     // Read here, not from `zoom`: the first draw comes before the map has reported a zoom. `zoom` only asks for the redraw.
     const dot = size(map.getZoom())
-    for (const pin of [...pins].sort((a, b) => Number(a.id === focus) - Number(b.id === focus) || RANK[a.state] - RANK[b.state])) {
+    // A Must-do dot is drawn over the hollow marks around it: it is there to be seen from across Goa.
+    const rank = (p: Pin) => RANK[p.state] + (p.state === 'none' && p.tier === 1 ? 0.5 : 0)
+    for (const pin of [...pins].sort((a, b) => Number(a.id === focus) - Number(b.id === focus) || rank(a) - rank(b))) {
       const at = pin.id === focus
       const look = pinLook(pin.state, at ? undefined : pin.tier, at ? 13 : dot.radius) // the picked pin is the row's own mark, full size
       new Shape(pin, {

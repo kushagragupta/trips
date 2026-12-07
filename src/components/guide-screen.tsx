@@ -72,7 +72,7 @@ function InApp({ guide }: { guide: Guide }) {
   if (!places.length && !days.length) return null
   return (
     <Section title="In the app">
-      <ul role="list" className="divide-y-[1.5px] divide-line border-b-[1.5px] border-line">
+      <ul role="list" className="divide-y-[1.5px] divide-line">
         {days.map(day => {
           const [weekday, date, month] = fmtDay(day).split(' ')
           return (

@@ -41,7 +41,7 @@ export async function warm({ rest, cache, batch = 8, say }: { rest: string[]; ca
 
 /** Where the offline copy stands, in words. Nothing where there is no service worker to keep one. */
 export function offlineLine({ state, done, total }: Offline): string {
-  const of = `${done} of ${total} place and event page${total === 1 ? '' : 's'}`
+  const of = `${done} of ${total} page${total === 1 ? '' : 's'}` // short enough for one line at 390 pixels
   if (state === 'ready') return 'Ready for offline use.'
   if (state === 'saving') return `Saving for offline use: ${of}.`
   if (state === 'paused') return `Offline copy paused at ${of}. It carries on the next time the app is open with signal.`
