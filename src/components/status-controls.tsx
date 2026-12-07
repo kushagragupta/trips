@@ -1,12 +1,15 @@
 'use client'
+import Link from 'next/link'
 import { useEffect, useRef, useState, type RefObject } from 'react'
-import { getEvent, getPlace } from '@/lib/data'
+import { META, getEvent, getPlace } from '@/lib/data'
 import { bookedSince, clearPending, readPending, type Pending } from '@/lib/pending'
+import { plannedDay } from '@/lib/plan'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setDone, toggleSaved } from '@/lib/store'
 import { fmtDay, fmtTime, goaClock, tripDay } from '@/lib/time'
 import { snapshot, update, useStore } from '@/lib/use-store'
 import { BookingSheet } from './booking-sheet'
+import { DayButton, planLine } from './day-sheet'
 import { Mark, markOf } from './mark'
 import { PILL } from './pill'
 
@@ -128,7 +131,10 @@ export function BookedPrompt() {
   )
 }
 
-/** The visitor's own state for one item: its mark in words, and the three things they can do to it. */
+/**
+ * The visitor's own state for one item: its mark in words, the day it is planned for, and what they can do to it.
+ * The day is a link to that day's page. A booked item has no day control: its booking decides the day.
+ */
 export function StatusControls({ item }: { item: Item }) {
   const mine = useStore().items[item.id] ?? {}
   const [sheet, setSheet] = useState(false)
@@ -142,6 +148,8 @@ export function StatusControls({ item }: { item: Item }) {
     mine.done ? `Done ${fmtDay(mine.done)}` : null,
     at ? `Booked ${fmtDay(goaClock(at).date)}, ${fmtTime(at)}${people ? `, ${people === 1 ? '1 person' : `${people} people`}` : ''}` : null,
   ].filter(Boolean)
+  const plan = planLine(mine)
+  const day = plannedDay(mine)
 
   return (
     <>
@@ -151,7 +159,15 @@ export function StatusControls({ item }: { item: Item }) {
           <Mark state={markOf(mine)} />
         </span>
         <span>
-          {facts.length ? facts.join('. ') : mine.saved ? 'Saved' : 'Not saved'}
+          {facts.length ? facts.join('. ') : plan ? null : mine.saved ? 'Saved' : 'Not saved'}
+          {plan && day && day >= META.window.start && day <= META.window.end ? (
+            // Its tap area reaches up over the words above, not down into the pills: 44 pixels with the gap between.
+            <Link href={`/goa/day/${day}/`} className="relative block w-fit underline underline-offset-4 after:absolute after:-inset-x-2 after:-top-[1.125rem] after:-bottom-2">
+              {plan}
+            </Link>
+          ) : (
+            plan && <span className="block">{plan}</span>
+          )}
           {mine.booking?.note ? <span className="mt-0.5 block text-sm leading-normal font-semibold">Note: {mine.booking.note}</span> : null}
         </span>
       </p>
@@ -159,6 +175,7 @@ export function StatusControls({ item }: { item: Item }) {
         <button type="button" className={`${PILL.sm} ${mine.saved ? PILL.on : PILL.line}`} onClick={() => update(s => toggleSaved(s, item.id))}>
           {mine.saved ? 'Saved' : 'Save'}
         </button>
+        <DayButton item={item} />
         {at ? (
           <>
             <button ref={booking} type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setSheet(true)}>
