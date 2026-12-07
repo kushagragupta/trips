@@ -63,3 +63,56 @@ test('the map credit takes no taps from the map beyond its own pill', async ({ p
   })
   expect(stolen).toEqual([])
 })
+
+test('the day planner’s controls are 44 pixels to the finger', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-26T17:00:00+05:30'))
+  await page.addInitScript(() => {
+    const items = { 'sample-sunset-point-vagator': { saved: true, day: '2026-12-27' }, 'sample-cocktail-bar-anjuna': { saved: true } }
+    if (!localStorage.getItem('goa.v1')) localStorage.setItem('goa.v1', JSON.stringify({ v: 1, profile: { name: '', partySize: 2 }, stays: [], flights: [], items, theme: 'system' }))
+  })
+  // These controls sit under lines of text, at a fraction of a pixel, where whole-pixel steps would lose one at each
+  // edge of a target that is 44 exactly. So the edges are found in eighths, and the size is read to the nearest pixel.
+  const fits = async (control: Locator, what: string) => {
+    const { across, down } = await control.evaluate(el => {
+      el.scrollIntoView({ block: 'center' }) // clear of the pinned strip and the tab bar
+      const box = el.getBoundingClientRect()
+      const [x, y] = [box.left + box.width / 2, box.top + box.height / 2]
+      const run = (dx: number, dy: number) => {
+        let n = 0
+        for (; n < 800; n++) {
+          const at = document.elementFromPoint(x + (dx * (n + 1)) / 8, y + (dy * (n + 1)) / 8)
+          if (!at || !el.contains(at)) break
+        }
+        return n / 8
+      }
+      return { across: Math.round(run(-1, 0) + run(1, 0)), down: Math.round(run(0, -1) + run(0, 1)) }
+    })
+    expect(across, `${what}, across`).toBeGreaterThanOrEqual(44)
+    expect(down, `${what}, down`).toBeGreaterThanOrEqual(44)
+  }
+
+  await page.goto('/goa/')
+  await fits(page.locator('main header').getByRole('link', { name: 'Sat 26 Dec' }), 'the date on Now')
+
+  await page.goto('/goa/day/2026-12-27/')
+  const row = page.getByTestId('plan-row')
+  await fits(page.getByTestId('day-strip').getByRole('link', { name: 'Mon 28 Dec', exact: true }), 'a day in the strip')
+  await fits(row.getByRole('link', { name: 'Directions' }), 'a plan row’s action')
+  await fits(row.getByRole('button', { name: 'Change day' }), 'Change day')
+  await fits(row.locator('label').filter({ has: page.getByRole('checkbox') }), 'the done box')
+  await fits(page.getByRole('button', { name: 'Add to this day' }).first(), 'Add to this day')
+  await fits(page.getByRole('combobox', { name: 'Category' }), 'the category filter')
+
+  await row.getByRole('button', { name: 'Change day' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Which day?' })
+  await fits(sheet.getByRole('button', { name: 'Thu 31 Dec', exact: true }), 'a day in the sheet')
+  await fits(sheet.getByRole('button', { name: 'No day' }), 'No day')
+  await sheet.getByRole('button', { name: 'Cancel' }).click()
+
+  await page.goto('/goa/place/sample-sunset-point-vagator/')
+  await fits(page.getByRole('link', { name: 'Planned for Sun 27 Dec' }), 'the planned day on a place page')
+
+  await page.goto('/goa/saved/?view=day')
+  await fits(page.getByRole('heading', { level: 2, name: 'Sun 27 Dec' }).getByRole('link'), 'a day heading on Saved')
+  await fits(page.getByRole('button', { name: 'Plan for a day' }), 'Plan for a day on a saved row')
+})
