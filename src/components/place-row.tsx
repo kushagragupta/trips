@@ -1,6 +1,7 @@
 'use client'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
+import { CheckIcon } from '@phosphor-icons/react'
 import { META, getArea, venueArea } from '@/lib/data'
 import { TIER_LABEL } from '@/lib/labels'
 import type { GoaEvent, Mention, Place } from '@/lib/schema'
@@ -14,27 +15,33 @@ import { SourceChips } from './source-chips'
 
 const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
 
-type LineProps = { id: string; href: string; title: string; left: ReactNode; where: string; why?: string; mentions?: Mention[]; aside?: ReactNode }
+type LineProps = {
+  id: string; href: string; title: string; left: ReactNode; where: string; why?: string; mentions?: Mention[]
+  aside?: ReactNode; action?: ReactNode; as?: 'h3' | 'h4'
+}
 
 /**
  * The compact tide-table line: a short left column, then the mark, the name and where.
  * Browsing adds `why` with its sources and Save. Saved leaves those out and puts its own control in `aside`, at the right edge.
+ * `action` stands in for Save: the pills of a row that is planned from, under its text and out to the right edge.
+ * `as` is the heading its name is: `h4` under a list that has a heading of its own inside a section.
  */
-export function Line({ id, href, title, left, where, why, mentions = [], aside }: LineProps) {
+export function Line({ id, href, title, left, where, why, mentions = [], aside, action, as: Name = 'h3' }: LineProps) {
   const mine = useStore().items[id]
   return (
     <article className={`grid gap-x-2.5 py-3.5 ${aside ? 'grid-cols-[5.75rem_minmax(0,1fr)_auto]' : 'grid-cols-[5.75rem_minmax(0,1fr)]'}`}>
-      <div>{left}</div>
+      {/* Beside the action too, so a tall figure on the left does not push the pills down from the text they belong to. */}
+      <div className={action ? 'row-span-2' : undefined}>{left}</div>
       <div>
         <div className="flex gap-2">
           <span className="mt-0.5 text-lg leading-none">
             <Mark state={markOf(mine)} />
           </span>
-          <h3 className="text-[1.1875rem] leading-[1.2] font-bold text-balance">
+          <Name className="text-[1.1875rem] leading-[1.2] font-bold text-balance">
             <Link href={href} className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3 hover:underline">
               {title}
             </Link>
-          </h3>
+          </Name>
         </div>
         <p className="mt-1 text-sm leading-[1.35] font-bold">{where}</p>
         {why ? (
@@ -43,14 +50,38 @@ export function Line({ id, href, title, left, where, why, mentions = [], aside }
               {why}
               <SourceChips mentions={mentions} max={2} />
             </p>
-            <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line} mt-3`} onClick={() => update(s => toggleSaved(s, id))}>
-              {mine?.saved ? 'Saved' : 'Save'}
-            </button>
+            {action ? null : (
+              <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line} mt-3`} onClick={() => update(s => toggleSaved(s, id))}>
+                {mine?.saved ? 'Saved' : 'Save'}
+              </button>
+            )}
           </>
         ) : null}
       </div>
       {aside}
+      {/* A control that has nothing to offer draws nothing (a booked item has no day control), and then the space goes too. */}
+      {action ? <div className="col-start-2 -col-end-1 mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-2 empty:hidden">{action}</div> : null}
     </article>
+  )
+}
+
+/**
+ * The box that marks a row done, for a line's `aside`. Drawn from the tokens: the browser's own box is grey on grey in
+ * the dark theme. The label is its 44 pixel target, pulled out so the box sits on the title's first line and ends where
+ * the hairline does.
+ */
+export function Tick({ title, done, onChange }: { title: string; done: boolean; onChange(done: boolean): void }) {
+  return (
+    <label className="-mt-[0.6875rem] -mr-[0.6875rem] -mb-2 grid size-11 cursor-pointer place-items-center">
+      <input
+        type="checkbox"
+        aria-label={`Done: ${title}`}
+        className="peer col-start-1 row-start-1 size-[1.375rem] cursor-pointer appearance-none border-[1.5px] border-ink bg-raised checked:bg-ink"
+        checked={done}
+        onChange={e => onChange(e.target.checked)}
+      />
+      <CheckIcon aria-hidden size={15} weight="bold" className="pointer-events-none col-start-1 row-start-1 text-ground opacity-0 peer-checked:opacity-100" />
+    </label>
   )
 }
 
@@ -89,8 +120,8 @@ export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
   )
 }
 
-/** One event on a browsing list. Its left column is when, as on the Now screen. */
-export function EventRow({ event, now }: { event: GoaEvent; now: Date | null }) {
+/** One event on a browsing list. Its left column is when, as on the Now screen. `action` stands in for Save, as on a line. */
+export function EventRow({ event, now, action }: { event: GoaEvent; now: Date | null; action?: ReactNode }) {
   const mine = useStore().items[event.id] ?? {}
   return (
     <Line
@@ -100,6 +131,7 @@ export function EventRow({ event, now }: { event: GoaEvent; now: Date | null }) 
       where={[event.venueName, venueArea(event)].filter(Boolean).join(', ')}
       why={event.why}
       mentions={announced(event)}
+      action={action}
       left={
         now ? (
           <WhenColumn row={{ id: event.id, kind: 'event' }} item={event} mine={mine} now={now} />

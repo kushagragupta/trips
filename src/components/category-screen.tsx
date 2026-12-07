@@ -19,7 +19,7 @@ const NO_FILTERS = { area: null, open: null, price: null, tier: null }
  * A native select in the pill shape, filled when it narrows the list. Native, so 39 areas open as the phone's own picker.
  * The text is 16 pixels because iOS zooms the page on a smaller control.
  */
-function Select({ label, value, onChange, className = '', children }: { label: string; value: string; onChange(value: string): void; className?: string; children: ReactNode }) {
+export function Select({ label, value, onChange, className = '', children }: { label: string; value: string; onChange(value: string): void; className?: string; children: ReactNode }) {
   return (
     <span className={`relative block ${className}`}>
       <select
