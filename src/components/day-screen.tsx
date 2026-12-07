@@ -36,6 +36,9 @@ const SAYS = 'py-3.5 text-base font-semibold'
 type Item = Place | GoaEvent
 type When = { big?: string; word?: string; lines: string[] }
 
+/** Whether a place cannot be visited on a day at all: it does not operate then, or is shut through every one of its slots. */
+const shut = (item: Item, day: string, meta: Meta) => 'name' in item && item.slots.every(slot => slotState(item, slot, day, meta) === 'closed')
+
 /**
  * The left column of a plan row. A booking or an event leads with its clock time. A place has no time of its own: it
  * leads with the name of its slot, never the slot's clock time, or says it is closed when it does not operate that day
@@ -48,10 +51,7 @@ export function planWhen(row: Planned, item: Item, day: string, meta: Meta): Whe
     const tag = row.mine.booking ? 'booked' : status
     return { big: time, lines: [tag ? `${half}, ${tag}` : half] }
   }
-  if ('name' in item) {
-    const shut = item.slots.every(slot => slotState(item, slot, day, meta) === 'closed')
-    return shut ? { word: 'Closed', lines: ['that day'] } : { word: SLOT_LABEL[slotOn(item, day, meta).slot], lines: [] }
-  }
+  if ('name' in item) return shut(item, day, meta) ? { word: 'Closed', lines: ['that day'] } : { word: SLOT_LABEL[slotOn(item, day, meta).slot], lines: [] }
   const tags = status ? [status] : []
   if (item.timeTba) return { lines: ['Time not announced', ...tags] }
   // The weekday and the date, without the month: the trip is fifteen days, and the line fits the column.
@@ -67,14 +67,16 @@ const firstAct = (item: Item, mine: ItemState) =>
 /**
  * The row that leads a day and carries its red. Today it is the next thing still to start. On a day to come it is
  * the first thing that still wants booking, as that is all there is to do about the day yet. Never a row that is
- * done or a cancelled event, and a day gone by has none. `find` is the content's own lookup, given only by a test.
+ * done, a cancelled event or a place closed that day, and a day gone by has none. `find` is the content's own lookup,
+ * given only by a test.
  */
 export function nextUp(rows: Planned[], day: string, now: Date, find = itemOf): string | undefined {
   const today = tripDay(now)
   if (day < today) return undefined
   return rows.find(row => {
     const item = find(row)
-    if (!item || row.mine.done || ('status' in item && item.status === 'cancelled')) return false
+    // A booking outranks the hours on record: the venue took it.
+    if (!item || row.mine.done || ('status' in item && item.status === 'cancelled') || (!row.mine.booking && shut(item, day, META))) return false
     return day === today ? row.at > now.getTime() : !row.mine.booking && !!firstAct(item, row.mine)?.books
   })?.id
 }

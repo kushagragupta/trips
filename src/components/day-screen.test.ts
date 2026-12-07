@@ -89,6 +89,13 @@ describe('the row that leads a day and carries its red', () => {
     expect(nextUp(rows, SAT, at('17:00'), off)).toBeUndefined()
     expect(nextUp(rows, SAT, at('12:00', '2026-12-10'), off)).toBeUndefined()
   })
+  it('is never a place that is closed that day: booking it is not the next step, moving it is', () => {
+    const MON = '2026-12-21' // the waterfall trip wants booking, and does not run on Mondays
+    const rows = plan(MON, { 'sample-waterfall-day-trip': on(MON), 'sample-dinner-assagao': on(MON) })
+    expect(rows.map(r => r.id)).toEqual(['sample-waterfall-day-trip', 'sample-dinner-assagao'])
+    expect(nextUp(rows, MON, at('12:00', '2026-12-10'))).toBe('sample-dinner-assagao')
+    expect(nextUp(plan(MON, { 'sample-waterfall-day-trip': on(MON) }), MON, at('06:00', MON))).toBeUndefined()
+  })
   it('is no row on a day gone by', () => {
     expect(nextUp(plan(SAT, items), SAT, at('12:00', SUN))).toBeUndefined()
   })
