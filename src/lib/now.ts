@@ -1,4 +1,5 @@
 import { haversineKm, travelMin, type LatLng } from './geo'
+import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
 import { addDays, dayRange, eventSpan, goaClock, goaInstant, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
@@ -14,6 +15,7 @@ export type Ranked = {
   travelMin: number
   at?: string // ISO: the booking time when pinned, the start for an event
   leaveBy?: string // ISO, pinned only
+  planned?: true // planned or booked for the day the mode is about, and not pinned
 }
 
 const HOUR = 3_600_000
@@ -26,6 +28,7 @@ const WEIGHT: Record<Mode, { slot: number; km: number }> = {
 }
 const OPEN_BONUS = { open: 15, soon: 15, unknown: 5, closed: 0 }
 
+const PLANNED = 50 // what being on the plan for the day in view is worth
 const GRACE = 30 * MIN // a booking stays pinned this long after it starts
 
 /** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned. */
@@ -64,12 +67,14 @@ export function rankNow(input: {
   const pin = modeWindow(mode, now, meta)
   const live = mode === 'now' || mode === 'near'
   const t = now.getTime()
+  const day = mode === 'tomorrow' ? addDays(tripDay(now), 1) : tripDay(now) // the day the mode is about
   const pinned: Ranked[] = []
   const scored: (Ranked & { signal: number })[] = []
 
   const consider = (
     id: string, kind: Ranked['kind'], where: LatLng,
-    fact: { fits: boolean; tier: Tier; open: number; signal: number; hidden: boolean; start?: string },
+    // `hidden`: not for this list, unless it is on the plan. `over`: not for any list.
+    fact: { fits: boolean; tier: Tier; open: number; signal: number; hidden: boolean; over?: boolean; start?: string },
   ) => {
     const mine = state.items[id] ?? {}
     if (mine.done) return
@@ -81,11 +86,14 @@ export function rankNow(input: {
       pinned.push({ id, kind, pinned: true, score: 0, km, travelMin: mins, at: mine.booking!.at, leaveBy })
       return
     }
-    if (fact.hidden) return
+    // The plan is the visitor's own choice, not a suggestion: what is planned for this day is listed whether or not it
+    // suits the hour, and what is planned for another day waits for that day.
+    const on = plannedDay(mine)
+    if (on ? on !== day || fact.over : fact.hidden) return
     const score =
       (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
-      fact.open - Math.min(km, 30) * weight.km
-    scored.push({ id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, signal: fact.signal })
+      fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
+    scored.push({ id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, signal: fact.signal, ...(on && { planned: true as const }) })
   }
 
   for (const p of input.places) {
@@ -98,7 +106,7 @@ export function rankNow(input: {
     if (e.status === 'cancelled') continue // never pinned or ranked, even when booked
     const fits = eventFits(e, mode, now, meta)
     consider(e.id, 'event', e, {
-      fits, tier: e.tier, signal: 0, start: e.start,
+      fits, tier: e.tier, signal: 0, start: e.start, over: eventSpan(e).end <= t,
       hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
       open: live && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
     })

@@ -13,14 +13,20 @@ import { Flag, Mark, markOf } from './mark'
  * What a row needs to know. `Ranked` and `Ahead` from `now.ts` both fit, and a screen can build one from an id.
  * `from` names where the ride is measured from when the screen does not say so elsewhere.
  * `slot` with `at`: a place leads with the time its slot comes round, from `slotTime`.
+ * `planned`: on the plan for the day the list is about, from `rankNow`.
  */
-export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: string; slot?: Slot; leaveBy?: string; travelMin?: number; from?: string }
+export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: string; slot?: Slot; leaveBy?: string; travelMin?: number; from?: string; planned?: true }
 
 export const MEDIUM = 'font-display text-[1.375rem] leading-none font-extrabold'
 const EVENT_STATUS = { confirmed: undefined, rumoured: 'unconfirmed', 'sold-out': 'sold out', cancelled: 'cancelled' } as const
 
-/** The left column: one large figure or word when there is one, and the small lines under it. */
-function when(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): { big?: string; lines: string[] } {
+/** The left column: one large figure or word when there is one, and the small lines under it. A planned row says so last. */
+export function when(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): { big?: string; lines: string[] } {
+  const w = timing(row, item, mine, now)
+  return row.planned ? { ...w, lines: [...w.lines, 'On your plan'] } : w
+}
+
+function timing(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): { big?: string; lines: string[] } {
   const about = row.travelMin === undefined ? [] : [`about ${fmtDur(row.travelMin)}`, ...(row.from ? [`from ${row.from}`] : [])]
   const clock = (iso: string, tag?: string) => {
     const d = new Date(iso)

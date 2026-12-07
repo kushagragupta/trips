@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
 import { bookAhead, rankNow, slotTime, type Mode } from './now'
-import { EMPTY, setBooking, setDone, toggleSaved, type UserState } from './store'
+import { EMPTY, setBooking, setDay, setDone, toggleSaved, type UserState } from './store'
 import { goaInstant } from './time'
 
 const meta: Meta = {
@@ -166,11 +166,12 @@ describe('rankNow', () => {
   })
   it('runs Tonight from 18:00 to 03:00, for bookings and for events', () => {
     const pinned = (bookedFor: string) =>
-      rank({ now: at('12:00'), mode: 'tonight', places: [place({})], state: setBooking(EMPTY, 'p', { at: `${bookedFor}:00+05:30` }) })[0].pinned
+      rank({ now: at('12:00'), mode: 'tonight', places: [place({})], state: setBooking(EMPTY, 'p', { at: `${bookedFor}:00+05:30` }) })[0]?.pinned
     expect(pinned('2026-12-26T17:59')).toBe(false)
     expect(pinned('2026-12-26T18:00')).toBe(true)
     expect(pinned('2026-12-27T02:59')).toBe(true)
-    expect(pinned('2026-12-27T03:00')).toBe(false)
+    // Was false: not pinned, but listed. A 03:00 booking is the next trip day's, so with the day planner it waits for that day.
+    expect(pinned('2026-12-27T03:00')).toBeUndefined()
     const events = [
       event({ id: 'over-by-six', start: '2026-12-26T16:00:00+05:30', end: '2026-12-26T18:00:00+05:30' }),
       event({ id: 'past-six', start: '2026-12-26T16:00:00+05:30', end: '2026-12-26T18:01:00+05:30' }),
@@ -223,6 +224,53 @@ describe('rankNow', () => {
   it('scores Tonight against dinner and late', () => {
     const places = [place({ id: 'cafe', slots: ['breakfast'], tier: 1 }), place({ id: 'bar', slots: ['late'] })]
     expect(ids({ now: at('12:00'), mode: 'tonight', places })).toEqual(['bar', 'cafe'])
+  })
+})
+
+describe('rankNow with a plan', () => {
+  it('lets a tier 2 place planned for today outrank an unplanned tier 1 place in the same slot', () => {
+    const places = [place({ id: 'must', tier: 1 }), place({ id: 'planned', tier: 2 })]
+    expect(ids({ now: at('12:00'), places })).toEqual(['must', 'planned'])
+    const [first, second] = rank({ now: at('12:00'), places, state: setDay(EMPTY, 'planned', '2026-12-26') })
+    expect(first).toMatchObject({ id: 'planned', planned: true, pinned: false })
+    expect(second.id).toBe('must')
+    expect(second.planned).toBeUndefined()
+  })
+  it('gives what is planned for the day in view 50 points', () => {
+    const score = (state: UserState) => rank({ now: at('12:00'), places: [place({})], state })[0].score
+    expect(score(setDay(EMPTY, 'p', '2026-12-26')) - score(toggleSaved(EMPTY, 'p'))).toBe(50)
+  })
+  it('leaves a place planned for tomorrow out of For now, Near me and Tonight today, and marks it planned in Tomorrow', () => {
+    const places = [place({ id: 'planned', slots: ['day', 'dinner'] }), place({ id: 'other', slots: ['day', 'dinner'], tier: 1 })]
+    const state = setDay(EMPTY, 'planned', '2026-12-27')
+    for (const mode of ['now', 'near', 'tonight'] as const) expect(ids({ now: at('12:00'), mode, places, state })).toEqual(['other'])
+    const tomorrow = rank({ now: at('12:00'), mode: 'tomorrow', places, state })
+    expect(tomorrow.map(r => [r.id, r.planned])).toEqual([['planned', true], ['other', undefined]])
+  })
+  it('leaves a planned event out on other days too', () => {
+    const events = [event({ id: 'festival', start: '2026-12-26T16:00:00+05:30', end: '2026-12-27T23:00:00+05:30' })]
+    const state = setDay(EMPTY, 'festival', '2026-12-27')
+    expect(ids({ now: at('17:00'), events })).toEqual(['festival'])
+    expect(ids({ now: at('17:00'), events, state })).toEqual([])
+    expect(rank({ now: at('17:00'), mode: 'tomorrow', events, state })).toMatchObject([{ id: 'festival', planned: true }])
+  })
+  it('still pins a booking within 3 hours, whatever its day says', () => {
+    const state = setBooking(setDay(EMPTY, 'p', '2026-12-30'), 'p', { at: '2026-12-26T19:00:00+05:30' })
+    const [first] = rank({ places: [place({})], state })
+    expect(first).toMatchObject({ id: 'p', pinned: true, leaveBy: at('18:50').toISOString() })
+    expect(first.planned).toBeUndefined()
+  })
+  it('counts a booking later today as planned for today, and one for another day as planned for that day', () => {
+    const places = [place({ id: 'tonight', slots: ['dinner'] }), place({ id: 'next-week', slots: ['day'] })]
+    const state = setBooking(
+      setBooking(EMPTY, 'tonight', { at: '2026-12-26T21:30:00+05:30' }), 'next-week', { at: '2026-12-30T13:00:00+05:30' },
+    )
+    expect(rank({ now: at('12:00'), places, state }).map(r => [r.id, r.pinned, r.planned])).toEqual([['tonight', false, true]])
+  })
+  it('reads the day in view as the trip day, so a plan for Saturday still counts at 1 am on Sunday', () => {
+    const state = setDay(EMPTY, 'p', '2026-12-26')
+    expect(rank({ now: at('01:00', '2026-12-27'), places: [place({ slots: ['late'] })], state })).toMatchObject([{ id: 'p', planned: true }])
+    expect(rank({ now: at('03:00', '2026-12-27'), places: [place({ slots: ['late'] })], state })).toEqual([])
   })
 })
 
