@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   EMPTY, KEY, currentStay, load, migrate, removeFlight, removeStay, save, setBooking, setDay, setDone, setProfile, setTheme,
-  toggleSaved, upsertFlight, upsertStay,
+  stayAt, toggleSaved, upsertFlight, upsertStay,
   type Flight, type Stay, type UserState,
 } from './store'
 
@@ -138,5 +138,28 @@ describe('store', () => {
     const s = deepFreeze(toggleSaved(EMPTY, 'a'))
     expect(() => setDay(s, 'a', '2026-12-27')).not.toThrow()
     expect(s.items).toEqual({ a: { saved: true } })
+  })
+  it('on a changeover day keeps the stay being left in use until 12:00 (W29)', () => {
+    const first = stay({})
+    const second = stay({ id: 's2', from: '2026-12-27', to: '2027-01-03' })
+    const at = (date: string, hhmm: string) => new Date(`${date}T${hhmm}:00+05:30`)
+    for (const stays of [[first, second], [second, first]]) {
+      const s = { ...EMPTY, stays }
+      expect(stayAt(s, at('2026-12-26', '23:00'))?.id).toBe('s1')
+      expect(stayAt(s, at('2026-12-27', '01:00'))?.id).toBe('s1') // still the night of the 26th
+      expect(stayAt(s, at('2026-12-27', '09:00'))?.id).toBe('s1') // was s2: the visitor has not left Anjuna yet
+      expect(stayAt(s, at('2026-12-27', '11:59'))?.id).toBe('s1')
+      expect(stayAt(s, at('2026-12-27', '12:00'))?.id).toBe('s2')
+      expect(stayAt(s, at('2026-12-28', '01:00'))?.id).toBe('s2') // the first night in the new stay
+      expect(stayAt(s, at('2026-12-28', '09:00'))?.id).toBe('s2')
+    }
+  })
+  it('is the stay for the day at any other time, as currentStay gives it', () => {
+    const s = { ...EMPTY, stays: [stay({}), stay({ id: 's2', from: '2026-12-27', to: '2027-01-03' })] }
+    const noon = (date: string) => new Date(`${date}T12:00:00+05:30`)
+    expect(stayAt(s, new Date('2026-12-20T08:00:00+05:30'))?.id).toBe('s1') // the first morning: nothing is being left
+    expect(stayAt(s, new Date('2027-01-03T08:00:00+05:30'))?.id).toBe('s2') // the last morning: still there
+    expect(stayAt(s, noon('2026-12-01'))?.id).toBe('s1')
+    expect(stayAt(EMPTY, noon('2026-12-27'))).toBeUndefined()
   })
 })

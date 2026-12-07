@@ -1,3 +1,5 @@
+import { dayMinute, tripDay } from './time'
+
 export type Booking = { at: string; partySize?: number; note?: string } // `at` is an ISO datetime ending +05:30
 export type ItemState = { saved?: true; done?: string; booking?: Booking; day?: string } // `day` is a trip day, YYYY-MM-DD
 export type Stay = {
@@ -95,3 +97,10 @@ export const setTheme = (s: UserState, theme: Theme): UserState => ({ ...s, them
 /** The stay covering a day, else the first stay. On a changeover day that is the one being checked into. */
 export const currentStay = (s: UserState, day: string): Stay | undefined =>
   s.stays.filter(x => x.from <= day && day <= x.to).sort((a, b) => b.from.localeCompare(a.from))[0] ?? s.stays[0]
+
+/** The stay in use at an instant: the stay for its trip day, except that on a changeover day the stay being left is in use until 12:00. */
+export function stayAt(s: UserState, now: Date): Stay | undefined {
+  const day = tripDay(now)
+  const leaving = dayMinute(now) < 12 * 60 ? s.stays.find(x => x.to === day && x.from < day) : undefined
+  return leaving ?? currentStay(s, day)
+}

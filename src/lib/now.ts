@@ -1,7 +1,7 @@
 import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { goodOn, plannedDay, slotOn } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
-import type { UserState } from './store'
+import type { Flight, UserState } from './store'
 import { addDays, dayMinute, dayRange, eventSpan, goaInstant, onDay, openOn, openState, openTonight, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
@@ -82,7 +82,9 @@ export function rankNow(input: {
 }): Ranked[] {
   const { now, pos, mode, state, meta } = input
   const weight = WEIGHT[mode]
-  const pin = modeWindow(mode, now, meta)
+  const about = modeWindow(mode, now, meta)
+  // Tonight's events begin at 18:00, but a booking later today is pinned there whatever its hour: a 5:30 pm table keeps its time to leave.
+  const pin = mode === 'tonight' ? { from: now.getTime() - GRACE, to: about.to } : about
   const live = mode === 'now' || mode === 'near'
   const t = now.getTime()
   const day = mode === 'tomorrow' ? addDays(tripDay(now), 1) : tripDay(now) // the day the mode is about
@@ -178,6 +180,33 @@ function mixed(pinned: Scored[], scored: Scored[], sun: Scored | undefined, sunL
   if (![...top, ...head].some(r => r.kind === 'event')) bring(scored.find(r => r.draw))
   if (sun && sunLeads && head.includes(sun)) head.unshift(...head.splice(head.indexOf(sun), 1))
   return [...head, ...tail]
+}
+
+export const AIRPORT: Record<Flight['airport'], LatLng & { name: string }> = {
+  GOI: { name: 'Dabolim', lat: 15.3808, lng: 73.8314 },
+  GOX: { name: 'Mopa', lat: 15.744, lng: 73.8606 },
+}
+
+/** A flight as a pinned row. Leaving: when to set off, and the ride that allows for. Arriving: only when it lands. */
+export type FlightRow = Pick<Flight, 'id' | 'dir' | 'airport' | 'number'> & { at: string; travelMin?: number; leaveBy?: string }
+
+/**
+ * The flights of the trip day in hand, soonest first, until half an hour after their time. Leave by is the flight time
+ * less two hours at the airport less the ride there from `pos`. A 01:30 departure belongs to the night before, when the leaving is done.
+ */
+export function flightRows(flights: Flight[], now: Date, pos: LatLng): FlightRow[] {
+  const day = tripDay(now)
+  return flights
+    .map(f => ({ f, t: goaInstant(f.date, f.time).getTime() }))
+    .filter(({ t }) => !Number.isNaN(t) && tripDay(new Date(t)) === day && t > now.getTime() - GRACE) // a stored row may be unreadable
+    .sort((a, b) => a.t - b.t)
+    .map(({ f, t }) => {
+      const ride = rideMinutes(haversineKm(pos, AIRPORT[f.airport]))
+      return {
+        id: f.id, dir: f.dir, airport: f.airport, number: f.number, at: `${f.date}T${f.time}:00+05:30`,
+        ...(f.dir === 'out' && { travelMin: ride, leaveBy: new Date(t - (120 + ride) * MIN).toISOString() }),
+      }
+    })
 }
 
 /**

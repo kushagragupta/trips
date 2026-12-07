@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
-import { bookAhead, rankNow, slotTime, tripEndsToday, type Mode } from './now'
-import { EMPTY, setBooking, setDay, setDone, toggleSaved, type UserState } from './store'
+import { haversineKm, rideMinutes } from './geo'
+import { bookAhead, flightRows, rankNow, slotTime, tripEndsToday, type Mode } from './now'
+import { EMPTY, setBooking, setDay, setDone, toggleSaved, type Flight, type UserState } from './store'
 import { goaInstant } from './time'
 
 const meta: Meta = {
@@ -180,10 +181,11 @@ describe('rankNow', () => {
     expect(ids({ mode: 'tomorrow', events: real })).toEqual([])
     expect(ids({ mode: 'tonight', events: real })).toEqual(['to-four'])
   })
-  it('runs Tonight from 18:00 to 03:00, for bookings and for events', () => {
+  it('runs Tonight to 03:00 for bookings, and from 18:00 to 03:00 for events', () => {
     const pinned = (bookedFor: string) =>
       rank({ now: at('12:00'), mode: 'tonight', places: [place({})], state: setBooking(EMPTY, 'p', { at: `${bookedFor}:00+05:30` }) })[0]?.pinned
-    expect(pinned('2026-12-26T17:59')).toBe(false)
+    // Was false: Tonight pinned nothing before 18:00, so a 5:30 pm table lost its Leave by. A booking later today is pinned whatever its hour (W29).
+    expect(pinned('2026-12-26T17:59')).toBe(true)
     expect(pinned('2026-12-26T18:00')).toBe(true)
     expect(pinned('2026-12-27T02:59')).toBe(true)
     // Was false: not pinned, but listed. A 03:00 booking is the next trip day's, so with the day planner it waits for that day.
@@ -227,7 +229,7 @@ describe('rankNow', () => {
     const state = setBooking(EMPTY, 'p', { at: '2026-12-20T01:00:00+05:30' })
     expect(rank({ now: at('12:00', '2026-12-19'), mode: 'tomorrow', places: [place({})], state })[0].pinned).toBe(true)
   })
-  it('keeps a Tonight booking pinned for 30 minutes after it starts, but not before 18:00', () => {
+  it('keeps a Tonight booking pinned for 30 minutes after it starts, whatever its hour', () => {
     const pinnedAt = (now: string, bookedFor: string) =>
       rank({
         now: at(now), mode: 'tonight', places: [place({ id: 'booked', slots: ['dinner'] })],
@@ -236,7 +238,9 @@ describe('rankNow', () => {
     expect(pinnedAt('21:01', '21:00')).toBe(true)
     expect(pinnedAt('21:29', '21:00')).toBe(true)
     expect(pinnedAt('21:31', '21:00')).toBe(false)
-    expect(pinnedAt('18:10', '17:50')).toBe(false) // inside the grace, but before the evening starts
+    // Was false, for starting before 18:00. Tonight now pins as For now does, so the grace holds here too (W29).
+    expect(pinnedAt('18:10', '17:50')).toBe(true)
+    expect(pinnedAt('18:21', '17:50')).toBe(false)
   })
   it('scores Tonight against dinner and late', () => {
     const places = [place({ id: 'cafe', slots: ['breakfast'], tier: 1 }), place({ id: 'bar', slots: ['late'] })]
@@ -689,6 +693,60 @@ describe('bookAhead, two weeks out (W14)', () => {
   it('drops an event that is past, and keeps one still running', () => {
     const events = [ticket('over', '2026-12-26T21:00'), ticket('running', '2026-12-26T20:00', { end: '2026-12-28T10:00:00+05:30' }), ticket('to-come', '2026-12-28T21:00')]
     expect(list([], events, { now: at('13:00', '2026-12-27'), meta })).toEqual(['running', 'to-come'])
+  })
+})
+
+describe('bookings and flights on the day (W29)', () => {
+  it('pins a booking later today in Tonight whatever its hour, with its time to leave', () => {
+    const state = setBooking(EMPTY, 'p', { at: '2026-12-26T17:30:00+05:30' })
+    const [row] = rank({ now: at('10:00'), mode: 'tonight', places: [place({})], state })
+    expect(row).toMatchObject({ id: 'p', pinned: true, leaveBy: at('17:20').toISOString() })
+    expect(rank({ now: at('10:00'), places: [place({})], state })[0].pinned).toBe(false) // For now still pins only three hours ahead
+    expect(rank({ now: at('18:01'), mode: 'tonight', places: [place({})], state })[0].pinned).toBe(false) // half an hour past
+  })
+
+  const DABOLIM = { lat: 15.3808, lng: 73.8314 }
+  const MOPA = { lat: 15.744, lng: 73.8606 }
+  const anjuna = { lat: 15.576, lng: 73.74 }
+  const flight = (over: Partial<Flight>): Flight => ({ id: 'f', dir: 'out', airport: 'GOI', number: 'AI 2', date: '2027-01-03', time: '15:40', ...over })
+  const minutes = (iso: string) => (Date.parse(iso) - at('00:00', '2027-01-03').getTime()) / 60_000
+
+  it('gives a flight out a leave-by: the flight time less two hours less the ride to the airport', () => {
+    const [row] = flightRows([flight({})], at('11:00', '2027-01-03'), anjuna)
+    const ride = rideMinutes(haversineKm(anjuna, DABOLIM))
+    expect(ride).toBeGreaterThan(40) // about 24 km south of Anjuna
+    expect(ride).toBeLessThan(60)
+    expect(row).toEqual({
+      id: 'f', dir: 'out', airport: 'GOI', number: 'AI 2', at: '2027-01-03T15:40:00+05:30',
+      travelMin: ride, leaveBy: new Date(at('13:40', '2027-01-03').getTime() - ride * 60_000).toISOString(),
+    })
+  })
+  it('measures the ride to Mopa for a Mopa flight, and to Dabolim for a Dabolim one', () => {
+    const leave = (airport: Flight['airport']) => minutes(flightRows([flight({ airport })], at('11:00', '2027-01-03'), anjuna)[0].leaveBy!)
+    expect(leave('GOX')).toBe(15 * 60 + 40 - 120 - rideMinutes(haversineKm(anjuna, MOPA)))
+    expect(leave('GOI')).toBe(15 * 60 + 40 - 120 - rideMinutes(haversineKm(anjuna, DABOLIM)))
+    expect(leave('GOX')).not.toBe(leave('GOI'))
+  })
+  it('gives a flight in its landing time, and no time to leave', () => {
+    const rows = flightRows([flight({ dir: 'in', airport: 'GOX', number: 'AI 1', date: '2026-12-20', time: '13:05' })], at('09:00', '2026-12-20'), anjuna)
+    expect(rows).toEqual([{ id: 'f', dir: 'in', airport: 'GOX', number: 'AI 1', at: '2026-12-20T13:05:00+05:30' }])
+  })
+  it('lists a flight only on its day, until half an hour after its time', () => {
+    const flights = [flight({})]
+    expect(flightRows(flights, at('20:00', '2027-01-02'), anjuna)).toEqual([])
+    expect(flightRows(flights, at('03:00', '2027-01-03'), anjuna)).toHaveLength(1)
+    expect(flightRows(flights, at('16:09', '2027-01-03'), anjuna)).toHaveLength(1)
+    expect(flightRows(flights, at('16:10', '2027-01-03'), anjuna)).toEqual([])
+  })
+  it('counts a flight in the small hours toward the night before, when the leaving is done', () => {
+    const flights = [flight({ time: '01:30' })]
+    const [row] = flightRows(flights, at('20:00', '2027-01-02'), anjuna)
+    expect(minutes(row.leaveBy!)).toBe(90 - 120 - rideMinutes(haversineKm(anjuna, DABOLIM))) // before midnight on the 2nd
+    expect(flightRows(flights, at('11:00', '2027-01-03'), anjuna)).toEqual([])
+  })
+  it('orders the day\'s flights soonest first, and skips one it cannot read', () => {
+    const flights = [flight({ id: 'late', time: '21:00' }), flight({ id: 'bad', time: '' }), flight({ id: 'early', time: '09:00' })]
+    expect(flightRows(flights, at('04:00', '2027-01-03'), anjuna).map(r => r.id)).toEqual(['early', 'late'])
   })
 })
 
