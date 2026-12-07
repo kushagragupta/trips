@@ -99,6 +99,10 @@ describe('dayPlan', () => {
     const events = [event({ id: 'festival', start: '2026-12-25T16:00:00+05:30', end: '2026-12-27T23:00:00+05:30' })]
     expect(plan({ events, items: { festival: on(SAT) } })[0]).toMatchObject({ at: at('03:00'), timed: false })
   })
+  it('puts an event whose time is not announced at 18:00, untimed', () => {
+    const events = [event({ id: 'tba', type: 'party', timeTba: true, start: '2026-12-26T09:00:00+05:30' })]
+    expect(plan({ events, items: { tba: on(SAT) } })[0]).toMatchObject({ at: at('18:00'), timed: false })
+  })
   it('leaves out an id that is in neither the places nor the events', () => {
     expect(plan({ items: { gone: on(SAT) } })).toEqual([])
   })

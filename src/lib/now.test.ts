@@ -252,6 +252,39 @@ describe('rankNow and events with no end (W8)', () => {
   })
 })
 
+describe('rankNow and events whose time is not announced (W1)', () => {
+  const tba = (over: Partial<GoaEvent> = {}) => [event({ id: 'tba', type: 'party', timeTba: true, start: '2026-12-26T09:00:00+05:30', ...over })]
+
+  it('leaves it out of For now and Near me before 18:00, whatever clock time it carries, and lists it from then', () => {
+    for (const mode of ['now', 'near'] as const) {
+      expect(ids({ now: at('08:30'), mode, events: tba() }), mode).toEqual([]) // was third in Near me, as "9:00 am"
+      expect(ids({ now: at('12:30'), mode, events: tba() }), mode).toEqual([]) // 18:00 is under six hours off, and still not a start time
+      expect(ids({ now: at('17:59'), mode, events: tba() }), mode).toEqual([])
+      expect(ids({ now: at('18:00'), mode, events: tba() }), mode).toEqual(['tba'])
+      expect(ids({ now: at('02:59', '2026-12-27'), mode, events: tba() }), mode).toEqual(['tba'])
+      expect(ids({ now: at('03:00', '2026-12-27'), mode, events: tba() }), mode).toEqual([])
+    }
+  })
+  it('treats a mass or a market with no time the same way', () => {
+    for (const type of ['religious', 'market', 'gig', 'other'] as const) {
+      expect(ids({ now: at('17:00'), events: tba({ type, start: '2026-12-26T18:00:00+05:30' }) }), type).toEqual([])
+      expect(ids({ now: at('22:30'), events: tba({ type, start: '2026-12-26T18:00:00+05:30' }) }), type).toEqual(['tba'])
+    }
+  })
+  it('lists it in Tonight all day, and in Tomorrow the day before', () => {
+    expect(ids({ now: at('10:00'), mode: 'tonight', events: tba() })).toEqual(['tba'])
+    expect(ids({ now: at('10:00', '2026-12-25'), mode: 'tomorrow', events: tba() })).toEqual(['tba'])
+    expect(ids({ now: at('10:00', '2026-12-25'), mode: 'tonight', events: tba() })).toEqual([])
+  })
+  it('never ranks it by its clock time: no starting-soon bonus, and no time on its row', () => {
+    const soon = tba({ start: '2026-12-26T18:30:00+05:30' })
+    const [row] = rank({ now: at('18:10'), events: soon })
+    expect(row.score).toBe(40) // an event with a real 18:30 start scores 55 at 18:10
+    expect(row.at).toBeUndefined()
+    expect(rank({ now: at('18:10'), events: [event({ start: '2026-12-26T18:30:00+05:30' })] })[0]).toMatchObject({ score: 55, at: '2026-12-26T18:30:00+05:30' })
+  })
+})
+
 describe('rankNow with a plan', () => {
   it('lets a tier 2 place planned for today outrank an unplanned tier 1 place in the same slot', () => {
     const places = [place({ id: 'must', tier: 1 }), place({ id: 'planned', tier: 2 })]

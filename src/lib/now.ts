@@ -13,7 +13,7 @@ export type Ranked = {
   score: number
   km: number
   travelMin: number
-  at?: string // ISO: the booking time when pinned, the start for an event
+  at?: string // ISO: the booking time when pinned, the start for an event whose time is announced
   leaveBy?: string // ISO, pinned only
   planned?: true // planned or booked for the day the mode is about, and not pinned
 }
@@ -53,7 +53,8 @@ function eventFits(e: GoaEvent, mode: Mode, now: Date, meta: Meta): boolean {
   const { start, end } = eventSpan(e)
   const t = now.getTime()
   if (end <= t) return false
-  if (mode === 'now' || mode === 'near') return start - t <= 6 * HOUR
+  // With no time announced it is never "starting soon": it joins the live lists once the evening it counts toward has begun.
+  if (mode === 'now' || mode === 'near') return e.timeTba ? start <= t : start - t <= 6 * HOUR
   if (mode === 'tomorrow') return onDay(e, addDays(tripDay(now), 1), meta)
   const w = modeWindow(mode, now, meta)
   return start < w.to && end > Math.max(t, w.from) // overlaps what is left of the window; the pin grace does not apply
@@ -107,9 +108,9 @@ export function rankNow(input: {
     if (e.status === 'cancelled') continue // never pinned or ranked, even when booked
     const fits = eventFits(e, mode, now, meta)
     consider(e.id, 'event', e, {
-      fits, tier: e.tier, signal: 0, start: e.start, over: eventSpan(e).end <= t,
+      fits, tier: e.tier, signal: 0, start: e.timeTba ? undefined : e.start, over: eventSpan(e).end <= t,
       hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
-      open: live && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
+      open: live && !e.timeTba && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
     })
   }
 

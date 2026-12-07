@@ -38,10 +38,11 @@ export function dayPlan(day: string, input: { places: Place[]; events: GoaEvent[
   for (const p of input.places) add(p.id, 'place', p.name, () => ({ at: slotOn(p, day, meta).at, timed: false }))
   for (const e of input.events) {
     add(e.id, 'event', e.title, () => {
-      // On a later day of its run an event has no time of its own: it sits at the start of that day.
+      // On a later day of its run an event has no time of its own: it sits at the start of that day. With no time
+      // announced it sits at 18:00, where eventSpan puts it.
       const { start } = eventSpan(e)
       const { from } = dayRange(day, meta)
-      return { at: Math.max(start, from), timed: start >= from }
+      return { at: Math.max(start, from), timed: start >= from && !e.timeTba }
     })
   }
   return rows.sort((a, b) => a.at - b.at || a.name.localeCompare(b.name)).map(({ name: _name, ...row }) => row)

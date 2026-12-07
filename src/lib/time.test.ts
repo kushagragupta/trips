@@ -169,4 +169,15 @@ describe('time', () => {
     const span = eventSpan({ type: 'party', start: '2026-12-26T22:00:00+05:30', end: '2026-12-27T06:00:00+05:30' })
     expect(span).toEqual({ start: at('22:00').getTime(), end: at('06:00', '2026-12-27').getTime() })
   })
+  it('takes an event whose time is not announced as an evening event, from 18:00 on its date to the 03:00 that closes that night', () => {
+    const span = (type: 'party' | 'religious' | 'market', start: string) => eventSpan({ type, timeTba: true, start: `${start}:00+05:30` })
+    const evening = { start: at('18:00', '2026-12-23').getTime(), end: at('03:00', '2026-12-24').getTime() }
+    expect(span('party', '2026-12-23T09:00')).toEqual(evening) // the 9:00 am is a placeholder
+    expect(span('religious', '2026-12-23T18:00')).toEqual(evening) // a mass "held late at night" is not over at 21:00
+    expect(span('market', '2026-12-23T00:00')).toEqual(evening) // the date is the calendar date written, not the night before
+  })
+  it('keeps a real end on an event whose time is not announced', () => {
+    const span = eventSpan({ type: 'festival', timeTba: true, start: '2026-12-28T10:00:00+05:30', end: '2026-12-30T06:00:00+05:30' })
+    expect(span).toEqual({ start: at('18:00', '2026-12-28').getTime(), end: at('06:00', '2026-12-30').getTime() })
+  })
 })
