@@ -2,10 +2,15 @@
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useState } from 'react'
 import { ArrowUpRightIcon, CheckIcon, CopyIcon } from '@phosphor-icons/react'
-import { getArea, getEvent, getPlace, venueArea } from '@/lib/data'
+import { eventsOn, getArea, getEvent, getPlace } from '@/lib/data'
+import { CATEGORY_LABEL, TIER_LABEL } from '@/lib/labels'
+import { cabApps, cabText } from '@/lib/links'
 import type { Guide } from '@/lib/schema'
 import { fmtDay } from '@/lib/time'
-import { BackButton, Unconfirmed } from './detail-parts'
+import { FigureLine, count } from './browse-parts'
+import { BackButton, Section, Unconfirmed } from './detail-parts'
+import { MEDIUM } from './item-row'
+import { Line } from './place-row'
 import { Notices } from './notices'
 import { PILL } from './pill'
 
@@ -13,12 +18,14 @@ import { PILL } from './pill'
  * Where a Cab tap came from (`?to=` a place or event id): the place, or an event's venue, with its area, ready to paste
  * into a cab app. Nothing when the guide is opened on its own.
  */
-function Destination() {
+function Destination({ guide }: { guide: Guide }) {
   const id = useSearchParams().get('to')
   const [said, setSaid] = useState('')
   const item = id ? (getPlace(id) ?? getEvent(id)) : undefined
   if (!item) return null
-  const text = ('name' in item ? [item.name, getArea(item.area)?.name] : [item.venueName, venueArea(item)]).filter(Boolean).join(', ')
+  const text = cabText(item)
+  // Read on the phone, so each is offered its own store. The block is only drawn in the browser (it reads the address).
+  const apps = cabApps(guide, typeof navigator === 'undefined' ? '' : navigator.userAgent)
   const copy = () =>
     // The clipboard is missing outside https, and a browser may refuse it: then the name is selected whole by a long press.
     Promise.resolve()
@@ -42,7 +49,51 @@ function Destination() {
       <p role="status" className="text-[0.8125rem] leading-[1.3] font-bold not-empty:mt-1.5">
         {said}
       </p>
+      {apps.length ? (
+        <ul role="list" aria-label="Cab apps" className="mt-3 flex flex-wrap gap-x-1.5 gap-y-2">
+          {apps.map(app => (
+            <li key={app.url}>
+              <a href={app.url} target="_blank" rel="noopener noreferrer" className={`${PILL.sm} ${PILL.line} gap-1`}>
+                {app.label}
+                <ArrowUpRightIcon aria-hidden size={13} weight="bold" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : null}
     </div>
+  )
+}
+
+/** The places and trip days the guide is about, as lines that open them: the way from reading to doing. */
+function InApp({ guide }: { guide: Guide }) {
+  const places = (guide.related ?? []).map(getPlace).filter(p => !!p)
+  const days = guide.relatedDays ?? []
+  if (!places.length && !days.length) return null
+  return (
+    <Section title="In the app">
+      <ul role="list" className="divide-y-[1.5px] divide-line border-b-[1.5px] border-line">
+        {days.map(day => {
+          const [weekday, date, month] = fmtDay(day).split(' ')
+          return (
+            <li key={day}>
+              <FigureLine figure={Number(date)} unit={`${weekday}, ${month}`} href={`/goa/day/${day}/`} title={`Plan ${fmtDay(day)}`} line={`${count(eventsOn(day).length, 'event')} listed, and what is good that day`} />
+            </li>
+          )
+        })}
+        {places.map(place => (
+          <li key={place.id}>
+            <Line
+              id={place.id}
+              href={`/goa/place/${place.id}/`}
+              title={place.name}
+              left={<p className={MEDIUM}>{TIER_LABEL[place.tier]}</p>}
+              where={[place.locality ?? getArea(place.area)?.name, CATEGORY_LABEL[place.category]].filter(Boolean).join(', ')}
+            />
+          </li>
+        ))}
+      </ul>
+    </Section>
   )
 }
 
@@ -61,8 +112,10 @@ export function GuideScreen({ guide }: { guide: Guide }) {
 
       {/* The destination is read from the address, so the exported page is drawn without it and the browser adds it. */}
       <Suspense fallback={null}>
-        <Destination />
+        <Destination guide={guide} />
       </Suspense>
+
+      <InApp guide={guide} />
 
       {guide.steps.length ? (
         <ol role="list" className="mx-5 mt-5 divide-y-[1.5px] divide-line border-y-[1.5px] border-line">
@@ -76,9 +129,15 @@ export function GuideScreen({ guide }: { guide: Guide }) {
               <div>
                 <p className="text-base leading-normal font-semibold">{step.text}</p>
                 {step.link ? (
-                  <a href={step.link.url} target="_blank" rel="noopener noreferrer" className={`${PILL.sm} ${PILL.line} mt-2.5 max-w-full gap-1`}>
-                    <span className="truncate">{step.link.label}</span>
-                    <ArrowUpRightIcon aria-hidden size={13} weight="bold" className="shrink-0" />
+                  // Underlined text, not a pill: a source's name runs to two lines, and a pill would cut it off.
+                  <a
+                    href={step.link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="relative mt-2 inline-block text-sm leading-[1.35] font-bold underline underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-[0.8125rem]"
+                  >
+                    {step.link.label}
+                    <ArrowUpRightIcon aria-hidden size={13} weight="bold" className="ml-1 inline align-[-0.0625em]" />
                   </a>
                 ) : null}
               </div>

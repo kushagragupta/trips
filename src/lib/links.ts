@@ -1,7 +1,7 @@
 import { fold } from './browse'
 import { getArea, getPlace } from './data'
 import type { LatLng } from './geo'
-import type { GoaEvent, Hours, Meta, Place } from './schema'
+import type { GoaEvent, Guide, Hours, Meta, Place } from './schema'
 import type { Stay } from './store'
 import { addDays, dateOf, fmtDay, fmtMin, goaInstant, slotWindows, sunFor, toMin, tripDay } from './time'
 
@@ -18,6 +18,16 @@ export function cabText(item: Place | GoaEvent): string {
   const words = (s: string) => ` ${fold(s).replace(/[^a-z0-9]+/g, ' ').trim()} `
   const rest = (town || getArea(item.area)?.name || '').split(',').map(part => part.trim())
   return [name, ...rest.filter(part => part && !words(name).includes(words(part)))].join(', ')
+}
+
+/**
+ * The cab apps a guide links to, for the Cab block: its steps' store links, each address once. An iPhone is offered the
+ * App Store's and an Android phone Google Play's; anything else gets both.
+ */
+export function cabApps(guide: Pick<Guide, 'steps'>, userAgent: string): { label: string; url: string }[] {
+  const store = /iPhone|iPad|iPod/.test(userAgent) ? /^apps\.apple\.com$/ : /Android/.test(userAgent) ? /^play\.google\.com$/ : /^(apps\.apple|play\.google)\.com$/
+  const links = guide.steps.flatMap(s => (s.link && store.test(new URL(s.link.url).hostname) ? [s.link] : []))
+  return links.filter((l, i) => links.findIndex(o => o.url === l.url) === i)
 }
 
 type Destination = LatLng | Place | GoaEvent | Pick<Stay, 'name' | 'address' | 'lat' | 'lng'>

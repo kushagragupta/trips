@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { META, getEvent, getPlace } from './data'
-import { bookingMessage, cabText, directionsUrl, mapPath, nextBookable, telUrl, whatsappUrl } from './links'
+import { bookingMessage, cabApps, cabText, directionsUrl, mapPath, nextBookable, telUrl, whatsappUrl } from './links'
 import { dateOf, goaInstant } from './time'
 
 describe('links', () => {
@@ -145,5 +145,28 @@ describe('the time a booking sheet opens on (W18)', () => {
         expect(got.time).toMatch(/:(00|30)$/)
       }
     }
+  })
+})
+
+describe('the cab apps a guide links to (W17)', () => {
+  const link = (label: string, url: string) => ({ text: 'x', link: { label, url } })
+  const guide = {
+    steps: [
+      { text: 'no link' },
+      link('GoaMiles on the App Store', 'https://apps.apple.com/in/app/goamiles/id1'),
+      link('GoaMiles on Google Play', 'https://play.google.com/store/apps/details?id=goamiles'),
+      link('Goa Taxi listing and reviews', 'https://apps.apple.com/in/app/goamiles/id1'),
+      link('Goa Tourism: getting around', 'https://goatourism.gov.in/within-goa/'),
+    ],
+  }
+  it('offers the store links only, each address once', () => {
+    expect(cabApps(guide, 'Mozilla/5.0 (X11; Linux x86_64)').map(l => l.label)).toEqual(['GoaMiles on the App Store', 'GoaMiles on Google Play'])
+  })
+  it("offers an iPhone the App Store's and an Android phone Google Play's", () => {
+    expect(cabApps(guide, 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)').map(l => l.label)).toEqual(['GoaMiles on the App Store'])
+    expect(cabApps(guide, 'Mozilla/5.0 (Linux; Android 15; Pixel 9)').map(l => l.label)).toEqual(['GoaMiles on Google Play'])
+  })
+  it('offers nothing when the guide holds no store link', () => {
+    expect(cabApps({ steps: [{ text: 'x' }] }, 'iPhone')).toEqual([])
   })
 })

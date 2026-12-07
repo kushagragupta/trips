@@ -98,7 +98,8 @@ function openWords(place: Place, now: Date | null): string | null {
 }
 
 /** One place on a browsing list. Its left column is what the list is ranked by: how much it matters, then what it costs. */
-export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
+/** `rank`: the place's published rank on a ranked list, which then leads the row in place of the tier word. */
+export function PlaceRow({ place, now, rank }: { place: Place; now: Date | null; rank?: number }) {
   return (
     <Line
       id={place.id}
@@ -109,9 +110,17 @@ export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
       mentions={place.signal.mentions}
       left={
         <>
-          <p className={MEDIUM}>{TIER_LABEL[place.tier]}</p>
+          {rank ? (
+            <p className={SMALL}>
+              <span className="sr-only">Rank </span>
+              <span className="mb-1 block font-display text-[1.875rem] leading-none font-extrabold tabular-nums">{rank}</span>
+              {TIER_LABEL[place.tier]}
+            </p>
+          ) : (
+            <p className={MEDIUM}>{TIER_LABEL[place.tier]}</p>
+          )}
           {place.price ? (
-            <p className={`mt-1 ${SMALL}`}>
+            <p className={`${rank ? '' : 'mt-1 '}${SMALL}`}>
               <span aria-hidden>{'₹'.repeat(place.price)}</span>
               <span className="sr-only">Price level {place.price} of 4</span>
             </p>

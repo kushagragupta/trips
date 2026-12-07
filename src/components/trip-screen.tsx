@@ -1,13 +1,14 @@
 'use client'
-import { useState, type ReactNode } from 'react'
+import { useState, useSyncExternalStore, type ReactNode } from 'react'
 import { GUIDES, META } from '@/lib/data'
 import { directionsUrl, telUrl } from '@/lib/links'
+import { offline, offlineLine, type Offline } from '@/lib/offline'
 import { removeFlight, removeStay, setProfile, setTheme, type Flight, type Stay } from '@/lib/store'
 import { fmtDay, fmtMin, toMin } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { update, useStore } from '@/lib/use-store'
 import { Field } from './booking-sheet'
-import { BrowseHeader, BrowseLoading, FigureLine, count } from './browse-parts'
+import { BrowseHeader, BrowseLoading, GuideLine, count } from './browse-parts'
 import { Section } from './detail-parts'
 import { AIRPORT, FlightForm } from './flight-form'
 import { Segmented } from './mode-switch'
@@ -79,6 +80,8 @@ function Actions({ what, row, held, onEdit, onRemove, children }: { what: string
   )
 }
 
+const OFF: Offline = { state: 'off', done: 0, total: 0 }
+
 /** The trip's own facts: flights, stays and who is travelling, then the guides, the theme and how fresh the data is. */
 export function TripScreen() {
   const state = useStore()
@@ -86,6 +89,7 @@ export function TripScreen() {
   // The one form that is open: a new flight or stay, or the row being edited.
   const [open, setOpen] = useState<{ kind: 'flight' | 'stay'; id?: string } | null>(null)
   const [checking, setChecking] = useState('')
+  const copy = useSyncExternalStore(offline.subscribe, offline.get, () => OFF)
 
   // Flights, stays and the theme are read from this device, so nothing is claimed before they have been read.
   if (!now) return <BrowseLoading title="Trip" />
@@ -281,7 +285,7 @@ export function TripScreen() {
           <ul role="list" className="divide-y-[1.5px] divide-line">
             {GUIDES.map(guide => (
               <li key={guide.id}>
-                <FigureLine figure={guide.steps.length} unit={guide.steps.length === 1 ? 'step' : 'steps'} href={`/goa/guides/${guide.id}/`} title={guide.title} line={guide.summary} />
+                <GuideLine guide={guide} />
               </li>
             ))}
           </ul>
@@ -305,6 +309,10 @@ export function TripScreen() {
       <Section title="Data">
         <p className="pt-3.5 text-base font-semibold">Places checked {fmtDay(META.generatedOn)}</p>
         <p className="mt-1 text-base font-semibold">Events checked {fmtDay(META.eventsRefreshedOn)}</p>
+        {/* The Now, Explore, Map, Saved, Trip, list, guide and day screens are kept from the first open; this is the rest. */}
+        <p role="status" className="text-base font-semibold not-empty:mt-1">
+          {offlineLine(copy)}
+        </p>
         <button type="button" className={`${PILL.lg} ${PILL.line} mt-3.5`} onClick={check}>
           Check for updates
         </button>

@@ -14,7 +14,11 @@ export function ListScreen({ list }: { list: List }) {
   const state = useStore()
   const now = useClock()
   const { done, total } = listProgress(list.id, state.items)
-  const places = list.items.map(getPlace).filter(p => !!p)
+  // A rank belongs to its item, so the two are paired before an item the data no longer has is dropped.
+  const places = list.items.flatMap((id, i) => {
+    const place = getPlace(id)
+    return place ? [{ place, rank: list.ranks?.[i] }] : []
+  })
 
   return (
     <article>
@@ -54,12 +58,12 @@ export function ListScreen({ list }: { list: List }) {
 
       {list.note ? <p className="mx-5 mt-4 border-t-[1.5px] border-line pt-4 text-base leading-normal font-semibold">{list.note}</p> : null}
 
-      <Section title={`${count(places.length, 'place')}, in the source's order`}>
+      <Section title={`${count(places.length, 'place')}, ${list.ranks ? "with the source's rank" : "in the source's order"}`}>
         {places.length ? (
           <ol role="list" className="divide-y-[1.5px] divide-line">
-            {places.map(place => (
+            {places.map(({ place, rank }) => (
               <li key={place.id}>
-                <PlaceRow place={place} now={now} />
+                <PlaceRow place={place} now={now} rank={rank} />
               </li>
             ))}
           </ol>
