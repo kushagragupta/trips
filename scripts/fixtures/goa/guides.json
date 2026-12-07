@@ -5,6 +5,7 @@
       { "text": "Sample step one: research fills this in." },
       { "text": "Sample step with a link.", "link": { "label": "Sample link", "url": "https://example.com/guide" } }
     ],
+    "related": ["sample-waterfall-day-trip"], "relatedDays": ["2026-12-26"],
     "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": [] }
   }
 ]

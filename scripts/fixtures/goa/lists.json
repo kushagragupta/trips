@@ -3,6 +3,7 @@
     "id": "sample-award-list", "title": "Sample award list",
     "source": { "name": "Sample source", "url": "https://example.com/list", "year": 2026 },
     "note": "Sample list, here to test list pages and progress.",
-    "items": ["sample-dinner-assagao", "sample-cocktail-bar-anjuna"]
+    "items": ["sample-dinner-assagao", "sample-cocktail-bar-anjuna"],
+    "ranks": [4, 17]
   }
 ]

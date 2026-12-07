@@ -9,8 +9,8 @@
   },
   {
     "id": "sample-market-night-dec-27", "title": "Sample Market Night", "type": "market",
-    "venueName": "Sample Night Market", "area": "anjuna", "lat": 15.5712, "lng": 73.7455,
-    "start": "2026-12-27T18:00:00+05:30",
+    "venueName": "Sample Night Market", "area": "anjuna", "lat": 15.5712, "lng": 73.7455, "approx": true,
+    "start": "2026-12-27T18:00:00+05:30", "timeTba": true,
     "lineup": [], "sourceUrl": "https://example.com/post-2",
     "status": "rumoured", "tier": 3, "why": "Sample entry: an unconfirmed event, here to test the rumoured status.",
     "verified": { "on": "2026-11-30", "sources": {}, "unconfirmed": ["dates"] }

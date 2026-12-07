@@ -355,3 +355,20 @@ describe('never guess: a fact is sourced or it is left empty', () => {
     expect(placeById(c, SUNSET).verified.sources.location).toBe('https://example.com/location-proof')
   })
 })
+
+describe('the sample data', () => {
+  it('holds one example of each optional field, on entries the Saturday 26 December tests do not lean on', () => {
+    const c = sample()
+    expect(eventById(c, MARKET_NIGHT)).toMatchObject({ timeTba: true, approx: true })
+    expect(placeById(c, 'sample-beach-shack-morjim').approx).toBe(true)
+    expect(placeById(c, WATERFALL)).toMatchObject({
+      locality: 'Collem', // filed under Mollem
+      openDays: [0, 2, 3, 4, 5, 6], // not on Mondays: 21 and 28 December
+      meetAt: 'Sample Jeep Counter, Collem',
+    })
+    expect(placeById(c, WATERFALL).hours).toBeNull() // openDays is for a place whose hours are not confirmed
+    expect(c.lists[0]).toMatchObject({ items: [DINNER, 'sample-cocktail-bar-anjuna'], ranks: [4, 17] })
+    expect(c.guides[0]).toMatchObject({ related: [WATERFALL], relatedDays: ['2026-12-26'] })
+    expect(validateContent(c)).toEqual([])
+  })
+})

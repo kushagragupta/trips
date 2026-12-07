@@ -1,10 +1,11 @@
 [
   {
     "id": "sample-waterfall-day-trip", "name": "Sample Waterfall Day Trip", "category": "daytrip",
-    "tags": ["waterfall", "nature", "groups"], "area": "mollem", "lat": 15.3144, "lng": 74.3143, "tier": 2,
+    "tags": ["waterfall", "nature", "groups"], "area": "mollem", "locality": "Collem", "lat": 15.3144, "lng": 74.3143,
+    "meetAt": "Sample Jeep Counter, Collem", "tier": 2,
     "why": "Sample entry: a full-day trip, here to test long durations and the book-ahead list.",
     "tips": ["Sample tip: start early"], "slots": ["breakfast", "day"], "durationMin": 480,
-    "hours": null, "price": null, "bookAhead": true, "bookAheadNote": "Sample: transport slots are limited",
+    "hours": null, "openDays": [0, 2, 3, 4, 5, 6], "price": null, "bookAhead": true, "bookAheadNote": "Sample: transport slots are limited",
     "links": { "maps": "https://www.google.com/maps/search/?api=1&query=15.3144,74.3143", "booking": "https://example.com/trip" },
     "signal": { "score": 5, "mentions": [] },
     "verified": { "on": "2026-11-30", "sources": { "location": "https://example.com/location-proof-waterfall" }, "unconfirmed": ["price"] }
