@@ -176,35 +176,38 @@ export function StatusControls({ item }: { item: Item }) {
           {mine.saved ? 'Saved' : 'Save'}
         </button>
         <DayButton item={item} />
-        {at ? (
-          <>
+        {/* Kept together: when a long day label leaves no room, these two move down as a pair and no pill is left alone. */}
+        <span className="flex gap-x-1.5">
+          {at ? (
+            <>
+              <button ref={booking} type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setSheet(true)}>
+                Change
+              </button>
+              <button
+                type="button"
+                className={`${PILL.sm} ${PILL.line}`}
+                onClick={() => {
+                  update(s => setBooking(s, item.id, null))
+                  toBooking()
+                }}
+              >
+                Clear
+              </button>
+            </>
+          ) : (
             <button ref={booking} type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setSheet(true)}>
-              Change
+              Mark booked
             </button>
-            <button
-              type="button"
-              className={`${PILL.sm} ${PILL.line}`}
-              onClick={() => {
-                update(s => setBooking(s, item.id, null))
-                toBooking()
-              }}
-            >
-              Clear
-            </button>
-          </>
-        ) : (
-          <button ref={booking} type="button" className={`${PILL.sm} ${PILL.line}`} onClick={() => setSheet(true)}>
-            Mark booked
+          )}
+          <button
+            type="button"
+            aria-pressed={!!mine.done}
+            className={`${PILL.sm} ${mine.done ? PILL.on : PILL.line}`}
+            onClick={() => update(s => setDone(s, item.id, s.items[item.id]?.done ? null : tripDay(new Date())))}
+          >
+            Done
           </button>
-        )}
-        <button
-          type="button"
-          aria-pressed={!!mine.done}
-          className={`${PILL.sm} ${mine.done ? PILL.on : PILL.line}`}
-          onClick={() => update(s => setDone(s, item.id, s.items[item.id]?.done ? null : tripDay(new Date())))}
-        >
-          Done
-        </button>
+        </span>
       </div>
       <BookingSheet
         item={item}

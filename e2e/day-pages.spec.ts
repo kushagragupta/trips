@@ -46,6 +46,11 @@ test.describe('choosing a day', () => {
 
   test('a one-day event is planned in one tap', async ({ page }) => {
     await page.goto('/goa/event/sample-gig-anjuna-dec-26/')
+    // The day's name leaves no room for four pills in a row: they wrap as two pairs, and none is left alone.
+    const top = async (name: string) => (await page.getByRole('button', { name, ...exact }).boundingBox())!.y
+    expect(await top('Save')).toBe(await top('Plan for Sat 26 Dec'))
+    expect(await top('Mark booked')).toBe(await top('Done'))
+    expect(await top('Done')).toBeGreaterThan(await top('Save'))
     await page.getByRole('button', { name: 'Plan for Sat 26 Dec' }).click()
     await expect(page.getByRole('link', { name: 'Planned for Sat 26 Dec' })).toBeVisible()
     await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -223,6 +228,44 @@ test.describe('a day page', () => {
     await expect(good).toContainText('Nothing under Wellness is good for this day.')
     await filter.selectOption('')
     await expect(page).toHaveURL(/\/goa\/day\/2026-12-28\/$/)
+  })
+})
+
+test.describe('a booking page opened from a plan row', () => {
+  const plan: Items = { 'sample-dinner-assagao': { saved: true, day: '2026-12-27' } }
+
+  /** Opens the booking page from the plan row, closes it, and comes back: the app sees itself shown again. */
+  async function bookAndReturn(page: Page) {
+    await page.context().route(/^https:\/\/example\.com\//, route => route.fulfill({ body: '' }))
+    const popup = page.waitForEvent('popup')
+    await page.getByTestId('plan-row').getByRole('link', { name: 'Book' }).click()
+    await (await popup).close()
+    await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  }
+
+  test('is asked about on the way back to the day page, and Yes puts the booking on the plan', async ({ page }) => {
+    await seed(page, plan)
+    await page.goto('/goa/day/2026-12-27/')
+    await bookAndReturn(page)
+    await expect(page.getByRole('status').filter({ hasText: 'Mark as booked?' })).toContainText('Sample Dinner House')
+    await page.getByRole('status').getByRole('button', { name: 'Yes' }).click()
+    const sheet = page.getByRole('dialog', { name: 'Your booking' })
+    await sheet.getByLabel('Date').fill('2026-12-27')
+    await sheet.getByLabel('Time').fill('21:00')
+    await sheet.getByRole('button', { name: 'Save booking' }).click()
+    const row = page.getByTestId('plan-row')
+    await expect(row).toContainText('9:00')
+    await expect(row).toContainText('pm, booked')
+    // Booked, so its day is the booking's: the day control goes, and the way there takes the place of Book.
+    await expect(row.getByRole('button', { name: 'Change day' })).toHaveCount(0)
+    await expect(row.getByRole('link', { name: 'Directions' })).toBeVisible()
+  })
+
+  test('is asked about on the way back to Saved by day', async ({ page }) => {
+    await seed(page, plan)
+    await page.goto('/goa/saved/?view=day')
+    await bookAndReturn(page)
+    await expect(page.getByRole('status').filter({ hasText: 'Mark as booked?' })).toContainText('Sample Dinner House')
   })
 })
 

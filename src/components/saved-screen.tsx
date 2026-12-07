@@ -19,6 +19,7 @@ import { MEDIUM, WhenColumn } from './item-row'
 import { Segmented } from './mode-switch'
 import { PILL } from './pill'
 import { Line, Tick } from './place-row'
+import { BookedPrompt } from './status-controls'
 
 const VIEWS = ['shortlist', 'day', 'booked', 'done'] as const
 type Entry = { item: Place | GoaEvent; mine: ItemState }
@@ -244,9 +245,13 @@ function Saved() {
 /** The visitor's own lists: what is shortlisted, by area north to south; what is planned, day by day; what is booked, soonest first; what is done, newest first. */
 export function SavedScreen() {
   return (
-    // The screen reads the address, so the exported page holds the fallback until the browser takes over.
-    <Suspense fallback={<BrowseLoading title="Saved" />}>
-      <Saved />
-    </Suspense>
+    <>
+      {/* The screen reads the address, so the exported page holds the fallback until the browser takes over. */}
+      <Suspense fallback={<BrowseLoading title="Saved" />}>
+        <Saved />
+      </Suspense>
+      {/* A planned row opens booking and ticket pages, so the question they leave is asked here on the way back. */}
+      <BookedPrompt />
+    </>
   )
 }
