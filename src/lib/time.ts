@@ -1,4 +1,4 @@
-import type { Hours, Meta, Slot } from './schema'
+import type { GoaEvent, Hours, Meta, Slot } from './schema'
 
 const IST_MS = 330 * 60_000
 const DAY_STARTS_MIN = 180 // a trip day runs 03:00 to 03:00
@@ -49,12 +49,17 @@ export function dayRange(day: string, meta: Meta): { from: number; to: number } 
  */
 export const dateOf = (day: string, hhmm: string) => (toMin(hhmm) < DAY_STARTS_MIN ? addDays(day, 1) : day)
 
-/** An event's stretch as epoch ms. With no end it is taken to last 3 hours, or until its trip day closes at 03:00 if that comes first. */
-export function eventSpan(e: { start: string; end?: string }): { start: number; end: number } {
+/**
+ * An event's stretch as epoch ms. With no end, a party or a festival runs to the 03:00 that closes its trip day: nobody
+ * announces when a party stops, and three hours in it is at its height. Any other type is taken to last 3 hours, or
+ * until that 03:00 if it comes first: a guessed end must not put the event on a second day.
+ */
+export function eventSpan(e: Pick<GoaEvent, 'start'> & Partial<Pick<GoaEvent, 'end' | 'type'>>): { start: number; end: number } {
   const start = Date.parse(e.start)
   if (e.end) return { start, end: Date.parse(e.end) }
   const dayCloses = goaInstant(addDays(tripDay(new Date(start)), 1), '03:00').getTime()
-  return { start, end: Math.min(start + 3 * 3_600_000, dayCloses) } // a guessed end must not put the event on a second day
+  const allNight = e.type === 'party' || e.type === 'festival'
+  return { start, end: allNight ? dayCloses : Math.min(start + 3 * 3_600_000, dayCloses) }
 }
 
 export const toMin = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5))

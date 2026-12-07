@@ -152,4 +152,21 @@ describe('time', () => {
     expect(between(at('07:00', '2026-12-27'), at('03:00', '2026-12-28'))).toBe(false) // Sunday has no hours
     expect(between(at('22:30', '2026-12-25'), at('03:00'))).toBe(false) // Friday night ends before Saturday opens
   })
+  it('runs a party or a festival with no end to the 03:00 that closes its trip day', () => {
+    const endOf = (type: 'party' | 'festival', start: string) => eventSpan({ type, start: `${start}:00+05:30` }).end
+    expect(endOf('party', '2026-12-31T18:30')).toBe(at('03:00', '2027-01-01').getTime())
+    expect(endOf('festival', '2026-12-28T10:00')).toBe(at('03:00', '2026-12-29').getTime())
+    expect(endOf('party', '2026-12-27T01:00')).toBe(at('03:00', '2026-12-27').getTime()) // after midnight: the same night
+    expect(endOf('party', '2026-12-27T03:00')).toBe(at('03:00', '2026-12-28').getTime()) // a new trip day
+  })
+  it('keeps three hours for any other type with no end, capped at that 03:00', () => {
+    for (const type of ['gig', 'market', 'religious', 'other'] as const) {
+      expect(eventSpan({ type, start: '2026-12-26T19:00:00+05:30' }).end, type).toBe(at('22:00').getTime())
+      expect(eventSpan({ type, start: '2026-12-27T01:00:00+05:30' }).end, type).toBe(at('03:00', '2026-12-27').getTime())
+    }
+  })
+  it('keeps a real end whatever the type', () => {
+    const span = eventSpan({ type: 'party', start: '2026-12-26T22:00:00+05:30', end: '2026-12-27T06:00:00+05:30' })
+    expect(span).toEqual({ start: at('22:00').getTime(), end: at('06:00', '2026-12-27').getTime() })
+  })
 })

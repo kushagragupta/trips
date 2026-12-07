@@ -231,6 +231,24 @@ describe('rankNow', () => {
   })
 })
 
+describe('rankNow and events with no end (W8)', () => {
+  it('still lists an open-ended party hours in, in For now, Near me and Tonight, until its night closes at 03:00', () => {
+    const events = [event({ id: 'nye', type: 'party', start: '2026-12-26T18:30:00+05:30' })]
+    for (const mode of ['now', 'near', 'tonight'] as const) {
+      expect(ids({ now: at('20:30'), mode, events }), mode).toEqual(['nye'])
+      expect(ids({ now: at('21:30'), mode, events }), mode).toEqual(['nye']) // was gone: three hours after it began
+      expect(ids({ now: at('02:59', '2026-12-27'), mode, events }), mode).toEqual(['nye'])
+      expect(ids({ now: at('03:00', '2026-12-27'), mode, events }), mode).toEqual([])
+    }
+    expect(ids({ now: at('21:30'), events: [event({ id: 'festival', type: 'festival', start: '2026-12-26T10:00:00+05:30' })] })).toEqual(['festival'])
+  })
+  it('still takes a gig with no end to be over after three hours', () => {
+    const events = [event({ id: 'gig', start: '2026-12-26T18:30:00+05:30' })]
+    expect(ids({ now: at('21:29'), events })).toEqual(['gig'])
+    expect(ids({ now: at('21:30'), events })).toEqual([])
+  })
+})
+
 describe('rankNow with a plan', () => {
   it('lets a tier 2 place planned for today outrank an unplanned tier 1 place in the same slot', () => {
     const places = [place({ id: 'must', tier: 1 }), place({ id: 'planned', tier: 2 })]
