@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sinq-nye-1231",
+    "title": "SinQ NYE 2027",
+    "type": "party",
+    "placeId": "sinq",
+    "venueName": "SinQ Nightclub",
+    "area": "sinquerim",
+    "lat": 15.5013911,
+    "lng": 73.7715736,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T04:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/sinqnightclub/reel/Dgo326gOq4i/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "SinQ takes bookings for its own New Year night: Bollywood, hip-hop and EDM, listed as 8pm to 4am; no price out yet.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/sinqnightclub/reel/Dgo326gOq4i/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "vagalumme-countdown-nye-1231",
+    "title": "Countdown to 2027 with DJ Esha",
+    "type": "party",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-31T21:00:00+05:30",
+    "lineup": [
+      "DJ Esha"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DgKJA_mNzci/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "New Year club night from 9pm with DJ Esha at Vagalumme on the Arpora-Baga road; tables by phone, no cover announced.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://allevents.in/goa/countdown-to-2027-ft-dj-esha-vagalumme-goa/3900031227226038",
+        "dates": "https://www.instagram.com/p/DgKJA_mNzci/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "lpk-chasing-2027-nye-1231",
+    "title": "Chasing 2027: New Year's Eve at LPK Waterfront",
+    "type": "party",
+    "placeId": "lpk-waterfront",
+    "venueName": "LPK Waterfront",
+    "area": "nerul",
+    "lat": 15.51329,
+    "lng": 73.78342,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,999 single women, Rs 6,999 couple or stag (early bird, open bar)",
+    "ticketUrl": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Riverside club splits New Year into Bollywood, EDM and techno stages, with open bar and fireworks at midnight.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+        "price": "https://www.instagram.com/lpkwaterfront/reel/DgkZPPdtmtI/"
+      },
+      "unconfirmed": []
+    }
+  }
+]

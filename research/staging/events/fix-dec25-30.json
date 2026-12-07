@@ -1,0 +1,31 @@
+[
+  {
+    "id": "titos-bolo-bolo-ak47-1228",
+    "title": "Bolo Bolo Bollywood with AK 47",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-28T18:00:00+05:30",
+    "end": "2026-12-29T03:00:00+05:30",
+    "lineup": [
+      "AK 47"
+    ],
+    "price": "From Rs 1,000, redeemable on food and drink",
+    "ticketUrl": "https://titosgoa.com/events/cmuccg85x00ohwjhtkns5621x",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/DgAlcxdNIlo/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Tito's jungle-themed Monday: a Bollywood night with an audio-visual set by AK 47 plus live acts, 6pm to 3am.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccg85x00ohwjhtkns5621x",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  }
+]

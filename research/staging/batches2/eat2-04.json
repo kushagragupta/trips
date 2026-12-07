@@ -1,0 +1,1821 @@
+[
+ {
+  "id": "mos-cafe",
+  "name": "Mo's Cafe",
+  "category": "eat",
+  "tags": [
+   "cafe",
+   "brunch",
+   "vegetarian",
+   "couples",
+   "solo"
+  ],
+  "area": "panjim",
+  "lat": 15.49907,
+  "lng": 73.83262,
+  "tier": 1,
+  "why": "Small, leafy Fontainhas cafe that pairs Goan produce with Japanese flavours; good coffee and plenty of vegan and gluten-free plates.",
+  "tips": [
+   "A natural coffee or lunch stop on a walk through Fontainhas.",
+   "Listings disagree on hours: one prints 10 am to 7 pm, another 9 am to 9 pm. Ring before an early or evening visit."
+  ],
+  "slots": [
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "1": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "2": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "3": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "4": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "5": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "6": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,000 to 1,100 for two, per its EazyDiner and District listings.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mo%27s%20Cafe%2C%20Fontainhas%2C%20Panaji%2C%20Goa",
+   "phone": "+917066861981"
+  },
+  "signal": {
+   "score": 9,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1p722fh/top_places_to_explore_in_panjim_curated_202526/",
+     "note": "On a curated Panjim list as a Japanese-Goan cafe with very good coffee."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y5tcyi/goa_food_guide_panjim_edition_510km_radius/",
+     "note": "A coffee-and-food pick in a November 2026 Panjim food guide."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1yatvcg/24f_solo_traveling_from_23rd_to_26th_december/",
+     "note": "First of three cafes suggested to a solo traveller visiting over Christmas."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/the-best-restaurants-in-panjim-goa/",
+     "note": "Magazine's Panjim round-up: Goan produce with Japanese flavours, many vegan and gluten-free options."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+     "note": "A Goa writer's pick for Japan-influenced cooking in a small room."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/8768376017",
+    "hours": "https://www.eazydiner.com/goa/mos-cafe-panaji-north-goa-690465",
+    "price": "https://www.eazydiner.com/goa/mos-cafe-panaji-north-goa-690465",
+    "contact": "https://www.district.in/dining/goa/mos-cafe-panaji"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "blue-corner-benaulim",
+  "name": "Blue Corner",
+  "category": "eat",
+  "tags": [
+   "shack",
+   "beachfront",
+   "budget"
+  ],
+  "area": "benaulim",
+  "lat": 15.25884,
+  "lng": 73.91859,
+  "tier": 1,
+  "why": "Simple shack right on Benaulim sand that residents keep recommending, with fair daytime prices for food and drinks.",
+  "tips": [
+   "Daytime is when the prices are best, says one regular.",
+   "Its listing shows it open round the clock, which is unlikely for a beach shack; call before a late visit."
+  ],
+  "slots": [
+   "day",
+   "sunset",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": null,
+  "price": 2,
+  "priceNote": "About Rs 1,500 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Blue%20Corner%2C%20Benaulim%20Beach%2C%20Goa",
+   "phone": "+919850455770"
+  },
+  "signal": {
+   "score": 7,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1ycfy7w/south_goa_stay_help/",
+     "note": "A resident calls it the small shack-style option right on Benaulim beach."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/SoloTravel_India/comments/1xvy7sl/planning_to_visit_south_goa_solo/",
+     "note": "A must-try from someone who lived in Benaulim for two years."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1q8284h/advice_for_booze_night_life_and_food_in_benaulim/",
+     "note": "Simple shack with good daytime prices for food and drinks."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/2637221113",
+    "price": "https://www.district.in/dining/goa/blue-corner-benaulim",
+    "contact": "https://www.district.in/dining/goa/blue-corner-benaulim"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "goldspot-canteen",
+  "name": "Goldspot Canteen",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "budget",
+   "solo"
+  ],
+  "area": "panjim",
+  "lat": 15.49681,
+  "lng": 73.83102,
+  "tier": 1,
+  "why": "Fontainhas canteen run by two friends who grew up in the quarter; it heads one well-voted Goa thread on fish thalis.",
+  "tips": [
+   "Order the fish thali.",
+   "Closed on Tuesdays, per its listing.",
+   "The same owners run Cafe Goldspot on 31st January Road nearby, with a wider menu."
+  ],
+  "slots": [
+   "day"
+  ],
+  "durationMin": 45,
+  "hours": {
+   "0": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "1": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "2": [],
+   "3": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "4": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "5": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "6": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ]
+  },
+  "price": 1,
+  "priceNote": "About Rs 400 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Goldspot%20Canteen%2C%20Rua%20de%20Natal%2C%20Fontainhas%2C%20Panaji%2C%20Goa",
+   "phone": "+919604026907"
+  },
+  "signal": {
+   "score": 7,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1uyv4ku/on_a_quest_to_find_the_best_fish_thali/",
+     "note": "First name on the top-voted list of thali places."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1vrm4gi/favourite_thali_place/",
+     "note": "A Fontainhas pick in a favourite-thali thread."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1rov41i/looking_for_small_goa_brands_or_eateries_with_a/",
+     "note": "Described as run by two best friends who grew up in Fontainhas."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/goldspot-canteen-panaji",
+    "hours": "https://www.district.in/dining/goa/goldspot-canteen-panaji",
+    "price": "https://www.district.in/dining/goa/goldspot-canteen-panaji",
+    "contact": "https://www.district.in/dining/goa/goldspot-canteen-panaji"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "al-pomodoro",
+  "name": "Al Pomodoro",
+  "category": "eat",
+  "tags": [
+   "couples",
+   "quiet",
+   "dessert"
+  ],
+  "area": "assagao",
+  "lat": 15.58899,
+  "lng": 73.7597,
+  "approx": true,
+  "locality": "Anjuna",
+  "tier": 1,
+  "why": "An Italian couple's small Anjuna trattoria: handmade pasta, wood-fired pizza and tiramisu at prices locals call accessible.",
+  "tips": [
+   "Hand-rolled gnocchi in sage butter, then the tiramisu.",
+   "Dinner only Tuesday to Thursday, lunch as well Friday to Sunday, closed on Mondays.",
+   "The room is small and the menu short; one listing says pizzas often run out by about 9 pm, so go early."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "22:45"
+    ]
+   ],
+   "1": [],
+   "2": [
+    [
+     "19:00",
+     "22:45"
+    ]
+   ],
+   "3": [
+    [
+     "19:00",
+     "22:45"
+    ]
+   ],
+   "4": [
+    [
+     "19:00",
+     "22:45"
+    ]
+   ],
+   "5": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "22:45"
+    ]
+   ],
+   "6": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "22:45"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Al%20Pomodoro%2C%20next%20to%20Studio%20Naach%2C%20Gauwadi%2C%20Anjuna%2C%20Goa",
+   "phone": "+917498243383",
+   "website": "https://alpomodoro.in/",
+   "instagram": "https://www.instagram.com/alpomodoro.goa/"
+  },
+  "signal": {
+   "score": 6,
+   "mentions": [
+    {
+     "source": "list",
+     "url": "https://thenodmag.com/content/top-50-north-goa-restaurant-bars-food-tourists",
+     "note": "On a magazine's North Goa top 50: short menu, hand-rolled gnocchi, wood-fired pizza, and a tiramisu not to skip."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+     "note": "A Goa restaurateur's Italian pick: a couple serving handmade pasta at accessible prices."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+     "note": "Named by a North Goa resident as the place for Italian."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/261935329",
+    "hours": "https://alpomodoro.in/",
+    "contact": "https://alpomodoro.in/"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "la-cucina",
+  "name": "La Cucina",
+  "category": "eat",
+  "tags": [
+   "couples",
+   "groups",
+   "late-night"
+  ],
+  "area": "ashwem",
+  "lat": 15.64027,
+  "lng": 73.72285,
+  "tier": 2,
+  "why": "Italian kitchen on the Morjim-Ashwem stretch that Redditors name for its pizza; open from noon until well past midnight.",
+  "tips": [
+   "Pizza is the dish people single out."
+  ],
+  "slots": [
+   "day",
+   "dinner",
+   "late"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "01:45"
+    ]
+   ]
+  },
+  "price": 3,
+  "priceNote": "About Rs 1,800 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=La%20Cucina%2C%20New%20Wadda%2C%20Morjim%2C%20Goa",
+   "phone": "+918605018605"
+  },
+  "signal": {
+   "score": 6,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1nccj6o/need_food_and_restaurant_recommendations_in/",
+     "note": "Recommended for really good food, the pizza above all."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y5brsu/restaurants_and_cafe_recommendations_in_or_near/",
+     "note": "Named for Italian food near Morjim."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2121477701123113118",
+     "note": "One of five cafes and restaurants a replier lists for a first-timer."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/la-cucina-morjim",
+    "hours": "https://www.district.in/dining/goa/la-cucina-morjim",
+    "price": "https://www.district.in/dining/goa/la-cucina-morjim",
+    "contact": "https://www.district.in/dining/goa/la-cucina-morjim"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "antique-mardol",
+  "name": "Antique Mardol",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "family"
+  ],
+  "area": "majorda",
+  "lat": 15.37385,
+  "lng": 73.92596,
+  "locality": "Verna",
+  "tier": 2,
+  "why": "Verna thali house whose fish thali arrives with a long row of dishes; regulars say it has stayed consistent for years.",
+  "tips": [
+   "Order the fish thali; a second thread praises the Portuguese thali.",
+   "This is the Verna branch, the regulars' favourite. There are branches in Ponda and Panjim too.",
+   "Locals rank it among the pricier thali places."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "1": [
+    [
+     "12:30",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 800 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Antique%20Mardol%2C%20IDC%2C%20Verna%2C%20Goa",
+   "phone": "+919764995298"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1rmb7kl/best_fish_thali_ive_ever_had/",
+     "note": "Two commenters like the thali; Verna is their favourite branch."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1wtd071/food_tips/",
+     "note": "The pricier option, where a thali comes with many dishes."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/antique-mardol-verna",
+    "hours": "https://www.district.in/dining/goa/antique-mardol-verna",
+    "price": "https://www.district.in/dining/goa/antique-mardol-verna",
+    "contact": "https://www.district.in/dining/goa/antique-mardol-verna"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "gopal-bambolim",
+  "name": "Gopal Bar And Restaurant",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "bar"
+  ],
+  "area": "dona-paula",
+  "lat": 15.45146,
+  "lng": 73.86461,
+  "locality": "Bambolim",
+  "tier": 2,
+  "why": "Decades-old locals' bar behind the Bambolim church, named in two Goa threads for its fish thali.",
+  "tips": [
+   "Order the fish thali; a food guide also points to the prawn curry and chonak masala.",
+   "It sits behind the Holy Cross Church and is also signed as Sharada Bar.",
+   "A plain, garage-style room. Listing reviews repeat complaints about small portions and slow service."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 45,
+  "hours": {
+   "0": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "09:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 800 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Gopal%20Bar%20and%20Restaurant%2C%20behind%20Holy%20Cross%20Church%2C%20Bambolim%2C%20Goa",
+   "phone": "+919850461739"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1rmb7kl/best_fish_thali_ive_ever_had/",
+     "note": "Named for thali, with directions: behind the Bambolim cross."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1wv6jr1/suggest_me_some_good_fish_thali_in_and_around/",
+     "note": "Named for fish thali."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/gopal-bar-and-restaurant-bambolim",
+    "hours": "https://www.district.in/dining/goa/gopal-bar-and-restaurant-bambolim",
+    "price": "https://www.district.in/dining/goa/gopal-bar-and-restaurant-bambolim",
+    "contact": "https://www.district.in/dining/goa/gopal-bar-and-restaurant-bambolim"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "lazy-fish-anjuna",
+  "name": "Lazy Fish",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "quiet",
+   "hidden-gem"
+  ],
+  "area": "arpora",
+  "lat": 15.57372,
+  "lng": 73.75996,
+  "tier": 2,
+  "why": "Uncrowded spot on the Anjuna-Arpora road that two travellers praise for a home-style Goan thali.",
+  "tips": [
+   "Order the Goan thali."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 60,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "23:59"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 550 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Lazy%20Fish%2C%20Calangute-Anjuna%20Road%2C%20Arpora%2C%20Goa",
+   "phone": "+919823677558"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/hyderabad/comments/1r1odv1/help_needed_planning_a_trip_to_goa/",
+     "note": "Recommended for a Goan thali."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/hyderabad/comments/1j4lakc/goa_goingplaces_searching/",
+     "note": "Praised for a home-style thali in an offbeat, uncrowded spot."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/lazy-fish-anjuna",
+    "hours": "https://www.district.in/dining/goa/lazy-fish-anjuna",
+    "price": "https://www.district.in/dining/goa/lazy-fish-anjuna",
+    "contact": "https://www.district.in/dining/goa/lazy-fish-anjuna"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "mesa-dulcina",
+  "name": "Mesa Dulcina",
+  "category": "eat",
+  "tags": [
+   "heritage",
+   "couples"
+  ],
+  "area": "benaulim",
+  "lat": 15.27061,
+  "lng": 73.93393,
+  "tier": 2,
+  "why": "Portuguese-leaning fusion cooking in a centuries-old Benaulim house; one diner says the food outshines the setting.",
+  "tips": [
+   "Look for the Silva Heritage house at Cana, Benaulim; the restaurant is inside it.",
+   "It hosts the odd gig, which is how one diner found it."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "1": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "2": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "3": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "4": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "5": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ],
+   "6": [
+    [
+     "09:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mesa%20Dulcina%2C%20Silva%20Heritage%2C%20Cana%2C%20Benaulim%2C%20Goa",
+   "phone": "+918956169269"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1vysi89/what_are_your_must_eat_at_spots_in_goa_solo/",
+     "note": "Portuguese fusion in a centuries-old heritage house; the food is said to beat the setting."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/GoaEats/comments/1upqfjr/dish_of_the_day/",
+     "note": "Found through a gig and called a definite must-try."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/mesa-dulcina-colva",
+    "hours": "https://www.district.in/dining/goa/mesa-dulcina-colva",
+    "contact": "https://www.district.in/dining/goa/mesa-dulcina-colva"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "seamans-nest-assolna",
+  "name": "Seamen's Nest",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "family"
+  ],
+  "area": "cavelossim",
+  "lat": 15.18003,
+  "lng": 73.96328,
+  "tier": 2,
+  "why": "Riverside lunch on the Sal at Assolna's ferry point: fish curry rice with fried seafood chosen from a long menu.",
+  "tips": [
+   "Skip a set thali: take rice and fish curry, then add fried fish such as chonak or pomfret.",
+   "Busy at both lunch and dinner, so expect a short wait.",
+   "One local says Mother's Recipe nearby is better and cheaper."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Seamen%27s%20Nest%2C%20Ferry%20Point%2C%20Tariwaddo%2C%20Assolna%2C%20Goa",
+   "phone": "+917768812342"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/GoaEats/comments/1uyw42q/lunch_hour_shenanigans/",
+     "note": "Named for fish with drinks; a reply prefers a cheaper place nearby."
+    },
+    {
+     "source": "web",
+     "url": "https://www.crispycurry.com/BlogDetails?slug=5_Fish_Thali_Spots_in_Goa_That_I_Keep_Going_Back_To%21",
+     "note": "Food blogger's repeat stop: rice and fish curry by the river, plus seafood from the menu."
+    },
+    {
+     "source": "web",
+     "url": "https://www.outlookindia.com/travel/local-recommendations-for-an-authentic-goan-meal-news-195806",
+     "note": "A local's recommendation for Goan cooking in Assolna."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/824889",
+    "hours": "https://wanderlog.com/place/details/824889",
+    "contact": "https://wanderlog.com/place/details/824889"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "kismoor",
+  "name": "Kismoor Sangolda",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "cocktails",
+   "groups"
+  ],
+  "area": "saligao",
+  "lat": 15.54389,
+  "lng": 73.81238,
+  "locality": "Sangolda",
+  "tier": 2,
+  "why": "Goan cooking with playful cocktails in Sangolda, a handy stop on the road from Panjim to Calangute.",
+  "tips": [
+   "Pair the Goan plates with one of the house cocktails.",
+   "Listing reviewers single out the jackfruit sukka and the butter garlic prawns.",
+   "Not to be confused with the older Kismoor in Panjim."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "1": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "2": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "3": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "4": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "5": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "6": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,400 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Kismoor%20Sangolda%2C%20Chogm%20Road%2C%20Sangolda%2C%20Goa",
+   "phone": "+918888621905",
+   "instagram": "https://www.instagram.com/kismoor/"
+  },
+  "signal": {
+   "score": 4.5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1vysi89/what_are_your_must_eat_at_spots_in_goa_solo/",
+     "note": "Great Goan food with inventive cocktails, on the way to Calangute."
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=-14jj3baizU",
+     "note": "A Goa-based family food channel's October 2026 visit, titled as better than expected."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/11338063346",
+    "hours": "https://www.district.in/dining/goa/kismoor-sangolda-penha-de-franca",
+    "price": "https://www.district.in/dining/goa/kismoor-sangolda-penha-de-franca",
+    "contact": "https://www.district.in/dining/goa/kismoor-sangolda-penha-de-franca"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "backstreet-bites",
+  "name": "Backstreet Bites",
+  "category": "eat",
+  "tags": [
+   "street-food",
+   "goan",
+   "budget"
+  ],
+  "area": "anjuna",
+  "lat": 15.58648,
+  "lng": 73.74152,
+  "approx": true,
+  "tier": 2,
+  "why": "Family-run Anjuna food truck, now with a small eatery beside it, known for chicken cafreal stuffed into Goan poi.",
+  "tips": [
+   "Order the chicken cafreal poi; the omelette poi and the poi burger get named too.",
+   "It stands opposite the Oxford Arcade supermarket on the Anjuna-Vagator road.",
+   "Posts describe it as an evening truck, but no hours are confirmed; check before making the trip."
+  ],
+  "slots": [
+   "dinner"
+  ],
+  "durationMin": 30,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Backstreet%20Bites%2C%20opposite%20Oxford%20Arcade%2C%20Anjuna%2C%20Goa"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1mw5nvd/hi_all_can_someone_please_recommend_me_some_4/",
+     "note": "Its Goan poi burger is called worth trying."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2129093924417589625",
+     "note": "A restaurateur back after four years finds the truck has added a small eatery; still orders the omelette and cafreal poi."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/1180714720"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "chef-peters-kitchen",
+  "name": "Chef Peter's Kitchen",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "hidden-gem",
+   "couples"
+  ],
+  "area": "porvorim",
+  "lat": 15.53216,
+  "lng": 73.80855,
+  "locality": "Pilerne",
+  "tier": 2,
+  "why": "Peter Fernandes cooks old Goan-Portuguese recipes himself in a tiny Pilerne room: cafreal, vindaloo with sannas, serradura.",
+  "tips": [
+   "Ring ahead: one magazine describes it as by appointment, and the room is tiny.",
+   "Ask the chef what to order; beef croquettes and tripe get named beside the cafreal and pork vindaloo.",
+   "The family's home-made masalas, pickles and chutneys are sold here too."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "1": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "2": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "3": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "4": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "5": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "6": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,200 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chef%20Peter%27s%20Kitchen%2C%20Volvaddo%2C%20Pilerne%2C%20Goa",
+   "phone": "+918805145181"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "web",
+     "url": "https://lbb.in/goa/must-visit-restaurants-in-goa",
+     "note": "City guide: home-style Goan-Portuguese food; pork vindaloo and chicken cafreal praised."
+    },
+    {
+     "source": "web",
+     "url": "https://lbb.in/goa/best-restaurants-for-goan-food",
+     "note": "On a Goan-food list for reviving old recipes: cafreal, vindaloo with sannas, serradura."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+     "note": "A tiny by-appointment room where the chef cooks himself: croquettes, pork, tripe."
+    },
+    {
+     "source": "web",
+     "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/goan-food-at-these-outlets-is-as-authentic-as-it-gets",
+     "note": "Local paper on the family's home-made masalas and pickles sold beside the restaurant."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/chef-peters-kitchen-candolim",
+    "hours": "https://www.district.in/dining/goa/chef-peters-kitchen-candolim",
+    "price": "https://www.district.in/dining/goa/chef-peters-kitchen-candolim",
+    "contact": "https://www.district.in/dining/goa/chef-peters-kitchen-candolim"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "la-plage",
+  "name": "La Plage",
+  "category": "eat",
+  "tags": [
+   "beachfront",
+   "sunset-view",
+   "couples",
+   "splurge"
+  ],
+  "area": "ashwem",
+  "lat": 15.64084,
+  "lng": 73.71896,
+  "tier": 2,
+  "why": "French cooking on Ashwem sand, more restaurant than shack, and a calm place for wine at sunset.",
+  "tips": [
+   "Seasonal: one listing had it shut until early December 2026, so confirm it has reopened and book a table.",
+   "Pricey. One Goa thread files it under expensive for what you get, while others like the French food.",
+   "Closed on Wednesdays, per its listing."
+  ],
+  "slots": [
+   "day",
+   "sunset",
+   "dinner"
+  ],
+  "durationMin": 120,
+  "hours": {
+   "0": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ],
+   "1": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ],
+   "2": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ],
+   "3": [],
+   "4": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ],
+   "5": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ],
+   "6": [
+    [
+     "10:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": 3,
+  "priceNote": "About Rs 2,100 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=La%20Plage%2C%20Aswem%20Beach%2C%20Morjim%2C%20Goa",
+   "phone": "+919822121712"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1qm9xzv/caf%C3%A9_suggestions_in_north_goa/",
+     "note": "Liked for French cuisine."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/The_Internet_Said_So/comments/1gq7ohy/goa_restaurants_list/",
+     "note": "On a podcaster's must-visit Goa list, relayed by a fan."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1xgnblr/looking_for_superexpensive_lowquality_eateries_to/",
+     "note": "Named among places called expensive and poor value."
+    },
+    {
+     "source": "web",
+     "url": "https://itsgoa.com/food/best-beach-shacks-in-north-goa",
+     "note": "Local guide: French kitchen on the sand, book ahead; reopening for the season not confirmed in late November."
+    },
+    {
+     "source": "web",
+     "url": "https://unsobered.com/best-bars-in-north-goa-for-sunset-drinks",
+     "note": "Picked as the more refined Ashwem spot for a quiet sunset with wine."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/la-plage-morjim",
+    "hours": "https://www.district.in/dining/goa/la-plage-morjim",
+    "price": "https://www.district.in/dining/goa/la-plage-morjim",
+    "contact": "https://www.district.in/dining/goa/la-plage-morjim"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "ramesh-thali-anjuna",
+  "name": "Ramesh Restaurant",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "seafood",
+   "hidden-gem",
+   "quiet"
+  ],
+  "area": "anjuna",
+  "lat": 15.57336,
+  "lng": 73.74636,
+  "tier": 2,
+  "why": "Thali and fresh fish on the porch of an old Anjuna village home; the hay-smoked mackerel is the dish to plan around.",
+  "tips": [
+   "Phone a day ahead to order the mackerel smoked in hay.",
+   "Fried chonak and prawn curry are the other picks; locals come for the thali.",
+   "Plastic chairs on a porch, and few tourists know it."
+  ],
+  "slots": [
+   "day",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": {
+   "0": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,200 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ramesh%20Restaurant%2C%20Peddem%2C%20Monteiro%20Vaddo%2C%20Anjuna%2C%20Goa",
+   "phone": "+919822583319"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1tnsje9/honest_reviews_of_hype_vs_non_hype_places_in_goa/",
+     "note": "Called the best local thali, barely known among tourists."
+    },
+    {
+     "source": "web",
+     "url": "https://brownpaperbag.in/goa",
+     "note": "City guide: village-home porch, hay-smoked mackerel to order a day ahead, fried chonak and prawn curry."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.district.in/dining/goa/ramesh-restaurant-anjuna",
+    "hours": "https://www.district.in/dining/goa/ramesh-restaurant-anjuna",
+    "price": "https://www.district.in/dining/goa/ramesh-restaurant-anjuna",
+    "contact": "https://www.district.in/dining/goa/ramesh-restaurant-anjuna"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "simrose-agonda",
+  "name": "Simrose",
+  "category": "eat",
+  "tags": [
+   "beachfront",
+   "seafood",
+   "quiet",
+   "couples"
+  ],
+  "area": "agonda",
+  "lat": 15.03616,
+  "lng": 73.98967,
+  "tier": 2,
+  "why": "Palm garden behind the owner's house that opens onto Agonda beach; calm, fair value, pasta beside fish curry rice.",
+  "tips": [
+   "Fried pomfret, fish curry rice, or the pasta, which it says it was first to serve in Agonda.",
+   "It has coco huts if you want to sleep on the beach.",
+   "A late-November guide had not confirmed it open for 2026-27; call before going."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "sunset",
+   "dinner"
+  ],
+  "durationMin": 90,
+  "hours": {
+   "0": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "1": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "2": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "3": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "4": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "5": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "6": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,300 for two, per its District listing.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Simrose%2C%20Agonda%20Beach%20Road%2C%20Agonda%2C%20Goa",
+   "phone": "+918168350798"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1np7ecy/staying_in_agonda_beach_for_3_days_need/",
+     "note": "Two visitors: beachfront, peaceful restaurant and lounge, good value."
+    },
+    {
+     "source": "web",
+     "url": "https://itsgoa.com/food/best-beach-shacks-in-south-goa",
+     "note": "Local guide: palm garden opening onto the beach, coco huts, pasta and fried pomfret."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/13867386906",
+    "hours": "https://www.district.in/dining/goa/simrose-palolem",
+    "price": "https://www.district.in/dining/goa/simrose-palolem",
+    "contact": "https://www.district.in/dining/goa/simrose-palolem"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "vida-by-tatos",
+  "name": "VIDA By Tato's",
+  "category": "eat",
+  "tags": [
+   "goan",
+   "cocktails",
+   "breakfast",
+   "family"
+  ],
+  "area": "margao",
+  "lat": 15.28683,
+  "lng": 73.97871,
+  "tier": 2,
+  "why": "Margao offshoot of the Tato's cafes, with Goan plates and cocktails from breakfast through to late evening.",
+  "tips": [
+   "Local dishes to try: prawns dangar, phodi and bhareli keli.",
+   "Reviews are mixed: it carried the lowest user rating on one South Goa list.",
+   "One diner likes the butter chicken, which is on the sweeter side."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "dinner"
+  ],
+  "durationMin": 75,
+  "hours": {
+   "0": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "1": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "2": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "3": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "4": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "5": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "6": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ]
+  },
+  "price": 2,
+  "priceNote": "About Rs 1,500 for two, per a city guide.",
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=VIDA%20By%20Tato%27s%2C%20near%20Bolshe%20Circle%2C%20Borda%2C%20Margao%2C%20Goa",
+   "phone": "+919307402992",
+   "instagram": "https://www.instagram.com/vida_goa/"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/GoaEats/comments/1vlgiaz/hey_mates_what_are_the_best_places_and_dishes_in/",
+     "note": "Liked for a butter chicken on the sweeter side."
+    },
+    {
+     "source": "web",
+     "url": "https://lbb.in/goa/best-restaurants-south-goa",
+     "note": "City guide: cafe-brand offshoot with cocktails and local dishes, but the lowest user rating on its list."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://lbb.in/places/VIDA-By-Tatos-margao-105559/",
+    "hours": "https://lbb.in/goa/best-restaurants-south-goa",
+    "price": "https://lbb.in/goa/best-restaurants-south-goa",
+    "contact": "https://lbb.in/places/VIDA-By-Tatos-margao-105559/"
+   },
+   "unconfirmed": []
+  }
+ }
+]

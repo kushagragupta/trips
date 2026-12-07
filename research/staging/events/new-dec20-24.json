@@ -1,0 +1,547 @@
+[
+  {
+    "id": "museum-of-goa-mog-sundays-borges-1220",
+    "title": "MOG Sundays: Peter F. Borges on Goa's Kathkari community",
+    "type": "other",
+    "placeId": "museum-of-goa",
+    "venueName": "Museum of Goa",
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "start": "2026-12-20T11:30:00+05:30",
+    "lineup": [
+      "Peter F. Borges"
+    ],
+    "price": "Free entry, RSVP required",
+    "sourceUrl": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Free Sunday talk at the museum by a social worker on the Kathkari tribal families settled in Goa; register by WhatsApp first.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/",
+        "price": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "for-the-record-quiet-constellation-1220",
+    "title": "Quiet Constellation art showcase (final day)",
+    "type": "other",
+    "placeId": "for-the-record",
+    "venueName": "For The Record Vinyl Bar",
+    "area": "panjim",
+    "lat": 15.49048,
+    "lng": 73.8298,
+    "start": "2026-12-20T11:00:00+05:30",
+    "end": "2026-12-21T00:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/quietartmovement/reel/DghEXzTovkI/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Last day to see work by 71 artists hung inside the Fontainhas vinyl bar, open from 11am to midnight with pieces for sale.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/quietartmovement/reel/DghEXzTovkI/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "ahilya-a-quiet-wave-walkthrough-1220",
+    "title": "A Quiet Wave: guided exhibition walkthrough (final day)",
+    "type": "other",
+    "venueName": "Ahilya by the Sea, Nerul",
+    "area": "nerul",
+    "lat": 15.49919,
+    "lng": 73.79396,
+    "start": "2026-12-20T17:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 550",
+    "ticketUrl": "https://www.district.in/events/a-quiet-wave-guided-exhibition-walkthrough-at-ahilya-by-the-sea-dec13-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/a-quiet-wave-guided-exhibition-walkthrough-at-ahilya-by-the-sea-dec13-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Closing guided walk through a Quiet Art Movement show in a Nerul seafront house, with live painting and a sundowner after.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/events/a-quiet-wave-guided-exhibition-walkthrough-at-ahilya-by-the-sea-dec13-2026-buy-tickets",
+        "dates": "https://www.district.in/events/a-quiet-wave-guided-exhibition-walkthrough-at-ahilya-by-the-sea-dec13-2026-buy-tickets",
+        "price": "https://www.district.in/events/a-quiet-wave-guided-exhibition-walkthrough-at-ahilya-by-the-sea-dec13-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "panjim-market-hakchang-polang-1220",
+    "title": "Hakchang-Polang: contemporary dance at Serendipity Arts Festival",
+    "type": "other",
+    "placeId": "panjim-municipal-market",
+    "venueName": "Panjim Market",
+    "area": "panjim",
+    "lat": 15.49953,
+    "lng": 73.8224,
+    "start": "2026-12-20T16:00:00+05:30",
+    "end": "2026-12-20T17:00:00+05:30",
+    "lineup": [
+      "Surjit Nongmeikapam",
+      "Maitreyee Joshi",
+      "Ringwon T Ngahor",
+      "Chabungbam Babina",
+      "Heisnam Shantanu"
+    ],
+    "sourceUrl": "https://www.instagram.com/serendipityartsfestival/p/DgpR3CRkhEW/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "An hour of Manipuri-rooted contemporary dance about the body and the bamboo basket, staged inside Panjim Market on the festival's last day.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/serendipityartsfestival/p/DgpR3CRkhEW/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "serendipity-baawra-swanand-kirkire-1220",
+    "title": "Baawra: Swanand Kirkire live (Serendipity closing night)",
+    "type": "gig",
+    "venueName": "The Arena at Nagalli Hills Ground, Dona Paula",
+    "area": "dona-paula",
+    "lat": 15.458,
+    "lng": 73.804,
+    "approx": true,
+    "start": "2026-12-20T19:30:00+05:30",
+    "end": "2026-12-20T21:00:00+05:30",
+    "lineup": [
+      "Swanand Kirkire"
+    ],
+    "price": "From Rs 99 (pay what you feel)",
+    "ticketUrl": "https://www.serendipityartsfestival.com/programmes/baawra-live-goa",
+    "sourceUrl": "https://www.serendipityartsfestival.com/programmes/baawra-live-goa",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Lyricist and singer Swanand Kirkire plays his film songs and originals with a band to close the Serendipity Arts Festival.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.serendipityartsfestival.com/programmes/baawra-live-goa",
+        "price": "https://www.serendipityartsfestival.com/programmes/baawra-live-goa"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "juna-rainbow-disco-club-1220",
+    "title": "Don't Forget To Go Home x Rainbow Disco Club (day 3)",
+    "type": "party",
+    "placeId": "juna",
+    "venueName": "JUNA",
+    "area": "anjuna",
+    "lat": 15.579827,
+    "lng": 73.75293,
+    "start": "2026-12-20T20:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,000 to 3,000",
+    "ticketUrl": "https://www.skillboxes.com/events/don-t-forget-to-go-home-x-rainbow-disco-club-sbqmtczs",
+    "sourceUrl": "https://www.skillboxes.com/events/don-t-forget-to-go-home-x-rainbow-disco-club-sbqmtczs",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Final day of a Goa collective's three-day meet-up with Japan's Rainbow Disco Club at JUNA, Anjuna; a small, picked line-up.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/don-t-forget-to-go-home-x-rainbow-disco-club-sbqmtczs",
+        "price": "https://www.skillboxes.com/events/don-t-forget-to-go-home-x-rainbow-disco-club-sbqmtczs"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "radisson-navinova-kids-christmas-party-1220",
+    "title": "Navinova Kids Christmas Party",
+    "type": "other",
+    "venueName": "Upper Deck, Radisson Blu Resort Goa Cavelossim Beach",
+    "area": "cavelossim",
+    "lat": 15.1761,
+    "lng": 73.9467,
+    "start": "2026-12-20T15:30:00+05:30",
+    "lineup": [],
+    "price": "From Rs 1,200; ticket needed from age 4",
+    "ticketUrl": "https://www.district.in/events/navinova-kids-christmas-party-dec20-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/navinova-kids-christmas-party-dec20-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Children's Christmas afternoon at a Cavelossim resort: magic show, Zumba, bouncy castle, pool time and Santa arriving on a Harley.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/events/navinova-kids-christmas-party-dec20-2026-buy-tickets",
+        "dates": "https://www.district.in/events/navinova-kids-christmas-party-dec20-2026-buy-tickets",
+        "price": "https://www.district.in/events/navinova-kids-christmas-party-dec20-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "lvc-ashwyn-singh-imperfect-ally-1220",
+    "title": "Ashwyn Singh: The Imperfect Ally (stand-up)",
+    "type": "gig",
+    "venueName": "LVC Room, Caculo Mall, Panjim",
+    "area": "panjim",
+    "lat": 15.48646,
+    "lng": 73.81792,
+    "start": "2026-12-20T18:00:00+05:30",
+    "end": "2026-12-20T19:30:00+05:30",
+    "lineup": [
+      "Ashwyn Singh"
+    ],
+    "ticketUrl": "https://allevents.in/panaji/ashwyn-singh-the-imperfect-ally-tour/3900030880884503",
+    "sourceUrl": "https://allevents.in/panaji/ashwyn-singh-the-imperfect-ally-tour/3900030880884503",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Ninety minutes of English stand-up on allyship, family and friendship in a fifth-floor room at Caculo Mall, Panjim; ages 16 and up.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1323667004",
+        "dates": "https://allevents.in/panaji/ashwyn-singh-the-imperfect-ally-tour/3900030880884503"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "colectiva-xmas-makers-market-1220",
+    "title": "X'mas Makers Market at Colectiva",
+    "type": "market",
+    "venueName": "Colectiva, Pilerne",
+    "area": "nerul",
+    "lat": 15.5191,
+    "lng": 73.80235,
+    "approx": true,
+    "start": "2026-12-20T16:00:00+05:30",
+    "end": "2026-12-20T20:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 300, of which Rs 280 comes back as a food voucher; children free",
+    "sourceUrl": "https://itsgoa.com/whats-on/xmas-makers-market-colectiva-pilerne-2026",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "One-evening family Christmas market in Pilerne with makers' stalls, street food and a tombola; known from a listing page only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "price": "https://itsgoa.com/whats-on/xmas-makers-market-colectiva-pilerne-2026"
+      },
+      "unconfirmed": [
+        "dates",
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "umiya-mercado-christmas-market-1220",
+    "title": "The Christmas Market at Umiya Mercado (final day)",
+    "type": "market",
+    "venueName": "Umiya Mercado, Benaulim",
+    "area": "benaulim",
+    "lat": 15.26,
+    "lng": 73.928,
+    "approx": true,
+    "start": "2026-12-20T10:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/christmas-market-umiya-mercado-benaulim-12-18/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Last of three days of a festive market in Benaulim, South Goa; hours are not published and the date comes from a guide page.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "location",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "titos-jungle-nights-1221",
+    "title": "Jungle Nights at Tito's",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-21T18:00:00+05:30",
+    "end": "2026-12-22T03:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/DgokwPBBltQ/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Tito's new tropical-themed Monday night on Baga's club lane; the club says it runs every Monday from 6pm, this date is not listed yet.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "hours": "https://titosgoa.com/events"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soul-travelling-kunswar-ani-kantar-1221",
+    "title": "Kunswar ani Kantar: Christmas sweet-making in a Goan home",
+    "type": "other",
+    "venueName": "Sunanda Cafe, Fatorda (meeting point)",
+    "area": "margao",
+    "lat": 15.29118,
+    "lng": 73.96407,
+    "start": "2026-12-21T15:30:00+05:30",
+    "end": "2026-12-21T18:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,799 plus 18% GST",
+    "ticketUrl": "https://www.soultravelling.in/service-page/kunswar-ani-kantar-christmas-sweet-making",
+    "sourceUrl": "https://www.soultravelling.in/12-days-of-christmas",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Bake a Christmas cake, shape kulkuls and dress the crib in a family home near Margao; the group meets at a Fatorda cafe at 3.30pm.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4569290996",
+        "dates": "https://www.soultravelling.in/12-days-of-christmas",
+        "price": "https://www.soultravelling.in/12-days-of-christmas"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "fatorda-fc-goa-mohun-bagan-1222",
+    "title": "FC Goa vs Mohun Bagan Super Giant (Indian Super League)",
+    "type": "other",
+    "venueName": "Pandit Jawaharlal Nehru Stadium, Fatorda",
+    "area": "margao",
+    "lat": 15.28976,
+    "lng": 73.96235,
+    "start": "2026-12-22T19:30:00+05:30",
+    "lineup": [
+      "FC Goa",
+      "Mohun Bagan Super Giant"
+    ],
+    "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "FC Goa's home league game against the Kolkata giants at Fatorda, kick-off 7.30pm; usually one of the louder nights at the stadium.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/438250747",
+        "dates": "https://www.indiansuperleague.com/schedule-fixtures"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soul-travelling-saligao-passoi-1222",
+    "title": "Saligao Passoi: village walk to a Christmas flea market",
+    "type": "other",
+    "venueName": "Mae de Deus Church, Saligao (meeting point)",
+    "area": "saligao",
+    "lat": 15.54706,
+    "lng": 73.78515,
+    "start": "2026-12-22T16:00:00+05:30",
+    "end": "2026-12-22T18:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 999 plus 18% GST",
+    "ticketUrl": "https://www.soultravelling.in/service-page/the-saligao-goa-village-experience",
+    "sourceUrl": "https://www.soultravelling.in/12-days-of-christmas",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Easy 3.6 km guided walk from Saligao's neo-Gothic church through coconut lanes and old houses, ending at a Christmas flea market.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.soultravelling.in/service-page/the-saligao-goa-village-experience",
+        "dates": "https://www.soultravelling.in/12-days-of-christmas",
+        "price": "https://www.soultravelling.in/12-days-of-christmas"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soul-travelling-santas-secret-food-trail-1223",
+    "title": "Santa's Secret Food Trail in Panjim",
+    "type": "other",
+    "placeId": "soul-travelling",
+    "venueName": "Mo's Cafe, Fontainhas, Panjim (meeting point)",
+    "area": "panjim",
+    "lat": 15.49947,
+    "lng": 73.82873,
+    "start": "2026-12-23T15:00:00+05:30",
+    "end": "2026-12-23T18:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,250 plus 18% GST",
+    "ticketUrl": "https://www.soultravelling.in/service-page/santas-secret-food-trail-in-north-goa",
+    "sourceUrl": "https://www.soultravelling.in/12-days-of-christmas",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Guided eating walk through Fontainhas and Panjim: Christmas punch, gelato, dodol and kulkuls, with cookie decorating on the way.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.soultravelling.in/service-page/santas-secret-food-trail-in-north-goa",
+        "dates": "https://www.soultravelling.in/12-days-of-christmas",
+        "price": "https://www.soultravelling.in/12-days-of-christmas"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "genesea-goonjh-festival-1223",
+    "title": "Goonjh Festival (opening night)",
+    "type": "festival",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.6163,
+    "lng": 73.7555,
+    "approx": true,
+    "start": "2026-12-23T21:00:00+05:30",
+    "end": "2026-12-24T02:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://allevents.in/goa/goonjh-festival-goa-at-genesea-by-thalassa/3900031230642431",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "First night of a 12-night run of live music at Thalassa's Siolim venue, billed to 3 January with 20-plus acts; listing page only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://allevents.in/goa/goonjh-festival-goa-at-genesea-by-thalassa/3900031230642431"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "baga-christmas-beach-picnic-1224",
+    "title": "Christmas Beach Picnic",
+    "type": "other",
+    "venueName": "Baga Ground, Calangute-Baga Road",
+    "area": "baga",
+    "lat": 15.556,
+    "lng": 73.756,
+    "approx": true,
+    "start": "2026-12-24T17:00:00+05:30",
+    "end": "2026-12-24T20:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://allevents.in/goa/christmas-beach-picnic/3900031227256145",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Three-hour Christmas Eve social by the beach at Baga with an art activity, games and music; organiser unnamed, listing page only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://allevents.in/goa/christmas-beach-picnic/3900031227256145"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "holy-spirit-margao-christmas-eve-mass-1224",
+    "title": "Christmas Eve mass, Holy Spirit Church",
+    "type": "religious",
+    "venueName": "Holy Spirit Church, Margao",
+    "area": "margao",
+    "lat": 15.28167,
+    "lng": 73.95921,
+    "start": "2026-12-24T23:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://itsgoa.com/whats-on/christmas-eve-midnight-mass-holy-spirit-margao-2026",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Margao's main Christmas night service at the baroque church on the old square; the parish has not published this year's time.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/323211948"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "anjuna-flea-market-wednesday-1223",
+    "title": "Anjuna Wednesday Flea Market",
+    "type": "market",
+    "placeId": "anjuna-flea-market",
+    "venueName": "Anjuna Flea Market",
+    "area": "anjuna",
+    "lat": 15.57639,
+    "lng": 73.74398,
+    "start": "2026-12-23T09:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://itsgoa.com/whats-on/anjuna-wednesday-flea-market",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "The Wednesday before Christmas at Goa's oldest flea market behind Anjuna beach; free to walk in, busiest from mid-afternoon to sunset.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "hours": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "twice-in-nature-arambol-bazaar-1223",
+    "title": "Arambol Bazaar at Twice in Nature",
+    "type": "market",
+    "placeId": "twice-in-nature",
+    "venueName": "Twice in Nature",
+    "area": "arambol",
+    "lat": 15.69365,
+    "lng": 73.70461,
+    "start": "2026-12-23T18:00:00+05:30",
+    "end": "2026-12-24T00:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://itsgoa.com/whats-on/arambol-bazaar-twice-in-nature-wednesdays",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Wednesday night market in an Arambol bar garden with food stalls, crafts and DJs; the date comes from a listing, not the organiser.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  }
+]

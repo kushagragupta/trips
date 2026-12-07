@@ -1,0 +1,240 @@
+[
+  {
+    "id": "nines-countdown-to-2027-1231",
+    "title": "Countdown to 2027 at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T05:00:00+05:30",
+    "lineup": [
+      "Rohan Mukati",
+      "Nitish Wadhwa"
+    ],
+    "price": "From Rs 2,000",
+    "ticketUrl": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Indoor club New Year at The Nines on Ozran Beach Road with DJs Rohan Mukati and Nitish Wadhwa, 9pm to 5am.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gox-new-year-boat-party-1231",
+    "title": "GOX New Year Boat Party",
+    "type": "party",
+    "venueName": "Boat boarding at Gewadewada Road, Morjim",
+    "area": "morjim",
+    "lat": 15.6359,
+    "lng": 73.7228,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://allevents.in/goa/gox-new-year-boat-party/3900031195295440",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Four-hour river boat party from Morjim over midnight, adults only; a listing with no organiser named and no tickets on sale yet.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://allevents.in/goa/gox-new-year-boat-party/3900031195295440"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "rrov-innellea-nye-1231",
+    "title": "Innellea: New Year's Eve at RROV",
+    "type": "party",
+    "venueName": "RROV, Vagator",
+    "area": "vagator",
+    "lat": 15.59519,
+    "lng": 73.73631,
+    "start": "2026-12-31T20:00:00+05:30",
+    "lineup": [
+      "Innellea"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6ab6866f9484ef30cba0da1b",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "German melodic techno producer Innellea billed for New Year at RROV; one listing only, no ticket link or price yet.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/rrov"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "tikitii-new-years-eve-1231",
+    "title": "New Year's Eve countdown at Tikitii",
+    "type": "party",
+    "venueName": "Tikitii, Morjim",
+    "area": "morjim",
+    "lat": 15.63479,
+    "lng": 73.72181,
+    "start": "2026-12-31T20:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/tikitii.goa/reel/DgmG0wHBYIp/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Morjim restaurant-bar closes its December calendar with a New Year countdown night; hours, acts and entry not announced.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11979022969",
+        "dates": "https://www.instagram.com/tikitii.goa/reel/DgmG0wHBYIp/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salud-fenix-new-year-1231",
+    "title": "FENIX New Year 2027 (day 2)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.59184,
+    "lng": 73.73493,
+    "start": "2026-12-31T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day 2 of a new four-day festival at Salud, 30 December to 2 January; acts and hours not out, passes via Swiggy Scenes.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud",
+        "dates": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salud-fenix-new-year-0101",
+    "title": "FENIX New Year 2027 (day 3)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.59184,
+    "lng": 73.73493,
+    "start": "2027-01-01T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day 3 of a new four-day festival at Salud, 30 December to 2 January; acts and hours not out, passes via Swiggy Scenes.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud",
+        "dates": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salud-fenix-new-year-0102",
+    "title": "FENIX New Year 2027 (day 4)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.59184,
+    "lng": 73.73493,
+    "start": "2027-01-02T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day 4 of a new four-day festival at Salud, 30 December to 2 January; acts and hours not out, passes via Swiggy Scenes.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud",
+        "dates": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "9bar-noise-control-0101",
+    "title": "Noise Control x 9Bar",
+    "type": "party",
+    "venueName": "9Bar Noise, Vagator",
+    "area": "vagator",
+    "lat": 15.59685,
+    "lng": 73.73485,
+    "start": "2027-01-01T22:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://ravist.in/goa/event/6aa19f8df581d12164a7eb31",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Progressive and melodic house night opening a five-day Noise Control run at 9Bar on Ozran Beach Road; one listing only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2349835664"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dpedro-dark-awakening-0102",
+    "title": "Dark Awakening 2.0",
+    "type": "party",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.67356,
+    "lng": 73.75531,
+    "start": "2027-01-02T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://ravist.in/goa/event/6acd2c7562fc772aa241dcf1",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Two-night dark psytrance gathering listed for DPedro; listings disagree on the hour and one ticket page says 15 January.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/dpedro"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  }
+]

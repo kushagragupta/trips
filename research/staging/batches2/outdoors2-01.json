@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "cabo-de-rama-kayaking",
+  "name": "Kayaking at Cabo de Rama",
+  "category": "adventure",
+  "tags": [
+   "kayak",
+   "nature",
+   "quiet"
+  ],
+  "area": "cabo-de-rama",
+  "lat": 15.10439,
+  "lng": 73.92523,
+  "approx": true,
+  "meetAt": "Cabo de Rama Beach",
+  "tier": 1,
+  "why": "Backwater paddle at Cabo de Rama that South Goa regulars pick over Cola's lagoon for being prettier, calmer and far less crowded.",
+  "tips": [
+   "Go early in the day, before the crowd arrives; that is the advice given for mid-December.",
+   "No operator page could be found, so ask at the beach, and agree the price and the time before you set off.",
+   "Pairs well with the fort and the clifftop sunset a few minutes away."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Cabo%20de%20Rama%20Beach%2C%20Canacona%2C%20Goa"
+  },
+  "signal": {
+   "score": 7,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
+     "note": "Chosen over Cola, which the commenter found commercial and packed; this one was pretty and calm."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+     "note": "A local names the Cabo de Rama backwaters as one of two best paddles in the south."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/india_tourism/comments/1wldj1z/experienced_goa_travellers_your_best_underrated/",
+     "note": "One of three underrated things a repeat visitor lists."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1plt8nd/pre_hello_goa_touch_down_at_0700hrs_dabolim_tips/",
+     "note": "Tip for a December arrival: get there early, before the crowd."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/314569393"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "devas-kayak-palolem",
+  "name": "Devas Kayak",
+  "category": "adventure",
+  "tags": [
+   "kayak",
+   "beachfront",
+   "solo",
+   "groups"
+  ],
+  "area": "palolem",
+  "lat": 15.00931,
+  "lng": 74.02423,
+  "approx": true,
+  "meetAt": "Palolem Beach",
+  "tier": 1,
+  "why": "A Palolem kayak man travellers name and trust: patient with nervous first-timers and ready with boats for a 6am sunrise paddle.",
+  "tips": [
+   "Look for Deva toward the chapel end of Palolem beach; the pin is the beach, not his stand.",
+   "Go at first light: one group took singles and a double out at 6am and watched the sun come up from the water.",
+   "The far side of the island is windier with bigger waves, so stay in the bay unless you are confident."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "sunset"
+  ],
+  "durationMin": 60,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Devas%20Kayak%2C%20Palolem%20Beach%2C%20Canacona%2C%20Goa"
+  },
+  "signal": {
+   "score": 7,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
+     "note": "A commenter points to this vendor near the chapel as one they have used and rely on."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y7vaif/day_2_in_south_goa_kayaking_cabo_de_rama_the_best/",
+     "note": "A solo traveller afraid of water went out with Deva and ended up enjoying it most of all that morning."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y9fb1q/day_4_in_goa_chasing_the_sunrise_in_the_middle_of/",
+     "note": "Same traveller came back with four hostel friends for a dawn paddle."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/relation/8111859"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "arambol-sweet-water-lake-hike",
+  "name": "Arambol Sweet Water Lake hike",
+  "category": "adventure",
+  "tags": [
+   "trek",
+   "nature",
+   "sunset-view",
+   "hidden-gem"
+  ],
+  "area": "arambol",
+  "lat": 15.6978,
+  "lng": 73.69825,
+  "tier": 2,
+  "why": "Short walk over the rocks north of Arambol beach to a freshwater lake in a coconut grove, with a cliff above it for the view.",
+  "tips": [
+   "Facing the sea at Arambol, take the trail on the right; the lake is past the rocky headland.",
+   "Climb the cliff on the lake's north side early, around 6 to 7am, or go up for sunset.",
+   "Opinions on the lake itself are mixed, with one 2026 reply saying it is not worth it; go for the walk and carry your litter out."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "sunset"
+  ],
+  "durationMin": 120,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Arambol%20Sweet%20Water%20Lake%2C%20Arambol%2C%20Goa"
+  },
+  "signal": {
+   "score": 6,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1he01oe/things_to_do_in_around_arambol/",
+     "note": "Offered as a short hike from the beach, plus a climb to the cliff top for sunset; a later reply was unimpressed."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1x1evfu/itermary_and_travel_arrangements_to_goa_in/",
+     "note": "Advice to be on the cliff north of the lake by 6 or 7am."
+    },
+    {
+     "source": "web",
+     "url": "https://brownpaperbag.in/goa",
+     "note": "Rock walk from the beach to a grove with the lake and a clay spring; picnic spot, take rubbish home."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2121477701123113118",
+     "note": "Two replies: one names the lake, the other gives the right-hand trail from Arambol beach."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/199310303"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "mandovi-river-cruises",
+  "name": "Mandovi River cruises",
+  "category": "daytrip",
+  "tags": [
+   "boat",
+   "sunset-view",
+   "tourist-classic",
+   "groups",
+   "crowded"
+  ],
+  "area": "panjim",
+  "lat": 15.49992,
+  "lng": 73.83659,
+  "meetAt": "Santa Monica Jetty, Panaji",
+  "tier": 2,
+  "why": "Evening boats from Panjim's Santa Monica jetty down the Mandovi at sunset; choose the boat with care, as they differ a lot.",
+  "tips": [
+   "The big, heavily advertised boats are loud and packed, and one October 2026 visitor felt cheated; a small yacht of under 30 people went down better.",
+   "Travellers quote roughly Rs 1,200 to 2,500 a head; confirm the price and what it covers at the jetty counter before paying.",
+   "Aim for the sailing around 6pm for the sunset; weekend queues can be long."
+  ],
+  "slots": [
+   "sunset"
+  ],
+  "durationMin": 90,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Santa%20Monica%20Boat%20Jetty%2C%20Panaji%2C%20Goa"
+  },
+  "signal": {
+   "score": 6,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1wy6j2x/cruise_scam/",
+     "note": "One visitor felt ripped off on a crowded party boat; another liked an evening on a small yacht."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y9ji22/goa_budget_estimate/",
+     "note": "December budget thread puts a river cruise well below the cost of hiring a private yacht."
+    },
+    {
+     "source": "instagram",
+     "url": "https://www.instagram.com/diaries.trip/reel/DglvS3_Bx_I/",
+     "note": "A travel page's December list includes a Mandovi sunset cruise, with no operator named."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/relation/18159872"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "the-goan-friend",
+  "name": "The Goan Friend",
+  "category": "adventure",
+  "tags": [
+   "trek",
+   "waterfall",
+   "nature",
+   "groups"
+  ],
+  "area": "mapusa",
+  "lat": 15.60252,
+  "lng": 73.82741,
+  "approx": true,
+  "locality": "Peddem, Mapusa",
+  "tier": 2,
+  "why": "Small-group forest days in Goa's eastern hills: a waterfall trek with a village breakfast, cliff jumping into a lagoon, forest swims.",
+  "tips": [
+   "Booked on WhatsApp only; the start point is sent when you book. The pin is the office area in Mapusa, not a trailhead.",
+   "Expect slippery stretches and stream wading on the waterfall trek; wear shoes that grip.",
+   "Schedules change with the season, so ask which trails are running in late December."
+  ],
+  "slots": [
+   "day"
+  ],
+  "durationMin": 480,
+  "hours": null,
+  "price": 3,
+  "priceNote": "Its site lists the forest swim from Rs 1,800 and the cliff jumping trail from Rs 1,900 a person; waterfall camping is from Rs 3,000.",
+  "bookAhead": true,
+  "bookAheadNote": "Every outing is by prior booking on WhatsApp; there are no walk-ins.",
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Goan%20Friend%2C%20Peddem%2C%20Mapusa%2C%20Goa",
+   "whatsapp": "919637865396",
+   "phone": "+919637865396",
+   "website": "https://www.thegoanfriend.com",
+   "instagram": "https://instagram.com/thegoanfriend"
+  },
+  "signal": {
+   "score": 6,
+   "mentions": [
+    {
+     "source": "list",
+     "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+     "note": "Time Out pick: a moderate forest trek to a hidden waterfall, with breakfast in a village and a wood-fired lunch."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1iguemt/whats_the_best_way_to_enjoy_water_sports_in_goa/",
+     "note": "A traveller booked its trek with cliff jumping into a lagoon instead of beach water sports."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/1153314361",
+    "price": "https://thegoanfriend.com/",
+    "contact": "https://www.thegoanfriend.com/contactus"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "vagator-cliff-sunset-point",
+  "name": "Vagator Beach Sunset Point",
+  "category": "beach",
+  "tags": [
+   "sunset-view",
+   "crowded",
+   "tourist-classic"
+  ],
+  "area": "vagator",
+  "lat": 15.60109,
+  "lng": 73.73367,
+  "tier": 2,
+  "why": "Red laterite clifftop above Vagator beach with a wide-open view west over the sea, the usual answer for a North Goa sunset.",
+  "tips": [
+   "Be there by 5.30pm; it is packed at sunset and at weekends.",
+   "The path and steps down to the sand are steep and hard going for anyone unsteady on their feet.",
+   "Parking can mean a short walk, and reviewers mention some litter."
+  ],
+  "slots": [
+   "sunset"
+  ],
+  "durationMin": 60,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%20Sunset%20Point%2C%20Vagator%2C%20Goa"
+  },
+  "signal": {
+   "score": 5.5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y7rrx8/working_out_of_goa_for_a_month_or_more_need/",
+     "note": "Given as the best sunset view, from 5.30pm on, to a woman planning a month's stay."
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=_K9cx0W7ML0",
+     "note": "September 2026 Hindi vlog built around the cliff; known from the title only."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+     "note": "Review digest: sweeping sunset from the red cliffs, crowded at peak time, steep way down."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "agonda-rock-sunset-point",
+  "name": "Agonda Rock Sunset Point",
+  "category": "beach",
+  "tags": [
+   "sunset-view",
+   "quiet",
+   "hidden-gem",
+   "nature"
+  ],
+  "area": "agonda",
+  "lat": 15.02854,
+  "lng": 73.98689,
+  "tier": 2,
+  "why": "A short scramble past the fishing boats at the south end of Agonda beach to bare rocks over the sea, often with nobody else there.",
+  "tips": [
+   "Go and come back at low tide, not alone, and be off the rocks before dark.",
+   "The path starts behind the fishing boats at the end of the beach.",
+   "Watch the water for dolphins, and keep it as quiet and clean as you found it; locals ask for that."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 75,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Agonda%20Rock%20Sunset%20Point%2C%20Agonda%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1u94xjs/your_fav_place_in_goa_zero_crowd_pure_magic/",
+     "note": "Named under a crowd-free photo; a recent visitor had it to themselves, and locals asked people to stop advertising such spots."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+     "note": "Review digest: easy rock hike, calmer than Palolem; advice to mind the tide and not go alone or at night."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2111070304298733938",
+     "note": "A repeat visitor's favourite beach, with a pointer to the small trek at its end where dolphins show up."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "baga-kayaks",
+  "name": "Baga Beach Kayaking",
+  "category": "adventure",
+  "tags": [
+   "kayak",
+   "nature",
+   "sunset-view",
+   "family"
+  ],
+  "area": "baga",
+  "lat": 15.558355,
+  "lng": 73.755157,
+  "tier": 2,
+  "why": "Guided paddles from Baga's sunset point into the creek and its mangroves, a quiet hour away from the beach crowd.",
+  "tips": [
+   "Go late in the afternoon; its listing warns that before 3pm the heat is hard work.",
+   "First-timers find an hour of paddling tiring, so start with a short session.",
+   "No prices are published; ask on WhatsApp and settle the rate first."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 75,
+  "hours": {
+   "0": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "1": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "2": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "3": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "4": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "5": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "6": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Baga%20Beach%20Kayaking%2C%20Sunset%20Point%2C%20Baga%2C%20Goa",
+   "phone": "+918530701026",
+   "whatsapp": "918530701026",
+   "website": "https://bagabeachkayaking.com/",
+   "instagram": "https://www.instagram.com/baga_beach_kayaking/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/hyderabad/comments/1r1odv1/help_needed_planning_a_trip_to_goa/",
+     "note": "Kayaking at Baga's sunset point is on a short list of things to do for a solo week."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/6292082",
+    "hours": "https://wanderlog.com/place/details/6292082",
+    "contact": "https://bagabeachkayaking.com/"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "bambolim-beach",
+  "name": "Bambolim Beach",
+  "category": "beach",
+  "tags": [
+   "quiet",
+   "sunset-view",
+   "family"
+  ],
+  "area": "dona-paula",
+  "lat": 15.44985,
+  "lng": 73.85186,
+  "locality": "Bambolim",
+  "tier": 2,
+  "why": "Palm-backed beach at Bambolim, south of Panjim, used mainly by locals: calm water, easy parking and a quiet sunset.",
+  "tips": [
+   "Open-water swimmers gather here around 7am at weekends; turn up then to join a group.",
+   "Do not count on shacks being open; bring water and a snack.",
+   "One reviewer met drinking groups and a cold welcome in the evening; mornings are the calmer bet."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "sunset"
+  ],
+  "durationMin": 90,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bambolim%20Beach%2C%20Bambolim%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1ye0bkl/is_anyone_interested_in_open_water_swim_in_goa/",
+     "note": "Locals tell a swimmer to come at 7am on a weekend to find swim groups; one had swum here happily."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+     "note": "Review digest: restful, family-friendly sunset beach with parking; one complaint about drinkers and unfriendliness."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/list/geoCategory/1585148/best-unexplored-beaches-in-goa",
+     "note": "Review digest: mostly locals, palms, banana-boat rides; one visitor found every shack shut."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/295971196"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "sahasea",
+  "name": "Sahasea",
+  "category": "adventure",
+  "tags": [
+   "kayak",
+   "dolphin",
+   "nature",
+   "family",
+   "quiet"
+  ],
+  "area": "bogmalo",
+  "lat": 15.3696,
+  "lng": 73.86198,
+  "approx": true,
+  "meetAt": "Hollant Beach",
+  "locality": "Hollant",
+  "tier": 2,
+  "why": "Guided sea kayaking and paddleboarding off sheltered Hollant beach at sunrise, with patient instructors and dolphins often about.",
+  "tips": [
+   "Sessions run at fixed times, mostly from 6 to 8am and again from 5pm; the one-hour paddle goes at 6.30am and 5pm.",
+   "The Sunny Side Up session from 6am ends with breakfast on the beach.",
+   "Children from four can go, in a double kayak with an adult; buoyancy aids are compulsory."
+  ],
+  "slots": [
+   "breakfast",
+   "sunset"
+  ],
+  "durationMin": 90,
+  "hours": null,
+  "price": 2,
+  "priceNote": "On its site: Rs 700 for 30 minutes, Rs 1,200 for an hour, Rs 1,800 for two hours, and Rs 2,500 with breakfast, per person with taxes.",
+  "bookAhead": true,
+  "bookAheadNote": "A slot is held only once it is paid in full in advance, arranged on WhatsApp.",
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sahasea%2C%20Hollant%20Beach%2C%20Goa",
+   "phone": "+917028837574",
+   "whatsapp": "918669394907",
+   "website": "https://www.sahasea.com/",
+   "booking": "https://www.sahasea.com/sea-kayaking",
+   "instagram": "https://www.instagram.com/sahasea/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+     "note": "Two commenters send a kayaker to this outfit by Hollant bay."
+    },
+    {
+     "source": "web",
+     "url": "https://www.tripadvisor.in/Attraction_Review-g2531484-d12002856-Reviews-Sahasea-Mormugao_North_Goa_District_Goa.html",
+     "note": "Reviewers praise dawn paddles on calm water, frequent dolphins and patient guides, with breakfast afterwards."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+     "note": "Condé Nast Traveller lists its mangrove kayaking tours among the non-touristy things to do."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/1043498139",
+    "price": "https://www.sahasea.com/sea-kayaking",
+    "contact": "https://www.sahasea.com/"
+   },
+   "unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ {
+  "id": "sernabatim-beach",
+  "name": "Sernabatim Beach",
+  "category": "beach",
+  "tags": [
+   "quiet",
+   "family",
+   "solo"
+  ],
+  "area": "benaulim",
+  "lat": 15.26372,
+  "lng": 73.91693,
+  "tier": 2,
+  "why": "The stretch of sand between Colva and Benaulim that stays clean and uncrowded, good for a slow swim and a long walk.",
+  "tips": [
+   "Use it as the quiet day when Colva next door feels too busy.",
+   "Dolphins are sometimes seen offshore in the morning.",
+   "Older guides found no shacks here, so carry water in case."
+  ],
+  "slots": [
+   "breakfast",
+   "day",
+   "sunset"
+  ],
+  "durationMin": 120,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sernabatim%20Beach%2C%20Colva%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/femaletravels/comments/1nii2ef/solo_travel_in_goa/",
+     "note": "A solo woman traveller is told it is clean and not busy, right for a second quiet day."
+    },
+    {
+     "source": "web",
+     "url": "https://lbb.in/goa/best-beaches-in-south-goa",
+     "note": "LBB: very peaceful and among the south's cleanest, good for swimming, the odd dolphin."
+    },
+    {
+     "source": "web",
+     "url": "https://www.outlooktraveller.com/destinations/india/goa-trip-ultimate-beach-guide",
+     "note": "Old Outlook Traveller guide: the quietest part of the Colva to Benaulim sands, slow and then without shacks."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/1715059940"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "trinity-beach",
+  "name": "Trinity Beach",
+  "category": "beach",
+  "tags": [
+   "quiet",
+   "couples",
+   "sunset-view"
+  ],
+  "area": "benaulim",
+  "lat": 15.249791,
+  "lng": 73.921369,
+  "tier": 2,
+  "why": "Benaulim's quieter southern end, also called Vaddi beach: clean sand, few people and a low-hassle feel that visitors return for.",
+  "tips": [
+   "A visitor was stung by a jellyfish here in January 2026; lifeguards came quickly with vinegar, so swim near their post.",
+   "Named with Cavelossim, Mobor and Utorda as a southern beach where swimwear draws no stares.",
+   "Shacks are few; reviewers mention only a handful of snack stalls and plenty of parking."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 120,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Trinity%20Beach%2C%20Benaulim%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1wgswri/wife_wants_to_wear_bikini/",
+     "note": "A popular reply puts it among the safe, easy-going beaches of the south."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/SoloTravel_India/comments/1qahbt2/experience_got_stung_by_a_jellyfish_in_goa/",
+     "note": "Jellyfish sting treated fast by lifeguards; the writer still found it clean and empty and went back."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/1954918"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "konkan-explorers",
+  "name": "Konkan Explorers",
+  "category": "adventure",
+  "tags": [
+   "boat",
+   "kayak",
+   "nature",
+   "sunset-view",
+   "groups"
+  ],
+  "area": "siolim",
+  "lat": 15.634266,
+  "lng": 73.752498,
+  "locality": "Chopdem",
+  "meetAt": "Old ferry ramp, Chopdem",
+  "tier": 2,
+  "why": "Small-boat trips up the Chapora from the old Chopdem ferry ramp, with kayaks and paddleboards for the mangroves and swim stops.",
+  "tips": [
+   "Sunset kayaking in the mangroves is what reviewers like most; ask for a slot at high tide.",
+   "Boats carry about 15 with life jackets and a toilet aboard, and non-swimmers manage fine.",
+   "Short on time: there is a one-hour kayak outing as well as the two to four hour cruises."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 180,
+  "hours": {
+   "0": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "1": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "2": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "3": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "4": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "5": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "6": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ]
+  },
+  "price": 3,
+  "priceNote": "On its site: one-hour kayaking Rs 950, sundowner cruise Rs 2,500, two-hour trip Rs 3,000, three hours Rs 4,000, four hours Rs 5,000, per person.",
+  "bookAhead": true,
+  "bookAheadNote": "Trips go on request: check availability on WhatsApp before turning up.",
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Konkan%20Explorers%2C%20Chopdem%2C%20Goa",
+   "phone": "+919689313506",
+   "whatsapp": "919309069722",
+   "website": "https://www.konkanexplorers.com/",
+   "instagram": "https://www.instagram.com/konkanexplorersindia/"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "web",
+     "url": "https://lbb.in/goa/konkan-explorers-kayaking",
+     "note": "LBB writer's morning cruise up the river with mangrove kayaking: small group, life jackets, food ordered ahead."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/place/details/614014/konkan-explorers",
+     "note": "Review digest: careful crew, food and drink aboard, sunset paddle the high point, best at high tide."
+    },
+    {
+     "source": "web",
+     "url": "https://brownpaperbag.in/goa",
+     "note": "Three-hour river outing with kayaks, paddleboards and swims, beer and snacks included."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/614014/konkan-explorers",
+    "hours": "https://wanderlog.com/place/details/614014/konkan-explorers",
+    "price": "https://www.konkanexplorers.com/",
+    "contact": "https://www.konkanexplorers.com/"
+   },
+   "unconfirmed": []
+  }
+ },
+ {
+  "id": "savoi-plantation",
+  "name": "Savoi Plantation",
+  "category": "daytrip",
+  "tags": [
+   "nature",
+   "family",
+   "goan",
+   "quiet"
+  ],
+  "area": "old-goa",
+  "lat": 15.493436,
+  "lng": 74.000511,
+  "locality": "Savoi-Verem, Ponda",
+  "tier": 2,
+  "why": "Family-run spice estate about 200 years old near Ponda: an unhurried walk with the owners, then a Saraswat lunch cooked in clay pots.",
+  "tips": [
+   "Ask for the lunch with the tour; the home-style food is what visitors remember.",
+   "Simpler and quieter than the big spice farms, with plainer facilities; it is humid under the trees.",
+   "One visitor paid Rs 600 for the tour alone and thought it steep; ask the price when you call."
+  ],
+  "slots": [
+   "day"
+  ],
+  "durationMin": 150,
+  "hours": {
+   "0": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "1": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "2": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "3": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "4": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "5": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "6": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  },
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Savoi%20Plantation%2C%20Savoi-Verem%2C%20Ponda%2C%20Goa",
+   "phone": "+919637838389"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/place/details/804236/savoi-plantation",
+     "note": "Review digest: old family estate, personal tours, lunch from the farm; one visitor found it sticky and dear."
+    },
+    {
+     "source": "web",
+     "url": "https://travjoy.com/blog/spice-plantations-in-goa-a-complete-guide-for-discerning-travellers-which-farm-what-to-expect-and-how-to-plan-it",
+     "note": "Blog guide: the oldest and calmest of the farms, lunch in earthen pots, basic facilities."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2121477701123113118",
+     "note": "A reply's pick when money allows: hosted by the family, with feni customs and home cooking."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://wanderlog.com/place/details/804236/savoi-plantation",
+    "hours": "https://wanderlog.com/place/details/804236/savoi-plantation",
+    "contact": "https://wanderlog.com/place/details/804236/savoi-plantation"
+   },
+   "unconfirmed": [
+    "price"
+   ]
+  }
+ }
+]

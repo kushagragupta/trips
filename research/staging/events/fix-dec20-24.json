@@ -1,0 +1,41 @@
+[
+  {
+    "id": "w-goa-casa-bacardi-1220",
+    "title": "Casa Bacardi Goa (day 2)",
+    "type": "festival",
+    "venueName": "W Goa",
+    "area": "vagator",
+    "lat": 15.60294,
+    "lng": 73.73556,
+    "start": "2026-12-20T16:00:00+05:30",
+    "lineup": [
+      "WhoMadeWho",
+      "Marsh",
+      "Alan Dixon",
+      "Nida",
+      "Sixth Ocean",
+      "Zeeqar",
+      "David Phimister",
+      "Aminjaz",
+      "Swish",
+      "Luna",
+      "Sincora",
+      "Sneak Peek"
+    ],
+    "price": "From Rs 5,000",
+    "ticketUrl": "https://thumpn.com/event/8RZHLF/casa-bacardi-festival-goa",
+    "sourceUrl": "https://thumpn.com/event/8RZHLF/casa-bacardi-festival-goa",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Second day of Bacardi's Afro-house festival at W Goa, Vagator: three stages, WhoMadeWho and Marsh on the bill, gates at 4pm.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://thumpn.com/event/8RZHLF/casa-bacardi-festival-goa",
+        "dates": "https://thumpn.com/event/8RZHLF/casa-bacardi-festival-goa",
+        "price": "https://ravist.in/goa/event/6af72fe08f86e3bdebcada5b"
+      },
+      "unconfirmed": []
+    }
+  }
+]

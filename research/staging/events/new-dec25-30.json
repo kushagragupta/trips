@@ -1,0 +1,329 @@
+[
+  {
+    "id": "royal-orchid-christmas-dance-1225",
+    "title": "Christmas Dance 2026",
+    "type": "party",
+    "venueName": "Royal Orchid Beach Resort & Spa, Utorda",
+    "area": "majorda",
+    "lat": 15.31978,
+    "lng": 73.90087,
+    "start": "2026-12-25T19:00:00+05:30",
+    "lineup": [
+      "Black in White",
+      "The 7 Notes Band",
+      "DJ Godwin",
+      "MC Rhea Dias"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DgZJnp7jgCa/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "A Majorda parish youth group's Christmas-night dance from 7pm, with two live bands, a DJ and a compere.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/86323323",
+        "dates": "https://www.instagram.com/p/DgZJnp7jgCa/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "emerald-lawns-white-christmas-ball-1225",
+    "title": "28th White Christmas Ball by Blitz Kings",
+    "type": "party",
+    "venueName": "The Emerald Lawns, Parra",
+    "area": "mapusa",
+    "lat": 15.57119,
+    "lng": 73.79301,
+    "start": "2026-12-25T21:00:00+05:30",
+    "lineup": [
+      "Crimson Tide",
+      "Clay Jars",
+      "24K India",
+      "DJ Brainwash"
+    ],
+    "sourceUrl": "https://itsgoa.com/whats-on/blitz-kings-white-christmas-ball-parra-2026",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Long-running open-air Christmas-night dance with Goan party bands, listed from 9pm; seen on one listing site only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1498127268"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "la-alphonso-christmas-brunch-1225",
+    "title": "Christmas Brunch Celebration",
+    "type": "other",
+    "venueName": "La Alphonso Marina Resorts & Spa, Morjim",
+    "area": "morjim",
+    "lat": 15.629,
+    "lng": 73.736,
+    "approx": true,
+    "start": "2026-12-25T12:00:00+05:30",
+    "lineup": [],
+    "ticketUrl": "https://www.district.in/events/christmas-brunch-celebration-2026-dec25-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/christmas-brunch-celebration-2026-dec25-2026-buy-tickets",
+    "status": "cancelled",
+    "tier": 3,
+    "why": "Poolside Christmas brunch that guides still list; its ticket page now marks it cancelled.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.district.in/events/christmas-brunch-celebration-2026-dec25-2026-buy-tickets"
+      },
+      "unconfirmed": [
+        "location",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "bookworm-saligao-cycling-treasure-hunt-1226",
+    "title": "Cycling treasure hunt around Bookworm Saligao",
+    "type": "other",
+    "venueName": "Vinay & Jean Kalgutkar Community Centre, Saligao",
+    "area": "saligao",
+    "lat": 15.546,
+    "lng": 73.789,
+    "approx": true,
+    "start": "2026-12-26T16:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/cycling-treasure-hunt-around-bookworm-saligao-1226/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bicycle treasure hunt around the Bookworm library for older children and teens; known from a listing site only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "bookworm-saligao-last-saturday-book-club-1226",
+    "title": "Last Saturday Book Club at Bookworm Saligao",
+    "type": "other",
+    "venueName": "Vinay & Jean Kalgutkar Community Centre, Saligao",
+    "area": "saligao",
+    "lat": 15.546,
+    "lng": 73.789,
+    "approx": true,
+    "start": "2026-12-26T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/last-saturday-book-club-at-bookworm-saligao-1226/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bookworm library's monthly book club for readers aged 14 and over, 5pm; known from a listing site only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "museum-of-goa-no-fathers-in-kashmir-1227",
+    "title": "MOG Sundays: No Fathers in Kashmir screening",
+    "type": "other",
+    "placeId": "museum-of-goa",
+    "venueName": "Museum of Goa",
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "start": "2026-12-27T11:30:00+05:30",
+    "end": "2026-12-27T13:00:00+05:30",
+    "lineup": [],
+    "price": "Free; RSVP required",
+    "sourceUrl": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Free late-morning screening of Ashvin Kumar's Kashmir coming-of-age film, closing the museum's December Sunday series.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/",
+        "price": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "elephant-and-co-good-humans-big-brunch-1227",
+    "title": "Good Humans Big Brunch feat. Neon",
+    "type": "party",
+    "placeId": "elephant-and-co",
+    "venueName": "Elephant & Co.",
+    "area": "anjuna",
+    "lat": 15.5772045,
+    "lng": 73.7522705,
+    "start": "2026-12-27T12:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Neon"
+    ],
+    "sourceUrl": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Sunday brunch party with Neon billed, named in a guide page's December round-up; no time or price out yet.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "makarena-madmen-1227",
+    "title": "Madmen at Hammerzz Makarena",
+    "type": "party",
+    "placeId": "makarena",
+    "venueName": "Hammerzz Makarena",
+    "area": "vagator",
+    "lat": 15.5948229,
+    "lng": 73.7370822,
+    "start": "2026-12-27T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Madmen"
+    ],
+    "sourceUrl": "https://www.instagram.com/hammerzznightclub/p/DgoakaLBI73/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "DJ duo Madmen play the Vagator club on their December run of the group's venues; hours and entry not yet posted.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/hammerzznightclub/p/DgoakaLBI73/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "hammerzz-madmen-1228",
+    "title": "Madmen at Hammerzz",
+    "type": "party",
+    "placeId": "hammerzz",
+    "venueName": "Hammerzz Nightclub",
+    "area": "baga",
+    "lat": 15.56507,
+    "lng": 73.75082,
+    "start": "2026-12-28T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Madmen"
+    ],
+    "sourceUrl": "https://www.instagram.com/hammerzznightclub/p/DgoakaLBI73/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "DJ duo Madmen close their December run of the group's clubs at the main Baga room; hours and entry not yet posted.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/hammerzznightclub/p/DgoakaLBI73/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "kripa-iyengar-yoga-winter-academy-1228",
+    "title": "Iyengar Yoga Winter Academy opening",
+    "type": "other",
+    "venueName": "Kripa Foundation Iyengar Yoga Sanctuary, Anjuna",
+    "area": "anjuna",
+    "lat": 15.58732,
+    "lng": 73.74284,
+    "approx": true,
+    "start": "2026-12-28T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://itsgoa.com/whats-on/iyengar-yoga-winter-academy-kripa-anjuna-2026",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Opening evening of a three-week Iyengar yoga programme of workshops and talks that runs to 20 January; listing only.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10959930767"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "raeeth-indo-warehouse-1229",
+    "title": "Indo Warehouse - Goa",
+    "type": "party",
+    "placeId": "raeeth",
+    "venueName": "Raeeth",
+    "area": "vagator",
+    "lat": 15.59466,
+    "lng": 73.73639,
+    "start": "2026-12-29T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Kahani",
+      "Kunal Merchant"
+    ],
+    "sourceUrl": "https://www.instagram.com/paradoxindia_/reel/DghzzwjROeI/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "The South Asian house project plays Raeeth with founders Kahani and Kunal Merchant; start time and price not yet out.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "dates": "https://www.instagram.com/paradoxindia_/reel/DghzzwjROeI/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salud-fenix-new-year-1230",
+    "title": "FENIX New Year 2027",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.59184,
+    "lng": 73.73493,
+    "start": "2026-12-30T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "New festival brand takes over Salud for four days, 30 December to 2 January; acts, hours and prices not yet announced.",
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud",
+        "dates": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  }
+]

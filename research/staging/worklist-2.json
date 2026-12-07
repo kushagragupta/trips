@@ -1,0 +1,2612 @@
+[
+ {
+  "id": "eat2-01",
+  "group": "eat",
+  "items": [
+   {
+    "key": "alag",
+    "category": "eat",
+    "tier": 1,
+    "score": 10,
+    "names": [
+     "ALAG",
+     "Alag cafe",
+     "Cafe Alag",
+     "Alag",
+     "alag."
+    ],
+    "areaHints": [
+     "siolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "spicy-margao",
+    "category": "eat",
+    "tier": 1,
+    "score": 8,
+    "names": [
+     "Spicy",
+     "Chowdown at Spicy Restaurant",
+     "Spicy Family Bar and restaurant"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "darjeeling-hot-momos-vagator",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Darjeeling hot momos"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "thai-n-wok",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Thai n Wok"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "creamchoc",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Cream Choc",
+     "Cream choc"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "pousada-by-the-beach",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Pousada By The Beach",
+     "Pousada by the Beach",
+     "Pousada by the Sea"
+    ],
+    "areaHints": [
+     "calangute"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "anandashram",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Anandashram"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": [],
+    "check": "Panjim; \"anandashram-assagao\" may be a different place or a slip."
+   },
+   {
+    "key": "calamari-candolim",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Calamari - Bathe & Binge",
+     "Calamari",
+     "Calamari Bathe & Binge"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "kofuku",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Kofuku"
+    ],
+    "areaHints": [
+     "parra"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mana-andhra-ruchulu-calangute",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "mana andhra ruchulu",
+     "Mana andhra Ruchulu"
+    ],
+    "areaHints": [
+     "calangute"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "nanbai",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Nanbai",
+     "nanbai"
+    ],
+    "areaHints": [],
+    "alsoIn": []
+   },
+   {
+    "key": "wok-n-roll-sinquerim",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "wok n roll",
+     "wok & roll"
+    ],
+    "areaHints": [
+     "sinquerim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "vishal-goan-food",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Vishal goan food",
+     "Vishal's Goan Food"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "casa-de-antojitos-ribandar",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Casa de Antojitos, Ribandar",
+     "Cas de Antojitos"
+    ],
+    "areaHints": [
+     "old-goa"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "great-state-dive",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Great State Dive"
+    ],
+    "areaHints": [
+     "olaulim"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "maka-zai",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Maka zai",
+     "Maka Zai"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sai-krupa-porvorim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Sai Krupa"
+    ],
+    "areaHints": [
+     "porvorim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "tereza-beach-house",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Tereza Beach House By Sly Granny",
+     "Tereza Beach House",
+     "Terza beach house"
+    ],
+    "areaHints": [
+     "calangute",
+     "nerul"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "eat2-02",
+  "group": "eat",
+  "items": [
+   {
+    "key": "assa-house",
+    "category": "eat",
+    "tier": 1,
+    "score": 10,
+    "names": [
+     "The Assa House",
+     "Assa House",
+     "The ASSA House"
+    ],
+    "areaHints": [
+     "assagao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "surya-nerul",
+    "category": "eat",
+    "tier": 1,
+    "score": 8,
+    "names": [
+     "Surya",
+     "Surya Bar and Restaurant, Nerul",
+     "Surya Bar, Nerul"
+    ],
+    "areaHints": [
+     "nerul"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "doda-atelier",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Doda atelier",
+     "doda atelier"
+    ],
+    "areaHints": [
+     "porvorim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "tuscany-gardens",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Tuscany Gardens",
+     "Tuscany gardens"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "de-dosa-bar",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "De Dosa Bar",
+     "de dosa bar"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sol-pizzeria-ponda",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "SOL Pizzerias",
+     "Sol pizzeria",
+     "Sol Pizzeria"
+    ],
+    "areaHints": [
+     "ponda"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "anar-anjuna",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Anar"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "cocoa-moga",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Cocoa Moga",
+     "Cocoa moga bakehouse"
+    ],
+    "areaHints": [
+     "parra"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "la-feta",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "la feta",
+     "La feta"
+    ],
+    "areaHints": [
+     "canacona"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mati-cafe-bakehouse",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Mati Cafe Bakehouse",
+     "Mati Cafe"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "piccola-roma",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Piccola Roma",
+     "Piccola roma"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "capital-pure-veg-panjim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Capital Pure Veg Restaurant",
+     "Capital Pure Veg"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "yevkaar",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Yevkaar",
+     "Yevkaar restaurant"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "cest-la-vie",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "C'est La Vie",
+     "C'est la vie"
+    ],
+    "areaHints": [
+     "siolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "house-of-telugu",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "House of Telugu"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "oppas-chapora",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Oppa's Restaurant",
+     "Oppas"
+    ],
+    "areaHints": [
+     "chapora"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sanctuary-vagator",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Sanctuary Restaurant and Bar",
+     "The Sanctuary Bar & Kitchen"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "third-table-porvorim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "ThirdTable",
+     "Third Table"
+    ],
+    "areaHints": [
+     "porvorim"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "eat2-03",
+  "group": "eat",
+  "items": [
+   {
+    "key": "chapter-two",
+    "category": "eat",
+    "tier": 1,
+    "score": 10,
+    "names": [
+     "Chapter Two",
+     "Chapter two"
+    ],
+    "areaHints": [
+     "calangute"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "the-foundry-arpora",
+    "category": "eat",
+    "tier": 1,
+    "score": 8,
+    "names": [
+     "The Foundry",
+     "Foundry"
+    ],
+    "areaHints": [
+     "nagoa",
+     "arpora"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "elephant-cafe",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Elephant's cafe",
+     "Elephant Beach Cafe",
+     "Elephant Cafe"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "babaji-taav-maar-mapusa",
+    "category": "eat",
+    "tier": 1,
+    "score": 6.5,
+    "names": [
+     "Babaji taav maar",
+     "Babaji, Mapusa",
+     "Babaji's Taavmaar restaurant"
+    ],
+    "areaHints": [
+     "mapusa"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "jardin-d-ulysse",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Jardin d ulysse",
+     "Jardin d'Ulysse"
+    ],
+    "areaHints": [
+     "morjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "verandah-mandrem",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Verandah"
+    ],
+    "areaHints": [
+     "mandrem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "annapurna-mapusa",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Annapurna, mapusa",
+     "Annapurna in Mapusa"
+    ],
+    "areaHints": [
+     "mapusa"
+    ],
+    "alsoIn": [],
+    "check": "May be the same as \"annapurna-goa\"."
+   },
+   {
+    "key": "cookie-walla-arambol",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "cookie wala",
+     "Cookie Wala"
+    ],
+    "areaHints": [
+     "arambol"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "las-hermanas",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Las Hermanas"
+    ],
+    "areaHints": [
+     "north goa"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "meenas-patnem",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Meena's",
+     "Meena's Kitchen"
+    ],
+    "areaHints": [
+     "patnem"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Exists (opposite Rama's), but no readable listing or map entry gives a location."
+   },
+   {
+    "key": "roochik-margao",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Ruchik",
+     "Roochik"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: A different place from Royal Ruchik, Panjim. The Margao lunch spot has no listing or map entry."
+   },
+   {
+    "key": "evergreen-restaurante-panjim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Evergreen",
+     "Evergreen Restaurante 1975"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "amerelia-assolna",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Amerelia",
+     "amarela"
+    ],
+    "areaHints": [
+     "assolna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "charlie-changs",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Charlie Chang's",
+     "Charlie Changs"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "jila-bakery",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Jila Bakery",
+     "Jila bakers"
+    ],
+    "areaHints": [
+     "raia"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "palms-and-sand",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Palms and Sand",
+     "palm n sands"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sawant-verna",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Sawant Restaurant, Verna",
+     "Sawant, Verna"
+    ],
+    "areaHints": [
+     "majorda",
+     "verna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "venite",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Hospedaria Venite"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eat2-04",
+  "group": "eat",
+  "items": [
+   {
+    "key": "mos-cafe",
+    "category": "eat",
+    "tier": 1,
+    "score": 9,
+    "names": [
+     "Mo's Cafe",
+     "Mo's Cafe & Bistro, Fontainhas",
+     "mos cafe",
+     "Mo's",
+     "Mo's Caf\u00e9"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "blue-corner-benaulim",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Blue corner",
+     "Blue Corner",
+     "blue corner shack"
+    ],
+    "areaHints": [
+     "benaulim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "goldspot-canteen",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Goldspot Canteen",
+     "Goldspot canteen",
+     "Cafe Goldspot"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "al-pomodoro",
+    "category": "eat",
+    "tier": 1,
+    "score": 6,
+    "names": [
+     "Al Pomodoro"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "la-cucina",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "La cucina",
+     "La cusina",
+     "La Cucina"
+    ],
+    "areaHints": [
+     "morjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "a2-mandrem",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "A2 restaurant",
+     "A2 beverages"
+    ],
+    "areaHints": [
+     "mandrem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "antique-mardol",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Antique Mardol",
+     "Mardol, Verna"
+    ],
+    "areaHints": [
+     "verna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "gopal-bambolim",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Gopal",
+     "Gopal bambolim"
+    ],
+    "areaHints": [
+     "bambolim"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Fish-thali place \"behind Bambolim cross\"; no listing or map entry. The search budget ran out."
+   },
+   {
+    "key": "lazy-fish-anjuna",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Lazyfish, Anjuna",
+     "Lazy fish restaurant"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mesa-dulcina",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Mesa Dulcina",
+     "mesa Dulcina"
+    ],
+    "areaHints": [
+     "benaulim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "seamans-nest-assolna",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Seaman's Nest",
+     "Seamen's Nest, Assolna",
+     "seamens"
+    ],
+    "areaHints": [
+     "assolna",
+     "cavelossim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "kismoor",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Kishmoor Sangolda",
+     "Kismoor Sangolda"
+    ],
+    "areaHints": [
+     "sangolda"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "backstreet-bites",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "backstreet bites food truck",
+     "Backstreet Goa Bites"
+    ],
+    "areaHints": [],
+    "alsoIn": []
+   },
+   {
+    "key": "chef-peters-kitchen",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Chef Peter's Kitchen"
+    ],
+    "areaHints": [
+     "pilerne"
+    ],
+    "alsoIn": [
+     "shop"
+    ]
+   },
+   {
+    "key": "la-plage",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "la plage",
+     "La Plage",
+     "LA Plage"
+    ],
+    "areaHints": [
+     "ashwem",
+     "morjim"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "ramesh-thali-anjuna",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Ramesh Thali Anjuna",
+     "Ramesh"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "simrose-agonda",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Simrose",
+     "Sim Rose"
+    ],
+    "areaHints": [
+     "agonda"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "vida-by-tatos",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Vida (by Tato's)",
+     "Vida"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "eat2-05",
+  "group": "eat",
+  "items": [
+   {
+    "key": "oyas-umami",
+    "category": "eat",
+    "tier": 1,
+    "score": 9,
+    "names": [
+     "Oyas Umami",
+     "Oyas umami",
+     "Oya's Umami"
+    ],
+    "areaHints": [
+     "panjim",
+     "miramar"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "cafe-bodega",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Cafe Bodega",
+     "Caf\u00e9 Bodega",
+     "Bodega",
+     "Cafe Al Fresco by Bodega"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "maverick-and-farmer",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Maverick and farmer",
+     "Maverick and farmer coffee",
+     "Maverick & Farmer",
+     "Maverick and farmer Co., Arpora"
+    ],
+    "areaHints": [
+     "anjuna",
+     "arpora"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "cafe-mira",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Cafe Mira",
+     "Caf\u00e9 Miradouro",
+     "Caf\u00e9 Mira"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "olive-bar-kitchen",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Olive Garden",
+     "Olive Bar and Kitchen",
+     "Olive Bar & Kitchen"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": [
+     "drink"
+    ],
+    "check": "Earlier skipped or removed: closed: removed on 7 Dec review as permanently closed (Vagator). Skip unless a page shows it open."
+   },
+   {
+    "key": "affo-cafe",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Affo cafe",
+     "Affo"
+    ],
+    "areaHints": [
+     "candolim",
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "aunty-marias",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Aunty Maria's",
+     "Aunty Maria"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "greenr",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Greenr",
+     "Greenr Caf\u00e9"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "longuinhos",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Longuinhos"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mikes-place",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Mike's Place",
+     "Mike's place, Mobor"
+    ],
+    "areaHints": [
+     "cavelossim",
+     "mobor"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "starlight-arpora",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "STARLIGHT",
+     "Starlight, arpora",
+     "Starlight restaurant",
+     "Starlight"
+    ],
+    "areaHints": [
+     "arpora"
+    ],
+    "alsoIn": [],
+    "check": "A replier placed it in Assagao."
+   },
+   {
+    "key": "maison-givree-benaulim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Maison Givree",
+     "Maison Givr\u00e9e"
+    ],
+    "areaHints": [
+     "south goa",
+     "benaulim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "bibhitaki",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Bibhitaki"
+    ],
+    "areaHints": [
+     "palolem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "edwards-yard",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Edward's Yard"
+    ],
+    "areaHints": [
+     "bambolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "maclons-curtorim",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Maclon's"
+    ],
+    "areaHints": [
+     "curtorim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "relax-inn-fontainhas",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Relax Inn",
+     "relax inn"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "souza-lobo",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Souza Lobo"
+    ],
+    "areaHints": [
+     "calangute"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "eat2-06",
+  "group": "eat",
+  "items": [
+   {
+    "key": "tanjore-tiffin-room",
+    "category": "eat",
+    "tier": 1,
+    "score": 9,
+    "names": [
+     "Tanjore tiffin",
+     "The Tanjore Tiffin Room",
+     "Tanjore Tiffin Room"
+    ],
+    "areaHints": [
+     "assagao",
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "confeitaria-31-de-janeiro",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Confedaria 31st January",
+     "Confeteria de janeiro",
+     "confeteria 31 janeiro",
+     "31st de Janeiro / Confeitaria",
+     "Confeitaria 31 De Janeiro"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": [
+     "shop"
+    ]
+   },
+   {
+    "key": "neighbors-assagao",
+    "category": "eat",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Neighbors",
+     "Neighbours"
+    ],
+    "areaHints": [
+     "assagao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "chackos",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Chackos",
+     "chakos",
+     "Chakos"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "pincode-bungalow",
+    "category": "eat",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "pincode bungalow",
+     "Pincode by chef Kunal Kapur",
+     "Pincode Bungalow"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "ami-nustekar",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Ami nustekar"
+    ],
+    "areaHints": [
+     "palolem"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Two Reddit comments; no geocode match or listing."
+   },
+   {
+    "key": "barefoot-parra",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Barefoot"
+    ],
+    "areaHints": [
+     "parra"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "joets-bogmalo",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Joet's Bar & Restaurant",
+     "Joet's"
+    ],
+    "areaHints": [
+     "bogmalo"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "mamagoto",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Mamagoto"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "nada-cafe",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Nada"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "turmeric-goa",
+    "category": "eat",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Turmeric Goa",
+     "turmeric in porvorim"
+    ],
+    "areaHints": [
+     "porvorim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "patraos-margao",
+    "category": "eat",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Patrao's Goa"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "blue-heaven-colva",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Blue heaven",
+     "Blue Heaven"
+    ],
+    "areaHints": [
+     "colva",
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "gopal-ros-omelette",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Gopal Ros Omelet",
+     "Gopal's at Colva Circle"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "madras-pesu",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Madras Pesu"
+    ],
+    "areaHints": [
+     "calangute"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sai-family-corjuem",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Sai Family Restaurant with Bar",
+     "Sai Family Restaurant"
+    ],
+    "areaHints": [
+     "aldona"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "susegado-nustekar",
+    "category": "eat",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Susegado Nustekar"
+    ],
+    "areaHints": [
+     "kadamba plateau"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "drink2-01",
+  "group": "drink",
+  "items": [
+   {
+    "key": "goenchi-feni",
+    "category": "drink",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "Goenchi",
+     "Goenchi feni",
+     "Goenchi Feni"
+    ],
+    "areaHints": [
+     "goa"
+    ],
+    "alsoIn": [
+     "shop"
+    ],
+    "check": "Earlier skipped or removed: not-a-place: Bottled feni brand; no tasting room or visiting hours."
+   },
+   {
+    "key": "peoples-lager",
+    "category": "drink",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "Peoples",
+     "People's lager",
+     "people's lager"
+    ],
+    "areaHints": [
+     "goa"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: A beer from Goa Brewing Co., which has its own record."
+   },
+   {
+    "key": "baaree",
+    "category": "drink",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "baaree",
+     "Baaree",
+     "Baaree By The Sea"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "moody-mary",
+    "category": "drink",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Moody Mary"
+    ],
+    "areaHints": [
+     "assagao"
+    ],
+    "alsoIn": [
+     "eat"
+    ]
+   },
+   {
+    "key": "priyanka-bar-chapora",
+    "category": "drink",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Priyanka Bar"
+    ],
+    "areaHints": [
+     "chapora"
+    ],
+    "alsoIn": [
+     "party"
+    ]
+   },
+   {
+    "key": "quinta-cantina-panjim",
+    "category": "drink",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Quinta Cantina"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "salt-arpora",
+    "category": "drink",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "salt",
+     "Salt"
+    ],
+    "areaHints": [
+     "arpora"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "silver-sand-morjim",
+    "category": "drink",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Silver Sand beach bar",
+     "Silver Sands beach shack"
+    ],
+    "areaHints": [
+     "morjim"
+    ],
+    "alsoIn": [
+     "party"
+    ]
+   },
+   {
+    "key": "domingos-gazebo",
+    "category": "drink",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Domingo's Gazebo",
+     "Domingos Gazebo"
+    ],
+    "areaHints": [
+     "varca"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "bar-1240-anjuna",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Bar 1240",
+     "Speakeasy under The Big Fat Sandwich Shop"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "escape-by-miguels-socorro",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Escape by Miguel's"
+    ],
+    "areaHints": [
+     "socorro"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "isabellas-tapas-bar",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Isabella's Tapas Bar",
+     "Isabella's Tapas Bar, Panjim"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "nook-guirim",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Nook",
+     "The Nook"
+    ],
+    "areaHints": [
+     "guirim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "odds-n-ends",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Odds 'n Ends",
+     "Odds & Ends"
+    ],
+    "areaHints": [
+     "assagao"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "raki-panjim",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Raki"
+    ],
+    "areaHints": [
+     "panjim",
+     "miramar"
+    ],
+    "alsoIn": [
+     "eat"
+    ]
+   },
+   {
+    "key": "urrak-season",
+    "category": "drink",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Urrak with Limca",
+     "Urrak season"
+    ],
+    "areaHints": [
+     "goa"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: About the spirit and its Feb-May season; no venue."
+   }
+  ]
+ },
+ {
+  "id": "party2-01",
+  "group": "party",
+  "items": [
+   {
+    "key": "dpedro-inn",
+    "category": "party",
+    "tier": 2,
+    "score": 8,
+    "names": [
+     "DPedro",
+     "DPedro Inn",
+     "D'Pedro Inn",
+     "De Pedro, Mandrem",
+     "Dpedro"
+    ],
+    "areaHints": [
+     "mandrem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "zookys-chapora",
+    "category": "party",
+    "tier": 2,
+    "score": 8,
+    "names": [
+     "Zooky's in Chapora",
+     "zookys",
+     "Zooky",
+     "Zooky's"
+    ],
+    "areaHints": [
+     "chapora"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: One listing names only the village."
+   },
+   {
+    "key": "clara",
+    "category": "party",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "Clara",
+     "Clara goa",
+     "Clara Goa",
+     "Clara, Vagator",
+     "Clara Beach Haven"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": [
+     "eat"
+    ]
+   },
+   {
+    "key": "mayan-beach-club",
+    "category": "party",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "Mayan Beach Club",
+     "Mayan"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": [
+     "eat",
+     "drink"
+    ],
+    "check": "Earlier skipped or removed: closed: District says permanently closed. Not certain: The Goan reports it reopened, and Reddit mentions run to Nov 2026. Re-check it."
+   },
+   {
+    "key": "rockwaters-morjim",
+    "category": "party",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "Rockwaters",
+     "Rockwaves"
+    ],
+    "areaHints": [
+     "morjim"
+    ],
+    "alsoIn": [
+     "drink"
+    ]
+   },
+   {
+    "key": "sonic-sands",
+    "category": "party",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "sonic sand",
+     "Sonic sands",
+     "sonic"
+    ],
+    "areaHints": [],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Probably a party series, not a venue; nothing found."
+   },
+   {
+    "key": "the-mount-palolem",
+    "category": "party",
+    "tier": 2,
+    "score": 7,
+    "names": [
+     "The Mount"
+    ],
+    "areaHints": [
+     "palolem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "big-daddy-casino",
+    "category": "party",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Big Daddy Casino",
+     "Big Daddy"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "salud",
+    "category": "party",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "salud",
+     "Salud"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "palolem-beach-bars",
+    "category": "party",
+    "tier": 2,
+    "score": 4.5,
+    "names": [
+     "Palolem Beach Shack Bars",
+     "Sundowner",
+     "Palolem Beach nightlife"
+    ],
+    "areaHints": [
+     "palolem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "deltin-jaqk-casino",
+    "category": "party",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Deltin Jaqk"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "nine-bar",
+    "category": "party",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "9bar",
+     "9 Bar Noise"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "suwaddo-by-p2s",
+    "category": "party",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Suwaddo by P2's",
+     "Suwaddo"
+    ],
+    "areaHints": [],
+    "alsoIn": []
+   },
+   {
+    "key": "tiktii",
+    "category": "party",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Tiktii Goa",
+     "Tikitii"
+    ],
+    "areaHints": [
+     "morjim"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "shop2-01",
+  "group": "shop",
+  "items": [
+   {
+    "key": "cabo-coconut-liqueur",
+    "category": "shop",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Cabo"
+    ],
+    "areaHints": [],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: Liqueur brand sold in liquor shops; no venue named."
+   },
+   {
+    "key": "cajulana-feni",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Cajulana",
+     "Cajulana feni"
+    ],
+    "areaHints": [],
+    "alsoIn": [
+     "drink"
+    ],
+    "check": "Earlier skipped or removed: not-a-place: Feni brand; no distillery or shop to visit."
+   },
+   {
+    "key": "champaca-anjuna",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Champaca"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: closed: removed on 7 Dec review as permanently closed."
+   },
+   {
+    "key": "liquor-carry-home",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Liquor bottles to carry home"
+    ],
+    "areaHints": [],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: General advice on bottles and the flight limit."
+   },
+   {
+    "key": "panjim-christmas-stalls",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Christmas decor stalls by Inox, Panjim",
+     "Christmas pop-up shops near Hotel Fidalgo"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "rose-maries-loutolim",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Rose Marie's, Loutolim",
+     "Rose Marie's"
+    ],
+    "areaHints": [
+     "loutolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "st-xaviers-bakery-mapusa",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "St Xaviers Bakery",
+     "xavier bakery"
+    ],
+    "areaHints": [
+     "mapusa"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "the-flying-goat",
+    "category": "shop",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Flying Goat",
+     "The Flying Goat Cafe & Bookstore"
+    ],
+    "areaHints": [
+     "anjuna"
+    ],
+    "alsoIn": [
+     "culture",
+     "party"
+    ],
+    "check": "Earlier skipped or removed: closed: spinach.guide and Wanderlog both mark it permanently closed."
+   },
+   {
+    "key": "chim-patnem",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Chim"
+    ],
+    "areaHints": [
+     "patnem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "global-to-local-panjim",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Global To Local",
+     "Global to Local"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "goan-kitchen-margao",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "The Goan Kitchen"
+    ],
+    "areaHints": [
+     "margao"
+    ],
+    "alsoIn": [
+     "eat"
+    ]
+   },
+   {
+    "key": "joseph-bakery-mapusa",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Joseph Bakery"
+    ],
+    "areaHints": [
+     "mapusa"
+    ],
+    "alsoIn": [
+     "eat"
+    ]
+   },
+   {
+    "key": "paper-boat-collective",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Paper Boat Collective"
+    ],
+    "areaHints": [
+     "sangolda"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "umiya-mercado",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Umiya Mercado",
+     "mercado benaulim"
+    ],
+    "areaHints": [
+     "benaulim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "wunderhaus-handmade",
+    "category": "shop",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Wunderhaus Handmade"
+    ],
+    "areaHints": [
+     "ucassaim"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: No shopfront or address; visits by Instagram message, but no handle is given."
+   }
+  ]
+ },
+ {
+  "id": "outdoors2-01",
+  "group": "outdoors",
+  "items": [
+   {
+    "key": "cabo-de-rama-kayaking",
+    "category": "adventure",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Cabo de Rama kayaking",
+     "Cabo de Rama backwaters",
+     "Kayaking at Cabo De Rama",
+     "kayaking at cabo de rama"
+    ],
+    "areaHints": [
+     "cabo de rama"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "devas-kayak-palolem",
+    "category": "adventure",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Devas Kayak",
+     "Deva Pagi kayaking",
+     "Deva Pagi kayaks"
+    ],
+    "areaHints": [
+     "palolem"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "arambol-sweet-water-lake-hike",
+    "category": "adventure",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Arambol Sweet Water Lake hike",
+     "Sweet water lake cliff",
+     "Sweet Water Lake"
+    ],
+    "areaHints": [
+     "arambol"
+    ],
+    "alsoIn": [
+     "beach"
+    ]
+   },
+   {
+    "key": "mandovi-river-cruises",
+    "category": "daytrip",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Mandovi River sunset cruise",
+     "Mandovi river cruises",
+     "river cruise"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "the-goan-friend",
+    "category": "adventure",
+    "tier": 2,
+    "score": 6,
+    "names": [
+     "Secluded Waterfall Trek by The Goan Friend",
+     "thegoanfriend.com trek and cliff jumping"
+    ],
+    "areaHints": [
+     "sattari",
+     "north goa"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: Trek operator with no base address or meeting point."
+   },
+   {
+    "key": "vagator-cliff-sunset-point",
+    "category": "beach",
+    "tier": 2,
+    "score": 5.5,
+    "names": [
+     "Vagator Beach Sunset Point",
+     "Vagator cliff",
+     "Vagator Cliff"
+    ],
+    "areaHints": [
+     "vagator"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "agonda-rock-sunset-point",
+    "category": "beach",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Agonda Rock Sunset Point",
+     "Agonda rocky viewpoint",
+     "Agonda rock sunset point"
+    ],
+    "areaHints": [
+     "agonda"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "baga-kayaks",
+    "category": "adventure",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Baga Kayaks",
+     "Kayaking at Baga"
+    ],
+    "areaHints": [
+     "baga"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "bambolim-beach",
+    "category": "beach",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Bambolim Beach",
+     "Bambolim beach"
+    ],
+    "areaHints": [
+     "bambolim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sahasea",
+    "category": "adventure",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Sahasea",
+     "SahaSea",
+     "Saha Sea"
+    ],
+    "areaHints": [
+     "hollant"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sernabatim-beach",
+    "category": "beach",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Sernabatim",
+     "Sernabatim Beach"
+    ],
+    "areaHints": [
+     "colva"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "trinity-beach",
+    "category": "beach",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Trinity",
+     "Trinity Beach"
+    ],
+    "areaHints": [
+     "benaulim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "konkan-explorers",
+    "category": "adventure",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Konkan Explorers",
+     "Urbanaut: Konkan Explorers Chapora river trip"
+    ],
+    "areaHints": [
+     "morjim",
+     "chopdem",
+     "chapora"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mrugaya-xpeditions",
+    "category": "adventure",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Mrugaya Xpeditions"
+    ],
+    "areaHints": [
+     "mollem",
+     "netravali"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "savoi-plantation",
+    "category": "daytrip",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Savoi Plantation"
+    ],
+    "areaHints": [
+     "savoi verem"
+    ],
+    "alsoIn": []
+   }
+  ]
+ },
+ {
+  "id": "culture2-01",
+  "group": "culture",
+  "items": [
+   {
+    "key": "sparadise-calangute",
+    "category": "wellness",
+    "tier": 1,
+    "score": 7,
+    "names": [
+     "Sparadise calangute",
+     "Sparadise in calangute",
+     "Sparadise in Calangute",
+     "sparradice baga"
+    ],
+    "areaHints": [
+     "calangute",
+     "baga"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Only four Reddit comments; no site, listing or map entry."
+   },
+   {
+    "key": "serendipity-arts-festival",
+    "category": "culture",
+    "tier": 2,
+    "score": 10,
+    "names": [
+     "11th Serendipity Arts Festival",
+     "Serendipity Arts Festival, 10th edition",
+     "Serendipity Arts Festival, 2026",
+     "Serendipity Arts Festival",
+     "Serendipity"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-a-place: Multi-venue festival (13-20 Dec 2026). It belongs in events.json."
+   },
+   {
+    "key": "alines-spa-candolim",
+    "category": "wellness",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Aline's Spa Candolim",
+     "aline"
+    ],
+    "areaHints": [
+     "candolim"
+    ],
+    "alsoIn": [],
+    "check": "Earlier skipped or removed: not-found: Only a GayOut listing, which blocked reading; the ward is not in OSM."
+   },
+   {
+    "key": "bodgeshwar-temple-mapusa",
+    "category": "culture",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "sri bodgeshwar temple",
+     "Sri Bodgeshwar temple"
+    ],
+    "areaHints": [
+     "mapusa"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "parra-coconut-tree-road",
+    "category": "culture",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Parra Coconut Tree Road",
+     "Parra coconut tree road",
+     "Parra road"
+    ],
+    "areaHints": [
+     "parra"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "ponda-church-midnight-mass",
+    "category": "culture",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Ponda Church midnight mass",
+     "Ponda midnight mass"
+    ],
+    "areaHints": [
+     "ponda"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "solar-andrade",
+    "category": "culture",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Solar Andrade"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "sunaparanta",
+    "category": "culture",
+    "tier": 2,
+    "score": 5,
+    "names": [
+     "Sunaparanta Goa Centre for the Arts",
+     "Sunaparanta",
+     "Sunaparanta, Goa Centre for the Arts"
+    ],
+    "areaHints": [
+     "panjim"
+    ],
+    "alsoIn": []
+   },
+   {
+    "key": "mae-de-deus-church-saligao",
+    "category": "culture",
+    "tier": 2,
+    "score": 4,
+    "names": [
+     "Mae De Deus Church",
+     "Mae de Deus Church"
+    ],
+    "areaHints": [
+     "saligao"
+    ],
+    "alsoIn": []
+   }
+  ]
+ }
+]

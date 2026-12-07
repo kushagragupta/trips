@@ -1,0 +1,361 @@
+[
+ {
+  "id": "bodgeshwar-temple-mapusa",
+  "name": "Shri Dev Bodgeshwar Temple",
+  "category": "culture",
+  "tags": [
+   "temple",
+   "family"
+  ],
+  "area": "mapusa",
+  "lat": 15.58454,
+  "lng": 73.80589,
+  "tier": 2,
+  "why": "Mapusa's best-known shrine, set among fields on the Calangute road and lit up after dark; locals name it with Goa's major temples.",
+  "tips": [
+   "It sits on the Calangute to Mapusa road, so it pairs easily with the Mapusa market.",
+   "Go after dark as well as by day: the temple is lit at night.",
+   "Opening times were not found on any listing; dress modestly and leave shoes outside."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 30,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Dev%20Bodgeshwar%20Temple%2C%20Mapusa%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1y5rawy/visiting_goa_after_10_years_with_my_mom_28_dec_2/",
+     "note": "Listed beside Mangeshi, Shantadurga and Maruti as a main temple to see near Mapusa on a family trip."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/179758915"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "parra-coconut-tree-road",
+  "name": "Parra Coconut Tree Road",
+  "category": "culture",
+  "tags": [
+   "nature",
+   "tourist-classic",
+   "crowded"
+  ],
+  "area": "assagao",
+  "locality": "Parra",
+  "lat": 15.57744,
+  "lng": 73.78475,
+  "tier": 2,
+  "why": "A straight village road lined with coconut palms between paddy fields, at its best just after sunrise before the photo crowds.",
+  "tips": [
+   "Come at daybreak: it is quiet then, with farmers and bread sellers about.",
+   "It is a working public road. Keep to the side and do not block traffic for photos; locals ask for this.",
+   "Hire a cycle nearby and ride the whole stretch rather than stopping at one spot."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 30,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Parra%20Coconut%20Tree%20Road%2C%20Parra%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+     "note": "A Saligao resident walks it soon after sunrise, when the road belongs to farmers and bread sellers."
+    },
+    {
+     "source": "web",
+     "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+     "note": "An artist's first stop of the day in North Goa, chosen for the calm before visitors arrive."
+    },
+    {
+     "source": "web",
+     "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+     "note": "A local list says to go early with a picnic and cycle the length of it."
+    },
+    {
+     "source": "x",
+     "url": "https://x.com/i/status/2033100659730629043",
+     "note": "A resident asks visitors not to stand in the road for photos, since people drive it daily."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/13861163383"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "ponda-church-midnight-mass",
+  "name": "St. Anne's Church, Ponda",
+  "category": "culture",
+  "tags": [
+   "church",
+   "christmas"
+  ],
+  "area": "ponda",
+  "lat": 15.4031,
+  "lng": 74.015,
+  "tier": 2,
+  "why": "Ponda's parish church, suggested for a Christmas midnight mass with a strong choir and fewer tourists than the coast.",
+  "tips": [
+   "Opinions differ: one visitor found it calm and untouristy, a local says it gets crowded too.",
+   "The mass time for 24 December was not found online; ask the parish or a local before going.",
+   "Ponda is well inland, so arrange the ride back in advance for a late night."
+  ],
+  "slots": [
+   "late",
+   "day"
+  ],
+  "durationMin": 90,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=St.%20Anne%27s%20Church%2C%20Ponda%2C%20Goa"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/Goa/comments/1nwwvhd/christmas_in_goa_church/",
+     "note": "Praised for its choir and local feel at midnight mass; a resident answers that it is busy and the choir overrated."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/430043944"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "solar-andrade",
+  "name": "Solar Andrade",
+  "category": "culture",
+  "tags": [
+   "heritage",
+   "couples",
+   "hidden-gem"
+  ],
+  "area": "panjim",
+  "lat": 15.49666,
+  "lng": 73.83108,
+  "approx": true,
+  "meetAt": "Cafe Tea Trunk, Fontainhas",
+  "tier": 2,
+  "why": "A family's Portuguese-era house in Fontainhas where the owner shows you round and pours Goan wines with stories of the home.",
+  "tips": [
+   "Soul Travelling sells a one-hour tasting at the Andrade house: three Goan wines with pairings, at 11:00 or 18:30.",
+   "The pin is Fontainhas, not the door: that session meets at Cafe Tea Trunk and walks over.",
+   "Both Reddit write-ups read partly like adverts and give no price, so confirm the cost before you commit."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 60,
+  "hours": null,
+  "price": 2,
+  "priceNote": "Rs 1,499 per person for the one-hour tasting sold by Soul Travelling.",
+  "bookAhead": true,
+  "bookAheadNote": "By request only: send a booking request for a date through Soul Travelling.",
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Solar%20Andrade%2C%20Fontainhas%2C%20Panaji%2C%20Goa",
+   "booking": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1v1va7u/",
+     "note": "A guest describes being hosted in the family home with house history and home-made fruit wine; the one reply suspects an advert."
+    },
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/SoloTravel_India/comments/1uwfkz4/first_solo_goa_trip_23f_looking_for_hostel/",
+     "note": "Suggested to a solo traveller for heritage tours, wine tasting and Goan meals; the comment has a promotional tone."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/node/1687185066",
+    "price": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas"
+   },
+   "unconfirmed": [
+    "hours",
+    "contact"
+   ]
+  }
+ },
+ {
+  "id": "sunaparanta",
+  "name": "Sunaparanta Goa Centre for the Arts",
+  "category": "culture",
+  "tags": [
+   "heritage",
+   "cafe",
+   "quiet"
+  ],
+  "area": "panjim",
+  "lat": 15.49382,
+  "lng": 73.8275,
+  "tier": 2,
+  "why": "A hilltop villa in Altinho turned arts centre, with changing exhibitions, talks and a palm-shaded courtyard cafe.",
+  "tips": [
+   "Check the programme first: a visitor who came between shows found nothing on.",
+   "The centre lists 'Sharp Needles, Sharper Tongues' from 4 December 2026 to 28 February 2027.",
+   "Stay for breakfast or lunch in the courtyard cafe; the rooms inside can be hot."
+  ],
+  "slots": [
+   "breakfast",
+   "day"
+  ],
+  "durationMin": 60,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sunaparanta%20Goa%20Centre%20for%20the%20Arts%2C%20Altinho%2C%20Panaji%2C%20Goa",
+   "phone": "+918326750876",
+   "website": "https://www.sgcfa.org/",
+   "instagram": "https://www.instagram.com/sunaparanta_goa/"
+  },
+  "signal": {
+   "score": 5,
+   "mentions": [
+    {
+     "source": "web",
+     "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+     "note": "National Geographic's Panaji guide suggests it for exhibitions followed by a meal in the courtyard cafe."
+    },
+    {
+     "source": "web",
+     "url": "https://wanderlog.com/list/geoCategory/1494216",
+     "note": "Reviews average 4.4: a fine old villa and cafe, usually free, though one visitor found no show on and the rooms stuffy."
+    },
+    {
+     "source": "instagram",
+     "url": "https://www.instagram.com/sunaparanta_goa/p/DgJwXLMIZ7q/",
+     "note": "The centre's December line-up covers workshops, talks, a Konkani film and a carol evening."
+    },
+    {
+     "source": "instagram",
+     "url": "https://www.instagram.com/panjimplayhouse/reel/DgeVnhXoU-f/",
+     "note": "A store of some fifteen independent makers opened on 4 December next to a show by eight women artists."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/318683103",
+    "contact": "https://www.sgcfa.org/"
+   },
+   "unconfirmed": [
+    "hours",
+    "price"
+   ]
+  }
+ },
+ {
+  "id": "mae-de-deus-church-saligao",
+  "name": "Mae de Deus Church",
+  "category": "culture",
+  "tags": [
+   "church",
+   "heritage",
+   "quiet"
+  ],
+  "area": "saligao",
+  "lat": 15.54706,
+  "lng": 73.78515,
+  "tier": 2,
+  "why": "Saligao's parish church of 1873, a favourite on a village church trail for anyone wanting more than Old Goa.",
+  "tips": [
+   "It stands by Saligao Circle, an easy stop between Calangute and Porvorim.",
+   "Works well on a no-party family day with other village chapels nearby.",
+   "It is a working parish: mass times were not found online, so step in quietly if a service is on."
+  ],
+  "slots": [
+   "day",
+   "sunset"
+  ],
+  "durationMin": 30,
+  "hours": null,
+  "price": null,
+  "bookAhead": false,
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mae%20de%20Deus%20Church%2C%20Saligao%2C%20Goa"
+  },
+  "signal": {
+   "score": 4,
+   "mentions": [
+    {
+     "source": "reddit",
+     "url": "https://www.reddit.com/r/goatravel/comments/1o66trf/",
+     "note": "Put on a family's sightseeing list as the church to see in North Goa."
+    },
+    {
+     "source": "web",
+     "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+     "note": "A local list picks it as a favourite on a trail of village churches and chapels."
+    }
+   ]
+  },
+  "verified": {
+   "on": "2026-12-07",
+   "sources": {
+    "location": "https://www.openstreetmap.org/way/1498099420"
+   },
+   "unconfirmed": [
+    "hours",
+    "price",
+    "contact"
+   ]
+  }
+ }
+]
