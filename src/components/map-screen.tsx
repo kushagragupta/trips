@@ -2,12 +2,13 @@
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { RecordIcon, SquareIcon } from '@phosphor-icons/react'
-import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
+import { CircleIcon, RecordIcon, SquareIcon } from '@phosphor-icons/react'
+import { EVENTS, META, PLACES, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
 import { haversineKm, travelMin } from '@/lib/geo'
 import { CATEGORY_LABEL, WHERE_LABEL } from '@/lib/labels'
 import type { GoaEvent, Place } from '@/lib/schema'
-import { eventSpan, goaInstant, openState, phase, tripDay } from '@/lib/time'
+import { mapItems } from '@/lib/map'
+import { phase } from '@/lib/time'
 import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { BrowseHeader, setQuery } from './browse-parts'
@@ -30,7 +31,7 @@ const NOTHING: Record<Filter, string> = {
   open: 'Nothing is open right now.',
   tonight: 'Nothing fits tonight.',
 }
-const KEY: [MarkState, string][] = [['none', 'Not saved'], ['saved', 'Saved'], ['booked', 'Booked'], ['done', 'Done']]
+const KEY: [MarkState, string][] = [['saved', 'Saved'], ['booked', 'Booked'], ['done', 'Done']]
 
 /**
  * A value kept in the address, so Back from a place returns to the same map. A tap shows at once and the address
@@ -84,6 +85,17 @@ function Key({ homes, me }: { homes: boolean; me: boolean }) {
   const entry = 'mr-3 inline-flex items-center gap-1 align-middle last:mr-0'
   return (
     <ul role="list" aria-label="Key" className="mx-5 py-3 text-[0.8125rem] leading-[1.6] font-bold text-balance">
+      <li className={entry}>
+        <span aria-hidden className="text-base leading-none">
+          <Mark state="none" />
+        </span>
+        Not saved
+      </li>
+      <li className={entry}>
+        {/* The solid dot a Must-do place carries until it is saved: smaller than the saved mark beside it. */}
+        <CircleIcon aria-hidden size={11} weight="fill" className="mx-0.5" />
+        Must-do
+      </li>
       {KEY.map(([state, label]) => (
         <li key={state} className={entry}>
           {/* The word beside it says the same thing, so the mark's own label is kept from being read twice. */}
@@ -138,21 +150,8 @@ export function MapScreen() {
   // Open now and Tonight are facts about this minute in Goa, so they are only offered during the trip.
   const offered = phase(now, META) === 'during' ? FILTERS : FILTERS.slice(0, 2)
   const filter = offered.find(([value]) => value === show)?.[0] ?? 'all'
-  const day = tripDay(now)
-  const evening = Math.max(now.getTime(), goaInstant(day, '18:00').getTime())
   const kept = (item: Item) => markOf(state.items[item.id]) !== 'none'
-  const items: Item[] =
-    filter === 'saved'
-      ? [...PLACES, ...EVENTS].filter(kept)
-      : filter === 'open'
-        ? PLACES.filter(p => openState(p.hours, now) === 'open')
-        : filter === 'tonight'
-          ? [
-              ...PLACES.filter(p => p.slots.includes('dinner') || p.slots.includes('late')),
-              ...eventsOn(day).filter(e => e.status !== 'cancelled' && eventSpan(e).end > evening),
-            ]
-          : // Every place, and the events the visitor has kept. Other events are dated, so they wait for Tonight.
-            [...PLACES, ...EVENTS.filter(kept)]
+  const items = mapItems(filter, { places: PLACES, events: EVENTS, now, meta: META, kept })
 
   const picked = focus ? (getPlace(focus) ?? getEvent(focus)) : undefined
   // The picked item keeps its pin even when the filter would leave it out.
@@ -161,6 +160,7 @@ export function MapScreen() {
     lat: item.lat,
     lng: item.lng,
     state: markOf(state.items[item.id]),
+    tier: 'tier' in item ? item.tier : undefined,
   }))
   const homes = state.stays.flatMap(stay => (stay.lat === undefined || stay.lng === undefined ? [] : [{ lat: stay.lat, lng: stay.lng }]))
   const me = where.source === 'gps' ? where.pos : null
@@ -248,7 +248,7 @@ export function MapScreen() {
       </div>
       <Key homes={homes.length > 0} me={!!me} />
       <div className="relative flex min-h-64 flex-1 flex-col">
-        <MapView pins={pins} homes={homes} me={me} focus={picked?.id} onPick={pick} onTiles={setSignal} />
+        <MapView pins={pins} homes={homes} me={me} focus={picked?.id} view={filter} onPick={pick} onTiles={setSignal} />
         {me ? null : (
           // The pill's own fill is clear, so the room behind it is filled here: the map must not show through.
           <div className="absolute top-3 right-3 rounded-full bg-raised">

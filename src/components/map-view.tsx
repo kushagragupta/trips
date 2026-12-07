@@ -4,12 +4,14 @@ import type { CircleMarker, CircleMarkerOptions, LayerGroup, LeafletMouseEvent, 
 import { useEffect, useRef, useState } from 'react'
 import { MinusIcon, PlusIcon } from '@phosphor-icons/react'
 import { GOA_BOX, type LatLng } from '@/lib/geo'
+import { fitTo, pinLook } from '@/lib/map'
+import type { Tier } from '@/lib/schema'
 import type { MarkState } from './mark'
 
 /** Where the tiles come from. The one place to change when another provider takes over. */
 export const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
 
-export type Pin = LatLng & { id: string; state: MarkState }
+export type Pin = LatLng & { id: string; state: MarkState; tier?: Tier }
 
 type Leaflet = typeof import('leaflet')
 type ShapeOptions = CircleMarkerOptions & { shape?: 'square' | 'tick' }
@@ -68,6 +70,8 @@ type Props = {
   homes: LatLng[]
   me: LatLng | null
   focus?: string
+  /** What the pins are a view of, the filter: when it changes the map is fitted to the new pins. */
+  view: string
   onPick(id: string): void
   /** Whether the tiles are arriving: false when the first of them fails, or the map itself could not be fetched. */
   onTiles(ok: boolean): void
@@ -77,10 +81,11 @@ type Props = {
  * The map. Every pin is the item's own mark, drawn on one canvas: hollow, solid, red or ticked.
  * A stay is a square and the visitor is a ringed dot. The map is made once; pins are redrawn when they change.
  */
-export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
+export function MapView({ pins, homes, me, focus, view, onPick, onTiles }: Props) {
   const el = useRef<HTMLDivElement>(null)
   const made = useRef<{ L: Leaflet; map: LeafletMap; layer: LayerGroup; Shape: ReturnType<typeof shapes> } | null>(null)
-  const drawn = useRef<string | null>(null) // the ids last drawn
+  const fitted = useRef<string | null>(null) // the view the map was last fitted to
+  const found = useRef(false) // whether the map has been centred on the visitor
   const [ready, setReady] = useState(false)
   const [zoom, setZoom] = useState(0)
 
@@ -133,16 +138,17 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
     // Read here, not from `zoom`: the first draw comes before the map has reported a zoom. `zoom` only asks for the redraw.
     const dot = size(map.getZoom())
     for (const pin of [...pins].sort((a, b) => Number(a.id === focus) - Number(b.id === focus) || RANK[a.state] - RANK[b.state])) {
-      const solid = pin.state === 'saved' || pin.state === 'booked'
-      const { radius, weight, rim } = pin.id === focus ? { radius: 13, weight: 2.5, rim: 2 } : dot
+      const at = pin.id === focus
+      const look = pinLook(pin.state, at ? undefined : pin.tier, at ? 13 : dot.radius) // the picked pin is the row's own mark, full size
       new Shape(pin, {
         ...base,
-        weight,
+        weight: at ? 2.5 : dot.weight,
         // A dot too small to hold a tick is drawn hollow; the tick comes back once the map is close.
-        shape: pin.state === 'done' && radius >= 9 ? 'tick' : undefined,
-        radius,
-        // A solid mark keeps a rim of the ground colour, so it stands clear of the map under it.
-        ...(solid ? { weight: rim, color: ground, fillColor: pin.state === 'booked' ? go : ink } : null),
+        shape: pin.state === 'done' && look.radius >= 9 ? 'tick' : undefined,
+        radius: look.radius,
+        fillColor: { ground, ink, go }[look.fill],
+        // A solid mark keeps a rim of the ground colour, so it stands clear of the map under it. A Must-do dot has no edge at all.
+        ...(look.rim ? { weight: at ? 2 : dot.rim, color: ground } : look.ring ? null : { stroke: false }),
       }).addTo(layer)
     }
     if (me) {
@@ -150,17 +156,21 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
       L.circleMarker(me, { ...base, radius: 4, stroke: false, fillColor: ink }).addTo(layer)
     }
 
-    const ids = pins.map(p => p.id).join()
-    if (ids !== drawn.current) {
-      const first = drawn.current === null
-      drawn.current = ids
+    // Fitted when the map opens and when the filter changes, never when a pin is only saved or picked: to the picked
+    // item, else on the visitor, else to the pins in Goa (a day trip out of state would shrink Goa to a blot).
+    const first = fitted.current === null
+    if (view !== fitted.current) {
+      fitted.current = view
       const target = first ? pins.find(p => p.id === focus) : undefined
       if (target) map.setView(target, 15, STILL)
-      // A new set of pins is brought into view only when the visitor would otherwise be looking at none of them.
-      else if (pins.length && (first || !pins.some(p => map.getBounds().contains(p)))) {
-        map.fitBounds(L.latLngBounds(pins), { ...STILL, padding: [32, 32], maxZoom: 15 })
-      }
+      else if (first && me) map.setView(me, 13, STILL)
+      else if (pins.length) map.fitBounds(L.latLngBounds(fitTo(pins)), { ...STILL, padding: [32, 32], maxZoom: 15 })
+      if (first && (target || me)) found.current = true
+    } else if (me && !found.current) {
+      // Location arrived after the map opened: the visitor asked where they are, so the map goes there.
+      map.setView(me, Math.max(map.getZoom(), 13), STILL)
     }
+    if (me) found.current = true
 
     // Leaflet's own hit test takes the pin drawn last, not the nearest, so taps are settled here.
     const tap = (e: LeafletMouseEvent) => {
@@ -177,7 +187,7 @@ export function MapView({ pins, homes, me, focus, onPick, onTiles }: Props) {
     return () => {
       map.off('click', tap)
     }
-  }, [ready, zoom, pins, homes, me, focus, onPick])
+  }, [ready, zoom, pins, homes, me, focus, view, onPick])
 
   const target = pins.find(p => p.id === focus)
   const [lat, lng] = [target?.lat, target?.lng]
