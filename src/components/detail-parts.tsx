@@ -100,8 +100,8 @@ export function DetailHeader({ item, title, now, mine, row, children }: Detail &
 /** The lines under a detail title. */
 export const META_LINE = 'mt-1.5 text-sm leading-[1.35] font-semibold'
 
-/** A titled stretch of a screen. The section takes its heading as its name. */
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+/** A titled stretch of a screen. The section takes its heading as its name. The title may be a link to what it names. */
+export function Section({ title, children }: { title: ReactNode; children: ReactNode }) {
   const id = useId()
   return (
     <section aria-labelledby={id} className="mx-5 mt-7">
