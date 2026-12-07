@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
-import { bookAhead, rankNow, slotTime, type Mode } from './now'
+import { bookAhead, rankNow, slotTime, tripEndsToday, type Mode } from './now'
 import { EMPTY, setBooking, setDay, setDone, toggleSaved, type UserState } from './store'
 import { goaInstant } from './time'
 
@@ -530,6 +530,56 @@ describe('rankNow near sunset (W13)', () => {
   it('keeps a pinned booking ahead of it', () => {
     const booked = setBooking(state, 'eat', { at: '2026-12-26T19:00:00+05:30' })
     expect(order('17:30', [spot()], { state: booked })).toEqual(['eat', 'spot', 'drink', 'shop'])
+  })
+})
+
+describe('rankNow for Tomorrow (W12)', () => {
+  const week = (over: Partial<Hours>): Hours => ({ '0': [], '1': [], '2': [], '3': [], '4': [], '5': [], '6': [], ...over })
+  const tomorrow = (o: Parameters<typeof rank>[0]) => rank({ mode: 'tomorrow', ...o })
+
+  it('leaves out a place that is shut all day tomorrow, whatever it is today', () => {
+    const places = [
+      place({ id: 'shut-mondays', hours: { ...daily('11:00', '23:00'), '1': [] } }),
+      place({ id: 'mondays-only', hours: week({ '1': [['11:00', '23:00']] }) }),
+      place({ id: 'unknown' }),
+    ]
+    // Sunday 27 Dec, looking at Monday: was listed third, marked "Closed"
+    expect(tomorrow({ now: at('13:00', '2026-12-27'), places }).map(r => r.id).sort()).toEqual(['mondays-only', 'unknown'])
+    expect(tomorrow({ now: at('13:00', '2026-12-26'), places }).map(r => r.id).sort()).toEqual(['shut-mondays', 'unknown'])
+  })
+  it('leaves out a place shut tomorrow in every slot it is good for', () => {
+    const breakfastOnly = place({ slots: ['dinner'], hours: daily('07:00', '11:00') })
+    expect(tomorrow({ places: [breakfastOnly] })).toEqual([])
+  })
+  it('reads each place at tomorrow\'s hours: the first of its slots it is open for', () => {
+    const places = [
+      place({ id: 'club', slots: ['late'], hours: daily('22:00', '04:00') }), // open at 03:00, when tomorrow begins: it read "Open"
+      place({ id: 'restaurant', slots: ['day', 'dinner'], hours: week({ '0': [['19:00', '23:00']] }) }),
+      place({ id: 'viewpoint', slots: ['sunset'] }),
+    ]
+    const rows = Object.fromEntries(tomorrow({ places }).map(r => [r.id, [r.at, r.slot]]))
+    expect(rows).toEqual({
+      club: [at('22:30', '2026-12-27').toISOString(), 'late'],
+      restaurant: [at('19:00', '2026-12-27').toISOString(), 'dinner'],
+      viewpoint: [at('18:11', '2026-12-27').toISOString(), 'sunset'], // the nearest row of the sun table
+    })
+    expect(rank({ now: at('12:00'), places: [place({})] })[0].slot).toBeUndefined() // only Tomorrow's rows carry it
+  })
+  it('lists tomorrow\'s events and tomorrow\'s plan with it', () => {
+    const places = [place({ id: 'good' }), place({ id: 'planned', tier: 3 })]
+    const events = [event({ id: 'christmas', start: '2026-12-27T20:00:00+05:30' }), event({ id: 'tonight' })]
+    const rows = tomorrow({ places, events, state: setDay(EMPTY, 'planned', '2026-12-27') })
+    expect(rows.map(r => [r.id, r.planned])).toEqual([['planned', true], ['christmas', undefined], ['good', undefined]])
+  })
+  it('is empty on the last trip day, and the screen can ask whether the trip ends today', () => {
+    const places = [place({})]
+    const events = [event({ start: '2027-01-04T01:00:00+05:30' })]
+    const state = setBooking(EMPTY, 'p', { at: '2027-01-04T13:00:00+05:30' })
+    expect(tomorrow({ now: at('11:00', '2027-01-03'), places, events, state })).toEqual([]) // it listed 4 Jan, after the trip
+    expect(tomorrow({ now: at('01:00', '2027-01-04'), places, events })).toEqual([]) // still the last night
+    expect(tomorrow({ now: at('11:00', '2027-01-02'), places }).map(r => r.id)).toEqual(['p'])
+    expect([tripEndsToday(at('11:00', '2027-01-02'), meta), tripEndsToday(at('02:59', '2027-01-03'), meta)]).toEqual([false, false])
+    expect([tripEndsToday(at('03:00', '2027-01-03'), meta), tripEndsToday(at('01:00', '2027-01-04'), meta)]).toEqual([true, true])
   })
 })
 

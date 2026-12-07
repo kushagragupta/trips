@@ -1,5 +1,5 @@
 import { haversineKm, rideMinutes, type LatLng } from './geo'
-import { plannedDay } from './plan'
+import { goodOn, plannedDay, slotOn } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
 import { addDays, dayMinute, dayRange, eventSpan, goaInstant, onDay, openOn, openState, openTonight, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
@@ -13,7 +13,8 @@ export type Ranked = {
   score: number
   km: number
   travelMin: number
-  at?: string // ISO: the booking time when pinned, the start for an event whose time is announced
+  at?: string // ISO: the booking time when pinned, the start for an event whose time is announced, a Tomorrow place's slot
+  slot?: Slot // Tomorrow's places only: the first of its slots it is open for, which `at` is the time of
   leaveBy?: string // ISO, pinned only
   planned?: true // planned or booked for the day the mode is about, and not pinned
 }
@@ -50,13 +51,15 @@ function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
   return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
 }
 
+/** Tomorrow has nothing to show once the last trip day has begun. */
+export const tripEndsToday = (now: Date, meta: Meta) => tripDay(now) >= meta.window.end
+
 /**
  * Whether a place belongs in a mode's list at this moment, before distance. For now and Near me: not one whose
  * confirmed hours show it closed and not opening within 45 minutes, and not one with unknown hours outside its slots.
- * Tonight: not one closed for the rest of the night. Never on a weekday it does not operate. Tomorrow is `goodOn`'s.
+ * Tonight: not one closed for the rest of the night. Never on a weekday it does not operate. Tomorrow asks `goodOn`.
  */
-export function placeShows(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
-  if (mode === 'tomorrow') return openOn(p, addDays(tripDay(now), 1))
+export function placeShows(p: Place, mode: Exclude<Mode, 'tomorrow'>, now: Date, meta: Meta): boolean {
   if (mode === 'tonight') return openTonight(p, now)
   if (!openOn(p, tripDay(now))) return false
   return p.hours ? openState(p.hours, now) !== 'closed' : placeFits(p, mode, now, meta)
@@ -83,6 +86,9 @@ export function rankNow(input: {
   const live = mode === 'now' || mode === 'near'
   const t = now.getTime()
   const day = mode === 'tomorrow' ? addDays(tripDay(now), 1) : tripDay(now) // the day the mode is about
+  if (mode === 'tomorrow' && tripEndsToday(now, meta)) return []
+  // Tomorrow is the day page's list for that day: what is good on it, read at its hours, with its plan and its events.
+  const good = mode === 'tomorrow' && new Set(Object.values(goodOn(day, { places: input.places, items: state.items, meta, from: pos })).flat().map(g => g.place.id))
   const pinned: Scored[] = []
   const scored: Scored[] = []
 
@@ -90,7 +96,7 @@ export function rankNow(input: {
     id: string, kind: Ranked['kind'], where: LatLng,
     // `hidden`: not for this list, unless it is on the plan. `over`: not for any list. `draw`: an event on in the mode's
     // window. `sun`: a place for the sunset, 2 when it is tagged for the view.
-    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; draw?: boolean; sun?: number },
+    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; slot?: Slot; draw?: boolean; sun?: number },
   ) => {
     const mine = state.items[id] ?? {}
     if (mine.done) return
@@ -110,14 +116,17 @@ export function rankNow(input: {
       (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
       fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
     scored.push({
-      id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, ...(on && { planned: true as const }),
+      id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, ...(fact.slot && { slot: fact.slot }), ...(on && { planned: true as const }),
       signal: fact.signal, cat: fact.cat, draw: fact.draw && km <= 15, sun: km <= 12 ? fact.sun : undefined,
     })
   }
 
   for (const p of input.places) {
+    const then = mode === 'tomorrow' ? slotOn(p, day, meta) : undefined
     consider(p.id, 'place', p, {
-      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, cat: p.category, hidden: !placeShows(p, mode, now, meta),
+      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, cat: p.category,
+      hidden: good ? !good.has(p.id) : mode !== 'tomorrow' && !placeShows(p, mode, now, meta),
+      start: then && new Date(then.at).toISOString(), slot: then?.slot,
       sun: p.slots.includes('sunset') ? (p.tags.includes('sunset-view') ? 2 : 1) : undefined,
       open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
     })
