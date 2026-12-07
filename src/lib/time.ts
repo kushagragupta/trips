@@ -23,6 +23,16 @@ export function addDays(date: string, n: number): string {
   return d.toISOString().slice(0, 10)
 }
 
+/** A day's weekday, 0 for Sunday. */
+export const weekday = (day: string) => new Date(`${day}T00:00:00Z`).getUTCDay()
+
+/** Every trip day, first to last. */
+export function tripDays(meta: Meta): string[] {
+  const days: string[] = []
+  for (let day = meta.window.start; day <= meta.window.end; day = addDays(day, 1)) days.push(day)
+  return days
+}
+
 /** A trip day as epoch ms [from, to): 03:00 to 03:00, except the first trip day, which starts at midnight. */
 export function dayRange(day: string, meta: Meta): { from: number; to: number } {
   return {
@@ -133,6 +143,19 @@ export function openState(hours: Hours | null, d: Date): OpenState {
     if (toMin(o) + 1440 - m <= 45) soon = true // tomorrow's range, opening just after midnight
   }
   return soon ? 'soon' : 'closed'
+}
+
+/** Whether confirmed hours have the place open at any moment in [from, to), epoch ms. */
+export function openBetween(hours: Hours, from: number, to: number): boolean {
+  // From the day before, whose last range may run past midnight into the stretch.
+  for (let day = addDays(goaClock(new Date(from)).date, -1); ; day = addDays(day, 1)) {
+    const midnight = goaInstant(day, '00:00').getTime()
+    if (midnight >= to) return false
+    for (const [o, c] of hours[String(weekday(day)) as keyof Hours]) {
+      const close = toMin(c) <= toMin(o) ? toMin(c) + 1440 : toMin(c)
+      if (midnight + toMin(o) * 60_000 < to && midnight + close * 60_000 > from) return true
+    }
+  }
 }
 
 /**

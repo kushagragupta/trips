@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openState, opensAt, phase, slotAt, sunFor, tripDay } from './time'
+import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openState, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -131,5 +131,25 @@ describe('time', () => {
     expect(fmtMin(0)).toBe('12:00 am')
     expect(fmtDay('2026-12-26')).toBe('Sat 26 Dec')
     expect([31, 60, 129].map(fmtDur)).toEqual(['31 min', '1 h', '2 h 9 min'])
+  })
+  it('lists every trip day, first to last', () => {
+    const days = tripDays(meta)
+    expect(days).toHaveLength(15)
+    expect([days[0], days[1], days[14]]).toEqual(['2026-12-20', '2026-12-21', '2027-01-03'])
+  })
+  it('gives a day its weekday, 0 for Sunday', () => {
+    expect(['2026-12-26', '2026-12-27', '2026-12-28'].map(weekday)).toEqual([6, 0, 1])
+  })
+  it('finds whether hours have the place open at any moment in a stretch', () => {
+    const hours = week({ '6': [['12:00', '15:00'], ['19:00', '01:00']] }) // Saturday 26 Dec only
+    const between = (from: Date, to: Date) => openBetween(hours, from.getTime(), to.getTime())
+    expect(between(at('11:00'), at('16:30'))).toBe(true)
+    expect(between(at('15:00'), at('19:00'))).toBe(false) // the close and the next open are not inside it
+    expect(between(at('14:59'), at('15:30'))).toBe(true)
+    expect(between(at('18:00'), at('19:01'))).toBe(true)
+    expect(between(at('00:30', '2026-12-27'), at('03:00', '2026-12-27'))).toBe(true) // Saturday's range, past midnight
+    expect(between(at('01:00', '2026-12-27'), at('03:00', '2026-12-27'))).toBe(false)
+    expect(between(at('07:00', '2026-12-27'), at('03:00', '2026-12-28'))).toBe(false) // Sunday has no hours
+    expect(between(at('22:30', '2026-12-25'), at('03:00'))).toBe(false) // Friday night ends before Saturday opens
   })
 })

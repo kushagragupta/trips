@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
-  EMPTY, KEY, currentStay, load, migrate, removeFlight, removeStay, save, setBooking, setDone, setProfile, setTheme,
+  EMPTY, KEY, currentStay, load, migrate, removeFlight, removeStay, save, setBooking, setDay, setDone, setProfile, setTheme,
   toggleSaved, upsertFlight, upsertStay,
   type Flight, type Stay, type UserState,
 } from './store'
@@ -113,5 +113,30 @@ describe('store', () => {
     expect(currentStay(EMPTY, '2026-12-26')).toBeUndefined()
     expect(removeStay(s, 's1').stays.map(x => x.id)).toEqual(['s2'])
     expect(setProfile(s, { name: 'Sam', partySize: 4 }).profile).toEqual({ name: 'Sam', partySize: 4 })
+  })
+  it('plans an item for a day, and planning saves it', () => {
+    expect(setDay(EMPTY, 'a', '2026-12-27').items).toEqual({ a: { saved: true, day: '2026-12-27' } })
+    const moved = setDay(setDay(EMPTY, 'a', '2026-12-27'), 'a', '2026-12-29')
+    expect(moved.items.a).toEqual({ saved: true, day: '2026-12-29' })
+  })
+  it('clears the day and leaves the item saved', () => {
+    expect(setDay(setDay(EMPTY, 'a', '2026-12-27'), 'a', null).items).toEqual({ a: { saved: true } })
+    const booked = setBooking(EMPTY, 'a', { at: '2026-12-26T21:00:00+05:30' })
+    expect(setDay(booked, 'a', null).items.a).toEqual({ booking: { at: '2026-12-26T21:00:00+05:30' } })
+  })
+  it('drops an item with nothing left once its day is cleared', () => {
+    expect(setDay(EMPTY, 'a', null).items).toEqual({})
+    expect(toggleSaved(setDay(setDay(EMPTY, 'a', '2026-12-27'), 'a', null), 'a').items).toEqual({})
+  })
+  it('keeps a stored day through migrate and storage', () => {
+    expect(migrate({ v: 1, items: { a: { saved: true, day: '2026-12-27' } } }).items).toEqual({ a: { saved: true, day: '2026-12-27' } })
+    const m = memory()
+    save(m, setDay(EMPTY, 'a', '2026-12-27'))
+    expect(load(m).items.a.day).toBe('2026-12-27')
+  })
+  it('sets the day without writing to the state it is given', () => {
+    const s = deepFreeze(toggleSaved(EMPTY, 'a'))
+    expect(() => setDay(s, 'a', '2026-12-27')).not.toThrow()
+    expect(s.items).toEqual({ a: { saved: true } })
   })
 })

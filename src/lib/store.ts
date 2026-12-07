@@ -1,5 +1,5 @@
 export type Booking = { at: string; partySize?: number; note?: string } // `at` is an ISO datetime ending +05:30
-export type ItemState = { saved?: true; done?: string; booking?: Booking }
+export type ItemState = { saved?: true; done?: string; booking?: Booking; day?: string } // `day` is a trip day, YYYY-MM-DD
 export type Stay = {
   id: string; name: string; address: string
   lat?: number; lng?: number
@@ -77,6 +77,10 @@ export const setDone = (s: UserState, id: string, date: string | null) =>
 
 export const setBooking = (s: UserState, id: string, booking: Booking | null) =>
   patchItem(s, id, ({ booking: _old, ...rest }) => (booking ? { ...rest, booking } : rest))
+
+/** Plan an item for a trip day, or clear the day with null. Planning keeps the item: it also saves it. */
+export const setDay = (s: UserState, id: string, day: string | null) =>
+  patchItem(s, id, ({ day: _old, ...rest }) => (day ? { ...rest, saved: true, day } : rest))
 
 const upsert = <T extends { id: string }>(rows: T[], row: T) =>
   rows.some(r => r.id === row.id) ? rows.map(r => (r.id === row.id ? row : r)) : [...rows, row]
