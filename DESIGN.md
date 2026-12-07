@@ -249,8 +249,10 @@ Pills, confident and tappable.
 - **States:** the current tab is bold with a filled icon and a 3px red tick along its top edge; the others are semibold with regular icons. Hover and press use the ink washes.
 
 ### Tide-table row (signature)
-The unit of every list. The when column carries one large condensed figure (a clock time, a date, "Open", or a tier word) and small bold lines under it. The figure is red only on the lead row and only when it is a clock time. Beside it: the status mark, the item name as a link with a stretched hit area, a semibold why-line with source chips, and the actions.
+The unit of every list. The when column carries one large condensed figure (a clock time, a date, "Open", or a tier word) and small bold lines under it. The figure is red only on the lead row and only when it is a clock time; the red covers the figure and the line that finishes it ("pm, booked", "pm, leave by") and never the ride or any line after it. Beside it: the status mark, the item name as a link with a stretched hit area, a semibold why-line with source chips, and the actions.
 - **On Now and under the map** the why-line holds two lines and carries no chips, so three rows fit above the tab bar; the whole line and its sources are on the item's page. A pinned booking whose time to leave has passed says "Leave now" in red.
+- **A holiday's caveat is said once per screen** ("Holiday: hours may differ" under the four-way switch on Now, under "Distances from" on a day's page), not on each row. The header's countdown ("Sunset in 5 h") is ink: it is something to know, not a time to act on.
+- **In a plan list** (a day's page, Saved's By day) every place that must be booked and is not says "Not booked" in ink under its slot; the one red pill is on the row that leads, and By day has one for the whole view.
 - **Source chips** are one per kind of source ("List", "Reddit"), never the same label twice; every mention is listed under Sources on the page.
 - **Count-led lines** (lists, guides) hold their line under the title to two lines.
 - **Long lists are cut, not paged:** before the trip Now shows six book-ahead rows, then a full-width line pill, "Show N more", as the trip's own Now shows three.

@@ -130,7 +130,8 @@ export function WhenColumn({ row, item, mine, now, lead }: { row: Row; item: Pla
       {/* With nothing timed the ride stays in the small lines: "about" is never the large figure. */}
       {w.lines.map((line, i) => (
         <p key={line} className={`text-[0.78125rem] leading-[1.3] font-bold ${i === 0 ? red : ''}`}>
-          {line}
+          {/* A time keeps its am or pm: "till Wed 10:00 am" breaks before the time if it must, never inside it. */}
+          {line.replace(/(\d) ([ap]m)\b/, '$1\u00a0$2')}
         </p>
       ))}
     </div>
@@ -173,7 +174,8 @@ export function ItemRow({ row, now, lead, onMap, ahead }: { row: Row; now: Date;
               href={`/goa/${row.kind}/${row.id}/`}
               className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-2.5 hover:underline"
             >
-              {event?.title ?? place?.name}
+              {/* Two lines on Now, so a long party name does not push the third row's actions under the tab bar. */}
+              {onMap ? (event?.title ?? place?.name) : <span className="line-clamp-2">{event?.title ?? place?.name}</span>}
             </Link>
           </h2>
         </div>

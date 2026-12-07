@@ -136,9 +136,10 @@ test.describe('a day page', () => {
     await expect(events).toContainText('Sample Market Night')
     await expect(events).toContainText('On your plan')
     await expect(events.getByRole('button', { name: 'Add to this day' })).toHaveCount(0)
-    // No time was announced for it, so none is shown.
-    await expect(rows.first()).toContainText('Sample Market Night')
-    await expect(rows.first()).toContainText('Time not announced')
+    // No time was announced for it, so none is shown, and it is not placed among the times: it follows them. (It was
+    // first, ahead of dinner, at the 18:00 it is only counted from.)
+    await expect(rows.last()).toContainText('Sample Market Night')
+    await expect(rows.last()).toContainText('Time not announced')
   })
 
   test('the plan reads in time order, keeps what is done, and a row can be taken off the day', async ({ page }) => {
