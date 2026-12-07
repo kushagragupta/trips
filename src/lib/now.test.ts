@@ -537,6 +537,17 @@ describe('rankNow near sunset (W13)', () => {
     expect(order('17:00', [spot()], { events })).toEqual(['drink', 'gig', 'spot', 'eat', 'shop'])
     expect(order('17:30', [spot()], { events })).toEqual(['spot', 'drink', 'gig', 'eat', 'shop'])
   })
+  it('still holds at most two of one category: a sunset place of a kind already there twice takes the place of one of those', () => {
+    const churches = [
+      place({ id: 'church-1', category: 'culture', tier: 1, hours: open }),
+      place({ id: 'church-2', category: 'culture', tier: 1, hours: open }),
+      place({ id: 'eat', tier: 2, hours: open }),
+      place({ id: 'hill', category: 'culture', slots: ['sunset'], lat: km(10) }),
+    ]
+    // Without the cap in mind the hill would take the restaurant's place, and the three would all be culture.
+    expect(ids({ now: at('17:00'), places: churches })).toEqual(['church-1', 'hill', 'eat', 'church-2'])
+    expect(ids({ now: at('17:30'), places: churches })).toEqual(['hill', 'church-1', 'eat', 'church-2'])
+  })
   it('keeps a pinned booking ahead of it', () => {
     const booked = setBooking(state, 'eat', { at: '2026-12-26T19:00:00+05:30' })
     expect(order('17:30', [spot()], { state: booked })).toEqual(['eat', 'spot', 'drink', 'shop'])

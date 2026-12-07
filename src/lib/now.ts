@@ -171,10 +171,16 @@ function mixed(pinned: Scored[], scored: Scored[], sun: Scored | undefined, sunL
   const held = (cat: string) => [...top, ...head].filter(r => r.cat === cat).length
   for (const r of scored) (head.length < room && (r.planned || held(r.cat) < 2) ? head : tail).push(r)
 
-  /** Brings a row into the first three, in place of the lowest row there that may give way. */
+  /**
+   * Brings a row into the first three, in place of the lowest row there that may give way: one of its own category
+   * when that is already there twice, so the three stay mixed.
+   */
   const bring = (r: Scored | undefined) => {
-    const out = head.findLastIndex(x => !x.planned && x !== sun)
-    if (!r || head.includes(r) || (head.length >= room && out < 0)) return
+    if (!r || head.includes(r)) return
+    const gives = (x: Scored) => !x.planned && x !== sun
+    let out = held(r.cat) >= 2 ? head.findLastIndex(x => gives(x) && x.cat === r.cat) : -1
+    if (out < 0) out = head.findLastIndex(gives)
+    if (head.length >= room && out < 0) return
     tail.splice(tail.indexOf(r), 1)
     if (head.length < room) head.push(r)
     else tail.unshift(...head.splice(out, 1, r))
