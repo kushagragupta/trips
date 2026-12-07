@@ -82,13 +82,17 @@ describe('rankNow', () => {
     expect(first).toMatchObject({ id: 'booked', pinned: true, travelMin: 0, leaveBy: at('18:50').toISOString() })
     expect(second).toMatchObject({ id: 'sunset', pinned: false })
   })
-  it('estimates the ride at 1.4 times the straight line and 25 km/h, and leaves 10 minutes spare', () => {
-    // 4.16 km north: 13.97 minutes, so 1.3 or 1.5 for the roads, or 24 or 26 km/h, each lands on another minute.
+  it('takes the ride from rideMinutes, and leaves 10 minutes spare', () => {
+    // Was 14 minutes and 18:36, at a flat 25 km/h. 4.16 km north is 5.8 road km: 15 minutes by the banded speeds (geo.test.ts).
     const places = [place({ id: 'booked', lat: pos.lat + 0.0374 })]
     const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T19:00:00+05:30' })
     const [first] = rank({ places, state })
     expect(first.km).toBeCloseTo(4.16, 2)
-    expect(first).toMatchObject({ pinned: true, travelMin: 14, at: '2026-12-26T19:00:00+05:30', leaveBy: at('18:36').toISOString() })
+    expect(first).toMatchObject({ pinned: true, travelMin: 15, at: '2026-12-26T19:00:00+05:30', leaveBy: at('18:35').toISOString() })
+    // A cross-Goa table: 40 km is 84 minutes, not the 2 h 14 min that had the visitor leave an hour early.
+    const far = rank({ places: [place({ id: 'booked', lat: pos.lat - 0.3597 })], state })[0]
+    expect(far.km).toBeCloseTo(40, 1)
+    expect(far).toMatchObject({ travelMin: 84, leaveBy: at('17:26').toISOString() })
   })
   it('orders two pins soonest first', () => {
     const places = [place({ id: 'later' }), place({ id: 'sooner' })]

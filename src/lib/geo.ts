@@ -16,5 +16,15 @@ export function haversineKm(a: LatLng, b: LatLng): number {
   return 6371 * 2 * Math.asin(Math.sqrt(h))
 }
 
-/** Rough ride time: straight-line distance times 1.4 for roads, at 25 km/h. Always shown as "about". */
-export const travelMin = (km: number) => Math.round(((km * 1.4) / 25) * 60)
+/**
+ * Rough ride time in minutes, always shown as "about": road distance is the straight line times 1.4, ridden at 20 km/h
+ * up to 5 road km (village lanes), 30 km/h up to 20, and 40 km/h beyond (the highway). Where the speed steps up the
+ * time holds at the slower band's last figure, so a longer ride never reads shorter than a nearer one.
+ */
+export function rideMinutes(straightKm: number): number {
+  const road = straightKm * 1.4
+  const at = (kmh: number) => (road / kmh) * 60
+  return Math.round(road <= 5 ? at(20) : road <= 20 ? Math.max(at(30), 15) : Math.max(at(40), 40))
+}
+/** The older name, still imported by the detail page and the map. */
+export const travelMin = rideMinutes

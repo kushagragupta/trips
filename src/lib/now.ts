@@ -1,4 +1,4 @@
-import { haversineKm, travelMin, type LatLng } from './geo'
+import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
@@ -79,7 +79,7 @@ export function rankNow(input: {
     const mine = state.items[id] ?? {}
     if (mine.done) return
     const km = haversineKm(pos, where)
-    const mins = travelMin(km)
+    const mins = rideMinutes(km)
     const bookedAt = mine.booking ? Date.parse(mine.booking.at) : NaN
     if (bookedAt >= pin.from && bookedAt < pin.to) {
       const leaveBy = new Date(bookedAt - (mins + 10) * MIN).toISOString()
