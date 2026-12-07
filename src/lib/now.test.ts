@@ -655,6 +655,43 @@ describe('bookAhead', () => {
   })
 })
 
+describe('bookAhead, two weeks out (W14)', () => {
+  const ticket = (id: string, start: string, over: Partial<GoaEvent> = {}) =>
+    event({ id, ticketUrl: 'https://example.com/t', tier: 2, start: `${start}:00+05:30`, ...over })
+  const table = (id: string, over: Partial<Place> = {}) => place({ id, bookAhead: true, tier: 2, ...over })
+  const when = { now: at('10:30', '2026-12-07'), meta }
+  const list = (places: Place[], events: GoaEvent[], w = when) => bookAhead(places, events, EMPTY, w).map(r => r.id)
+
+  it('alternates events and places inside a tier, so neither buries the other', () => {
+    const events = [ticket('e-22', '2026-12-22T21:00'), ticket('e-21', '2026-12-21T21:00'), ticket('e-23', '2026-12-23T21:00'), ticket('e-24', '2026-12-24T21:00')]
+    const places = [table('p-b'), table('p-a')]
+    expect(list(places, events)).toEqual(['e-21', 'p-a', 'e-22', 'p-b', 'e-23', 'e-24']) // the places were rows 5 and 6
+    expect(list([table('p-a'), table('p-b'), table('p-c')], [events[0]])).toEqual(['e-22', 'p-a', 'p-b', 'p-c'])
+  })
+  it('lists Must-do first, each tier alternating in turn', () => {
+    const events = [ticket('great-gig', '2026-12-21T21:00'), ticket('nye', '2026-12-31T21:00', { tier: 1 }), ticket('nearby-gig', '2026-12-20T21:00', { tier: 3 })]
+    const places = [table('great-table'), table('must-table', { tier: 1 }), table('must-walk', { tier: 1 })]
+    expect(list(places, events)).toEqual(['nye', 'must-table', 'must-walk', 'great-gig', 'great-table', 'nearby-gig'])
+  })
+  it('orders the places of a tier by research score', () => {
+    const places = [table('a-low', { signal: { score: 2, mentions: [] } }), table('b-high', { signal: { score: 9, mentions: [] } })]
+    expect(list(places, [])).toEqual(['b-high', 'a-low'])
+  })
+  it('lists only events that start inside the trip window', () => {
+    const events = [
+      ticket('day-before', '2026-12-19T20:00', { end: '2026-12-21T10:00:00+05:30' }), // runs into the trip, but begins before it
+      ticket('first-minutes', '2026-12-20T00:30'),
+      ticket('last-night', '2027-01-04T01:00'),
+      ticket('after', '2027-01-04T03:00'),
+    ]
+    expect(list([], events)).toEqual(['first-minutes', 'last-night'])
+  })
+  it('drops an event that is past, and keeps one still running', () => {
+    const events = [ticket('over', '2026-12-26T21:00'), ticket('running', '2026-12-26T20:00', { end: '2026-12-28T10:00:00+05:30' }), ticket('to-come', '2026-12-28T21:00')]
+    expect(list([], events, { now: at('13:00', '2026-12-27'), meta })).toEqual(['running', 'to-come'])
+  })
+})
+
 describe('slotTime', () => {
   it('gives a sunset spot the sunset, and nothing once it has passed or is over 90 minutes off', () => {
     const p = place({ slots: ['sunset'] })

@@ -201,14 +201,32 @@ export function slotTime(p: Place, now: Date, meta: Meta): { at: string; slot: S
 
 export type Ahead = { id: string; kind: 'place' | 'event'; tier: Tier; at?: string }
 
-/** What to book before the trip: ticketed events and book-ahead places, most important first. */
-export function bookAhead(places: Place[], events: GoaEvent[], state: UserState): Ahead[] {
+/**
+ * What to book before the trip: ticketed events and book-ahead places, Must-do first. Inside a tier events (soonest
+ * first) and places (best researched first) take turns, so 56 parties do not bury the tables and trips under them.
+ * With `when`, only events that start inside the trip window and are not over. ponytail: `when` is optional because
+ * the Now screen was written without it; make it required once the screen passes its clock and META.
+ */
+export function bookAhead(places: Place[], events: GoaEvent[], state: UserState, when?: { now: Date; meta: Meta }): Ahead[] {
   const open = (id: string) => !state.items[id]?.booking && !state.items[id]?.done
-  const rows: Ahead[] = [
-    ...events
-      .filter(e => e.ticketUrl && e.status !== 'cancelled' && e.status !== 'sold-out' && open(e.id))
-      .map(e => ({ id: e.id, kind: 'event' as const, tier: e.tier, at: e.start })),
-    ...places.filter(p => p.bookAhead && open(p.id)).map(p => ({ id: p.id, kind: 'place' as const, tier: p.tier })),
-  ]
-  return rows.sort((a, b) => a.tier - b.tier || (a.at ?? '9').localeCompare(b.at ?? '9') || a.id.localeCompare(b.id))
+  const from = when && dayRange(when.meta.window.start, when.meta).from
+  const to = when && dayRange(when.meta.window.end, when.meta).to
+  const dated = (e: GoaEvent) => {
+    const { start, end } = eventSpan(e)
+    return !when || (start >= from! && start < to! && end > when.now.getTime())
+  }
+  const tickets = events
+    .filter(e => e.ticketUrl && e.status !== 'cancelled' && e.status !== 'sold-out' && open(e.id) && dated(e))
+    .sort((a, b) => a.start.localeCompare(b.start) || a.id.localeCompare(b.id))
+  const tables = places.filter(p => p.bookAhead && open(p.id)).sort((a, b) => b.signal.score - a.signal.score || a.id.localeCompare(b.id))
+  const rows: Ahead[] = []
+  for (const tier of [1, 2, 3] as const) {
+    const e = tickets.filter(x => x.tier === tier)
+    const p = tables.filter(x => x.tier === tier)
+    for (let i = 0; i < Math.max(e.length, p.length); i++) {
+      if (e[i]) rows.push({ id: e[i].id, kind: 'event', tier, at: e[i].start })
+      if (p[i]) rows.push({ id: p[i].id, kind: 'place', tier })
+    }
+  }
+  return rows
 }
