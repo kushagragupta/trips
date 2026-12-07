@@ -166,7 +166,9 @@ describe('rankNow', () => {
     expect(ids({ now: at('02:59', '2026-12-27'), events })).toEqual(['open-ended'])
     expect(ids({ now: at('03:00', '2026-12-27'), events })).toEqual([])
     const real = [event({ id: 'to-four', start: '2026-12-27T01:00:00+05:30', end: '2026-12-27T04:00:00+05:30' })]
-    expect(ids({ mode: 'tomorrow', events: real })).toEqual(['to-four']) // a real end still crosses 03:00
+    // Was ['to-four'], for crossing 03:00. Tonight's party is not one of tomorrow's events unless it is still on at noon (W21).
+    expect(ids({ mode: 'tomorrow', events: real })).toEqual([])
+    expect(ids({ mode: 'tonight', events: real })).toEqual(['to-four'])
   })
   it('runs Tonight from 18:00 to 03:00, for bookings and for events', () => {
     const pinned = (bookedFor: string) =>
@@ -198,14 +200,15 @@ describe('rankNow', () => {
     for (const mode of ['tonight', 'tomorrow'] as const) expect(ids({ now: at('12:00'), mode, places })).toEqual(['closed', 'open'])
     expect(ids({ now: at('17:45'), mode: 'tonight', events })).toEqual(['a-later', 'b-starting'])
   })
-  it('counts an event toward every day it overlaps in Tomorrow', () => {
+  it('counts an event toward Tomorrow when it starts then, or is still running at noon then', () => {
     const events = [
       event({ id: 'festival', start: '2026-12-25T16:00:00+05:30', end: '2026-12-28T23:00:00+05:30' }),
       event({ id: 'into-dawn', start: '2026-12-26T22:30:00+05:30', end: '2026-12-27T05:00:00+05:30' }),
       event({ id: 'over-by-three', start: '2026-12-26T22:30:00+05:30', end: '2026-12-27T03:00:00+05:30' }),
       event({ id: 'day-after', start: '2026-12-28T03:00:00+05:30' }),
     ]
-    expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['festival', 'into-dawn'])
+    // Was ['festival', 'into-dawn']: a party that only runs into tomorrow's dawn is tonight's, not tomorrow's (W21).
+    expect(ids({ now: at('18:00'), mode: 'tomorrow', events })).toEqual(['festival'])
   })
   it('starts the first trip day at midnight in Tomorrow, and every other day at 03:00', () => {
     const smallHours = (date: string) => [event({ id: 'small-hours', start: `${date}T01:00:00+05:30`, end: `${date}T02:00:00+05:30` })]

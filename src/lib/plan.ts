@@ -1,7 +1,7 @@
 import { haversineKm, type LatLng } from './geo'
 import type { Category, GoaEvent, Meta, Place, Slot } from './schema'
 import type { ItemState } from './store'
-import { dayRange, eventSpan, goaInstant, openBetween, slotMinute, slotWindows, sunFor, tripDay, tripDays } from './time'
+import { dayRange, eventSpan, goaInstant, onDay, openBetween, slotMinute, slotWindows, sunFor, tripDay, tripDays } from './time'
 import { SLOTS } from './vocab'
 
 const MIN = 60_000
@@ -81,10 +81,4 @@ export function dayCounts(items: Record<string, ItemState>): Record<string, numb
 }
 
 /** The days an event runs, as trip days inside the window. */
-export function eventDays(e: GoaEvent, meta: Meta): string[] {
-  const { start, end } = eventSpan(e)
-  return tripDays(meta).filter(day => {
-    const { from, to } = dayRange(day, meta)
-    return start < to && end > from
-  })
-}
+export const eventDays = (e: GoaEvent, meta: Meta): string[] => tripDays(meta).filter(day => onDay(e, day, meta))

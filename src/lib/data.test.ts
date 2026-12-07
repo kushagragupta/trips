@@ -43,7 +43,28 @@ describe('data', () => {
     expect(on('2026-12-27', events)).toEqual([])
     const real = [event('to-four', '2026-12-27T01:00', '2026-12-27T04:00')]
     expect(on('2026-12-26', real)).toEqual(['to-four'])
-    expect(on('2026-12-27', real)).toEqual(['to-four']) // a real end still crosses 03:00
+    // Was ['to-four'], for crossing 03:00. Last night's party is not one of today's events unless it is still on at noon (W21).
+    expect(on('2026-12-27', real)).toEqual([])
+  })
+  it('lists an event on the trip day it starts, and not on the morning it runs into', () => {
+    const events = [event('nye', '2026-12-31T22:00', '2027-01-01T09:00'), event('new-year', '2027-01-01T16:00', '2027-01-01T23:00')]
+    expect(on('2026-12-31', events)).toEqual(['nye'])
+    expect(on('2027-01-01', events)).toEqual(['new-year'])
+  })
+  it('lists an event that started earlier only while it is still running at noon that day', () => {
+    const events = [
+      event('past-noon', '2026-12-26T20:00', '2026-12-27T12:01'),
+      event('to-noon', '2026-12-26T20:00', '2026-12-27T12:00'),
+      event('two-nights', '2026-12-26T20:00', '2026-12-28T10:00'),
+    ]
+    expect(on('2026-12-26', events)).toEqual(['past-noon', 'to-noon', 'two-nights'])
+    expect(on('2026-12-27', events)).toEqual(['past-noon', 'two-nights'])
+    expect(on('2026-12-28', events)).toEqual([]) // ends at 10:00 on its last morning
+  })
+  it('lists a festival that began before the trip on the first day, while it is still running at noon', () => {
+    const events = [event('running', '2026-12-19T20:00', '2026-12-21T10:00'), event('over-by-dawn', '2026-12-19T22:00', '2026-12-20T06:00')]
+    expect(on('2026-12-20', events)).toEqual(['running'])
+    expect(on('2026-12-21', events)).toEqual([])
   })
   it('lists a three-day event on each of its days and on no other', () => {
     const events = [event('festival', '2026-12-27T16:00', '2026-12-29T23:00')]

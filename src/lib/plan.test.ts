@@ -171,6 +171,10 @@ describe('eventDays', () => {
   it('gives one day for a party that ends at 03:00', () => {
     expect(eventDays(event({ type: 'party', start: '2026-12-26T22:00:00+05:30', end: '2026-12-27T03:00:00+05:30' }), meta)).toEqual([SAT])
   })
+  it('gives one day for a party that runs on to 06:00, and for one with no end', () => {
+    expect(eventDays(event({ type: 'party', start: '2026-12-26T22:00:00+05:30', end: '2026-12-27T06:00:00+05:30' }), meta)).toEqual([SAT])
+    expect(eventDays(event({ type: 'party', start: '2026-12-26T22:00:00+05:30' }), meta)).toEqual([SAT])
+  })
   it('gives only days inside the trip window', () => {
     expect(eventDays(event({ start: '2026-12-19T20:00:00+05:30', end: '2026-12-21T20:00:00+05:30' }), meta)).toEqual(['2026-12-20', '2026-12-21'])
     expect(eventDays(event({ start: '2027-01-03T20:00:00+05:30', end: '2027-01-05T20:00:00+05:30' }), meta)).toEqual(['2027-01-03'])

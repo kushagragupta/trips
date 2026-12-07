@@ -2,7 +2,7 @@ import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, dayRange, eventSpan, goaClock, goaInstant, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
+import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -54,6 +54,7 @@ function eventFits(e: GoaEvent, mode: Mode, now: Date, meta: Meta): boolean {
   const t = now.getTime()
   if (end <= t) return false
   if (mode === 'now' || mode === 'near') return start - t <= 6 * HOUR
+  if (mode === 'tomorrow') return onDay(e, addDays(tripDay(now), 1), meta)
   const w = modeWindow(mode, now, meta)
   return start < w.to && end > Math.max(t, w.from) // overlaps what is left of the window; the pin grace does not apply
 }

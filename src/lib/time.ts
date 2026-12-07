@@ -62,6 +62,16 @@ export function eventSpan(e: Pick<GoaEvent, 'start'> & Partial<Pick<GoaEvent, 'e
   return { start, end: allNight ? dayCloses : Math.min(start + 3 * 3_600_000, dayCloses) }
 }
 
+/**
+ * Whether an event is one of a trip day's events: it starts that day, or it started earlier and is still running at
+ * noon. Last night's party that runs past 03:00 is not one of this morning's events.
+ */
+export function onDay(e: Parameters<typeof eventSpan>[0], day: string, meta: Meta): boolean {
+  const { from, to } = dayRange(day, meta)
+  const { start, end } = eventSpan(e)
+  return start < to && (start >= from || end > goaInstant(day, '12:00').getTime())
+}
+
 export const toMin = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5))
 
 export function fmtMin(min: number): string {
