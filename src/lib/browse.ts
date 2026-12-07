@@ -64,5 +64,12 @@ export function applyFilters(places: Place[], f: Filters, now: Date): Filtered {
   return Object.assign(shown, { hidden })
 }
 
+/** One line for what `applyFilters` hid for want of data, or null when it hid nothing. */
+export function hiddenLine({ hours, price }: Filtered['hidden']): string | null {
+  if (hours && price) return `Not shown: ${hours} with hours not confirmed, ${price} with no price recorded.`
+  if (hours) return `${hours} more not shown: hours not confirmed.`
+  return price ? `${price} more not shown: no price recorded.` : null
+}
+
 /** The order of a browsing list: what matters most first, then what is talked about most. */
 export const byRank = (a: Place, b: Place) => a.tier - b.tier || b.signal.score - a.signal.score

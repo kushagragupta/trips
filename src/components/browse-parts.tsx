@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import type { Area } from '@/lib/schema'
+import type { Area, Guide } from '@/lib/schema'
 import { BackButton } from './detail-parts'
 import { Notices } from './notices'
 import { PILL } from './pill'
@@ -101,6 +101,12 @@ export function FigureLine({ figure, unit, href, title, line }: { figure: number
       </div>
     </div>
   )
+}
+
+/** A guide as a count-led line: how many steps, its title, and the start of what it covers. */
+export function GuideLine({ guide }: { guide: Guide }) {
+  const n = guide.steps.length
+  return <FigureLine figure={n} unit={n === 1 ? 'step' : 'steps'} href={`/goa/guides/${guide.id}/`} title={guide.title} line={guide.summary} />
 }
 
 /** What a screen says when it has nothing to list: why, and the way to Explore, where there is always something. */

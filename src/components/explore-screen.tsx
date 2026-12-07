@@ -3,15 +3,17 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useDeferredValue, useEffect, useRef, useState } from 'react'
 import { MagnifyingGlassIcon, XIcon } from '@phosphor-icons/react'
-import { byRank, matches } from '@/lib/browse'
-import { EVENTS, LISTS, META, PLACES, eventsOn, getArea, listProgress, placesIn } from '@/lib/data'
+import { search } from '@/lib/browse'
+import { EVENTS, LISTS, META, PLACES, eventsOn, listProgress, placesIn } from '@/lib/data'
 import { CATEGORY_LABEL } from '@/lib/labels'
 import { dayCounts } from '@/lib/plan'
+import type { List } from '@/lib/schema'
+import type { ItemState } from '@/lib/store'
 import { addDays, fmtDay, goaInstant, tripDay } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { CATEGORIES } from '@/lib/vocab'
-import { BrowseHeader, FigureLine, count, setQuery } from './browse-parts'
+import { BrowseHeader, FigureLine, GuideLine, count, setQuery } from './browse-parts'
 import { DateStrip } from './date-strip'
 import { Section } from './detail-parts'
 import { EventRow, PlaceRow } from './place-row'
@@ -54,6 +56,29 @@ function useQueryText(inAddress: string): [string, (text: string) => void, () =>
   return [text, setText, flush]
 }
 
+/** A group of search results: what it holds, then how many, said lighter so the four groups read as a set. */
+function Found({ title, n }: { title: string; n: number }) {
+  return (
+    <>
+      {title} <span className="font-semibold tabular-nums">{n}</span>
+    </>
+  )
+}
+
+/** A curated list as a count-led line: how far through it the visitor is, then whose list it is. */
+function ListLine({ list, items }: { list: List; items: Record<string, ItemState> }) {
+  const { done, total } = listProgress(list.id, items)
+  return (
+    <FigureLine
+      figure={done}
+      unit={`of ${total} done`}
+      href={`/goa/lists/${list.id}/`}
+      title={list.title}
+      line={[list.source.name, list.source.year].filter(Boolean).join(', ')}
+    />
+  )
+}
+
 /** Browsing: search over everything, then the nine categories, the curated lists, and the trip's events day by day. */
 export function ExploreScreen() {
   const params = useSearchParams()
@@ -68,8 +93,8 @@ export function ExploreScreen() {
   // The day in the address, else today during the trip, else the first day. Without either, no day is chosen until the clock arrives.
   const day = DAYS.find(d => d === params.get('day')) ?? (today ? (DAYS.find(d => d === today) ?? DAYS[0]) : undefined)
 
-  const places = query ? PLACES.filter(p => matches(query, p.name, getArea(p.area)?.name, p.tags.join(' '))).sort(byRank) : []
-  const events = query ? EVENTS.filter(e => matches(query, e.title, getArea(e.area)?.name, e.venueName, e.type, e.lineup.join(' '))) : []
+  const found = search(query)
+  const nothing = !found.places.length && !found.events.length && !found.lists.length && !found.guides.length
   const onDay = day ? eventsOn(day) : []
   const planned = Object.values(dayCounts(state.items)).reduce((sum, n) => sum + n, 0)
 
@@ -116,12 +141,12 @@ export function ExploreScreen() {
         // A tap on a result puts the search in the address before the page changes, so Back returns to it.
         <div onClickCapture={flush}>
           <p role="status" className="sr-only">
-            {count(places.length, 'place')} and {count(events.length, 'event')} found
+            {count(found.places.length, 'place')}, {count(found.events.length, 'event')}, {count(found.lists.length, 'list')} and {count(found.guides.length, 'guide')} found
           </p>
-          {places.length ? (
-            <Section title={count(places.length, 'place')}>
+          {found.places.length ? (
+            <Section title={<Found title="Places" n={found.places.length} />}>
               <ul role="list" className="divide-y-[1.5px] divide-line">
-                {places.map(place => (
+                {found.places.map(place => (
                   <li key={place.id}>
                     <PlaceRow place={place} now={now} />
                   </li>
@@ -129,10 +154,10 @@ export function ExploreScreen() {
               </ul>
             </Section>
           ) : null}
-          {events.length ? (
-            <Section title={count(events.length, 'event')}>
+          {found.events.length ? (
+            <Section title={<Found title="Events" n={found.events.length} />}>
               <ul role="list" className="divide-y-[1.5px] divide-line">
-                {events.map(event => (
+                {found.events.map(event => (
                   <li key={event.id}>
                     <EventRow event={event} now={now} />
                   </li>
@@ -140,14 +165,36 @@ export function ExploreScreen() {
               </ul>
             </Section>
           ) : null}
-          {places.length || events.length ? null : (
+          {found.lists.length ? (
+            <Section title={<Found title="Lists" n={found.lists.length} />}>
+              <ul role="list" className="divide-y-[1.5px] divide-line">
+                {found.lists.map(list => (
+                  <li key={list.id}>
+                    <ListLine list={list} items={state.items} />
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          ) : null}
+          {found.guides.length ? (
+            <Section title={<Found title="Guides" n={found.guides.length} />}>
+              <ul role="list" className="divide-y-[1.5px] divide-line">
+                {found.guides.map(guide => (
+                  <li key={guide.id}>
+                    <GuideLine guide={guide} />
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          ) : null}
+          {nothing ? (
             <div className="mx-5 py-6">
-              <p className="text-base font-semibold">No place or event matches &ldquo;{query}&rdquo;.</p>
+              <p className="text-base font-semibold">No place, event, list or guide matches &ldquo;{query}&rdquo;.</p>
               <button type="button" className={`${PILL.lg} ${PILL.line} mt-3`} onClick={() => setText('')}>
                 Clear search
               </button>
             </div>
-          )}
+          ) : null}
         </div>
       ) : (
         <>
@@ -188,20 +235,11 @@ export function ExploreScreen() {
           <Section title="Lists">
             {LISTS.length ? (
               <ul role="list" className="divide-y-[1.5px] divide-line">
-                {LISTS.map(list => {
-                  const { done, total } = listProgress(list.id, state.items)
-                  return (
-                    <li key={list.id}>
-                      <FigureLine
-                        figure={done}
-                        unit={`of ${total} done`}
-                        href={`/goa/lists/${list.id}/`}
-                        title={list.title}
-                        line={[list.source.name, list.source.year].filter(Boolean).join(', ')}
-                      />
-                    </li>
-                  )
-                })}
+                {LISTS.map(list => (
+                  <li key={list.id}>
+                    <ListLine list={list} items={state.items} />
+                  </li>
+                ))}
               </ul>
             ) : (
               <p className="py-3.5 text-base font-semibold">No lists yet.</p>

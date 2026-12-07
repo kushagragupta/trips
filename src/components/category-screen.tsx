@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import type { ReactNode } from 'react'
 import { CaretDownIcon } from '@phosphor-icons/react'
-import { applyFilters, byRank, type Filters } from '@/lib/browse'
+import { applyFilters, byRank, hiddenLine, type Filters } from '@/lib/browse'
 import { AREAS, META, placesIn } from '@/lib/data'
 import { CATEGORY_LABEL, TIER_LABEL } from '@/lib/labels'
 import type { Category } from '@/lib/schema'
@@ -57,6 +57,8 @@ export function CategoryScreen({ category }: { category: Category }) {
   }
   const filtered = !!(filters.area || filters.openNow || filters.maxPrice || filters.maxTier)
   const shown = applyFilters(all, filters, now ?? new Date(0)) // without a clock nothing is filtered by it
+  // Places a filter could not place for want of data are counted and said, never dropped in silence.
+  const hidden = hiddenLine(shown.hidden)
   const clear = (size: 'sm' | 'lg') => (
     <button type="button" className={`${PILL[size]} ${PILL.line}`} onClick={() => setQuery(NO_FILTERS)}>
       Clear filters
@@ -119,6 +121,7 @@ export function CategoryScreen({ category }: { category: Category }) {
           {/* Offered once: beside the count while there are rows, and in their place when there are none. */}
           {filtered && shown.length ? clear('sm') : null}
         </div>
+        {hidden && shown.length ? <p className="border-b-[1.5px] border-line py-2.5 text-sm leading-[1.35] font-semibold">{hidden}</p> : null}
         {shown.length ? (
           <ul role="list" className="divide-y-[1.5px] divide-line">
             {shown.map(place => (
@@ -129,7 +132,7 @@ export function CategoryScreen({ category }: { category: Category }) {
           </ul>
         ) : (
           <div className="py-6">
-            <p className="mb-3 text-base font-semibold">No places match these filters.</p>
+            <p className="mb-3 text-base font-semibold">No places match these filters.{hidden ? ` ${hidden}` : null}</p>
             {clear('lg')}
           </div>
         )}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { EVENTS, GUIDES, LISTS, PLACES, getPlace } from './data'
-import { applyFilters, fold, matches, search } from './browse'
+import { applyFilters, fold, hiddenLine, matches, search } from './browse'
 import { goaInstant } from './time'
 
 const noon = goaInstant('2026-12-26', '12:00') // a Saturday
@@ -122,5 +122,18 @@ describe('what a filter hid for lack of data (W28)', () => {
   it('hides nothing when no filter needs the data', () => {
     expect(applyFilters(PLACES, { area: 'vagator' }, noon).hidden).toEqual({ hours: 0, price: 0 })
     expect(applyFilters(PLACES, {}, noon)).toHaveLength(PLACES.length)
+  })
+})
+
+describe('what a filter hid for want of data (W28)', () => {
+  it('says nothing when nothing was hidden', () => {
+    expect(hiddenLine({ hours: 0, price: 0 })).toBeNull()
+  })
+  it('gives the count and the reason', () => {
+    expect(hiddenLine({ hours: 42, price: 0 })).toBe('42 more not shown: hours not confirmed.')
+    expect(hiddenLine({ hours: 0, price: 1 })).toBe('1 more not shown: no price recorded.')
+  })
+  it('gives each reason its own count when both apply', () => {
+    expect(hiddenLine({ hours: 3, price: 5 })).toBe('Not shown: 3 with hours not confirmed, 5 with no price recorded.')
   })
 })
