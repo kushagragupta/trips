@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useState, type ReactNode } from 'react'
 import { AREAS, EVENTS, LISTS, META, PLACES, getArea, getEvent, getPlace, listProgress, venueArea } from '@/lib/data'
-import { CATEGORY_LABEL } from '@/lib/labels'
+import { CATEGORY_LABEL, TIER_LABEL } from '@/lib/labels'
 import { planDays, plannedDay } from '@/lib/plan'
 import { savedViews, type Kept } from '@/lib/saved'
 import type { GoaEvent, Place } from '@/lib/schema'
@@ -12,7 +12,7 @@ import { fmtDay, tripDay } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { update, useStore } from '@/lib/use-store'
 import { BrowseHeader, BrowseLoading, Empty, FigureLine, count, setQuery } from './browse-parts'
-import { PlanRow } from './day-screen'
+import { PlanRow, nextUp } from './day-screen'
 import { DayButton, planLine } from './day-sheet'
 import { Section } from './detail-parts'
 import { MEDIUM, WhenColumn } from './item-row'
@@ -107,8 +107,12 @@ function Saved() {
   const days = planDays({ places: PLACES, events: EVENTS, items: state.items, meta: META })
   const loose = listed.filter(e => !plannedDay(e.mine))
   const today = tripDay(now)
-  // A booking or an event has a time to show. A place without one says whether it needs booking.
-  const kept = (e: Entry) => (e.mine.booking || !('name' in e.item) ? when(e, { booking: e.mine.booking }) : <p className={MEDIUM}>{e.item.bookAhead ? 'Not booked' : 'Walk in'}</p>)
+  // The one red of this view, by the rule of a day's own page: the row that leads the first day that has one.
+  const lead = days.map(({ day, rows }) => nextUp(rows, day, now)).find(Boolean)
+  // A booking or an event has a time to show. A place without one says it still needs booking, or else how much it
+  // matters, as a browsing row does: that no source said to book is not a promise that it takes walk-ins.
+  const kept = (e: Entry) =>
+    e.mine.booking || !('name' in e.item) ? when(e, { booking: e.mine.booking }) : <p className={MEDIUM}>{e.item.bookAhead ? 'Not booked' : TIER_LABEL[e.item.tier]}</p>
 
   const when = (e: Entry, mine: ItemState, lead?: boolean) => (
     <WhenColumn row={{ id: e.item.id, kind: 'name' in e.item ? 'place' : 'event' }} item={e.item} mine={mine} now={now} lead={lead} />
@@ -165,7 +169,7 @@ function Saved() {
               >
                 <Rows>
                   {rows.map(row => (
-                    <PlanRow key={row.id} row={row} day={day} />
+                    <PlanRow key={row.id} row={row} day={day} lead={row.id === lead} />
                   ))}
                 </Rows>
               </Section>

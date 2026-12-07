@@ -24,9 +24,14 @@ describe('the when column of a plan row', () => {
     expect(left(SAT, 'sample-gig-anjuna-dec-26', on(SAT))).toEqual({ big: '10:30', lines: ['pm'] })
   })
   it("gives a place the name of its slot, never the slot's clock time", () => {
-    expect(left(SUN, 'sample-dinner-assagao', on(SUN))).toEqual({ word: 'Dinner', lines: [] })
     expect(left(SUN, 'sample-sunset-point-vagator', on(SUN))).toEqual({ word: 'Sunset', lines: [] })
-    expect(left(SUN, 'sample-waterfall-day-trip', on(SUN))).toEqual({ word: 'Breakfast', lines: [] })
+  })
+  it('says Not booked under the slot of every place that must be booked and is not, whichever row carries the red (review F7)', () => {
+    // Both were `lines: []`: only the one row that led said, by its red pill, that anything wanted booking.
+    expect(left(SUN, 'sample-dinner-assagao', on(SUN))).toEqual({ word: 'Dinner', lines: ['Not booked'] })
+    expect(left(SUN, 'sample-waterfall-day-trip', on(SUN))).toEqual({ word: 'Breakfast', lines: ['Not booked'] })
+    expect(left('2026-12-21', 'sample-waterfall-day-trip', on('2026-12-21')).lines).toEqual(['that day']) // closed: moving it comes first
+    expect(left(SUN, 'sample-dinner-assagao', { ...on(SUN), done: SUN }).lines).toEqual([])
   })
   it('says a place is closed on a day it does not operate, or is shut through every one of its slots', () => {
     expect(left('2026-12-21', 'sample-waterfall-day-trip', on('2026-12-21'))).toEqual({ word: 'Closed', lines: ['that day'] }) // no Mondays

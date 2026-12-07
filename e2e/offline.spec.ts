@@ -54,7 +54,9 @@ test('pages are fetched after the core, a failed batch is retried on the next op
   fs.renameSync(lost, `${lost}.away`)
 
   await page.goto(`${origin}/goa/trip/`)
-  await expect(page.getByText(/Offline copy paused at \d+ of 10 pages\./)).toBeVisible()
+  // The batch is tried three times over seven seconds before the copy is called paused, and then the way on is a tap away.
+  await expect(page.getByText(/Offline copy paused at \d+ of 10 pages\. Tap Try again when you have signal\./)).toBeVisible({ timeout: 20_000 })
+  await expect(page.getByRole('button', { name: 'Try again' })).toBeVisible()
 
   await context.setOffline(true)
   // The core is held: every screen but the pages.

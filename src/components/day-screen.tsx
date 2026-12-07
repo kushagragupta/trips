@@ -1,6 +1,6 @@
 'use client'
 import { useSearchParams } from 'next/navigation'
-import { Suspense, useId, useRef, useState, useSyncExternalStore, type ReactNode, type Ref } from 'react'
+import { Suspense, use, useId, useRef, useState, useSyncExternalStore, type ReactNode, type Ref } from 'react'
 import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
 import { PANJIM, haversineKm, rideMinutes, type LatLng } from '@/lib/geo'
 import { CATEGORY_LABEL, SLOT_LABEL, TIER_LABEL } from '@/lib/labels'
@@ -8,7 +8,7 @@ import { setPending } from '@/lib/pending'
 import { dayCounts, dayPlan, goodOn, plannedDay, slotOn, slotState, type Good, type Planned } from '@/lib/plan'
 import type { GoaEvent, Meta, Place } from '@/lib/schema'
 import { currentStay, setDay, setDone, type ItemState } from '@/lib/store'
-import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, goaInstant, isHoliday, sunFor, tripDay, tripDays } from '@/lib/time'
+import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, isHoliday, sunFor, tripDay, tripDays } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { update, useStore } from '@/lib/use-store'
 import { CATEGORIES, SLOTS } from '@/lib/vocab'
@@ -23,6 +23,7 @@ import { EVENT_STATUS, MEDIUM } from './item-row'
 import { Notices } from './notices'
 import { PILL } from './pill'
 import { EventRow, Line, Tick } from './place-row'
+import { RowTitle } from './row-title'
 import { BookedPrompt, refocus } from './status-controls'
 
 const DAYS = tripDays(META)
@@ -42,8 +43,8 @@ const shut = (item: Item, day: string, meta: Meta) => 'name' in item && item.slo
 
 /**
  * The left column of a plan row. A booking or an event leads with its clock time. A place has no time of its own: it
- * leads with the name of its slot, never the slot's clock time, or says it is closed when it does not operate that day
- * or is shut through every one of its slots. An event with no time to give for the day says why.
+ * leads with the name of its slot, never the slot's clock time, and "Not booked" when it must be booked; or it says it
+ * is closed when it does not operate that day or is shut through every one of its slots. An event with no time to give for the day says why.
  */
 export function planWhen(row: Planned, item: Item, day: string, meta: Meta): When {
   const status = 'name' in item ? undefined : EVENT_STATUS[item.status]
@@ -52,7 +53,11 @@ export function planWhen(row: Planned, item: Item, day: string, meta: Meta): Whe
     const tag = row.mine.booking ? 'booked' : status
     return { big: time, lines: [tag ? `${half}, ${tag}` : half] }
   }
-  if ('name' in item) return shut(item, day, meta) ? { word: 'Closed', lines: ['that day'] } : { word: SLOT_LABEL[slotOn(item, day, meta).slot], lines: [] }
+  if ('name' in item) {
+    if (shut(item, day, meta)) return { word: 'Closed', lines: ['that day'] }
+    // Every place that must be booked and is not says so, in ink: the red marks only the first of them.
+    return { word: SLOT_LABEL[slotOn(item, day, meta).slot], lines: item.bookAhead && !row.mine.done ? ['Not booked'] : [] }
+  }
   const tags = status ? [status] : []
   if (item.timeTba) return { lines: ['Time not announced', ...tags] }
   // The weekday and the date, without the month: the trip is fifteen days, and the line fits the column.
@@ -89,7 +94,7 @@ export function nextUp(rows: Planned[], day: string, now: Date, find = itemOf): 
 /**
  * One planned thing as a line of its day: when, its name and where, its first action, the day control, and a box to
  * tick once it is done. A booked row has no day control: its booking decides the day. Only the row that `lead`s
- * carries red, on its clock time and its action.
+ * carries red, on its clock time and its action: one row of a screen, on a day's page and on Saved's By day alike.
  */
 export function PlanRow({ row, day, lead }: { row: Planned; day: string; lead?: boolean }) {
   const [sheet, setSheet] = useState(false)
@@ -216,12 +221,17 @@ function GoodRow({ good: { place, open }, km, onAdd, brief }: { good: Good; km: 
           <p className={`mt-1 ${SMALL}`}>about {fmtDur(rideMinutes(km))}</p>
         </>
       }
-      action={
-        <button type="button" className={`${PILL.sm} ${PILL.line}`} onClick={e => onAdd(e.currentTarget)}>
-          Add to this day
-        </button>
-      }
+      action={<AddButton onClick={e => onAdd(e.currentTarget)} />}
     />
+  )
+}
+
+/** The one tap that plans a row for the day in view. It reads the same on every row, so it is described by its row's name. */
+function AddButton({ onClick }: { onClick(e: React.MouseEvent<HTMLButtonElement>): void }) {
+  return (
+    <button type="button" aria-describedby={use(RowTitle)} className={`${PILL.sm} ${PILL.line}`} onClick={onClick}>
+      Add to this day
+    </button>
   )
 }
 
@@ -233,18 +243,14 @@ function EventPlan({ event, mine = {}, day, add }: { event: GoaEvent; mine?: Ite
   return (
     <>
       {offer ? (
-        <button
-          type="button"
-          className={`${PILL.sm} ${PILL.line}`}
+        <AddButton
           onClick={e => {
             // The button gives way to "On your plan": focus stays on the row, at its name.
             const name = e.currentTarget.closest('article')?.querySelector('a')
             add(event.id)
             refocus(() => name)
           }}
-        >
-          Add to this day
-        </button>
+        />
       ) : null}
       {says ? <p className={NOTE}>{says}</p> : null}
     </>
@@ -261,7 +267,6 @@ export function DayRows({ rows, day, from, now }: { rows: { id: string; kind: 'p
   const list = useRef<HTMLUListElement>(null)
   const plan = dayPlan(day, { places: PLACES, events: EVENTS, items, meta: META })
   const lead = nextUp(plan, day, now)
-  const noon = goaInstant(day, '12:00')
   const add = (id: string) => update(s => setDay(s, id, day))
   return (
     <ul ref={list} role="list" className={ROWS}>
@@ -273,7 +278,7 @@ export function DayRows({ rows, day, from, now }: { rows: { id: string; kind: 'p
         return (
           <li key={row.id}>
             {event ? (
-              <EventRow brief ofDay event={event} now={noon} action={<EventPlan event={event} mine={items[event.id]} day={day} add={add} />} />
+              <EventRow brief ofDay={day} event={event} now={now} action={<EventPlan event={event} mine={items[event.id]} day={day} add={add} />} />
             ) : place ? (
               <GoodRow
                 brief
@@ -353,7 +358,6 @@ function Day({ day }: { day: string }) {
   const stay = currentStay(state, day)
   const from = stay?.lat !== undefined && stay.lng !== undefined ? { lat: stay.lat, lng: stay.lng } : PANJIM
   const good = goodOn(day, { places: PLACES, items: state.items, meta: META, from, category: cat })
-  const noon = goaInstant(day, '12:00')
 
   /**
    * Plans an item for this day from a list below the plan. The plan gains a row above; when it is out of sight the
@@ -391,8 +395,8 @@ function Day({ day }: { day: string }) {
               <ul role="list" className={ROWS}>
                 {on.map(event => (
                   <li key={event.id}>
-                    {/* Read at noon of this day, so a row gives its date only when the event began on another day. */}
-                    <EventRow ofDay event={event} now={noon} action={<EventPlan event={event} mine={state.items[event.id]} day={day} add={add} />} />
+                    {/* Read against this day, so a row gives its start, or since when it has been on; only "ended" is the clock's. */}
+                    <EventRow ofDay={day} event={event} now={now} action={<EventPlan event={event} mine={state.items[event.id]} day={day} add={add} />} />
                   </li>
                 ))}
               </ul>

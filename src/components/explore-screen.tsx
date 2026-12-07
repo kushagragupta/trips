@@ -276,7 +276,7 @@ export function ExploreScreen() {
                     {onDay.map(event => (
                       <li key={event.id}>
                         {/* Read at noon of the chosen day, so a row gives its date only when the event began on another day. */}
-                        <EventRow ofDay event={event} now={goaInstant(day, '12:00')} />
+                        <EventRow ofDay={day} event={event} now={now} />
                       </li>
                     ))}
                   </ul>

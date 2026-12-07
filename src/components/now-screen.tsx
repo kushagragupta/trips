@@ -20,8 +20,8 @@ import { BookedPrompt, handOver, refocus } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
-// A link in the header's lines. Its tap area reaches up over the title, not down into the line below: 44 pixels in all.
-const HEAD_LINK = 'relative font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-top-[1.375rem] after:-bottom-1'
+// A link in the header's lines. Its tap area reaches up over the title and only a little into the line below: 45 pixels in all.
+const HEAD_LINK = 'relative font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-top-[1.375rem] after:-bottom-1.5'
 const AHEAD = 6 // book-ahead rows shown before the trip until Show more is tapped
 
 function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) {
@@ -37,11 +37,12 @@ function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) 
   )
 }
 
-function Rows({ rows, now, lead, ahead, label, ref }: { rows: Row[]; now: Date; lead?: boolean; ahead?: boolean; label?: string; ref?: Ref<HTMLElement> }) {
+/** `holidaySaid`: the screen has said once that a holiday's hours may differ, so no row says it again. */
+function Rows({ rows, now, lead, ahead, label, ref, holidaySaid }: { rows: Row[]; now: Date; lead?: boolean; ahead?: boolean; label?: string; ref?: Ref<HTMLElement>; holidaySaid?: true }) {
   return (
     <section ref={ref} aria-label={label} className="mx-5 divide-y-[1.5px] divide-line">
       {rows.map((row, i) => (
-        <ItemRow key={row.id} row={row} now={now} lead={lead && i === 0} ahead={ahead} />
+        <ItemRow key={row.id} row={holidaySaid ? { ...row, holidaySaid } : row} now={now} lead={lead && i === 0} ahead={ahead} />
       ))}
     </section>
   )
@@ -188,10 +189,19 @@ function Now() {
       .filter(([id, mine]) => mine.done && (getPlace(id) || getEvent(id)))
       .sort(([a, x], [b, y]) => y.done!.localeCompare(x.done!) || a.localeCompare(b))
       .map(([id]): Row => ({ id, kind: getPlace(id) ? 'place' : 'event' }))
+    // A flight home on the morning after the last day has not left yet: it stays until it has.
+    const flights = flightRows(state.flights, now, where.pos)
     return (
       <>
         {notices}
         <Header line={fmtDay(clock.date)} />
+        {flights.length ? (
+          <section aria-label="Flights" className="mx-5 mt-4 divide-y-[1.5px] divide-line border-y-[1.5px] border-line">
+            {flights.map(f => (
+              <FlightRow key={f.id} row={f} now={now} />
+            ))}
+          </section>
+        ) : null}
         <ListLabel>Done on this trip</ListLabel>
         {done.length ? <Rows rows={done} now={now} label="Done on this trip" /> : <Empty>Nothing was marked done.</Empty>}
       </>
@@ -215,6 +225,8 @@ function Now() {
   const shown: Row[] = ranked.slice(0, more ? first + 3 : first)
   // From midnight to 03:00 the calendar has moved on and the night has not: the date is the calendar's, and the night's page is named under it.
   const late = clock.date !== day && day >= META.window.start
+  // The weekly hours on record are not a holiday's. Tomorrow says so of its own day, beside its date.
+  const holiday = mode !== 'tomorrow' && isHoliday(day, nowMin)
   const dayLink = (
     <Link href={`/goa/day/${day < META.window.start ? META.window.start : day}/`} className={HEAD_LINK}>
       {fmtDay(late ? day : clock.date)}
@@ -279,7 +291,8 @@ function Now() {
       >
         <p className={`${DISPLAY} text-right`}>
           {fmtTime(now)}
-          <span className="mt-1 block font-sans text-[0.8125rem] leading-[1.3] font-bold text-go">
+          {/* Ink: a countdown is something to know, not a time to act on. */}
+          <span className="mt-1 block font-sans text-[0.8125rem] leading-[1.3] font-bold">
             {nowMin >= sun.sunrise && nowMin < sun.sunset ? `Sunset in ${fmtDur(sun.sunset - nowMin)}` : `${SLOT_LABEL[slot.next]} in ${fmtDur(slot.nextInMin)}`}
           </span>
         </p>
@@ -293,6 +306,8 @@ function Now() {
             if (m === 'near' && !asking) ask()
           }}
         />
+        {/* Said once for every row below, as a day's page says it once: on each row it took two lines of the column. */}
+        {holiday ? <p className="mt-2 text-[0.8125rem] leading-[1.3] font-bold">Holiday: hours may differ</p> : null}
       </div>
       {flights.length ? (
         <section aria-label="Flights today" className="mx-5 divide-y-[1.5px] divide-line border-b-[1.5px] border-line">
@@ -318,7 +333,7 @@ function Now() {
         )
       ) : shown.length ? (
         // A departure is the day's next step and carries the red, so no row under it does.
-        <Rows ref={list} rows={shown} now={now} lead={!leaving} />
+        <Rows ref={list} rows={shown} now={now} lead={!leaving} holidaySaid={holiday || undefined} />
       ) : (
         <Empty>Nothing fits right now.</Empty>
       )}

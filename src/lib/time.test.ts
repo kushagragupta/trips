@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { closesAt, dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, isHoliday, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { fmtOpenDays, closesAt, dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, isHoliday, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -193,6 +193,16 @@ describe('time', () => {
   it('keeps a real end on an event whose time is not announced', () => {
     const span = eventSpan({ type: 'festival', timeTba: true, start: '2026-12-28T10:00:00+05:30', end: '2026-12-30T06:00:00+05:30' })
     expect(span).toEqual({ start: at('18:00', '2026-12-28').getTime(), end: at('06:00', '2026-12-30').getTime() })
+  })
+  it('names the weekdays a place operates, short for a column and in full for a page', () => {
+    expect(fmtOpenDays([4])).toBe('Thu')
+    expect(fmtOpenDays([6, 0, 3])).toBe('Sun, Wed, Sat')
+    expect(fmtOpenDays([0, 2, 3, 4, 5, 6])).toBe('Tue to Sun')
+    expect(fmtOpenDays([5, 6, 0])).toBe('Fri to Sun')
+    expect(fmtOpenDays([4], true)).toBe('Thursdays')
+    expect(fmtOpenDays([6, 3], true)).toBe('Wednesdays and Saturdays')
+    expect(fmtOpenDays([6, 0, 3], true)).toBe('Sundays, Wednesdays and Saturdays')
+    expect(fmtOpenDays([0, 2, 3, 4, 5, 6], true)).toBe('Tuesdays to Sundays')
   })
   it('has a place with open days open on those weekdays only, and any other place on every day', () => {
     const market = { openDays: [6, 3] } // Saturdays and Wednesdays

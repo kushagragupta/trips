@@ -414,6 +414,26 @@ describe('rankNow leaves out what cannot be done now (W10)', () => {
   })
 })
 
+describe('rankNow in the last hour of a slot (review F8)', () => {
+  const places = [place({ id: 'a-dinner', slots: ['day', 'dinner'], hours: daily('12:00', '23:00') }), place({ id: 'b-late', slots: ['late'], hours: daily('18:00', '03:00') })]
+  it('ranks a place for the slot about to begin above one for the slot that is ending', () => {
+    expect(ids({ now: at('20:00'), places })).toEqual(['a-dinner', 'b-late']) // late night is two and a half hours off
+    expect(ids({ now: at('21:29'), places })).toEqual(['a-dinner', 'b-late']) // both fit, and nothing sets them apart
+    expect(ids({ now: at('21:30'), places })).toEqual(['b-late', 'a-dinner']) // dinner has an hour left: the night leads
+    expect(ids({ now: at('21:30'), mode: 'near', places })).toEqual(['b-late', 'a-dinner'])
+  })
+  it('still counts the ending slot for half, so a place for it stays above one for neither', () => {
+    const neither = place({ id: 'c-breakfast', slots: ['breakfast'], hours: daily('07:00', '23:00') })
+    expect(ids({ now: at('21:30'), places: [neither, places[0]] })).toEqual(['a-dinner', 'c-breakfast'])
+  })
+  it('does the same in the last hour of breakfast, as daytime comes up', () => {
+    const cafe = place({ id: 'a-cafe', slots: ['breakfast'], hours: daily('07:00', '23:00') })
+    const lunch = place({ id: 'b-lunch', slots: ['day'], hours: daily('07:00', '23:00') })
+    expect(ids({ now: at('09:59'), places: [cafe, lunch] })).toEqual(['a-cafe', 'b-lunch']) // breakfast has 61 minutes left: both fit
+    expect(ids({ now: at('10:00'), places: [cafe, lunch] })).toEqual(['b-lunch', 'a-cafe'])
+  })
+})
+
 describe('rankNow mixes the first three (W11)', () => {
   const km = (n: number) => pos.lat - n / 111.19
   const gig = (over: Partial<GoaEvent>) => event({ id: 'gig', start: '2026-12-26T14:00:00+05:30', ...over })

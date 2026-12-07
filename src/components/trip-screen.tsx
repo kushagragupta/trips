@@ -13,6 +13,7 @@ import { Section } from './detail-parts'
 import { AIRPORT, FlightForm } from './flight-form'
 import { Segmented } from './mode-switch'
 import { PILL } from './pill'
+import { refocus } from './status-controls'
 import { StayForm } from './stay-form'
 import { SelectField } from './trip-parts'
 
@@ -135,6 +136,22 @@ export function TripScreen() {
   return (
     <>
       <BrowseHeader title="Trip" line={`${fmtDay(start)} to ${fmtDay(end)}`} />
+      {/* Until the offline copy is whole, where it stands is said here, at the top: the Data section is under every guide. */}
+      <div role="status" className="mx-5 mt-2 text-sm leading-[1.35] font-bold empty:hidden">
+        {copy.state === 'saving' || copy.state === 'paused' ? offlineLine(copy) : null}
+      </div>
+      {copy.state === 'paused' ? (
+        <button
+          type="button"
+          className={`${PILL.sm} ${PILL.line} mx-5 mt-2.5`}
+          onClick={() => {
+            offline.retry()
+            refocus() // the pill goes while the copy is fetched: focus moves to the screen's title, not to nothing
+          }}
+        >
+          Try again
+        </button>
+      ) : null}
 
       <Section title="Flights">
         {flights.length ? (
@@ -311,7 +328,7 @@ export function TripScreen() {
         <p className="mt-1 text-base font-semibold">Events checked {fmtDay(META.eventsRefreshedOn)}</p>
         {/* The Now, Explore, Map, Saved, Trip, list, guide and day screens are kept from the first open; this is the rest. */}
         <p role="status" className="text-base font-semibold not-empty:mt-1">
-          {offlineLine(copy)}
+          {copy.state === 'ready' ? offlineLine(copy) : null}
         </p>
         <button type="button" className={`${PILL.lg} ${PILL.line} mt-3.5`} onClick={check}>
           Check for updates

@@ -99,6 +99,19 @@ export const fmtTime = (d: Date) => fmtMin(goaClock(d).minutes)
 const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
+const DAYS = ['Sundays', 'Mondays', 'Tuesdays', 'Wednesdays', 'Thursdays', 'Fridays', 'Saturdays']
+
+/** The weekdays a place operates, 0 for Sunday: "Thu", "Sun, Wed, Sat", "Tue to Sun"; with `long`, "Thursdays", "Wednesdays and Saturdays". */
+export function fmtOpenDays(days: number[], long?: boolean): string {
+  const names = long ? DAYS : DOW
+  const set = [...new Set(days)].sort((a, b) => a - b)
+  // Three or more days in a row, round the week's end too, are one stretch.
+  const starts = set.filter(d => !set.includes((d + 6) % 7))
+  if (set.length >= 3 && starts.length === 1) return `${names[starts[0]]} to ${names[(starts[0] + set.length - 1) % 7]}`
+  const said = set.map(d => names[d])
+  return long && said.length > 1 ? `${said.slice(0, -1).join(', ')} and ${said[said.length - 1]}` : said.join(', ')
+}
+
 export function fmtDay(date: string): string {
   const d = new Date(`${date}T00:00:00Z`)
   return `${DOW[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`

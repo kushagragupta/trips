@@ -5,7 +5,7 @@ import { PLACES, getArea } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { TIER_LABEL } from '@/lib/labels'
 import type { Place } from '@/lib/schema'
-import { dayMinute, isHoliday, tripDay } from '@/lib/time'
+import { dayMinute, fmtOpenDays, isHoliday, tripDay } from '@/lib/time'
 import { useStore } from '@/lib/use-store'
 import { ActionBar } from './action-bar'
 import { DetailHeader, META_LINE, Section, Sources, useDetail } from './detail-parts'
@@ -79,10 +79,16 @@ export function PlaceDetail({ place }: { place: Place }) {
 
       <Sources mentions={place.signal.mentions} verified={place.verified} />
 
-      {place.hours ? (
+      {place.hours || place.openDays ? (
         <Section title="Hours">
-          {detail.now && isHoliday(tripDay(detail.now), dayMinute(detail.now)) ? <p className="pt-3 text-sm leading-normal font-bold">Holiday: hours may differ</p> : null}
-          <HoursTable hours={place.hours} now={detail.now} />
+          {/* The days it operates are known even where its hours are not. */}
+          {place.openDays ? (
+            <p className="pt-3 text-[0.9375rem] leading-[1.4] font-bold">
+              Open {fmtOpenDays(place.openDays, true)} only.{place.hours ? null : ' Hours are not confirmed.'}
+            </p>
+          ) : null}
+          {place.hours && detail.now && isHoliday(tripDay(detail.now), dayMinute(detail.now)) ? <p className="pt-3 text-sm leading-normal font-bold">Holiday: hours may differ</p> : null}
+          {place.hours ? <HoursTable hours={place.hours} now={detail.now} /> : null}
         </Section>
       ) : null}
 
@@ -125,10 +131,10 @@ export function PlaceDetail({ place }: { place: Place }) {
                     <span className="mt-0.5 text-lg leading-none">
                       <Mark state={markOf(items[p.id])} />
                     </span>
-                    <h3 className="text-[1.1875rem] leading-[1.2] font-bold text-balance">
+                    <h3 className="min-w-0 flex-1 text-[1.1875rem] leading-[1.2] font-bold text-balance">
                       <Link
                         href={`/goa/place/${p.id}/`}
-                        className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-2.5 hover:underline"
+                        className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3 hover:underline"
                       >
                         {p.name}
                       </Link>

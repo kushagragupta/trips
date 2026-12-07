@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useId, useRef, useState } from 'react'
+import { use, useEffect, useId, useRef, useState } from 'react'
 import { META } from '@/lib/data'
 import { dayCounts, eventDays, plannedDay } from '@/lib/plan'
 import type { GoaEvent, Meta, Place } from '@/lib/schema'
@@ -9,6 +9,7 @@ import { useClock } from '@/lib/use-now'
 import { update, useStore } from '@/lib/use-store'
 import { DAY_CELL, DayFace } from './date-strip'
 import { PILL } from './pill'
+import { RowTitle } from './row-title'
 import { refocus } from './status-controls'
 
 type Item = Place | GoaEvent
@@ -42,6 +43,7 @@ export const nameOf = (id: string) => () => document.querySelector(`main a[href*
 export function DayButton({ item }: { item: Item }) {
   const mine = useStore().items[item.id] ?? {}
   const [open, setOpen] = useState(false)
+  const row = use(RowTitle)
   const choice = planChoice(item, mine, META)
   if (!choice) return null
   const { label, day } = choice
@@ -49,6 +51,7 @@ export function DayButton({ item }: { item: Item }) {
     <>
       <button
         type="button"
+        aria-describedby={row}
         className={`${PILL.sm} ${PILL.line}`}
         onClick={e => {
           if (!day) return setOpen(true)

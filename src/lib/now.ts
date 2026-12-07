@@ -46,12 +46,20 @@ export function modeWindow(mode: Mode, now: Date, meta: Meta): { from: number; t
 
 const DINNER_ENDS = slotWindows(0).find(([slot]) => slot === 'dinner')![2]
 
-function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
-  if (mode === 'tomorrow') return true
+/**
+ * How well a place suits the moment a mode is about: 1, 0, or a half in For now and Near me for a place that is only
+ * for a slot in its last hour while the next is coming up. At 9:30 pm the night leads, not one more dinner table.
+ */
+function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): number {
+  if (mode === 'tomorrow') return 1
   // Tonight is dinner and late, and dinner only while it lasts: at 2 am a dinner place is not what is left of the night.
-  if (mode === 'tonight') return p.slots.includes('late') || (p.slots.includes('dinner') && dayMinute(now) < DINNER_ENDS)
+  if (mode === 'tonight') return p.slots.includes('late') || (p.slots.includes('dinner') && dayMinute(now) < DINNER_ENDS) ? 1 : 0
   const s = slotAt(now, meta)
-  return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
+  const coming = s.nextInMin <= 90
+  if (coming && p.slots.includes(s.next)) return 1
+  if (s.current === null || !p.slots.includes(s.current)) return 0
+  const ends = slotWindows(sunFor(tripDay(now), meta).sunset).find(([slot]) => slot === s.current)![2]
+  return coming && ends - dayMinute(now) <= 60 ? 0.5 : 1
 }
 
 /** Tomorrow has nothing to show once the last trip day has begun. */
@@ -65,7 +73,7 @@ export const tripEndsToday = (now: Date, meta: Meta) => tripDay(now) >= meta.win
 export function placeShows(p: Place, mode: Exclude<Mode, 'tomorrow'>, now: Date, meta: Meta): boolean {
   if (mode === 'tonight') return openTonight(p, now)
   if (!openOn(p, tripDay(now))) return false
-  return p.hours ? openState(p.hours, now) !== 'closed' : placeFits(p, mode, now, meta)
+  return p.hours ? openState(p.hours, now) !== 'closed' : placeFits(p, mode, now, meta) > 0
 }
 
 function eventFits(e: GoaEvent, mode: Mode, now: Date, meta: Meta): boolean {
@@ -101,7 +109,7 @@ export function rankNow(input: {
     id: string, kind: Ranked['kind'], where: LatLng,
     // `hidden`: not for this list, unless it is on the plan. `over`: not for any list. `draw`: an event on in the mode's
     // window. `sun`: a place for the sunset, 2 when it is tagged for the view.
-    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; slot?: Slot; draw?: boolean; sun?: number },
+    fact: { fits: number; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; slot?: Slot; draw?: boolean; sun?: number },
   ) => {
     const mine = state.items[id] ?? {}
     if (mine.done) return
@@ -118,7 +126,7 @@ export function rankNow(input: {
     const on = plannedDay(mine)
     if (on ? on !== day || fact.over : fact.hidden || km > (REACH[mode] ?? Infinity)) return
     const score =
-      (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
+      fact.fits * weight.slot + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
       fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
     scored.push({
       id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, ...(fact.slot && { slot: fact.slot }), ...(on && { planned: true as const }),
@@ -141,7 +149,7 @@ export function rankNow(input: {
     const fits = eventFits(e, mode, now, meta)
     const span = eventSpan(e)
     consider(e.id, 'event', e, {
-      fits, tier: e.tier, signal: 0, cat: 'event', start: e.timeTba ? undefined : e.start, over: span.end <= t,
+      fits: fits ? 1 : 0, tier: e.tier, signal: 0, cat: 'event', start: e.timeTba ? undefined : e.start, over: span.end <= t,
       draw: fits && !e.timeTba && span.start < pin.to, // on now, or starting before the mode's window ends
       hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
       open: live && !e.timeTba && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,

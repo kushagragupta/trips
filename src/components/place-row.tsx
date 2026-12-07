@@ -1,16 +1,17 @@
 'use client'
 import Link from 'next/link'
-import type { ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
 import { CheckIcon } from '@phosphor-icons/react'
 import { META, getArea, venueArea } from '@/lib/data'
 import { TIER_LABEL } from '@/lib/labels'
 import type { GoaEvent, Mention, Place } from '@/lib/schema'
 import { toggleSaved } from '@/lib/store'
-import { dayMinute, fmtMin, isHoliday, openState, opensAt, phase, tripDay } from '@/lib/time'
+import { dayMinute, fmtMin, isHoliday, openOn, openState, opensAt, phase, tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { MEDIUM, WhenColumn, announced } from './item-row'
 import { Mark, markOf } from './mark'
 import { PILL } from './pill'
+import { RowTitle } from './row-title'
 import { SourceChips } from './source-chips'
 
 const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
@@ -29,6 +30,7 @@ type LineProps = {
  */
 export function Line({ id, href, title, left, where, why, mentions = [], aside, action, as: Name = 'h3', brief }: LineProps) {
   const mine = useStore().items[id]
+  const titleId = useId()
   return (
     <article className={`grid gap-x-2.5 py-3.5 ${aside ? 'grid-cols-[5.75rem_minmax(0,1fr)_auto]' : 'grid-cols-[5.75rem_minmax(0,1fr)]'}`}>
       {/* Beside the action too, so a tall figure on the left does not push the pills down from the text they belong to. */}
@@ -38,8 +40,9 @@ export function Line({ id, href, title, left, where, why, mentions = [], aside, 
           <span className="mt-0.5 text-lg leading-none">
             <Mark state={markOf(mine)} />
           </span>
-          <Name className="text-[1.1875rem] leading-[1.2] font-bold text-balance">
-            <Link href={href} className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3 hover:underline">
+          {/* The name's line is the link's width, so a three-letter name is still 44 pixels to the finger. */}
+          <Name className="min-w-0 flex-1 text-[1.1875rem] leading-[1.2] font-bold text-balance">
+            <Link id={titleId} href={href} className="relative block underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3 hover:underline">
               {title}
             </Link>
           </Name>
@@ -61,7 +64,11 @@ export function Line({ id, href, title, left, where, why, mentions = [], aside, 
       </div>
       {aside}
       {/* A control that has nothing to offer draws nothing (a booked item has no day control), and then the space goes too. */}
-      {action ? <div className="col-start-2 -col-end-1 mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-2 empty:hidden">{action}</div> : null}
+      {action ? (
+        <div className="col-start-2 -col-end-1 mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-2 empty:hidden">
+          <RowTitle value={titleId}>{action}</RowTitle>
+        </div>
+      ) : null}
     </article>
   )
 }
@@ -89,6 +96,7 @@ export function Tick({ title, done, onChange }: { title: string; done: boolean; 
 /** Whether a place is open is a fact about this minute, so it is only stated during the trip, and never from hours nobody confirmed. */
 function openWords(place: Place, now: Date | null): string | null {
   if (!now || phase(now, META) !== 'during') return null
+  if (!openOn(place, tripDay(now))) return 'closed today' // a weekday it does not operate, whatever its hours
   const state = openState(place.hours, now)
   if (state === 'unknown') return null
   const next = state === 'open' ? null : opensAt(place.hours, now)
@@ -132,8 +140,8 @@ export function PlaceRow({ place, now, rank }: { place: Place; now: Date | null;
 }
 
 /** One event on a browsing list. Its left column is when, as on the Now screen. `action` stands in for Save, as on a line. */
-/** `ofDay`: on a day's list, where `now` is that day's noon. */
-export function EventRow({ event, now, action, brief, ofDay }: { event: GoaEvent; now: Date | null; action?: ReactNode; brief?: boolean; ofDay?: true }) {
+/** `ofDay`: on the list of that trip day, which the row is read against. */
+export function EventRow({ event, now, action, brief, ofDay }: { event: GoaEvent; now: Date | null; action?: ReactNode; brief?: boolean; ofDay?: string }) {
   const mine = useStore().items[event.id] ?? {}
   return (
     <Line

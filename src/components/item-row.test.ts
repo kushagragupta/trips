@@ -23,6 +23,7 @@ describe('the when column of a Now row', () => {
 })
 
 const at = (day: string, hhmm: string) => goaInstant(day, hhmm)
+const early = at('2026-12-07', '21:00') // the day this was reviewed: before the trip
 const sunsetPoint = getPlace('sample-sunset-point-vagator')!
 const market = getEvent('sample-market-night-dec-27')!
 
@@ -56,6 +57,25 @@ describe('a place in the when column (W19)', () => {
   })
 })
 
+describe('a place that operates on set weekdays (review F6)', () => {
+  const trip = getPlace('sample-waterfall-day-trip')! // no Mondays
+  it('says it is closed today on a weekday it does not operate, and which days it does', () => {
+    expect(trip.openDays).toEqual([0, 2, 3, 4, 5, 6])
+    expect(when({ id: trip.id, kind: 'place', travelMin: 40 }, trip, {}, at('2026-12-21', '10:00'))).toEqual({ big: 'Closed', lines: ['today', 'open Tue to Sun', 'about 40 min'] })
+    expect(when({ id: trip.id, kind: 'place' }, { ...trip, openDays: [4] }, {}, at('2026-12-21', '10:00')).lines).toEqual(['today', 'open Thu'])
+    expect(when({ id: trip.id, kind: 'place' }, { ...trip, openDays: [6, 0, 3] }, {}, at('2026-12-21', '10:00')).lines).toEqual(['today', 'open Sun, Wed, Sat'])
+  })
+  it('reads as any other place on a day it operates', () => {
+    expect(when({ id: trip.id, kind: 'place' }, trip, {}, at('2026-12-22', '10:00')).big).not.toBe('Closed')
+  })
+})
+
+describe('the holiday caveat on a screen that says it once (review F4)', () => {
+  it('is left off the row', () => {
+    expect(when({ id: dinner.id, kind: 'place', holidaySaid: true }, dinner, {}, at('2026-12-25', '20:00')).lines).toEqual(['till 11:30 pm'])
+  })
+})
+
 describe('an event in the when column', () => {
   it('leads with On now while it runs, and when it ends (W20)', () => {
     expect(when({ id: gig.id, kind: 'event', travelMin: 8 }, gig, {}, at('2026-12-26', '23:00'))).toEqual({ big: 'On now', lines: ['till 1:00 am', 'about 8 min'] })
@@ -70,9 +90,39 @@ describe('an event in the when column', () => {
     expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-26', '17:00')).lines).toEqual(['till Mon 28', 'since Fri 25'])
     expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-28', '04:00')).lines).toEqual(['till 5:00 am', 'since Fri 25'])
   })
-  it('says On, not On now, on a list that is about a day and read at its noon', () => {
+  it('says On, not On now, on a list that is about a day, and names the day of an end that is not that day (review F3)', () => {
     const festival = { ...gig, start: '2026-12-25T21:00:00+05:30', end: '2026-12-28T05:00:00+05:30' }
-    expect(when({ id: gig.id, kind: 'event', ofDay: true }, festival, {}, at('2026-12-27', '12:00'))).toEqual({ big: 'On', lines: ['till 5:00 am', 'since Fri 25'] })
+    // Was 'till 5:00 am': read on the 27th's page, that is the morning of the 27th, a day early.
+    expect(when({ id: gig.id, kind: 'event', ofDay: '2026-12-27' }, festival, {}, early)).toEqual({ big: 'On', lines: ['till Mon 5:00 am', 'since Fri 25'] })
+    expect(when({ id: gig.id, kind: 'event', ofDay: '2026-12-26' }, festival, {}, early).lines).toEqual(['till Mon 28', 'since Fri 25'])
+    // An end before 03:00 is still that night.
+    const night = { ...festival, end: '2026-12-28T02:00:00+05:30' }
+    expect(when({ id: gig.id, kind: 'event', ofDay: '2026-12-27' }, night, {}, early).lines).toEqual(['till 2:00 am', 'since Fri 25'])
+  })
+  it('names the day of an end that is not today on Now, and keeps a bare time for one later today', () => {
+    const festival = { ...gig, start: '2026-12-26T16:00:00+05:30', end: '2026-12-28T10:00:00+05:30' }
+    expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-27', '09:00')).lines).toEqual(['till Mon 10:00 am', 'since Sat 26'])
+    expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-28', '01:00')).lines).toEqual(['till 10:00 am', 'since Sat 26'])
+  })
+  it('reads a day\'s row against that day, not against a clock set to its noon (review F3)', () => {
+    const mass = { ...gig, start: '2026-12-25T07:30:00+05:30', end: '2026-12-25T10:30:00+05:30' }
+    const row = { id: gig.id, kind: 'event' as const, ofDay: '2026-12-25' }
+    expect(when(row, mass, {}, early)).toEqual({ big: '7:30', lines: ['am'] }) // was "am, ended", weeks before it
+    expect(when(row, mass, {}, at('2026-12-25', '08:00'))).toEqual({ big: 'On now', lines: ['till 10:30 am'] })
+    expect(when(row, mass, {}, at('2026-12-25', '11:00'))).toEqual({ big: '7:30', lines: ['am, ended'] })
+    const museum = { ...gig, start: '2026-12-20T10:00:00+05:30', end: '2026-12-20T18:00:00+05:30' }
+    expect(when({ ...row, ofDay: '2026-12-20' }, museum, {}, early)).toEqual({ big: '10:00', lines: ['am'] }) // was "On, till 6:00 pm"
+    const sunrise = { ...gig, type: 'party' as const, start: '2026-12-20T04:00:00+05:30', end: undefined }
+    expect(when({ ...row, ofDay: '2026-12-20' }, sunrise, {}, early)).toEqual({ big: '4:00', lines: ['am'] }) // was only "On"
+  })
+  it('gives an event with no time announced that began on an earlier day the block of a running one (review F3)', () => {
+    const run = { ...market, start: '2026-12-30T09:00:00+05:30', end: '2027-01-02T10:00:00+05:30' }
+    expect(when({ id: market.id, kind: 'event', ofDay: '2026-12-31' }, run, {}, early)).toEqual({ big: 'On', lines: ['till Sat 2', 'since Wed 30', 'unconfirmed'] })
+    expect(when({ id: market.id, kind: 'event', ofDay: '2026-12-30' }, run, {}, early)).toEqual({ big: '30', lines: ['Dec', 'Time not announced', 'unconfirmed'] })
+    expect(when({ id: market.id, kind: 'event' }, run, {}, at('2026-12-31', '20:00')).big).toBe('On now')
+  })
+  it('never shows the placeholder time of an event that is over (review F4)', () => {
+    expect(when({ id: market.id, kind: 'event' }, market, {}, at('2026-12-29', '12:00'))).toEqual({ big: '27', lines: ['Dec, ended'] })
   })
   it('gives no closing time nobody announced', () => {
     const open = { ...gig, end: undefined }

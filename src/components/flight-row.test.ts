@@ -16,7 +16,7 @@ describe('a flight as a row on Now (W29)', () => {
     expect(flightText(r, now)).toEqual({
       big: `${time} ${half}`,
       lines: ['leave by', `about ${r.travelMin} min`],
-      title: 'Flight 6E 123 from Dabolim',
+      title: '6E 123 from Dabolim', // was 'Flight 6E 123 from Dabolim', two lines at 390 pixels, and the third row left the screen
       line: 'Departs 3:40 pm. Two hours at the airport and the ride are allowed for.',
       late: false,
     })
@@ -29,7 +29,7 @@ describe('a flight as a row on Now (W29)', () => {
   it('leads an arrival with when it lands, with nothing to leave for', () => {
     const now = goaInstant('2026-12-20', '09:00')
     const r = row({ ...out, dir: 'in', airport: 'GOX', date: '2026-12-20', time: '11:15' }, now)
-    expect(flightText(r, now)).toEqual({ big: '11:15 am', lines: ['lands'], title: 'Flight 6E 123 lands at Mopa', late: false })
+    expect(flightText(r, now)).toEqual({ big: '11:15 am', lines: ['lands'], title: '6E 123 lands at Mopa', late: false })
   })
   it('does without a flight number nobody typed', () => {
     const now = goaInstant('2027-01-03', '09:00')

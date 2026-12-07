@@ -6,7 +6,8 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
 /**
  * Registers the service worker in production. The worker keeps the core itself; this then fetches the place and event
- * pages into its cache in the background, on every open and whenever signal returns, until all of them are held.
+ * pages into its cache in the background, on every open, whenever signal returns and when Trip's Try again is tapped,
+ * until all of them are held.
  */
 export function SwRegister() {
   useEffect(() => {
@@ -33,6 +34,7 @@ export function SwRegister() {
         busy = false
       }
     }
+    offline.retry = run
     navigator.serviceWorker.register(`${BASE}/sw.js`, { scope: `${BASE}/` }).then(run, () => {})
     window.addEventListener('online', run)
     return () => window.removeEventListener('online', run)

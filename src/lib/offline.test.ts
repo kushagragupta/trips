@@ -35,10 +35,26 @@ describe('the offline copy of pages (W26)', () => {
       { state: 'ready', done: 3, total: 3 },
     ])
   })
-  it('stops at a batch that fails and keeps what it has', async () => {
+  it('tries a batch that fails again after a short wait, and carries on when it then comes in (review F5)', async () => {
+    const cache = fakeCache()
+    const addAll = cache.addAll
+    let drops = 2 // the signal drops twice, as on weak mobile data
+    cache.addAll = async batch => {
+      if (batch.includes('/goa/place/b/') && drops-- > 0) throw new Error('no signal')
+      return addAll(batch)
+    }
+    const waits: number[] = []
+    const said: Offline[] = []
+    await warm({ rest, cache, batch: 1, say: s => said.push(s), wait: async ms => void waits.push(ms) })
+    expect(waits).toEqual([2000, 5000])
+    expect(said.at(-1)).toEqual({ state: 'ready', done: 3, total: 3 })
+    expect(said.some(s => s.state === 'paused')).toBe(false)
+  })
+  it('stops at a batch that still fails after those tries and keeps what it has', async () => {
     const cache = fakeCache([], ['/goa/place/b/index.txt'])
     const said: Offline[] = []
-    await warm({ rest, cache, batch: 1, say: s => said.push(s) })
+    await warm({ rest, cache, batch: 1, say: s => said.push(s), wait: async () => {} })
+    expect(cache.batches.filter(b => b.includes('/goa/place/b/'))).toHaveLength(3)
     expect(said.at(-1)).toEqual({ state: 'paused', done: 1, total: 3 })
     expect(cache.urls.has('/goa/place/c/')).toBe(false)
   })
@@ -64,7 +80,7 @@ describe('what Trip says about the offline copy (W26)', () => {
     expect(offlineLine({ state: 'ready', done: 547, total: 547 })).toBe('Ready for offline use.')
   })
   it('says where a failed batch left it and that it carries on', () => {
-    expect(offlineLine({ state: 'paused', done: 120, total: 547 })).toBe('Offline copy paused at 120 of 547 pages. It carries on the next time the app is open with signal.')
+    expect(offlineLine({ state: 'paused', done: 120, total: 547 })).toBe('Offline copy paused at 120 of 547 pages. Tap Try again when you have signal.') // was a promise for the next open, with the app open and nothing to tap
   })
   it('says nothing where there is no worker', () => {
     expect(offlineLine({ state: 'off', done: 0, total: 0 })).toBe('')

@@ -51,7 +51,7 @@ export function EventDetail({ event }: { event: GoaEvent }) {
         </p>
         <p className="text-sm leading-[1.35] font-semibold">
           {venue ? (
-            <Link href={`/goa/place/${venue.id}/`} className="relative underline underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-3">
+            <Link href={`/goa/place/${venue.id}/`} className="relative underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-3.5">
               {event.venueName}
             </Link>
           ) : (
