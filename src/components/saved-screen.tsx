@@ -41,7 +41,7 @@ const tally = (n: number) => (
 function Row({ entry: { item, mine }, left, grouped, tick, plan }: { entry: Entry; left: ReactNode; grouped?: boolean; tick?(done: boolean): void; plan?: boolean }) {
   const place = 'name' in item
   // Under an area's heading the area is not said again.
-  const area = grouped ? undefined : getArea(item.area)?.name
+  const area = grouped ? undefined : ('locality' in item && item.locality) || getArea(item.area)?.name
   const on = plan ? planLine(mine) : null
   return (
     <Line

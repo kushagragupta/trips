@@ -38,13 +38,15 @@ export const bookingAt = (day: string, hhmm: string) => `${dateOf(day, hhmm)}T${
 export function defaults(item: Place | GoaEvent, state: UserState, now = new Date()): Form {
   const booking = state.items[item.id]?.booking
   const at = booking?.at ?? ('name' in item ? undefined : item.start) // both are written as Goa wall time
+  // An event with no time announced gives its date only: the hour on record is a placeholder, and the visitor's ticket has the real one.
+  const dateOnly = !booking && !('name' in item) && item.timeTba ? item.start.slice(0, 10) : undefined
   const { start, end } = META.window
   const today = tripDay(now)
   const next = !at && 'name' in item ? nextBookable(item, now, META) : null
-  const date = at ? tripDay(new Date(at)) : (next?.date ?? (today >= start && today <= end ? today : start))
+  const date = dateOnly ?? (at ? tripDay(new Date(at)) : (next?.date ?? (today >= start && today <= end ? today : start)))
   return {
     date,
-    time: at?.slice(11, 16) ?? next?.time ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
+    time: dateOnly ? '' : at?.slice(11, 16) ?? next?.time ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
     people: String(booking?.partySize ?? state.profile.partySize),
     name: state.profile.name,
     note: booking?.note ?? '',

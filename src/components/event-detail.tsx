@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { WarningIcon } from '@phosphor-icons/react'
 import { getPlace, venueArea } from '@/lib/data'
 import type { GoaEvent } from '@/lib/schema'
-import { fmtDay, fmtTime, goaClock, tripDay } from '@/lib/time'
+import { eventSpan, fmtDay, fmtTime, goaClock, tripDay } from '@/lib/time'
 import { ActionBar } from './action-bar'
 import { DetailHeader, META_LINE, Section, Sources, useDetail } from './detail-parts'
 import { announced } from './item-row'
@@ -14,10 +14,12 @@ const STATUS_LINE = {
   rumoured: 'Rumoured, not confirmed. Check the announcing post before you plan around it.',
   'sold-out': 'This event is sold out.',
   cancelled: 'This event is cancelled.',
+  ended: 'This event has ended.',
 }
 
-/** "Sat 26 Dec, 10:30 pm to 1:00 am". The end carries its own date only when it falls on a later trip day; ending at 3:00 am sharp is still the same night. */
+/** "Sat 26 Dec, 10:30 pm to 1:00 am", or the date alone and that the time is not announced: a placeholder hour is never shown. The end carries its own date only when it falls on a later trip day; ending at 3:00 am sharp is still the same night. */
 function span(event: GoaEvent): string {
+  if (event.timeTba) return `${fmtDay(event.start.slice(0, 10))}, time not announced`
   const start = new Date(event.start)
   const from = `${fmtDay(goaClock(start).date)}, ${fmtTime(start)}`
   if (!event.end) return from
@@ -31,9 +33,13 @@ export function EventDetail({ event }: { event: GoaEvent }) {
   const area = venueArea(event)
   const venue = event.placeId ? getPlace(event.placeId) : undefined
   const proof = announced(event)
+  const sacred = event.type === 'religious'
   // Red is kept for a next step that can be trusted: a ticket for a confirmed event, or the way there once it is booked.
   const { booking, done } = detail.mine
-  const primary = done || event.status === 'cancelled' ? undefined : booking ? 'directions' : event.status === 'confirmed' ? 'tickets' : undefined
+  // Until the clock is read nothing is called over; an event that is over offers no tickets and carries no red.
+  const ended = !!detail.now && eventSpan(event).end <= detail.now.getTime()
+  const band = event.status === 'cancelled' ? 'cancelled' : ended ? 'ended' : event.status
+  const primary = done || ended || event.status === 'cancelled' ? undefined : booking ? 'directions' : event.status === 'confirmed' ? 'tickets' : undefined
 
   return (
     <article>
@@ -55,15 +61,15 @@ export function EventDetail({ event }: { event: GoaEvent }) {
         </p>
       </DetailHeader>
 
-      {event.status === 'confirmed' ? null : (
+      {band === 'confirmed' ? null : (
         <p className="mt-4 flex gap-2 border-y-[1.5px] border-go bg-raised px-5 py-2.5 text-sm leading-[1.35] font-bold">
           <WarningIcon aria-hidden size={18} weight="fill" className="shrink-0 text-go" />
-          {STATUS_LINE[event.status]}
+          {STATUS_LINE[band]}
         </p>
       )}
 
       <div className="mx-5 mt-4">
-        <ActionBar item={event} primary={primary} />
+        <ActionBar item={event} primary={primary} ended={ended} />
       </div>
 
       <section className="mx-5 mt-4 border-t-[1.5px] border-line pt-4">
@@ -86,7 +92,8 @@ export function EventDetail({ event }: { event: GoaEvent }) {
         </Section>
       ) : null}
 
-      {event.price ? (
+      {/* A mass or a feast has no price: nothing is said of one, not even that it is unconfirmed. */}
+      {event.price && !sacred ? (
         <Section title="Price">
           <p className="pt-3 text-[0.9375rem] leading-[1.4] font-semibold">{event.price}</p>
         </Section>
@@ -96,7 +103,7 @@ export function EventDetail({ event }: { event: GoaEvent }) {
         <StatusControls item={event} />
       </Section>
 
-      <Sources mentions={[{ ...proof[0], note: 'The post that announced this event' }]} verified={event.verified} />
+      <Sources mentions={[{ ...proof[0], note: 'The post that announced this event' }]} verified={sacred ? { ...event.verified, unconfirmed: event.verified.unconfirmed.filter(fact => fact !== 'price') } : event.verified} />
     </article>
   )
 }

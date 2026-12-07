@@ -78,6 +78,12 @@ describe('the row that leads a day and carries its red', () => {
     expect(nextUp(plan(SAT, { ...items, 'sample-dinner-assagao': booked }), SAT, early)).toBe('sample-gig-anjuna-dec-26')
     expect(nextUp(plan(SAT, { ...items, 'sample-dinner-assagao': { ...on(SAT), done: SAT } }), SAT, early)).toBe('sample-gig-anjuna-dec-26')
   })
+  it('counts a place booked over WhatsApp, with no booking page, as wanting booking (W16)', () => {
+    const dinner = getPlace('sample-dinner-assagao')!
+    const { maps, whatsapp } = dinner.links
+    const find = (row: { id: string }) => (row.id === dinner.id ? { ...dinner, links: { maps, whatsapp } } : item(row.id))
+    expect(nextUp(plan(SAT, { [dinner.id]: on(SAT) }), SAT, at('12:00', '2026-12-10'), find)).toBe(dinner.id)
+  })
   it('is no row on a day to come when nothing wants booking: the way there is not the next step yet', () => {
     const early = at('12:00', '2026-12-10')
     expect(nextUp(plan(SAT, { 'sample-breakfast-cafe-assagao': on(SAT), 'sample-dinner-assagao': booked }), SAT, early)).toBeUndefined()

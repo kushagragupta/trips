@@ -23,6 +23,12 @@ describe('the booking sheet reads its date as the evening a night out starts on'
     expect(form).toMatchObject({ date: '2026-12-26', time: '01:00', people: '3' })
     expect(bookingAt(form.date, form.time)).toBe('2026-12-27T01:00:00+05:30')
   })
+  it('leaves the time for the visitor to give when the event has none announced (W1)', () => {
+    const market = getEvent('sample-market-night-dec-27')!
+    expect(defaults(market, EMPTY)).toMatchObject({ date: '2026-12-27', time: '' })
+    // A placeholder in the small hours must not move the date either
+    expect(defaults({ ...market, start: '2026-12-27T01:00:00+05:30' }, EMPTY)).toMatchObject({ date: '2026-12-27', time: '' })
+  })
   it("starts an event's sheet on the evening it starts", () => {
     const gig = getEvent('sample-gig-anjuna-dec-26')!
     expect(defaults({ ...gig, start: '2026-12-27T00:30:00+05:30' }, EMPTY)).toMatchObject({ date: '2026-12-26', time: '00:30' })

@@ -5,6 +5,7 @@ import { PLACES, getArea } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { TIER_LABEL } from '@/lib/labels'
 import type { Place } from '@/lib/schema'
+import { dayMinute, isHoliday, tripDay } from '@/lib/time'
 import { useStore } from '@/lib/use-store'
 import { ActionBar } from './action-bar'
 import { DetailHeader, META_LINE, Section, Sources, useDetail } from './detail-parts'
@@ -42,12 +43,19 @@ export function PlaceDetail({ place }: { place: Place }) {
   return (
     <article>
       <DetailHeader {...detail} item={place} title={place.name}>
-        <p className={META_LINE}>{[TIER_LABEL[place.tier], area?.name].filter(Boolean).join(', ')}</p>
+        {/* Its own town when the listed area misnames it. */}
+        <p className={META_LINE}>{[TIER_LABEL[place.tier], place.locality ?? area?.name].filter(Boolean).join(', ')}</p>
       </DetailHeader>
 
       <div className="mx-5 mt-4">
         <ActionBar item={place} primary={primary} />
-        {place.bookAhead && primary === 'book' ? <p className="mt-3 text-sm leading-normal font-bold">Book ahead. {place.bookAheadNote}</p> : null}
+        {place.bookAhead && primary === 'book' ? (
+          <p className="mt-3 text-sm leading-normal font-bold">
+            Book ahead. {place.bookAheadNote}
+            {/* The red action is then only the way there, so the page says why it is not a way to book. */}
+            {place.links.booking || place.links.whatsapp || place.links.phone ? null : <span className="block">No booking contact is confirmed.</span>}
+          </p>
+        ) : null}
       </div>
 
       <section className="mx-5 mt-4 border-t-[1.5px] border-line pt-4">
@@ -73,6 +81,7 @@ export function PlaceDetail({ place }: { place: Place }) {
 
       {place.hours ? (
         <Section title="Hours">
+          {detail.now && isHoliday(tripDay(detail.now), dayMinute(detail.now)) ? <p className="pt-3 text-sm leading-normal font-bold">Holiday: hours may differ</p> : null}
           <HoursTable hours={place.hours} now={detail.now} />
         </Section>
       ) : null}
@@ -101,7 +110,8 @@ export function PlaceDetail({ place }: { place: Place }) {
         </div>
       </Section>
 
-      {nearby.length ? (
+      {/* A place filed under the nearest area but in a town of its own has no neighbours in that area. */}
+      {nearby.length && !place.locality ? (
         <Section title={`Nearby in ${area?.name ?? 'this area'}`}>
           <ul className="divide-y-[1.5px] divide-line">
             {nearby.map(({ p, km }) => (

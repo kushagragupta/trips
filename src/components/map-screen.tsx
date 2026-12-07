@@ -168,7 +168,7 @@ export function MapScreen() {
   let panel: ReactNode = null
   if (picked) {
     const mine = state.items[picked.id] ?? {}
-    const area = getArea(picked.area)?.name
+    const area = ('locality' in picked && picked.locality) || getArea(picked.area)?.name
     // Red is for a time that can be acted on: not one that is over, called off, only rumoured, or sold out to the visitor.
     const off =
       !!mine.done || ('status' in picked && (picked.status === 'cancelled' || picked.status === 'rumoured' || (picked.status === 'sold-out' && !mine.booking)))

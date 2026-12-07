@@ -17,6 +17,7 @@ import { RowSkeletons, setQuery } from './browse-parts'
 import { Select } from './category-screen'
 import { DayStrip } from './date-strip'
 import { DayButton, planLine } from './day-sheet'
+import { BookingSheet } from './booking-sheet'
 import { BackButton, Section } from './detail-parts'
 import { EVENT_STATUS, MEDIUM } from './item-row'
 import { Notices } from './notices'
@@ -60,7 +61,10 @@ export function planWhen(row: Planned, item: Item, day: string, meta: Meta): Whe
 
 const itemOf = (row: Planned): Item | undefined => (row.kind === 'place' ? getPlace(row.id) : getEvent(row.id))
 
-/** The one action a plan row carries: the way there once it is booked, else tickets or a booking page where the item has one, else the way there. */
+/**
+ * The one action a plan row carries: the way there once it is booked, else tickets or a booking page where the item
+ * has one (WhatsApp or a call where a place that must be booked has no page), else the way there.
+ */
 const firstAct = (item: Item, mine: ItemState) =>
   actionsFor(item, { primary: mine.booking ? 'directions' : !('name' in item) ? 'tickets' : item.bookAhead ? 'book' : 'directions' }).lead
 
@@ -77,7 +81,8 @@ export function nextUp(rows: Planned[], day: string, now: Date, find = itemOf): 
     const item = find(row)
     // A booking outranks the hours on record: the venue took it.
     if (!item || row.mine.done || ('status' in item && item.status === 'cancelled') || (!row.mine.booking && shut(item, day, META))) return false
-    return day === today ? row.at > now.getTime() : !row.mine.booking && !!firstAct(item, row.mine)?.books
+    const act = firstAct(item, row.mine)
+    return day === today ? row.at > now.getTime() : !row.mine.booking && !!(act?.books || act?.sheet) // a WhatsApp sheet books too
   })?.id
 }
 
@@ -87,12 +92,15 @@ export function nextUp(rows: Planned[], day: string, now: Date, find = itemOf): 
  * carries red, on its clock time and its action.
  */
 export function PlanRow({ row, day, lead }: { row: Planned; day: string; lead?: boolean }) {
+  const [sheet, setSheet] = useState(false)
   const item = itemOf(row)
   if (!item) return null
   const { mine } = row
   const title = 'name' in item ? item.name : item.title
   const act = firstAct(item, mine)
   const w = planWhen(row, item, day, META)
+  const pill = lead ? `${PILL.lg} ${PILL.go}` : `${PILL.sm} ${PILL.line}`
+  const mark = lead ? { 'data-primary-action': '' } : null
   return (
     <li data-testid="plan-row">
       <Line
@@ -116,17 +124,21 @@ export function PlanRow({ row, day, lead }: { row: Planned; day: string; lead?: 
             {act?.href ? (
               <a
                 href={act.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={lead ? `${PILL.lg} ${PILL.go}` : `${PILL.sm} ${PILL.line}`}
-                {...(lead ? { 'data-primary-action': '' } : null)}
+                {...(act.out ? { target: '_blank', rel: 'noopener noreferrer' } : null)}
+                className={pill}
+                {...mark}
                 // A booking or ticket page: "Mark as booked?" is asked on the way back, unless it is booked already.
                 onClick={act.books && !mine.booking ? () => setPending({ id: item.id }) : undefined}
               >
                 {act.label}
               </a>
+            ) : act?.sheet ? (
+              <button type="button" className={pill} {...mark} onClick={() => setSheet(true)}>
+                {act.label}
+              </button>
             ) : null}
             <DayButton item={item} />
+            <BookingSheet item={item} open={sheet} via="whatsapp" onClose={() => setSheet(false)} />
           </>
         }
       />

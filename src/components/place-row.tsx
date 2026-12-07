@@ -6,7 +6,7 @@ import { META, getArea, venueArea } from '@/lib/data'
 import { TIER_LABEL } from '@/lib/labels'
 import type { GoaEvent, Mention, Place } from '@/lib/schema'
 import { toggleSaved } from '@/lib/store'
-import { fmtMin, openState, opensAt, phase } from '@/lib/time'
+import { dayMinute, fmtMin, isHoliday, openState, opensAt, phase, tripDay } from '@/lib/time'
 import { update, useStore } from '@/lib/use-store'
 import { MEDIUM, WhenColumn, announced } from './item-row'
 import { Mark, markOf } from './mark'
@@ -90,9 +90,10 @@ function openWords(place: Place, now: Date | null): string | null {
   if (!now || phase(now, META) !== 'during') return null
   const state = openState(place.hours, now)
   if (state === 'unknown') return null
-  if (state === 'open') return 'open now'
-  const next = opensAt(place.hours, now)
-  return next === null ? 'closed' : `opens ${fmtMin(next)}`
+  const next = state === 'open' ? null : opensAt(place.hours, now)
+  const words = state === 'open' ? 'open now' : next === null ? 'closed' : `opens ${fmtMin(next)}`
+  // The weekly hours on record are not the holiday's.
+  return isHoliday(tripDay(now), dayMinute(now)) ? `${words}. Holiday: hours may differ` : words
 }
 
 /** One place on a browsing list. Its left column is what the list is ranked by: how much it matters, then what it costs. */
@@ -102,7 +103,7 @@ export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
       id={place.id}
       href={`/goa/place/${place.id}/`}
       title={place.name}
-      where={[getArea(place.area)?.name, openWords(place, now)].filter(Boolean).join(', ')}
+      where={[place.locality ?? getArea(place.area)?.name, openWords(place, now)].filter(Boolean).join(', ')}
       why={place.why}
       mentions={place.signal.mentions}
       left={

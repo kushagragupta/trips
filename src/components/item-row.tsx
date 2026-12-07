@@ -126,16 +126,19 @@ export function WhenColumn({ row, item, mine, now, lead }: { row: Row; item: Pla
  * On Now the lead carries the lifeguard flag in place of its mark, and each row keeps two actions beside Done; Save, Map
  * and the sources are on the item's page.
  * `onMap`: shown under the map, with its full set of actions and the mark its pin carries.
+ * `ahead`: on the book-ahead list, where every row puts its way to book first and a place says why it needs booking.
  */
-export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?: boolean; onMap?: boolean }) {
+export function ItemRow({ row, now, lead, onMap, ahead }: { row: Row; now: Date; lead?: boolean; onMap?: boolean; ahead?: boolean }) {
   const mine = useStore().items[row.id] ?? {}
   const item = row.kind === 'place' ? getPlace(row.id) : getEvent(row.id)
   if (!item) return null
 
   const place = 'name' in item ? item : null
   const event = 'name' in item ? null : item
-  const primary = !lead ? undefined : mine.booking ? 'directions' : event ? 'tickets' : place?.bookAhead ? 'book' : 'directions'
-  const actions = <ActionBar item={item} primary={primary} withStatus onMap={onMap} few={!onMap} />
+  const primary = !lead && !ahead ? undefined : mine.booking ? 'directions' : event ? 'tickets' : place?.bookAhead ? 'book' : 'directions'
+  // An event that is over has no tickets to offer, wherever its row still shows.
+  const ended = !!event && eventSpan(event).end <= now.getTime()
+  const actions = <ActionBar item={item} primary={primary} plain={!lead} ended={ended} withStatus onMap={onMap} few={!onMap} />
   // As in the sketch, the lead's actions run the full width; on Now the rows under it keep theirs under their own text.
   const under = lead || onMap
 
@@ -159,6 +162,7 @@ export function ItemRow({ row, now, lead, onMap }: { row: Row; now: Date; lead?:
         </div>
         {/* Two lines, so three rows fit above the tab bar. The whole of it, and where it came from, are on the item's page. */}
         <p className="mt-1 line-clamp-2 text-sm leading-normal font-semibold">{item.why}</p>
+        {ahead && place?.bookAheadNote ? <p className="mt-1 text-sm leading-[1.35] font-bold">{place.bookAheadNote}</p> : null}
         {row.pinned && row.leaveBy ? (
           // Once the time to leave has gone by, the row says so: a far booking can be late the moment it is pinned.
           Date.parse(row.leaveBy) > now.getTime() ? (
