@@ -69,8 +69,7 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Hideaway%2C%20Vagator%2C%20Goa",
-      "phone": "+918605219351",
-      "instagram": "https://www.instagram.com/hideawaygoa/"
+      "phone": "+918605219351"
     },
     "signal": {
       "score": 18,
@@ -183,10 +182,11 @@
     "bookAheadNote": "Time Out advises reserving and calls it busy from sunset to midnight; The Nod notes it takes bookings.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20Outrigger%2C%20Dona%20Paula%2C%20Goa",
-      "phone": "+918943834103"
+      "phone": "+918943834103",
+      "booking": "https://dineo.in/book/bar-outrigger"
     },
     "signal": {
-      "score": 17,
+      "score": 19,
       "mentions": [
         {
           "source": "list",
@@ -304,7 +304,7 @@
       "phone": "+919226396226"
     },
     "signal": {
-      "score": 17,
+      "score": 18,
       "mentions": [
         {
           "source": "list",
@@ -418,7 +418,7 @@
       "instagram": "https://www.instagram.com/boilermaker.goa/"
     },
     "signal": {
-      "score": 16,
+      "score": 19,
       "mentions": [
         {
           "source": "list",
@@ -555,7 +555,7 @@
       "instagram": "https://www.instagram.com/ftr_vinylbar/"
     },
     "signal": {
-      "score": 16,
+      "score": 17,
       "mentions": [
         {
           "source": "list",
@@ -673,7 +673,7 @@
       "phone": "+918055255266"
     },
     "signal": {
-      "score": 14,
+      "score": 15,
       "mentions": [
         {
           "source": "list",
@@ -726,7 +726,7 @@
     "area": "assagao",
     "lat": 15.60254,
     "lng": 73.76171,
-    "tier": 2,
+    "tier": 1,
     "why": "Small local bar at Badem junction with Susegado on tap, Goan bar food and a loyal crowd of regulars.",
     "tips": [
       "Order a Susegado craft beer on tap with the Goan bar snacks.",
@@ -790,7 +790,7 @@
       "instagram": "https://www.instagram.com/pablosfamilia/"
     },
     "signal": {
-      "score": 13,
+      "score": 17,
       "mentions": [
         {
           "source": "list",
@@ -901,7 +901,7 @@
       "instagram": "https://www.instagram.com/barcolddrinks/"
     },
     "signal": {
-      "score": 12,
+      "score": 14,
       "mentions": [
         {
           "source": "list",
@@ -1136,7 +1136,7 @@
       "phone": "+919823173757"
     },
     "signal": {
-      "score": 12,
+      "score": 13,
       "mentions": [
         {
           "source": "list",
@@ -1247,7 +1247,7 @@
       "instagram": "https://www.instagram.com/mofo.goa/"
     },
     "signal": {
-      "score": 12,
+      "score": 13,
       "mentions": [
         {
           "source": "list",
@@ -1362,7 +1362,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=MTW%20Bar%20%26%20Toasties%2C%20Panjim%2C%20Goa"
     },
     "signal": {
-      "score": 12,
+      "score": 14,
       "mentions": [
         {
           "source": "list",
@@ -1433,7 +1433,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Drop%20Dead%20Sexy%2C%20Assagao%2C%20Goa"
     },
     "signal": {
-      "score": 10,
+      "score": 11,
       "mentions": [
         {
           "source": "list",
@@ -1547,7 +1547,7 @@
       "phone": "+919665378055"
     },
     "signal": {
-      "score": 10,
+      "score": 11,
       "mentions": [
         {
           "source": "list",
@@ -1617,10 +1617,11 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Room%20One%2C%20Assagao%2C%20Goa",
-      "instagram": "https://www.instagram.com/roomonegoa/"
+      "instagram": "https://www.instagram.com/roomonegoa/",
+      "phone": "+918830329902"
     },
     "signal": {
-      "score": 10,
+      "score": 15,
       "mentions": [
         {
           "source": "list",
@@ -1648,11 +1649,11 @@
       "on": "2026-12-07",
       "sources": {
         "location": "https://urbanaut.app/spot/room-one-cocktail-bar",
-        "price": "https://www.esquireindia.co.in/food-and-drinks/where-to-drink/best-cocktail-bars-in-goa-beyond-the-beach-shacks-boilermaker-joseph-bar-hideaway-more"
+        "price": "https://www.esquireindia.co.in/food-and-drinks/where-to-drink/best-cocktail-bars-in-goa-beyond-the-beach-shacks-boilermaker-joseph-bar-hideaway-more",
+        "contact": "https://www.instagram.com/roomonegoa/"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },
@@ -1755,7 +1756,7 @@
       "instagram": "https://www.instagram.com/fazendacazulo/"
     },
     "signal": {
-      "score": 9,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -2274,8 +2275,7 @@
     "priceNote": "Under ₹1,000 for two per a 2025 Unsobered guide.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Bobby%27s%20Bar%2C%20Agonda%2C%20Goa",
-      "instagram": "https://www.instagram.com/bobbys_corner_bar/"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bobby%27s%20Bar%2C%20Agonda%2C%20Goa"
     },
     "signal": {
       "score": 8,
@@ -2398,7 +2398,7 @@
       "instagram": "https://www.instagram.com/josephbarpanjim/"
     },
     "signal": {
-      "score": 8,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -2512,7 +2512,7 @@
       "phone": "+917447473866"
     },
     "signal": {
-      "score": 8,
+      "score": 10,
       "mentions": [
         {
           "source": "reddit",
@@ -2626,7 +2626,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Backroom%2C%20Anjuna%2C%20Goa"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -2733,7 +2733,7 @@
       "phone": "+918055255277"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "list",
@@ -2832,7 +2832,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Bloody%20Dangerous%2C%20Assagao%2C%20Goa"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "list",
@@ -2941,7 +2941,7 @@
       "booking": "https://www.district.in/dining/goa/jolene-by-the-sea-bardez"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -3059,7 +3059,7 @@
       "instagram": "https://www.instagram.com/miguelsgoa/"
     },
     "signal": {
-      "score": 7,
+      "score": 13,
       "mentions": [
         {
           "source": "list",
@@ -3171,7 +3171,7 @@
       "phone": "+919322035187"
     },
     "signal": {
-      "score": 7,
+      "score": 10,
       "mentions": [
         {
           "source": "reddit",
@@ -3443,7 +3443,7 @@
       "whatsapp": "919960803045"
     },
     "signal": {
-      "score": 6,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3765,7 +3765,7 @@
       "phone": "+919112024100"
     },
     "signal": {
-      "score": 5,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -3971,7 +3971,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Amber%20Cocktail%20Bar%2C%20Ashwem%2C%20Goa"
     },
     "signal": {
-      "score": 5,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -4073,7 +4073,7 @@
       "phone": "+919049466228"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -4179,7 +4179,7 @@
       "instagram": "https://www.instagram.com/palmagoa/"
     },
     "signal": {
-      "score": 5,
+      "score": 6,
       "mentions": [
         {
           "source": "reddit",
@@ -4279,7 +4279,7 @@
       "phone": "+918888884663"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -4556,7 +4556,7 @@
       "instagram": "https://www.instagram.com/kalabahiagoa"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -4663,7 +4663,7 @@
       "booking": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator"
     },
     "signal": {
-      "score": 5,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -4937,7 +4937,7 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Zac%27s%20Taverna%2C%20Silva%20Heritage%2C%20Benaulim%2C%20Goa",
       "website": "https://www.silvaheritage.in/",
-      "instagram": "https://www.instagram.com/silva.heritage_goa/"
+      "instagram": "https://www.instagram.com/zacstaverna/"
     },
     "signal": {
       "score": 5,
@@ -5005,7 +5005,7 @@
       "instagram": "https://www.instagram.com/bar.high.five/"
     },
     "signal": {
-      "score": 4,
+      "score": 5,
       "mentions": [
         {
           "source": "reddit",
@@ -5202,7 +5202,7 @@
       "phone": "+919307261463"
     },
     "signal": {
-      "score": 4,
+      "score": 6,
       "mentions": [
         {
           "source": "reddit",
@@ -5421,7 +5421,7 @@
       "instagram": "https://www.instagram.com/barsogo"
     },
     "signal": {
-      "score": 4,
+      "score": 5,
       "mentions": [
         {
           "source": "reddit",
@@ -5765,6 +5765,891 @@
       },
       "unconfirmed": [
         "contact"
+      ]
+    }
+  },
+  {
+    "id": "baaree",
+    "name": "Baaree By The Sea",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "sunset-view",
+      "dj",
+      "splurge",
+      "couples"
+    ],
+    "area": "vagator",
+    "lat": 15.5920857,
+    "lng": 73.7351618,
+    "tier": 2,
+    "why": "Clifftop bar above Ozran beach that visitors pick for sundowners, cocktails and a DJ once the light goes.",
+    "tips": [
+      "Come for sunset rather than late: a December Saturday visitor was quoted a Rs 5,000 cover after 9pm, though a regular says it is easily spent.",
+      "It sits on Ozran Beach Road in Vagator, although people often file it under Anjuna.",
+      "District's listing shows the music gets loud after dark; pick it for a lively evening, not a quiet one."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "23:45"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "District lists about ₹2,800 for two.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Baaree%20By%20The%20Sea%2C%20Vagator%2C%20Goa",
+      "phone": "+919555099110"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uixia1/solo_trip_to_goa_25f/oujxl81/",
+          "note": "Named among five venues in the Anjuna belt for sundowners, food and cocktails."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ydj63w/saturday_night_in_north_goa_couple_good_music/",
+          "note": "A couple was quoted a Rs 5,000 cover after 9pm on a December Saturday; a fan replied that it is easy to spend."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/unfiltered_goa/reel/Dgh-y10uXB9/",
+          "note": "Promotional reel pitching it as a golden-hour spot with high views and live acts."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/baaree-by-the-sea-vagator",
+        "hours": "https://www.district.in/dining/goa/baaree-by-the-sea-vagator",
+        "price": "https://www.district.in/dining/goa/baaree-by-the-sea-vagator",
+        "contact": "https://www.district.in/dining/goa/baaree-by-the-sea-vagator"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "moody-mary",
+    "name": "Moody Mary",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "quiet",
+      "hidden-gem",
+      "budget"
+    ],
+    "area": "assagao",
+    "lat": 15.5981,
+    "lng": 73.77215,
+    "approx": true,
+    "tier": 2,
+    "why": "Neighbourhood bar in an old Goan house with a fairy-lit garden, 1980s vinyl and drinks priced below the Assagao norm.",
+    "tips": [
+      "The Nod's write-up picks the Prawnstar Martini and the cutlet and roll snacks from a pun-heavy menu.",
+      "Opinions on value differ: The Nod calls the prices old-Goa cheap, while one Reddit thread listed it as costly for what you get.",
+      "The pin is only the village centre, and one write-up places the house in Anjuna: search the name in maps before setting off."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Moody%20Mary%2C%20Assagao%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/top-50-north-goa-restaurant-bars-food-tourists",
+          "note": "A new entry on The Nod's North Goa top 50: a homely bar that keeps the old house's character, with a big outdoor area."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wtce60/looking_for_your_one_best_caf%C3%A9barclub/pdk77px/",
+          "note": "Picked as an underrated, low-key spot with good music, food and crowd."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1xgnblr/looking_for_superexpensive_lowquality_eateries_to/",
+          "note": "One commenter named it in a thread about pricey places that disappoint."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4269461179"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "quinta-cantina-panjim",
+    "name": "Quinta Cantina",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "goan",
+      "couples",
+      "splurge"
+    ],
+    "area": "panjim",
+    "lat": 15.4987281,
+    "lng": 73.8324552,
+    "tier": 2,
+    "why": "Small first-floor Panjim bar built around feni and agave, with cocktails and Goa-meets-Mexico plates served in two sittings.",
+    "tips": [
+      "Start with the mango and feni cocktail The Nod liked best, then the pork amsol tacos.",
+      "Seating runs in two sittings, at 6pm and 9pm; pick one when you call to reserve.",
+      "It is upstairs from Ourem 88, behind the Head Post Office and beside the O Pierre hotel."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "18:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About ₹2,000 to ₹2,200 for two, per District and The Nod.",
+    "bookAhead": true,
+    "bookAheadNote": "Entry is by reservation only, by phone, for the 6pm or 9pm sitting.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Quinta%20Cantina%2C%20Panaji%2C%20Goa",
+      "phone": "+918446811656"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/top-50-north-goa-restaurant-bars-food-tourists",
+          "note": "New at No. 2 on The Nod's North Goa top 50: a Panjim bar that puts feni first in easy-drinking cocktails."
+        },
+        {
+          "source": "web",
+          "url": "https://www.cntraveller.in/story/2025-new-restaurants-in-goa/",
+          "note": "A 35-seat bar near Ourem creek from the Boilermaker founder and the Ourem owner, with tastings of feni and agave spirits."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/quinta-cantina-panaji",
+        "hours": "https://thenodmag.com/content/quinta-cantina-portuguese-mexican-restaurant-panjim-goa",
+        "price": "https://thenodmag.com/content/quinta-cantina-portuguese-mexican-restaurant-panjim-goa",
+        "contact": "https://www.district.in/dining/goa/quinta-cantina-panaji"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "salt-arpora",
+    "name": "Salt Bar and Restaurant",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "live-music",
+      "late-night",
+      "groups"
+    ],
+    "area": "arpora",
+    "lat": 15.57139,
+    "lng": 73.7651,
+    "tier": 2,
+    "why": "Open-air bar-restaurant on the Calangute to Anjuna road that regulars pick for its live music nights, Sundays above all.",
+    "tips": [
+      "Sunday night is the one a Reddit regular singles out for live music.",
+      "Listings disagree on hours, from a 1am to a 4am close, so call before planning a late one.",
+      "It is open-air with no air conditioning; evenings are more comfortable than afternoons."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Salt%20Bar%20and%20Restaurant%2C%20Arpora%2C%20Goa",
+      "phone": "+919920089111"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xjvrpf/recommend_some_clubscafes/19rx3t6i578xs/",
+          "note": "Praised for Sunday-night live music and the mood that comes with it."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y6hwkz/23_f_new_to_goa_need_some_place_suggestions_to/",
+          "note": "Suggested to a newcomer as a cafe-and-pub for weekend evenings."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4692563435",
+        "contact": "https://yappe.in/goa/arpora/salt-bar-and-restaurant/1258281"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "silver-sand-morjim",
+    "name": "Silver Sand Beach Shack",
+    "category": "drink",
+    "tags": [
+      "shack",
+      "beachfront",
+      "bar",
+      "psytrance",
+      "budget"
+    ],
+    "area": "ashwem",
+    "locality": "Morjim",
+    "lat": 15.63353,
+    "lng": 73.72235,
+    "tier": 2,
+    "why": "Older, rustic Morjim beach shack where the psy crowd settles in for music and a slow day rather than a big party.",
+    "tips": [
+      "Expect good music and a relaxed crowd, not an event night; visitors like it because nobody hassles you.",
+      "One Goa listing rates the kitchen as average and says the Indian dishes are the safer order.",
+      "It also rents coco huts, so the shack runs through the day in season."
+    ],
+    "slots": [
+      "day",
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Silver%20Sand%20Beach%20Shack%2C%20Morjim%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ydw0ho/2nd_time_in_india_and_goa_need_help/",
+          "note": "A visitor in late November found an easy-going crowd and no pestering."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/psytrance/comments/1rtfsoz/how_is_the_psy_scene_in_india_currently/",
+          "note": "A March 2026 visitor made it a regular base: no large parties, but strong music and atmosphere."
+        },
+        {
+          "source": "web",
+          "url": "https://www.cntraveller.in/story/the-best-sundowner-spots-in-goa/",
+          "note": "Mentioned in passing as a rustic, psy-leaning survivor from before Morjim went upmarket."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4747084068"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "domingos-gazebo",
+    "name": "Domingo's Gazebo",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "live-music",
+      "goan",
+      "family"
+    ],
+    "area": "varca",
+    "lat": 15.23142,
+    "lng": 73.94327,
+    "approx": true,
+    "tier": 2,
+    "why": "Varca restaurant-bar that gives the quiet resort belt an evening out, with karaoke sessions and a casual menu.",
+    "tips": [
+      "Go for the evening karaoke rather than the cooking, which a Reddit visitor rated only decent.",
+      "Swiggy's dine-out page shows it open until 11:30pm; the opening time is not published.",
+      "The pin is Varca village centre, so search the name in maps for the door."
+    ],
+    "slots": [
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 2,
+    "priceNote": "Swiggy lists about ₹800 for two.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Domingo%27s%20Gazebo%2C%20Varca%2C%20Goa"
+    },
+    "signal": {
+      "score": 4.5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uyx5t8/visited_south_goa_for_the_last_couple_days/oy4t1dj/",
+          "note": "A South Goa visitor liked the evening karaoke and found the food just decent."
+        },
+        {
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=FVx8wC-cjLo",
+          "note": "A food and travel vlogger stops here in a South Goa food-tour episode; only the title was read."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2635792805",
+        "price": "https://www.swiggy.com/restaurants/central-goa/varca/domingos-gazebo-823326/dineout/menu"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "bar-1240-anjuna",
+    "name": "Bar 1240",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "hidden-gem",
+      "late-night",
+      "couples"
+    ],
+    "area": "arpora",
+    "locality": "Anjuna",
+    "lat": 15.5800803,
+    "lng": 73.7586293,
+    "tier": 2,
+    "why": "Red-lit basement speakeasy reached through a bookshelf inside Big Fat Sandwich, and one of Goa's few air-conditioned bars.",
+    "tips": [
+      "Walk into Big Fat Sandwich at Plot 1240 and ask for the bar: the way down is behind the bookshelf.",
+      "Reviewers find the password-and-old-telephone routine dated but the night fun; go in on the joke.",
+      "It works best as a late stop after dinner; the sandwich shop upstairs serves until late."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Big%20Fat%20Sandwich%2C%20Plot%201240%2C%20Anjuna%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://brownpaperbag.in/goa",
+          "note": "Basement bar behind a bookshelf: the gimmick feels old, yet it makes a fun late plan with air conditioning."
+        },
+        {
+          "source": "web",
+          "url": "https://notsocuratedeats.substack.com/p/23-a-big-fat-friend-trip",
+          "note": "A group had a playful night here in late December 2024, with popcorn by the basket."
+        },
+        {
+          "source": "web",
+          "url": "https://divyanshu99.substack.com/p/stories-from-the-sea",
+          "note": "Recommended to readers who enjoy hidden, speakeasy-style bars."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/big-fat-sandwich-pizza-anjuna"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "escape-by-miguels-socorro",
+    "name": "Escape with Miguel's",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "heritage",
+      "brunch",
+      "couples",
+      "quiet"
+    ],
+    "area": "porvorim",
+    "lat": 15.54598,
+    "lng": 73.82357,
+    "approx": true,
+    "tier": 2,
+    "why": "Garden bistro and cocktail bar by the Miguel's team inside designer Ritu Beri's restored red-and-white villa in Socorro.",
+    "tips": [
+      "It is a daytime place: the house closes at 7pm, so plan lunch or an early sundowner, not a late night.",
+      "The kitchen and bar rest on Tuesdays even though the house stays open.",
+      "The pin is Socorro village centre; search the name in maps for the villa."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Escape%20with%20Miguel%27s%2C%20Socorro%2C%20Goa",
+      "phone": "+918368959034"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://thenodmag.com/content/top-50-north-goa-restaurant-bars-food-tourists",
+          "note": "New at No. 50 on The Nod's North Goa list: a Baroque bar and garden in Ritu Beri's house, with food and drink by Miguel's."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12140547561",
+        "hours": "https://www.gomantaktimes.com/ampstories/web-stories/this-spot-in-socorro-is-the-perfect-escape-for-you-in-goa",
+        "contact": "https://www.gomantaktimes.com/ampstories/web-stories/this-spot-in-socorro-is-the-perfect-escape-for-you-in-goa"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "isabellas-tapas-bar",
+    "name": "Isabella's Tapas Bar",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "seafood",
+      "couples"
+    ],
+    "area": "panjim",
+    "lat": 15.4970648,
+    "lng": 73.8226538,
+    "tier": 2,
+    "why": "Panjim tapas bar modelled on Iberian bodegas, pouring its own vermouth and liqueurs beside garlic prawns and bacalhau.",
+    "tips": [
+      "Order the house vermouth or a barrel-aged cocktail with gambas al ajillo and huevos rotos; finish with churros.",
+      "It is closed on Tuesdays, and listings disagree on the hours (noon to midnight or 1pm to 11pm), so call first.",
+      "It is on the first floor of Edcon Incrocio on MG Road, opposite Don Bosco school."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "openDays": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "price": 2,
+    "priceNote": "EazyDiner lists about ₹1,400 for two; LBB says about ₹2,000.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Isabella%27s%20Tapas%20Bar%2C%20Panaji%2C%20Goa",
+      "phone": "+918805818805",
+      "instagram": "https://www.instagram.com/isabellasgoa/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://www.cntraveller.in/story/the-best-restaurants-in-panjim-goa/",
+          "note": "On a Panjim best-restaurants list as a tapas bar and vermouth house with seafood-heavy plates."
+        },
+        {
+          "source": "web",
+          "url": "https://brownpaperbag.in/goa",
+          "note": "A Goan owner's tribute to Iberian bodegas, with house-made vermouth and limoncello and vermouth masterclasses."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/goan-off-beat-bars",
+          "note": "Listed among offbeat bars for all-day tapas, strong cocktails and smart interiors."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.eazydiner.com/goa/isabellas-tapas-bar-panaji-north-goa-691369",
+        "price": "https://www.eazydiner.com/goa/isabellas-tapas-bar-panaji-north-goa-691369",
+        "contact": "https://www.gomantaktimes.com/ampstories/web-stories/relish-a-slice-of-spain-in-panjim-goa-at-isabellas-tapas-bar"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "nook-guirim",
+    "name": "Nook",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "quiet",
+      "hidden-gem"
+    ],
+    "area": "mapusa",
+    "lat": 15.56706,
+    "lng": 73.80368,
+    "approx": true,
+    "tier": 2,
+    "why": "Tiny home-style bar by the pool at the Caju Grove villa in Guirim, with a garden, a retro room and light highballs.",
+    "tips": [
+      "The Picante is the drink people order most, with comfort-food bar plates alongside.",
+      "It opens in the evenings only; ring Caju Grove to check the night before driving out.",
+      "Pets are welcome. The pin is Guirim village centre, so search for Caju Grove in maps."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Nook%2C%20Caju%20Grove%2C%20Guirim%2C%20Goa",
+      "phone": "+918087468455"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1w5yofm/what_do_you_drink_when_youre_in_goa/p7jmyd9/",
+          "note": "Included in a resident's list of affordable everyday bars."
+        },
+        {
+          "source": "web",
+          "url": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+          "note": "A compact, pet-friendly bar inside a villa, with garden seating and a retro indoor room."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1338056849",
+        "contact": "https://www.gomantaktimes.com/best-of-goa/hotels-and-homestays/looking-for-a-stay-in-goa-your-search-ends-with-caju-grove"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "odds-n-ends",
+    "name": "Odds 'n Ends",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "beer",
+      "cocktails",
+      "heritage",
+      "groups"
+    ],
+    "area": "assagao",
+    "lat": 15.5981,
+    "lng": 73.77215,
+    "approx": true,
+    "tier": 2,
+    "why": "New Assagao bar in a 280-year-old house with a games room, pool table, vinyl sessions, draught beer and Asian-leaning plates.",
+    "tips": [
+      "Cocktails lean on whisky, coffee and chikoo; the food runs from ceviche to Sichuan mala dumplings.",
+      "Reddit recommends it for a laid-back night rather than a party.",
+      "It opened in late 2026 and has no published address yet: the pin is Assagao village centre, so search the name in maps."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Odds%20%27n%20Ends%2C%20Assagao%2C%20Goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ydj63w/saturday_night_in_north_goa_couple_good_music/",
+          "note": "Suggested to a couple wanting a relaxed Saturday night."
+        },
+        {
+          "source": "web",
+          "url": "https://thenodmag.com/content/goa-new-restuarants-bars-food-menus-experiences",
+          "note": "The Nod's November 2026 openings round-up: an old house with games, vinyl, beer on tap and Asian-inspired food."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4269461179"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "raki-panjim",
+    "name": "Raki",
+    "category": "drink",
+    "tags": [
+      "bar",
+      "cocktails",
+      "rooftop",
+      "sunset-view",
+      "couples"
+    ],
+    "area": "dona-paula",
+    "locality": "Miramar, Panaji",
+    "lat": 15.4757488,
+    "lng": 73.809006,
+    "tier": 2,
+    "why": "Eleventh-floor terrace at The Crescent above Miramar beach: one of Panjim's widest sunset views, with mezze and grills.",
+    "tips": [
+      "Arrive before sunset for a terrace table facing the Miramar coast.",
+      "Listings disagree on hours (noon to 11pm on one, 5pm to 1am on another); phone before a lunch visit.",
+      "The menu is modern Mediterranean: order mezze to share with the drinks."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "EazyDiner lists about ₹1,600 for two.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Raki%2C%20The%20Crescent%2C%20Miramar%2C%20Panaji%2C%20Goa",
+      "phone": "+917770015361",
+      "website": "https://www.passcodehospitality.com/raki"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xz87nl/goa_panjim_guide/",
+          "note": "A Panjim local's choice for sundowners in the city."
+        },
+        {
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=awiwEQRP6Sg",
+          "note": "A Goan food reviewer gives it a full episode from an August 2026 visit; only the title was read."
+        },
+        {
+          "source": "web",
+          "url": "https://www.cntraveller.in/story/the-best-sundowner-spots-in-goa/",
+          "note": "On a sundowner list for its high terrace over Miramar beach and Mediterranean mezze and grills."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.eazydiner.com/goa/raki-modern-mezze-and-more-panaji-north-goa-683545",
+        "price": "https://www.eazydiner.com/goa/raki-modern-mezze-and-more-panaji-north-goa-683545",
+        "contact": "https://www.passcodehospitality.com/raki"
+      },
+      "unconfirmed": [
+        "hours"
       ]
     }
   }

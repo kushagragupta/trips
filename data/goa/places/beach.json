@@ -32,7 +32,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Galgibaga%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJn2moOTxbvjsRKbW2KRy9wZ4"
     },
     "signal": {
-      "score": 15,
+      "score": 18,
       "mentions": [
         {
           "source": "list",
@@ -149,7 +149,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Mandrem%20Beach%2C%20Mandrem%2C%20Goa&query_place_id=ChIJ0YVAXejuvzsRwE5XWdcQbO4"
     },
     "signal": {
-      "score": 14,
+      "score": 15.5,
       "mentions": [
         {
           "source": "list",
@@ -300,7 +300,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Morjim%20Beach%2C%20Morjim%2C%20Goa&query_place_id=ChIJr4aj2XbpvzsR0tYp5LuuRh8"
     },
     "signal": {
-      "score": 13,
+      "score": 14,
       "mentions": [
         {
           "source": "list",
@@ -506,7 +506,7 @@
     "area": "palolem",
     "lat": 15.00931,
     "lng": 74.02423,
-    "tier": 2,
+    "tier": 1,
     "why": "Goa's postcard crescent bay with calm, shallow water, ranked sixth in Beach.com's 2026 global index; very busy in peak weeks.",
     "tips": [
       "Settle at either end of the bay; the centre and the boat point are the most crowded.",
@@ -525,7 +525,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Palolem%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJuwJb0FFFvjsR9bsPS33GGx4"
     },
     "signal": {
-      "score": 12,
+      "score": 13.5,
       "mentions": [
         {
           "source": "list",
@@ -863,7 +863,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Rajbag%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJjfn2ZM5avjsRcWvuVzdlk_8"
     },
     "signal": {
-      "score": 11,
+      "score": 12,
       "mentions": [
         {
           "source": "list",
@@ -936,7 +936,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Ashwem%20Beach%2C%20Mandrem%2C%20Goa&query_place_id=ChIJx3JytMXuvzsRl1R6ni18FbY"
     },
     "signal": {
-      "score": 10,
+      "score": 11,
       "mentions": [
         {
           "source": "list",
@@ -1010,7 +1010,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Benaulim%20Beach%2C%20Benaulim%2C%20Goa&query_place_id=ChIJvcMyo2W0vzsRGcvnaDPdOzU"
     },
     "signal": {
-      "score": 10,
+      "score": 9.5,
       "mentions": [
         {
           "source": "reddit",
@@ -1231,7 +1231,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cola%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJN7gFSwNPvjsRikm58eoZL_U"
     },
     "signal": {
-      "score": 10,
+      "score": 11.5,
       "mentions": [
         {
           "source": "list",
@@ -1420,7 +1420,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Cabo%20de%20Rama%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJ5fHaRP1LvjsRRHv-U2LzeGY"
     },
     "signal": {
-      "score": 9,
+      "score": 12,
       "mentions": [
         {
           "source": "reddit",
@@ -1633,7 +1633,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Arambol%20Beach%2C%20Pernem%2C%20Goa&query_place_id=ChIJU2YT71LuvzsRFgfxISbKed0"
     },
     "signal": {
-      "score": 8,
+      "score": 9.5,
       "mentions": [
         {
           "source": "list",
@@ -1780,7 +1780,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Betul%20Beach%2C%20Mobor%2C%20Goa&query_place_id=ChIJRb4XN2NMvjsRSIXR2ceIhxM"
     },
     "signal": {
-      "score": 8,
+      "score": 11.5,
       "mentions": [
         {
           "source": "reddit",
@@ -1853,7 +1853,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Kalacha%20Beach%2C%20Arambol%2C%20Goa&query_place_id=ChIJ20Jku7XvvzsRPk38pE7DnSw"
     },
     "signal": {
-      "score": 8,
+      "score": 10,
       "mentions": [
         {
           "source": "reddit",
@@ -1927,7 +1927,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Majorda%20Beach%2C%20Majorda%2C%20Goa&query_place_id=ChIJg8LF7u22vzsR2c7E-5SsnVs"
     },
     "signal": {
-      "score": 8,
+      "score": 9.5,
       "mentions": [
         {
           "source": "reddit",
@@ -2186,7 +2186,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Utorda%20Beach%2C%20Utorda%2C%20Goa&query_place_id=ChIJ_Z9r6fq2vzsRI4FL6WBuXys"
     },
     "signal": {
-      "score": 8,
+      "score": 9.5,
       "mentions": [
         {
           "source": "reddit",
@@ -2399,7 +2399,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Pebble%20Beach%2C%20Cabo%20de%20Rama%2C%20Goa"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -2592,7 +2592,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Bogmalo%20Beach%2C%20Bogmalo%2C%20Goa&query_place_id=ChIJWw10cf3HvzsRnMktzbQW5J0"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -2772,7 +2772,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Colva%20Beach%2C%20Colva%2C%20Goa&query_place_id=ChIJo3Ithhi0vzsRNQmtLCAb3rU"
     },
     "signal": {
-      "score": 5,
+      "score": 8.5,
       "mentions": [
         {
           "source": "list",
@@ -2960,7 +2960,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Candolim%20Beach%2C%20Candolim%2C%20Goa&query_place_id=ChIJv9F7IjzBvzsR70r6HmyML_o"
     },
     "signal": {
-      "score": 4,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3088,7 +3088,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Dona%20Paula%20Jetty%2C%20Dona%20Paula%2C%20Goa&query_place_id=ChIJjT1iKCzHvzsRMBCaKdKkFf4"
     },
     "signal": {
-      "score": 4,
+      "score": 6.5,
       "mentions": [
         {
           "source": "web",
@@ -3250,7 +3250,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Vainguinim%20Beach%2C%20Dona%20Paula%2C%20Goa&query_place_id=ChIJUw_oZjTHvzsRdEnG1K85mmg"
     },
     "signal": {
-      "score": 4,
+      "score": 6,
       "mentions": [
         {
           "source": "web",
@@ -3500,7 +3500,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%2C%20Vagator%2C%20Goa&query_place_id=ChIJrwFB_W7pvzsRAxuEMqa-5x8"
     },
     "signal": {
-      "score": 2,
+      "score": 4,
       "mentions": [
         {
           "source": "list",
@@ -3533,6 +3533,314 @@
       "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/90307703"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "vagator-cliff-sunset-point",
+    "name": "Vagator Beach Sunset Point",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "crowded",
+      "tourist-classic"
+    ],
+    "area": "vagator",
+    "lat": 15.60109,
+    "lng": 73.73367,
+    "tier": 2,
+    "why": "Red laterite clifftop above Vagator beach with a wide-open view west over the sea, the usual answer for a North Goa sunset.",
+    "tips": [
+      "Be there by 5.30pm; it is packed at sunset and at weekends.",
+      "The path and steps down to the sand are steep and hard going for anyone unsteady on their feet.",
+      "Parking can mean a short walk, and reviewers mention some litter."
+    ],
+    "slots": [
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%20Sunset%20Point%2C%20Vagator%2C%20Goa"
+    },
+    "signal": {
+      "score": 5.5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y7rrx8/working_out_of_goa_for_a_month_or_more_need/",
+          "note": "Given as the best sunset view, from 5.30pm on, to a woman planning a month's stay."
+        },
+        {
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=_K9cx0W7ML0",
+          "note": "September 2026 Hindi vlog built around the cliff; known from the title only."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+          "note": "Review digest: sweeping sunset from the red cliffs, crowded at peak time, steep way down."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "agonda-rock-sunset-point",
+    "name": "Agonda Rock Sunset Point",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "quiet",
+      "hidden-gem",
+      "nature"
+    ],
+    "area": "agonda",
+    "lat": 15.02854,
+    "lng": 73.98689,
+    "tier": 2,
+    "why": "A short scramble past the fishing boats at the south end of Agonda beach to bare rocks over the sea, often with nobody else there.",
+    "tips": [
+      "Go and come back at low tide, not alone, and be off the rocks before dark.",
+      "The path starts behind the fishing boats at the end of the beach.",
+      "Watch the water for dolphins, and keep it as quiet and clean as you found it; locals ask for that."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 75,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Agonda%20Rock%20Sunset%20Point%2C%20Agonda%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1u94xjs/your_fav_place_in_goa_zero_crowd_pure_magic/",
+          "note": "Named under a crowd-free photo; a recent visitor had it to themselves, and locals asked people to stop advertising such spots."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+          "note": "Review digest: easy rock hike, calmer than Palolem; advice to mind the tide and not go alone or at night."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/2111070304298733938",
+          "note": "A repeat visitor's favourite beach, with a pointer to the small trek at its end where dolphins show up."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "bambolim-beach",
+    "name": "Bambolim Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "sunset-view",
+      "family"
+    ],
+    "area": "dona-paula",
+    "lat": 15.44985,
+    "lng": 73.85186,
+    "locality": "Bambolim",
+    "tier": 2,
+    "why": "Palm-backed beach at Bambolim, south of Panjim, used mainly by locals: calm water, easy parking and a quiet sunset.",
+    "tips": [
+      "Open-water swimmers gather here around 7am at weekends; turn up then to join a group.",
+      "Do not count on shacks being open; bring water and a snack.",
+      "One reviewer met drinking groups and a cold welcome in the evening; mornings are the calmer bet."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Bambolim%20Beach%2C%20Bambolim%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1ye0bkl/is_anyone_interested_in_open_water_swim_in_goa/",
+          "note": "Locals tell a swimmer to come at 7am on a weekend to find swim groups; one had swum here happily."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Review digest: restful, family-friendly sunset beach with parking; one complaint about drinkers and unfriendliness."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1585148/best-unexplored-beaches-in-goa",
+          "note": "Review digest: mostly locals, palms, banana-boat rides; one visitor found every shack shut."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/295971196"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "sernabatim-beach",
+    "name": "Sernabatim Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "family",
+      "solo"
+    ],
+    "area": "benaulim",
+    "lat": 15.26372,
+    "lng": 73.91693,
+    "tier": 2,
+    "why": "The stretch of sand between Colva and Benaulim that stays clean and uncrowded, good for a slow swim and a long walk.",
+    "tips": [
+      "Use it as the quiet day when Colva next door feels too busy.",
+      "Dolphins are sometimes seen offshore in the morning.",
+      "Older guides found no shacks here, so carry water in case."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sernabatim%20Beach%2C%20Colva%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/femaletravels/comments/1nii2ef/solo_travel_in_goa/",
+          "note": "A solo woman traveller is told it is clean and not busy, right for a second quiet day."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-beaches-in-south-goa",
+          "note": "LBB: very peaceful and among the south's cleanest, good for swimming, the odd dolphin."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/goa-trip-ultimate-beach-guide",
+          "note": "Old Outlook Traveller guide: the quietest part of the Colva to Benaulim sands, slow and then without shacks."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1715059940"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "trinity-beach",
+    "name": "Trinity Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "couples",
+      "sunset-view"
+    ],
+    "area": "benaulim",
+    "lat": 15.249791,
+    "lng": 73.921369,
+    "tier": 2,
+    "why": "Benaulim's quieter southern end, also called Vaddi beach: clean sand, few people and a low-hassle feel that visitors return for.",
+    "tips": [
+      "A visitor was stung by a jellyfish here in January 2026; lifeguards came quickly with vinegar, so swim near their post.",
+      "Named with Cavelossim, Mobor and Utorda as a southern beach where swimwear draws no stares.",
+      "Shacks are few; reviewers mention only a handful of snack stalls and plenty of parking."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Trinity%20Beach%2C%20Benaulim%2C%20Goa"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wgswri/wife_wants_to_wear_bikini/",
+          "note": "A popular reply puts it among the safe, easy-going beaches of the south."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/SoloTravel_India/comments/1qahbt2/experience_got_stung_by_a_jellyfish_in_goa/",
+          "note": "Jellyfish sting treated fast by lifeguards; the writer still found it clean and empty and went back."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/1954918"
       },
       "unconfirmed": [
         "hours",

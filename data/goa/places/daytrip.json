@@ -12,7 +12,7 @@
     "area": "old-goa",
     "lat": 15.50233,
     "lng": 73.91174,
-    "tier": 1,
+    "tier": 2,
     "why": "The old Portuguese capital: Bom Jesus with St Francis Xavier's relics and Se Cathedral, UNESCO-listed and a road apart.",
     "tips": [
       "Go in the morning and dress modestly for the churches: Bom Jesus opens 9am to 6:30pm (from 10:30am on Sundays), Se Cathedral 7:30am to 6pm.",
@@ -85,7 +85,7 @@
     "area": "divar",
     "lat": 15.52509,
     "lng": 73.90782,
-    "tier": 1,
+    "tier": 2,
     "why": "A ferry hop from Panjim to paddy fields, Portuguese-era houses and a hilltop church, with village life still unhurried.",
     "tips": [
       "Cross on the Ribandar (St Pedro) ferry and leave by the Old Goa one to loop the island; both run from about 6am until after midnight and need no booking.",
@@ -103,7 +103,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Divar%20Island%2C%20Goa"
     },
     "signal": {
-      "score": 10,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -182,7 +182,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa"
     },
     "signal": {
-      "score": 9,
+      "score": 10,
       "mentions": [
         {
           "source": "list",
@@ -237,7 +237,7 @@
     "area": "chorao",
     "lat": 15.54731,
     "lng": 73.87778,
-    "tier": 2,
+    "tier": 1,
     "why": "A Mandovi island a short ferry ride from Ribandar, with the Salim Ali bird sanctuary's mangroves, old churches and quiet lanes.",
     "tips": [
       "Take the Ribandar ferry, which carries vehicles and runs from about 6am to 2am; you will want a scooter or car on the island.",
@@ -255,7 +255,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Chorao%20Island%2C%20Goa"
     },
     "signal": {
-      "score": 8,
+      "score": 11.5,
       "mentions": [
         {
           "source": "reddit",
@@ -484,7 +484,7 @@
       "website": "https://www.goa.gov.in/places/cotigao-wildlife-sanctuary/"
     },
     "signal": {
-      "score": 7,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -777,7 +777,7 @@
     "locality": "Netravali, Sanguem",
     "lat": 15.13369,
     "lng": 74.25113,
-    "tier": 2,
+    "tier": 1,
     "why": "A big Western Ghats sanctuary in Sanguem with forest trails, the Savari and Mainapi falls and winter birdlife, far from the coast.",
     "tips": [
       "Come with your own transport: no buses reach the gates.",
@@ -798,7 +798,7 @@
       "booking": "https://goafdc.goa.gov.in/?p=11476"
     },
     "signal": {
-      "score": 6,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -989,7 +989,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Tanshikar%20Spice%20Farm%2C%20Netravali%2C%20Goa",
       "phone": "+919421184114",
       "website": "https://tanshikarspicefarm.com/",
-      "instagram": "https://www.instagram.com/tanshikarspicefarm"
+      "instagram": "https://www.instagram.com/tanshikar.spice.farm/"
     },
     "signal": {
       "score": 6,
@@ -1257,7 +1257,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Amboli%2C%20Sindhudurg%2C%20Maharashtra"
     },
     "signal": {
-      "score": 4,
+      "score": 6,
       "mentions": [
         {
           "source": "reddit",
@@ -1538,7 +1538,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Bubbling%20Lake%2C%20Netravali%2C%20Goa"
     },
     "signal": {
-      "score": 4,
+      "score": 5.5,
       "mentions": [
         {
           "source": "reddit",
@@ -1632,6 +1632,177 @@
         "hours",
         "price",
         "contact"
+      ]
+    }
+  },
+  {
+    "id": "mandovi-river-cruises",
+    "name": "Mandovi River cruises",
+    "category": "daytrip",
+    "tags": [
+      "boat",
+      "sunset-view",
+      "tourist-classic",
+      "groups",
+      "crowded"
+    ],
+    "area": "panjim",
+    "lat": 15.49992,
+    "lng": 73.83659,
+    "meetAt": "Santa Monica Jetty, Panaji",
+    "tier": 2,
+    "why": "Evening boats from Panjim's Santa Monica jetty down the Mandovi at sunset; choose the boat with care, as they differ a lot.",
+    "tips": [
+      "The big, heavily advertised boats are loud and packed, and one October 2026 visitor felt cheated; a small yacht of under 30 people went down better.",
+      "Travellers quote roughly Rs 1,200 to 2,500 a head; confirm the price and what it covers at the jetty counter before paying.",
+      "Aim for the sailing around 6pm for the sunset; weekend queues can be long."
+    ],
+    "slots": [
+      "sunset"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Santa%20Monica%20Boat%20Jetty%2C%20Panaji%2C%20Goa"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1wy6j2x/cruise_scam/",
+          "note": "One visitor felt ripped off on a crowded party boat; another liked an evening on a small yacht."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y9ji22/goa_budget_estimate/",
+          "note": "December budget thread puts a river cruise well below the cost of hiring a private yacht."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/diaries.trip/reel/DglvS3_Bx_I/",
+          "note": "A travel page's December list includes a Mandovi sunset cruise, with no operator named."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/18159872"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "savoi-plantation",
+    "name": "Savoi Plantation",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "family",
+      "goan",
+      "quiet"
+    ],
+    "area": "old-goa",
+    "lat": 15.493436,
+    "lng": 74.000511,
+    "locality": "Savoi-Verem, Ponda",
+    "tier": 2,
+    "why": "Family-run spice estate about 200 years old near Ponda: an unhurried walk with the owners, then a Saraswat lunch cooked in clay pots.",
+    "tips": [
+      "Ask for the lunch with the tour; the home-style food is what visitors remember.",
+      "Simpler and quieter than the big spice farms, with plainer facilities; it is humid under the trees.",
+      "One visitor paid Rs 600 for the tour alone and thought it steep; ask the price when you call."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Savoi%20Plantation%2C%20Savoi-Verem%2C%20Ponda%2C%20Goa",
+      "phone": "+919637838389"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/804236/savoi-plantation",
+          "note": "Review digest: old family estate, personal tours, lunch from the farm; one visitor found it sticky and dear."
+        },
+        {
+          "source": "web",
+          "url": "https://travjoy.com/blog/spice-plantations-in-goa-a-complete-guide-for-discerning-travellers-which-farm-what-to-expect-and-how-to-plan-it",
+          "note": "Blog guide: the oldest and calmest of the farms, lunch in earthen pots, basic facilities."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/2121477701123113118",
+          "note": "A reply's pick when money allows: hosted by the family, with feni customs and home cooking."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/804236/savoi-plantation",
+        "hours": "https://wanderlog.com/place/details/804236/savoi-plantation",
+        "contact": "https://wanderlog.com/place/details/804236/savoi-plantation"
+      },
+      "unconfirmed": [
+        "price"
       ]
     }
   }

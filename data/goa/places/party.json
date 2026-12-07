@@ -76,10 +76,10 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Elephant%20%26%20Co.%2C%20Anjuna%2C%20Goa",
       "phone": "+917666361130",
-      "booking": "https://www.district.in/dining/goa/elephant-co-1-anjuna/book"
+      "booking": "https://linktr.ee/elephantandcoindia"
     },
     "signal": {
-      "score": 11,
+      "score": 13,
       "mentions": [
         {
           "source": "list",
@@ -155,7 +155,7 @@
       "website": "https://junagoa.in/"
     },
     "signal": {
-      "score": 10,
+      "score": 14,
       "mentions": [
         {
           "source": "reddit",
@@ -214,7 +214,7 @@
     "area": "baga",
     "lat": 15.55633,
     "lng": 73.75311,
-    "tier": 1,
+    "tier": 2,
     "why": "Baga's club institution since 1971, anchoring Tito's Lane with packed Bollywood and commercial EDM floors until about 3am.",
     "tips": [
       "Saturday is the big night, and weekend queues get long.",
@@ -281,7 +281,7 @@
       "booking": "https://www.titos.in/events"
     },
     "signal": {
-      "score": 10,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -339,7 +339,7 @@
     "area": "vagator",
     "lat": 15.5905975,
     "lng": 73.7348364,
-    "tier": 1,
+    "tier": 2,
     "why": "Large Bollywood and Punjabi club between Anjuna and Vagator, open nightly from 10pm to 5am with guest Indian DJs.",
     "tips": [
       "It fills late; the usual advice is to arrive after midnight.",
@@ -401,10 +401,11 @@
       "phone": "+919216044513",
       "whatsapp": "919216044511",
       "website": "https://unvrsgoa.com/",
-      "instagram": "https://www.instagram.com/unvrsgoa/"
+      "instagram": "https://www.instagram.com/unvrsgoa/",
+      "booking": "https://sortmyscene.com/p/unvrs-goa"
     },
     "signal": {
-      "score": 10,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -460,7 +461,7 @@
     "area": "vagator",
     "lat": 15.5911739,
     "lng": 73.7341972,
-    "tier": 2,
+    "tier": 1,
     "why": "Hilltop lounge in Vagator that turns into a big open-air techno and EDM party after dark, with touring techno acts on its calendar.",
     "tips": [
       "Come before sunset for the hilltop view, then stay as the party builds.",
@@ -524,7 +525,7 @@
       "phone": "+917777851212"
     },
     "signal": {
-      "score": 9,
+      "score": 13,
       "mentions": [
         {
           "source": "reddit",
@@ -583,7 +584,7 @@
     "area": "baga",
     "lat": 15.56507,
     "lng": 73.75082,
-    "tier": 2,
+    "tier": 1,
     "why": "Multi-level Baga superclub with big lights and sound, Bollywood, hip-hop and EDM, and a rooftop terrace over Baga creek.",
     "tips": [
       "Buy entry online; the door costs more, and stag groups can be refused on busy weekends.",
@@ -648,7 +649,7 @@
       "booking": "https://www.district.in/dining/goa/hammerzz-baga/book"
     },
     "signal": {
-      "score": 9,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -843,7 +844,7 @@
       "booking": "https://www.district.in/dining/goa/raeeth-vagator/book"
     },
     "signal": {
-      "score": 8,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -919,7 +920,7 @@
       "phone": "+919689628008"
     },
     "signal": {
-      "score": 8,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -974,7 +975,7 @@
     "area": "sinquerim",
     "lat": 15.5013911,
     "lng": 73.7715736,
-    "tier": 2,
+    "tier": 1,
     "why": "Candolim club compound joining a nightclub, pool deck, lounge and tavern, known for better sound than the Baga clubs.",
     "tips": [
       "Friday and Saturday are the busiest nights, with Saturday leaning EDM.",
@@ -1039,7 +1040,7 @@
       "website": "https://sinq.in/our-nightclubs-pubs/sinq-nightclub/"
     },
     "signal": {
-      "score": 8,
+      "score": 12,
       "mentions": [
         {
           "source": "reddit",
@@ -1298,7 +1299,7 @@
       "instagram": "https://www.instagram.com/cavalagoa/"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "list",
@@ -1412,7 +1413,7 @@
       "instagram": "https://www.instagram.com/darling_bar_/"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -1484,10 +1485,11 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Don%20Rob%27s%20Bar%20%26%20Kitchen%2C%20Vagator%2C%20Goa",
       "instagram": "https://www.instagram.com/donrobsgoa_vagator/",
-      "phone": "+917977371008"
+      "phone": "+917977371008",
+      "booking": "https://donrobs.slicktekone.com"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -1611,7 +1613,7 @@
       "booking": "https://lasolas.nitelife.app/"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -1724,7 +1726,7 @@
       "phone": "+919820770350"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -1837,7 +1839,7 @@
       "instagram": "https://www.instagram.com/noahgoa_/"
     },
     "signal": {
-      "score": 7,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -1946,7 +1948,7 @@
       "phone": "+919552186742"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -2058,7 +2060,7 @@
       "phone": "+917720946209"
     },
     "signal": {
-      "score": 7,
+      "score": 8,
       "mentions": [
         {
           "source": "reddit",
@@ -2168,7 +2170,7 @@
       "website": "https://sinq.in/our-nightclubs-pubs/soho/"
     },
     "signal": {
-      "score": 7,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -2286,7 +2288,7 @@
       "instagram": "https://www.instagram.com/thalassagreektaverna/"
     },
     "signal": {
-      "score": 7,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -2403,7 +2405,7 @@
       "phone": "+919958862490"
     },
     "signal": {
-      "score": 7,
+      "score": 11,
       "mentions": [
         {
           "source": "reddit",
@@ -2521,7 +2523,7 @@
       "phone": "+919822168628"
     },
     "signal": {
-      "score": 6,
+      "score": 10,
       "mentions": [
         {
           "source": "reddit",
@@ -2593,7 +2595,7 @@
       "booking": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
     },
     "signal": {
-      "score": 6,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -2775,7 +2777,7 @@
       "instagram": "https://www.instagram.com/hilltopgoa/"
     },
     "signal": {
-      "score": 6,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -2851,7 +2853,7 @@
       "instagram": "https://www.instagram.com/leopardvalleygoa/"
     },
     "signal": {
-      "score": 6,
+      "score": 9,
       "mentions": [
         {
           "source": "reddit",
@@ -3081,7 +3083,7 @@
       "phone": "+918793242210"
     },
     "signal": {
-      "score": 6,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3194,7 +3196,7 @@
       "phone": "+919637010207"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3293,7 +3295,7 @@
       "phone": "+917028788960"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3397,7 +3399,7 @@
       "booking": "https://www.district.in/dining/goa/masaya-vagator/book"
     },
     "signal": {
-      "score": 5,
+      "score": 10,
       "mentions": [
         {
           "source": "reddit",
@@ -3460,7 +3462,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=MIR%2C%20Arambol%2C%20Goa"
     },
     "signal": {
-      "score": 5,
+      "score": 6,
       "mentions": [
         {
           "source": "reddit",
@@ -3566,7 +3568,7 @@
       "booking": "https://www.district.in/dining/goa/titlie-vagator/book"
     },
     "signal": {
-      "score": 5,
+      "score": 7,
       "mentions": [
         {
           "source": "reddit",
@@ -3617,9 +3619,9 @@
     "tier": 2,
     "why": "Clifftop restaurant over Small Vagator beach where sunset turns into a DJ party, from house and techno to commercial.",
     "tips": [
+      "On 7 Dec its own Instagram said it is temporarily shut, with no reopening date. Check before you go.",
       "District showed it as temporarily closed for dining in late 2026; check it is open before you go.",
-      "Arrive before golden hour; the cliff edge fills up quickly.",
-      "Guides say it winds down around 11pm, so treat it as a first stop rather than the night."
+      "Arrive before golden hour; the cliff edge fills up quickly."
     ],
     "slots": [
       "sunset",
@@ -3635,7 +3637,7 @@
       "phone": "+917350011528"
     },
     "signal": {
-      "score": 4,
+      "score": 2,
       "mentions": [
         {
           "source": "reddit",
@@ -3863,7 +3865,7 @@
       "booking": "https://www.titos.in/events"
     },
     "signal": {
-      "score": 4,
+      "score": 3,
       "mentions": [
         {
           "source": "web",
@@ -3939,7 +3941,7 @@
       "phone": "+918939277886"
     },
     "signal": {
-      "score": 4,
+      "score": 5,
       "mentions": [
         {
           "source": "web",
@@ -4014,7 +4016,7 @@
       "phone": "+919326733295"
     },
     "signal": {
-      "score": 4,
+      "score": 9,
       "mentions": [
         {
           "source": "web",
@@ -4252,7 +4254,7 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Silent%20Noise%2C%20Neptune%20Point%2C%20Palolem%2C%20Goa"
     },
     "signal": {
-      "score": 4,
+      "score": 2,
       "mentions": [
         {
           "source": "web",
@@ -4478,7 +4480,7 @@
       "booking": "https://www.district.in/dining/goa/thalassa-beach-ashwem/book"
     },
     "signal": {
-      "score": 4,
+      "score": 9,
       "mentions": [
         {
           "source": "web",
@@ -4581,5 +4583,869 @@
         "price"
       ]
     }
+  },
+  {
+    "id": "dpedro-inn",
+    "name": "Dpedro Inn",
+    "category": "party",
+    "tags": [
+      "psytrance",
+      "dj",
+      "late-night",
+      "new-year",
+      "christmas"
+    ],
+    "area": "mandrem",
+    "lat": 15.65511,
+    "lng": 73.71979,
+    "tier": 2,
+    "why": "Mandrem's open-air psytrance ground: dark and forest psy all season, with festival-sized nights across Christmas and New Year.",
+    "tips": [
+      "It runs by event, not nightly: check who is promoting the night and buy the pass from that organiser before you travel.",
+      "There are two floors, a small one near the gate and the Quarry further in, where the big nights are held.",
+      "Nights here go on to sunrise, so fix the ride home in advance; the pin is the village centre, so ask the organiser for the exact gate."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 360,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dpedro%20Inn%2C%20Mandrem%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/psytrance/comments/1sh2zuj/im_going_to_goa_for_3_weeks_in_november_i_have_a/",
+          "note": "A regular who spent a whole winter at its parties rates the dark, experimental and forest psy bills; the season builds from November to a December peak."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/psytrance/comments/1y4po36/psytrance_in_goa/",
+          "note": "Late November 2026 explainer: a small floor by the entrance and the Quarry, which hosts the big nights."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/anamcarafestival/p/DghxK-XKCGs/",
+          "note": "A trance festival names this as its venue for 24 to 26 December, with passes sold on the festival's own site."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/vanaghotra/p/DgmqpnJIlV6/",
+          "note": "A dark-psy label marks ten years with a New Year's Eve gathering here that runs to sunrise on 1 January."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+          "note": "A local guide's December picks include the trance festival here, though with a date that differs from the festival's own."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1894918866"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    },
+    "approx": true
+  },
+  {
+    "id": "zookys-chapora",
+    "name": "Zooky's",
+    "category": "party",
+    "tags": [
+      "bar",
+      "dj",
+      "late-night"
+    ],
+    "area": "vagator",
+    "lat": 15.60347,
+    "lng": 73.74164,
+    "tier": 2,
+    "why": "Chapora late bar that people send friends to when they want house or trance rather than Bollywood, on any night of the week.",
+    "tips": [
+      "Music is mostly house with some trance; it also runs karaoke and themed nights, so check what is on.",
+      "Themed parties have been listed with a 10pm start; entry prices are not published, so ask at the door."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://maps.app.goo.gl/C1TCjHMazt7kdUXe7"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xhwggs/",
+          "note": "Suggested to someone avoiding Bollywood nights; a reply adds that it plays mostly house and also does karaoke."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1x77wzp/",
+          "note": "One commenter says it works on any day of the week."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wleh88/",
+          "note": "Named as a place to go for trance."
+        },
+        {
+          "source": "web",
+          "url": "https://t.me/afishagoa/25044",
+          "note": "An events channel lists a themed party here from 10pm on 6 December 2026, returning after a week off; no entry price given."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/5418178954"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    },
+    "approx": true,
+    "locality": "Chapora"
+  },
+  {
+    "id": "rockwaters-morjim",
+    "name": "Rockwaters",
+    "category": "party",
+    "tags": [
+      "techno",
+      "dj",
+      "beachfront",
+      "late-night",
+      "groups"
+    ],
+    "area": "ashwem",
+    "lat": 15.63514,
+    "lng": 73.72344,
+    "tier": 2,
+    "why": "Open-air beach venue in Morjim known for its Saturday techno series through the season, with resident DJs and a strong sound system.",
+    "tips": [
+      "Saturday is the night: the weekly techno series runs from about November to May.",
+      "One guide warns the floor can get male-heavy and pushy late on; go as a group and step out if it turns.",
+      "The lanes leading to it are dark, so book the ride back before you go in."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Rockwaters%2C%20Morjim%2C%20Goa"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/SoloTravel_India/comments/1pcz7w2/solo_goa_trip_dec_25_jan_2_classy_parties/",
+          "note": "Paired with one Chapora venue as where to find the more polished techno nights."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thebrokebackpacker.com/goa-party-nightlife-guide/",
+          "note": "Praises the Saturday minimal techno crew, residents and sound; cautions about a pushy, male-heavy floor and dark approach lanes."
+        },
+        {
+          "source": "web",
+          "url": "https://www.slurrp.com/article/valentines-week-in-goa-2026-where-to-party-as-hilltop-and-salud-shut-down-1770526444939",
+          "note": "Listed in early 2026 as an open-air beachside option for techno, with a Saturday series."
+        },
+        {
+          "source": "web",
+          "url": "https://gorillaconcierge.com/goa-nightlife-sundowners-safety-guide/",
+          "note": "A November 2026 nightlife guide singles out its Saturday techno on the beach."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+          "note": "A local guide's December list has the Saturday series on 5, 12, 19 and 26 December."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11830380024"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    },
+    "approx": true,
+    "locality": "Morjim"
+  },
+  {
+    "id": "the-mount-palolem",
+    "name": "The Mount",
+    "category": "party",
+    "tags": [
+      "live-music",
+      "dj",
+      "hidden-gem",
+      "solo",
+      "new-year"
+    ],
+    "area": "palolem",
+    "lat": 15.0128,
+    "lng": 74.02195,
+    "tier": 2,
+    "why": "Open-air hilltop spot above Palolem: free acoustic Wednesdays, and a Saturday night that travellers call the best of their trip.",
+    "tips": [
+      "Saturday night is the one visitors rave about; go with people from your hostel.",
+      "Wednesdays are an unplugged session from 7pm with free entry, and musicians can bring an instrument and join in.",
+      "The pin is Palolem village, not the door: call the venue for directions up the hill."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Mount%2C%20Palolem%2C%20Goa",
+      "phone": "+919284639595"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y8l4nk/day_3_in_south_goa_cafés_patnem_agonda_sunset/",
+          "note": "A solo traveller ranks Saturday night here as the peak of the trip and talks it up to new arrivals the next day."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y7vaif/day_2_in_south_goa_kayaking_cabo_de_rama_the_best/",
+          "note": "The same trip diary's entry on the Saturday night itself, described as unforgettable."
+        },
+        {
+          "source": "web",
+          "url": "https://southgoalife.in/events/",
+          "note": "A South Goa calendar carries its weekly acoustic sessions from 7pm."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/dj.nomaddict/reel/DgaGoXXt1k0/",
+          "note": "A DJ on the bill announces a New Year's Eve trance night on the hilltop: gates at 6pm, five DJs, booking by phone."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2122430557",
+        "contact": "https://southgoalife.in/eventz/the-mount-unplugged/"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    },
+    "approx": true
+  },
+  {
+    "id": "big-daddy-casino",
+    "name": "Big Daddy Casino",
+    "category": "party",
+    "tags": [
+      "groups",
+      "late-night",
+      "live-music",
+      "splurge"
+    ],
+    "area": "panjim",
+    "lat": 15.50279,
+    "lng": 73.8218,
+    "tier": 2,
+    "why": "Floating casino on the Mandovi off Panjim: one entry package covers the feeder boat, buffet dinner, drinks and a stage show.",
+    "tips": [
+      "Packages start at Rs 4,000 a head and include a Rs 1,000 promotional voucher; compare the three tiers before booking.",
+      "Regulars say avoid weekends and peak season, and that it is only worth it if you actually came to play.",
+      "Gaming floors are 21 and over with photo ID, and the dress code bars shorts, sleeveless tops and flip-flops for men."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": 4,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Big%20Daddy%20Casino%2C%20Panaji%2C%20Goa",
+      "phone": "+918999889998",
+      "booking": "https://bookings.bigdaddy.in/book",
+      "website": "https://www.bigdaddy.in/",
+      "instagram": "https://www.instagram.com/bigdaddygoa/"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1yblig0/things_to_do_in_goa_staying_in_candolim/",
+          "note": "Put forward as an evening out for a group based in Candolim."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ydhic5/deltin_royale/",
+          "note": "Preferred to a rival on its top package, outside weekends and peak dates; someone who plays at both says skip casinos unless gaming is the point."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/diaries.trip/p/Den64uBETEq/",
+          "note": "One of five casinos on a travel page's list, pitched at groups, with advice to compare entry packages first."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1502796439",
+        "hours": "https://www.bigdaddy.in/tariffs",
+        "price": "https://www.bigdaddy.in/tariffs",
+        "contact": "https://www.bigdaddy.in/"
+      },
+      "unconfirmed": []
+    },
+    "priceNote": "Entry packages from Rs 4,000 a person (Signature), Rs 5,000 (Premium) and Rs 6,000 (VIP), with dinner and drinks.",
+    "meetAt": "Captain of Ports Jetty, Dayanand Bandodkar Road, Panaji"
+  },
+  {
+    "id": "salud",
+    "name": "Salud",
+    "category": "party",
+    "tags": [
+      "club",
+      "dj",
+      "techno",
+      "late-night",
+      "new-year"
+    ],
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "tier": 2,
+    "why": "Hilltop lounge at Vagator for techno and house after midnight, booked by festival promoters for most of late December.",
+    "tips": [
+      "Check it is trading before you go: it was sealed for noise violations in February 2026, and District showed it reopening on 10 December.",
+      "Late December is run by outside promoters as ticketed festival nights, so buy the pass from the organiser named for that date.",
+      "Regulars treat it as a place to arrive around midnight."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 3,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Salud%2C%20Vagator%2C%20Goa",
+      "phone": "+917981550083"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "One of four venues named for turning up at midnight for techno and electronic music."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wjkajg/",
+          "note": "Offered to a couple after an affordable beach-club night: up on the hill, close to the beach."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y54hm9/best_clubs_recos_for_house_music_or_tecno_in_dec/",
+          "note": "On a December 2026 list of house and techno rooms that play no Bollywood."
+        },
+        {
+          "source": "web",
+          "url": "https://www.slurrp.com/article/valentines-week-in-goa-2026-where-to-party-as-hilltop-and-salud-shut-down-1770526444939",
+          "note": "Reports a two-month closure order in early 2026 for repeated breaches of noise limits."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+          "note": "A new festival brand takes the lounge for four days over New Year, 30 December to 2 January."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/salud-vagator",
+        "price": "https://www.district.in/dining/goa/salud-vagator",
+        "contact": "https://www.district.in/dining/goa/salud-vagator"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    },
+    "priceNote": "District lists about Rs 3,000 for two."
+  },
+  {
+    "id": "palolem-beach-bars",
+    "name": "Sundowner",
+    "category": "party",
+    "tags": [
+      "bar",
+      "shack",
+      "beachfront",
+      "sunset-view",
+      "quiet"
+    ],
+    "area": "palolem",
+    "lat": 15.0128,
+    "lng": 74.02195,
+    "tier": 2,
+    "why": "Palolem's low-key evening: a beach shack bar for sunset drinks and music that winds down by about 11pm, not a club night.",
+    "tips": [
+      "Come for sunset and stay on; the music at the beach bars stops around 10 to 11pm.",
+      "Alpha Bar and Dropadi are the other beach bars guides name for the same kind of evening.",
+      "The pin is Palolem village, not the bar: ask on the beach for Sundowner."
+    ],
+    "slots": [
+      "sunset",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 2,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sundowner%2C%20Palolem%2C%20Goa"
+    },
+    "signal": {
+      "score": 4.5,
+      "mentions": [
+        {
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=uZUi0-aGntc",
+          "note": "A Hindi travel channel filmed Palolem after dark in November 2026, covering its restaurants and evening scene."
+        },
+        {
+          "source": "web",
+          "url": "https://goaitinerary.com/goa-nightlife-guide/",
+          "note": "Names Sundowner, Alpha Bar and Dropadi as the nightly beach bars, with drinks and music until 10 or 11pm; relaxed rather than clubby."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/nightlife-in-south-goa-433.html",
+          "note": "Lists this shack for its sunset outlook, music and drinks, open until 11pm."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2122430557",
+        "hours": "https://www.holidify.com/pages/nightlife-in-south-goa-433.html",
+        "price": "https://www.holidify.com/pages/nightlife-in-south-goa-433.html"
+      },
+      "unconfirmed": [
+        "contact"
+      ]
+    },
+    "approx": true,
+    "priceNote": "Holidify lists about Rs 900 for two."
+  },
+  {
+    "id": "deltin-jaqk-casino",
+    "name": "Deltin Jaqk",
+    "category": "party",
+    "tags": [
+      "groups",
+      "late-night"
+    ],
+    "area": "panjim",
+    "lat": 15.50242,
+    "lng": 73.82748,
+    "tier": 2,
+    "why": "The smaller of Panjim's floating casinos, which poker players pick for its small poker room and good games.",
+    "tips": [
+      "Packages start at Rs 2,900 a person and come with a one-time Rs 1,000 playing coupon at check-in.",
+      "Poker players favour its smaller room over the bigger boats.",
+      "Gaming is 21 and over; men need smart casuals, with no shorts, sleeveless shirts or flip-flops."
+    ],
+    "slots": [
+      "dinner",
+      "late"
+    ],
+    "durationMin": 240,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Deltin%20Jaqk%2C%20Panaji%2C%20Goa",
+      "phone": "+919819698196",
+      "booking": "https://www.deltin.com/bookings/",
+      "website": "https://www.deltin.com/deltin-jaqk-casino/",
+      "instagram": "https://instagram.com/deltin_life"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ydhic5/deltin_royale/",
+          "note": "Poker players say they prefer its smaller room and find the games good."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/diaries.trip/p/Den64uBETEq/",
+          "note": "Included on a travel page's rundown of five casinos to compare before booking, without further detail."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1411231406",
+        "hours": "https://www.deltin.com/deltin-jaqk-casino/",
+        "price": "https://www.deltin.com/",
+        "contact": "https://www.deltin.com/deltin-jaqk-casino/"
+      },
+      "unconfirmed": []
+    },
+    "priceNote": "Entry packages from Rs 2,900 a person.",
+    "meetAt": "Noah's Ark, RND Jetty, Dayanand Bandodkar Marg, Panaji"
+  },
+  {
+    "id": "nine-bar",
+    "name": "9 Bar",
+    "category": "party",
+    "tags": [
+      "club",
+      "dj",
+      "late-night"
+    ],
+    "area": "vagator",
+    "lat": 15.59685,
+    "lng": 73.73485,
+    "tier": 2,
+    "why": "Long-standing Vagator dance spot above Ozran beach, named for DJ-led electronic sets and as an after-hours stop.",
+    "tips": [
+      "Check it is open first: District showed it closed and reopening on 9 December 2026.",
+      "One regular describes it as an after-hours place that runs on into the morning; treat that as hearsay and ask on the night."
+    ],
+    "slots": [
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 2,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=9%20Bar%2C%20Vagator%2C%20Goa",
+      "phone": "+918698524796"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wj2hu9/",
+          "note": "Mentioned as the after-hours option, said to keep going until around 10am."
+        },
+        {
+          "source": "web",
+          "url": "https://gorillaconcierge.com/goa-nightlife-sundowners-safety-guide/",
+          "note": "A November 2026 nightlife guide lists it in Vagator for DJ-led electronic sets."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2349835664",
+        "price": "https://www.district.in/dining/goa/9-bar-vagator",
+        "contact": "https://www.district.in/dining/goa/9-bar-vagator"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    },
+    "priceNote": "District lists about Rs 1,200 for two."
+  },
+  {
+    "id": "tiktii",
+    "name": "Tikitii",
+    "category": "party",
+    "tags": [
+      "bar",
+      "dj",
+      "sunset-view",
+      "christmas",
+      "new-year",
+      "groups"
+    ],
+    "area": "ashwem",
+    "lat": 15.63479,
+    "lng": 73.72181,
+    "tier": 2,
+    "why": "Morjim venue open from late afternoon for sundowner DJ sets of Afro and commercial house, with Christmas and New Year parties billed.",
+    "tips": [
+      "Sundowner sessions start around 5pm and some are ticketed in advance, so check before turning up.",
+      "Nearly everything said about it online is paid promotion, so there is no independent word on food, service or value yet."
+    ],
+    "slots": [
+      "sunset",
+      "dinner",
+      "late"
+    ],
+    "durationMin": 180,
+    "hours": {
+      "0": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "1": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "2": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "3": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "4": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "5": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ],
+      "6": [
+        [
+          "16:30",
+          "01:30"
+        ]
+      ]
+    },
+    "price": 3,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Tikitii%2C%20Morjim%2C%20Goa",
+      "phone": "+919091969191",
+      "instagram": "https://www.instagram.com/tikitii.goa"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/goa_guru1/reel/DgcknV0oVO4/",
+          "note": "Paid promo for a 5 December sundowner: two DJs playing Afro and commercial house from 5pm, tickets sold online."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/tikitii.goa/reel/DgmG0wHBYIp/",
+          "note": "The venue's own December reel: music nights through the month, a Christmas party and a New Year's Eve countdown."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/goa_guru1/reel/DgnBhoVI3fr/",
+          "note": "A promo page runs the same December line-up and places the venue in Morjim."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/goa_story/reel/Dgm3wzfSRDa/",
+          "note": "Paid promo for the December calendar, with no dates, acts or prices."
+        },
+        {
+          "source": "instagram",
+          "url": "https://www.instagram.com/unfiltered_goa/reel/Dgm26IdO8dY/",
+          "note": "A third page carrying the same December promo text on the same day."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11979022969",
+        "hours": "https://www.district.in/dining/goa/tikitii-morjim",
+        "price": "https://www.district.in/dining/goa/tikitii-morjim",
+        "contact": "https://www.district.in/dining/goa/tikitii-morjim"
+      },
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 2,000 for two.",
+    "locality": "Morjim"
   }
 ]

@@ -254,7 +254,8 @@
       "maps": "https://www.google.com/maps?cid=17364051241722606389",
       "phone": "+918975970707",
       "website": "https://aasalonspagoa.com/",
-      "instagram": "https://www.instagram.com/aasalonspagoa/"
+      "instagram": "https://www.instagram.com/aasalonspagoa/",
+      "booking": "https://linktr.ee/aasalonspa"
     },
     "signal": {
       "score": 7,
@@ -853,7 +854,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Arambolians%2C%20Pernem%20Road%2C%20Arambol%2C%20Goa",
-      "instagram": "https://www.instagram.com/arambolians.community/"
+      "instagram": "https://www.instagram.com/arambolians.community/",
+      "booking": "https://anbocas.com/o/arambolians"
     },
     "signal": {
       "score": 6,
@@ -879,11 +881,11 @@
       "on": "2026-12-01",
       "sources": {
         "location": "https://ecstaticdance.org/dance/ecstatic-dance-12",
-        "price": "https://ecstaticdance.org/dance/ecstatic-dance-12"
+        "price": "https://ecstaticdance.org/dance/ecstatic-dance-12",
+        "contact": "https://www.instagram.com/arambolians.community/"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },
@@ -2184,7 +2186,7 @@
       "phone": "+917290897182"
     },
     "signal": {
-      "score": 4,
+      "score": 5,
       "mentions": [
         {
           "source": "reddit",
@@ -2242,8 +2244,7 @@
       "phone": "+919497094115",
       "whatsapp": "919497094115",
       "booking": "https://form.jotform.me/82394848884477",
-      "website": "https://kalpakaspa.com/",
-      "instagram": "https://www.instagram.com/indian.spa/"
+      "website": "https://kalpakaspa.com/"
     },
     "signal": {
       "score": 4,
