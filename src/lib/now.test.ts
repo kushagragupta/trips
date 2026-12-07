@@ -391,6 +391,12 @@ describe('rankNow leaves out what cannot be done now (W10)', () => {
     expect(tonight('23:30')).toEqual(['bar', 'unknown']) // was listed with tomorrow's "12:00 pm, opens"
     expect(tonight('02:00', '2026-12-27')).toEqual(['unknown'])
   })
+  it('stops counting the dinner slot in Tonight once it is over, so a late place outranks a dinner one at 2 am', () => {
+    const places = [place({ id: 'dinner-only', slots: ['sunset', 'dinner'], tier: 2 }), place({ id: 'late', slots: ['late'] })]
+    expect(ids({ now: at('22:29'), mode: 'tonight', places })).toEqual(['dinner-only', 'late'])
+    expect(ids({ now: at('22:30'), mode: 'tonight', places })).toEqual(['late', 'dinner-only'])
+    expect(ids({ now: at('02:00', '2026-12-27'), mode: 'tonight', places })).toEqual(['late', 'dinner-only']) // was the lead in Palolem
+  })
   it('keeps a pinned booking and the plan for today, whatever the hour and however far', () => {
     const places = [
       place({ id: 'planned-shut', slots: ['breakfast'], hours: daily('08:00', '11:00') }),

@@ -33,7 +33,7 @@ const PLANNED = 50 // what being on the plan for the day in view is worth
 const GRACE = 30 * MIN // a booking stays pinned this long after it starts
 const REACH: Partial<Record<Mode, number>> = { now: 30, near: 15 } // km: the live lists hold nothing farther than this
 
-/** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned. */
+/** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned; Tonight also pins what is booked for earlier today and still to come. */
 export function modeWindow(mode: Mode, now: Date, meta: Meta): { from: number; to: number } {
   const today = tripDay(now)
   const t = now.getTime()
@@ -44,9 +44,12 @@ export function modeWindow(mode: Mode, now: Date, meta: Meta): { from: number; t
   return { from: t - GRACE, to: t + 3 * HOUR }
 }
 
+const DINNER_ENDS = slotWindows(0).find(([slot]) => slot === 'dinner')![2]
+
 function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
   if (mode === 'tomorrow') return true
-  if (mode === 'tonight') return p.slots.includes('dinner') || p.slots.includes('late')
+  // Tonight is dinner and late, and dinner only while it lasts: at 2 am a dinner place is not what is left of the night.
+  if (mode === 'tonight') return p.slots.includes('late') || (p.slots.includes('dinner') && dayMinute(now) < DINNER_ENDS)
   const s = slotAt(now, meta)
   return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
 }
