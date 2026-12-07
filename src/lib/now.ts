@@ -2,7 +2,7 @@ import { haversineKm, rideMinutes, type LatLng } from './geo'
 import { plannedDay } from './plan'
 import type { GoaEvent, Meta, Place, Slot, Tier } from './schema'
 import type { UserState } from './store'
-import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openOn, openState, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
+import { addDays, dayRange, eventSpan, goaClock, goaInstant, onDay, openOn, openState, openTonight, slotAt, slotMinute, slotWindows, sunFor, tripDay } from './time'
 
 export type Mode = 'now' | 'near' | 'tonight' | 'tomorrow'
 
@@ -30,6 +30,7 @@ const OPEN_BONUS = { open: 15, soon: 15, unknown: 5, closed: 0 }
 
 const PLANNED = 50 // what being on the plan for the day in view is worth
 const GRACE = 30 * MIN // a booking stays pinned this long after it starts
+const REACH: Partial<Record<Mode, number>> = { now: 30, near: 15 } // km: the live lists hold nothing farther than this
 
 /** The stretch of time a mode is about, as epoch ms [from, to). Bookings inside it are pinned. */
 export function modeWindow(mode: Mode, now: Date, meta: Meta): { from: number; to: number } {
@@ -47,6 +48,18 @@ function placeFits(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
   if (mode === 'tonight') return p.slots.includes('dinner') || p.slots.includes('late')
   const s = slotAt(now, meta)
   return (s.current !== null && p.slots.includes(s.current)) || (s.nextInMin <= 90 && p.slots.includes(s.next))
+}
+
+/**
+ * Whether a place belongs in a mode's list at this moment, before distance. For now and Near me: not one whose
+ * confirmed hours show it closed and not opening within 45 minutes, and not one with unknown hours outside its slots.
+ * Tonight: not one closed for the rest of the night. Never on a weekday it does not operate. Tomorrow is `goodOn`'s.
+ */
+export function placeShows(p: Place, mode: Mode, now: Date, meta: Meta): boolean {
+  if (mode === 'tomorrow') return openOn(p, addDays(tripDay(now), 1))
+  if (mode === 'tonight') return openTonight(p, now)
+  if (!openOn(p, tripDay(now))) return false
+  return p.hours ? openState(p.hours, now) !== 'closed' : placeFits(p, mode, now, meta)
 }
 
 function eventFits(e: GoaEvent, mode: Mode, now: Date, meta: Meta): boolean {
@@ -91,7 +104,7 @@ export function rankNow(input: {
     // The plan is the visitor's own choice, not a suggestion: what is planned for this day is listed whether or not it
     // suits the hour, and what is planned for another day waits for that day.
     const on = plannedDay(mine)
-    if (on ? on !== day || fact.over : fact.hidden) return
+    if (on ? on !== day || fact.over : fact.hidden || km > (REACH[mode] ?? Infinity)) return
     const score =
       (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
       fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
@@ -100,7 +113,7 @@ export function rankNow(input: {
 
   for (const p of input.places) {
     consider(p.id, 'place', p, {
-      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: !openOn(p, day),
+      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: !placeShows(p, mode, now, meta),
       open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
     })
   }

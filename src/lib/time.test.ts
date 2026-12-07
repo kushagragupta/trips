@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -184,5 +184,18 @@ describe('time', () => {
     const market = { openDays: [6, 3] } // Saturdays and Wednesdays
     expect(['2026-12-26', '2026-12-27', '2026-12-28', '2026-12-30'].map(day => openOn(market, day))).toEqual([true, false, false, true])
     expect(openOn({}, '2026-12-27')).toBe(true)
+  })
+  it('knows whether a place can still be visited tonight: open at some moment from now, or 18:00 if later, to 03:00', () => {
+    const tonight = (hours: Hours | null, hhmm: string, date?: string, openDays?: number[]) => openTonight({ hours, openDays }, at(hhmm, date))
+    const lunchAndDinner = week({ '6': [['12:00', '15:00'], ['19:00', '23:00']], '0': [['12:00', '15:00']] })
+    expect(tonight(lunchAndDinner, '12:00')).toBe(true) // dinner is still to come
+    expect(tonight(lunchAndDinner, '22:59')).toBe(true)
+    expect(tonight(lunchAndDinner, '23:00')).toBe(false) // shut for the night; Sunday's noon opening is not tonight
+    expect(tonight(lunchAndDinner, '02:00', '2026-12-27')).toBe(false)
+    expect(tonight(week({ '6': [['08:00', '16:00']] }), '12:00')).toBe(false) // open now, but not this evening
+    expect(tonight(week({ '6': [['18:00', '01:00']] }), '00:30', '2026-12-27')).toBe(true)
+    expect(tonight(null, '23:30')).toBe(true) // unknown hours are not a closed sign
+    expect(tonight(null, '19:00', '2026-12-27', [6])).toBe(false) // but a Saturday market is not on on Sunday
+    expect(tonight(null, '01:00', '2026-12-27', [6])).toBe(true) // Sunday 1 am is still Saturday night
   })
 })

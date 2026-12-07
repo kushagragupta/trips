@@ -180,6 +180,17 @@ export function openBetween(hours: Hours, from: number, to: number): boolean {
 }
 
 /**
+ * Whether a place can still be visited tonight: it operates today, and its hours, when confirmed, have it open at some
+ * moment between now (or 18:00, if that is later) and 03:00. Unknown hours are not a closed sign.
+ */
+export function openTonight(p: { hours: Hours | null; openDays?: number[] }, now: Date): boolean {
+  const day = tripDay(now)
+  if (!openOn(p, day)) return false
+  const from = Math.max(now.getTime(), goaInstant(day, '18:00').getTime())
+  return !p.hours || openBetween(p.hours, from, goaInstant(addDays(day, 1), '03:00').getTime())
+}
+
+/**
  * The next opening, in minutes from today's midnight (past 1440 for tomorrow). Null when hours are unknown or the
  * next opening is a day or more away: beyond that a bare clock time would be read as today's.
  */

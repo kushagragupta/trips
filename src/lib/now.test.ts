@@ -33,7 +33,8 @@ const ids = (o: Parameters<typeof rank>[0]) => rank(o).map(r => r.id)
 
 describe('rankNow', () => {
   it('ranks what fits the hour above a higher tier', () => {
-    const places = [place({ id: 'dinner', slots: ['dinner'], tier: 1 }), place({ id: 'sunset', slots: ['sunset'] })]
+    // The dinner place is given hours that have it open at 17:00: with unknown hours it is now left out until its slot nears (W10).
+    const places = [place({ id: 'dinner', slots: ['dinner'], tier: 1, hours: daily('10:00', '23:00') }), place({ id: 'sunset', slots: ['sunset'] })]
     expect(ids({ places })).toEqual(['sunset', 'dinner'])
   })
   it('counts the next slot once it starts within 90 minutes', () => {
@@ -48,20 +49,25 @@ describe('rankNow', () => {
     const places = [place({ id: 't3', tier: 3 }), place({ id: 't1', tier: 1 }), place({ id: 't2', tier: 2 })]
     expect(ids({ now: at('12:00'), places })).toEqual(['t1', 't2', 't3'])
   })
-  it('prefers open over unknown hours over closed', () => {
+  it('prefers open over unknown hours, and leaves out closed', () => {
     const places = [
       place({ id: 'closed', hours: daily('19:00', '23:00') }),
       place({ id: 'unknown' }),
       place({ id: 'open', hours: daily('10:00', '20:00') }),
     ]
-    expect(ids({ now: at('12:00'), places })).toEqual(['open', 'unknown', 'closed'])
+    // Was ['open', 'unknown', 'closed']: a place shut now is no longer suggested for now (W10).
+    expect(ids({ now: at('12:00'), places })).toEqual(['open', 'unknown'])
   })
   it('prefers the nearer of two equal places', () => {
     const places = [place({ id: 'far', lat: pos.lat + 0.09 }), place({ id: 'near' })]
     expect(ids({ now: at('12:00'), places })).toEqual(['near', 'far'])
   })
   it('lets Near me weigh distance above the slot', () => {
-    const places = [place({ id: 'fits', lat: pos.lat - 0.108 }), place({ id: 'close', slots: ['breakfast'], lat: pos.lat + 0.009 })]
+    // The breakfast place is given hours that have it open at noon: with unknown hours it is now left out past its slot (W10).
+    const places = [
+      place({ id: 'fits', lat: pos.lat - 0.108 }),
+      place({ id: 'close', slots: ['breakfast'], lat: pos.lat + 0.009, hours: daily('08:00', '16:00') }),
+    ]
     expect(ids({ now: at('12:00'), places })).toEqual(['fits', 'close'])
     expect(ids({ now: at('12:00'), mode: 'near', places })).toEqual(['close', 'fits'])
   })
@@ -70,7 +76,9 @@ describe('rankNow', () => {
       place({ id: 'forty', lat: pos.lat - 0.36 }),
       place({ id: 'sixty', lat: pos.lat - 0.54, signal: { score: 9, mentions: [] } }),
     ]
-    expect(ids({ now: at('12:00'), places })).toEqual(['sixty', 'forty'])
+    // Was For now, which no longer lists anything over 30 km (W10). Tonight has no limit, and the same cap.
+    expect(ids({ now: at('12:00'), mode: 'tonight', places })).toEqual(['sixty', 'forty'])
+    expect(rank({ now: at('12:00'), mode: 'tonight', places }).map(r => r.score)).toEqual([-30, -30])
   })
   it('never shows done items', () => {
     expect(ids({ now: at('12:00'), places: [place({ id: 'a' })], state: setDone(EMPTY, 'a', '2026-12-25') })).toEqual([])
@@ -193,7 +201,7 @@ describe('rankNow', () => {
     ]
     const events = [event({ id: 'b-starting', start: '2026-12-26T18:30:00+05:30' }), event({ id: 'a-later', start: '2026-12-26T20:00:00+05:30' })]
     for (const mode of ['now', 'near'] as const) {
-      expect(ids({ now: at('12:00'), mode, places })).toEqual(['open', 'closed'])
+      expect(ids({ now: at('12:00'), mode, places })).toEqual(['open']) // was ['open', 'closed']: shut at noon, so left out (W10)
       expect(ids({ now: at('17:45'), mode, events })).toEqual(['b-starting', 'a-later']) // starts in 45 minutes
       expect(ids({ now: at('17:44'), mode, events })).toEqual(['a-later', 'b-starting']) // 46 minutes: no bonus, so by id
     }
@@ -306,6 +314,91 @@ describe('rankNow and places that open on set weekdays (W3)', () => {
   it('gives it no slot time on a day it does not open', () => {
     expect(slotTime(market[0], at('18:00'), meta)).toEqual({ at: at('19:00').toISOString(), slot: 'dinner' })
     expect(slotTime(market[0], at('18:00', '2026-12-27'), meta)).toBeNull()
+  })
+})
+
+describe('rankNow leaves out what cannot be done now (W10)', () => {
+  const live = ['now', 'near'] as const
+  const km = (n: number) => pos.lat - n / 111.19 // a latitude n km south
+
+  it('leaves a place whose confirmed hours show it closed now out of For now and Near me', () => {
+    const places = [
+      place({ id: 'restaurant', slots: ['dinner', 'late'], hours: daily('12:00', '23:00') }),
+      place({ id: 'club', slots: ['late'], hours: daily('22:00', '03:00') }),
+    ]
+    for (const mode of live) {
+      expect(ids({ now: at('23:30'), mode, places }), mode).toEqual(['club'])
+      expect(ids({ now: at('02:00', '2026-12-27'), mode, places }), mode).toEqual(['club'])
+      expect(ids({ now: at('03:00', '2026-12-27'), mode, places }), mode).toEqual([])
+    }
+  })
+  it('keeps a closed place that opens within 45 minutes, not one that opens later', () => {
+    const places = [place({ id: 'at-seven', slots: ['dinner'], hours: daily('19:00', '23:00') }), place({ id: 'half-past', slots: ['dinner'], hours: daily('19:30', '23:00') })]
+    for (const mode of live) {
+      expect(ids({ now: at('18:15'), mode, places }), mode).toEqual(['at-seven'])
+      expect(ids({ now: at('18:45'), mode, places }), mode).toEqual(['at-seven', 'half-past'])
+    }
+  })
+  it('keeps a place that is open now, whatever its slots say', () => {
+    const places = [place({ slots: ['breakfast'], hours: daily('08:00', '22:00') })]
+    for (const mode of live) expect(ids({ now: at('20:00'), mode, places }), mode).toEqual(['p'])
+  })
+  it('leaves a place with unknown hours out of For now and Near me unless its slot is on, or starts within 90 minutes', () => {
+    const places = [place({ id: 'kayaking', slots: ['day'] }), place({ id: 'beach', slots: ['breakfast', 'day', 'sunset'] }), place({ id: 'bar', slots: ['dinner', 'late'] })]
+    for (const mode of live) {
+      const shown = (hhmm: string, date?: string) => ids({ now: at(hhmm, date), mode, places }).sort()
+      expect(shown('12:00'), mode).toEqual(['beach', 'kayaking'])
+      expect(shown('17:29'), mode).toEqual(['beach']) // sunset is on; dinner is 91 minutes off
+      expect(shown('17:30'), mode).toEqual(['bar', 'beach']) // 90 minutes
+      expect(shown('23:30'), mode).toEqual(['bar']) // was kayaking, in the lead
+      expect(shown('02:00', '2026-12-27'), mode).toEqual(['bar'])
+      expect(shown('04:00', '2026-12-27'), mode).toEqual([]) // no slot is on, and breakfast is three hours off
+      expect(shown('05:30', '2026-12-27'), mode).toEqual(['beach'])
+    }
+  })
+  it('leaves anything over 15 km out of Near me', () => {
+    const places = [place({ id: 'at-14', lat: km(14) }), place({ id: 'at-16', lat: km(16) })]
+    const events = [event({ id: 'gig-14', lat: km(14), start: '2026-12-26T13:00:00+05:30' }), event({ id: 'gig-16', lat: km(16), start: '2026-12-26T13:00:00+05:30' })]
+    expect(ids({ now: at('12:00'), mode: 'near', places, events }).sort()).toEqual(['at-14', 'gig-14'])
+  })
+  it('leaves anything over 30 km out of For now', () => {
+    const places = [place({ id: 'at-16', lat: km(16) }), place({ id: 'at-29', lat: km(29) }), place({ id: 'at-31', lat: km(31), tier: 1 })]
+    const events = [event({ id: 'gig-29', lat: km(29), start: '2026-12-26T13:00:00+05:30' }), event({ id: 'gig-67', lat: km(67), tier: 1, start: '2026-12-26T13:00:00+05:30' })]
+    expect(ids({ now: at('12:00'), places, events }).sort()).toEqual(['at-16', 'at-29', 'gig-29'])
+  })
+  it('sets no distance limit on Tonight or Tomorrow', () => {
+    const places = [place({ id: 'far', lat: km(67), slots: ['dinner'] })]
+    const events = [event({ id: 'far-gig', lat: km(67) }), event({ id: 'far-gig-tomorrow', lat: km(67), start: '2026-12-27T20:00:00+05:30' })]
+    expect(ids({ now: at('12:00'), mode: 'tonight', places, events }).sort()).toEqual(['far', 'far-gig'])
+    expect(ids({ now: at('12:00'), mode: 'tomorrow', places, events }).sort()).toEqual(['far', 'far-gig-tomorrow'])
+  })
+  it('leaves a place closed for the rest of the night out of Tonight', () => {
+    const places = [
+      place({ id: 'cafe', slots: ['breakfast', 'day'], hours: daily('08:00', '16:00') }),
+      place({ id: 'restaurant', slots: ['dinner'], hours: daily('12:00', '23:00') }),
+      place({ id: 'bar', slots: ['dinner', 'late'], hours: daily('18:00', '01:00') }),
+      place({ id: 'unknown', slots: ['dinner'] }),
+    ]
+    const tonight = (hhmm: string, date?: string) => ids({ now: at(hhmm, date), mode: 'tonight', places }).sort()
+    expect(tonight('12:00')).toEqual(['bar', 'restaurant', 'unknown']) // the cafe is open now, but not this evening
+    expect(tonight('22:59')).toEqual(['bar', 'restaurant', 'unknown'])
+    expect(tonight('23:30')).toEqual(['bar', 'unknown']) // was listed with tomorrow's "12:00 pm, opens"
+    expect(tonight('02:00', '2026-12-27')).toEqual(['unknown'])
+  })
+  it('keeps a pinned booking and the plan for today, whatever the hour and however far', () => {
+    const places = [
+      place({ id: 'planned-shut', slots: ['breakfast'], hours: daily('08:00', '11:00') }),
+      place({ id: 'planned-far', lat: km(40) }),
+      place({ id: 'planned-off-day', openDays: [0] }), // Sundays, planned for a Saturday
+      place({ id: 'booked-far', lat: km(40), hours: daily('08:00', '11:00') }),
+    ]
+    let state = setBooking(EMPTY, 'booked-far', { at: '2026-12-26T21:00:00+05:30' })
+    for (const id of ['planned-shut', 'planned-far', 'planned-off-day']) state = setDay(state, id, '2026-12-26')
+    for (const mode of ['now', 'near', 'tonight'] as const) {
+      const rows = rank({ now: at('20:00'), mode, places, state })
+      expect(rows.map(r => r.id).sort(), mode).toEqual(['booked-far', 'planned-far', 'planned-off-day', 'planned-shut'])
+      expect(rows.map(r => r.pinned || r.planned), mode).toEqual([true, true, true, true])
+    }
   })
 })
 
