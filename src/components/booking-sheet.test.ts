@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { getEvent, getPlace } from '@/lib/data'
 import { bookingMessage } from '@/lib/links'
 import { EMPTY } from '@/lib/store'
+import { goaInstant } from '@/lib/time'
 import { bookingAt, defaults } from './booking-sheet'
 
 describe('the booking sheet reads its date as the evening a night out starts on', () => {
@@ -66,5 +67,25 @@ describe('the WhatsApp message names the evening', () => {
       .toBe("Hi, I'd like to book for 2 people on Sat 26 Dec at 3:00 am. Please confirm, thank you.")
     expect(bookingMessage({ name: '', partySize: 2, date: '2026-12-26', time: '23:30' }))
       .toBe("Hi, I'd like to book for 2 people on Sat 26 Dec at 11:30 pm. Please confirm, thank you.")
+  })
+})
+
+describe('a place opens on the next time it can be booked (W18)', () => {
+  const dinner = getPlace('sample-dinner-assagao')! // 19:00 to 23:30, dinner slot
+  const falls = getPlace('sample-waterfall-day-trip')! // hours unknown, breakfast and day slots, no Mondays
+  it('never offers a time already gone: today while something is left, else the next day it opens', () => {
+    expect(defaults(dinner, EMPTY, goaInstant('2026-12-26', '17:00'))).toMatchObject({ date: '2026-12-26', time: '19:00' })
+    expect(defaults(dinner, EMPTY, goaInstant('2026-12-26', '21:45'))).toMatchObject({ date: '2026-12-27', time: '19:00' })
+    expect(defaults(falls, EMPTY, goaInstant('2026-12-26', '13:00'))).toMatchObject({ date: '2026-12-27', time: '07:00' })
+    expect(defaults(falls, EMPTY, goaInstant('2026-12-27', '13:00'))).toMatchObject({ date: '2026-12-29', time: '07:00' })
+  })
+  it('leaves a booking already made, and an event, on their own time', () => {
+    const state = { ...EMPTY, items: { [dinner.id]: { booking: { at: '2026-12-26T20:00:00+05:30', partySize: 3 } } } }
+    expect(defaults(dinner, state, goaInstant('2026-12-26', '21:45'))).toMatchObject({ date: '2026-12-26', time: '20:00' })
+    expect(defaults(getEvent('sample-gig-anjuna-dec-26')!, EMPTY, goaInstant('2026-12-27', '12:00'))).toMatchObject({ date: '2026-12-26', time: '22:30' })
+  })
+  it('once the trip holds no more openings, still fills both fields', () => {
+    expect(defaults(dinner, EMPTY, goaInstant('2027-01-03', '23:50'))).toMatchObject({ date: '2027-01-03', time: '19:00' })
+    expect(defaults(dinner, EMPTY, goaInstant('2027-02-01', '12:00'))).toMatchObject({ date: '2026-12-20', time: '19:00' })
   })
 })

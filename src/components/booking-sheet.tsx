@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type InputHTMLAttributes } from 'react'
 import { WarningIcon } from '@phosphor-icons/react'
 import { META } from '@/lib/data'
-import { bookingMessage, whatsappUrl } from '@/lib/links'
+import { bookingMessage, nextBookable, whatsappUrl } from '@/lib/links'
 import { setPending } from '@/lib/pending'
 import type { GoaEvent, Place } from '@/lib/schema'
 import { setBooking, setProfile, type UserState } from '@/lib/store'
@@ -30,19 +30,21 @@ const hhmm = (min: number) => `${String(Math.floor(min / 60) % 24).padStart(2, '
 export const bookingAt = (day: string, hhmm: string) => `${dateOf(day, hhmm)}T${hhmm}:00+05:30`
 
 /**
- * An existing booking first, then an event's own start, then today when today is a trip day. A time is shown on its
- * evening, as `bookingAt` reads it back. A place's time starts at its first slot (sunset for a sunset spot, 7 pm for
- * dinner), so the field never shows a blank "--:--".
+ * An existing booking first, then an event's own start. A time is shown on its evening, as `bookingAt` reads it back.
+ * A place opens on the next time it can be booked (`nextBookable`), so the sheet never offers an hour already gone.
+ * When the trip holds no such time it is today, or the first day, at the place's first slot (sunset for a sunset
+ * spot, 7 pm for dinner), so the field never shows a blank "--:--".
  */
-export function defaults(item: Place | GoaEvent, state: UserState): Form {
+export function defaults(item: Place | GoaEvent, state: UserState, now = new Date()): Form {
   const booking = state.items[item.id]?.booking
   const at = booking?.at ?? ('name' in item ? undefined : item.start) // both are written as Goa wall time
   const { start, end } = META.window
-  const today = tripDay(new Date())
-  const date = at ? tripDay(new Date(at)) : today >= start && today <= end ? today : start
+  const today = tripDay(now)
+  const next = !at && 'name' in item ? nextBookable(item, now, META) : null
+  const date = at ? tripDay(new Date(at)) : (next?.date ?? (today >= start && today <= end ? today : start))
   return {
     date,
-    time: at?.slice(11, 16) ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
+    time: at?.slice(11, 16) ?? next?.time ?? ('name' in item ? hhmm(slotMinute(item.slots[0], sunFor(date, META).sunset)) : ''),
     people: String(booking?.partySize ?? state.profile.partySize),
     name: state.profile.name,
     note: booking?.note ?? '',
@@ -97,7 +99,7 @@ function Sheet({ item, via, onClose }: Omit<Props, 'open'>) {
     people: Number.isInteger(people) && people >= 1 ? '' : 'At least 1.',
   }
   const bad = (['date', 'time', 'people'] as const).find(k => errors[k])
-  const message = bad ? null : bookingMessage({ name: form.name, partySize: people, date: form.date, time: form.time })
+  const message = bad ? null : bookingMessage({ place: 'name' in item ? item : undefined, name: form.name, partySize: people, date: form.date, time: form.time })
   // A time after midnight falls on the next calendar date, said under the fields so the date picked is not misread.
   const on = errors.date || errors.time ? undefined : bookingAt(form.date, form.time.slice(0, 5)).slice(0, 10)
   const late = on !== form.date ? on : undefined

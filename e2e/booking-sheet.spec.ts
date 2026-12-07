@@ -6,7 +6,11 @@ test('a time after midnight is saved on the night it belongs to', async ({ page 
   await page.goto('/goa/place/sample-dinner-assagao/')
   await page.getByRole('button', { name: 'Mark booked' }).click()
   const sheet = page.getByRole('dialog', { name: 'Your booking' })
-  await expect(sheet.getByLabel('Date')).toHaveValue('2026-12-26')
+  // The dinner house shut at 11:30 pm, so the sheet opens on the next time it can be booked, not on an hour gone (W18)
+  await expect(sheet.getByLabel('Date')).toHaveValue('2026-12-27')
+  await expect(sheet.getByLabel('Time')).toHaveValue('19:00')
+  // Booked for tonight all the same: the date is the evening the night out started on
+  await sheet.getByLabel('Date').fill('2026-12-26')
   await sheet.getByLabel('Time').fill('02:00')
   await expect(sheet).toContainText('After midnight, so early on Sun 27 Dec.')
   await sheet.getByRole('button', { name: 'Save booking' }).click()
