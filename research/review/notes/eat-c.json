@@ -1,0 +1,254 @@
+[
+  {
+    "id": "kuttikars",
+    "verdict": "changed",
+    "what": "Exact pin from its District listing (was the San Pedro church outline, about 700 m off); lunch hours and price band 1 filled. Dinner left out: District lists 7 to 10:30 pm, Yappe shows it shut after 3:30 pm.",
+    "evidence": "https://www.district.in/dining/goa/kuttikar-bar-and-restaurant-old-goa"
+  },
+  {
+    "id": "little-banana",
+    "verdict": "changed",
+    "what": "Hours, phone and price band 1 filled from its District listing (listed as Little Banana Goan Restaurant, same spot as the OSM pin). Yappe gives the same phone but shows it open daily.",
+    "evidence": "https://www.district.in/dining/goa/little-banana-goan-restaurant-benaulim"
+  },
+  {
+    "id": "mahesh-bar-ponda",
+    "verdict": "ok",
+    "what": "OSM pin is this restaurant. No listing found by name search or on District, so hours, phone and price stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/4317966991"
+  },
+  {
+    "id": "mango-tree",
+    "verdict": "changed",
+    "what": "Price band 2 filled from its District listing. Open per Wanderlog. Three listings print three different phone numbers; the LBB one in the record is still on LBB, so it stays.",
+    "evidence": "https://www.district.in/dining/goa/mango-tree-vagator"
+  },
+  {
+    "id": "olives-palolem",
+    "verdict": "ok",
+    "what": "Own site still shows the hours, phone and pin in the record. Price stays empty: a District listing called The Olive's at the same spot says ₹1,000 for two but has another phone and bar hours, so I could not be sure it is this place.",
+    "evidence": "https://the-olives-multi-cuisine.grexa.site/"
+  },
+  {
+    "id": "ramas-patnem",
+    "verdict": "ok",
+    "what": "Still approximate: the pin is the Patnem village node and no listing with coordinates was reachable (Restaurant Guru lists it but blocks automated reads). Hours and phone stay empty.",
+    "evidence": "https://www.wheregoesrose.com/restaurants-palolem-patnem-goa/"
+  },
+  {
+    "id": "rice-bowl-colva",
+    "verdict": "changed",
+    "what": "Price band 2 filled from its District listing. Open; Wanderlog hours and phone still match the record.",
+    "evidence": "https://www.district.in/dining/goa/rice-bowl-colva"
+  },
+  {
+    "id": "segundo-bairro",
+    "verdict": "changed",
+    "what": "Facts still match Wanderlog and District. Added a Monday warning: District shows it closed on Mondays, Wanderlog open. Its own site gives no hours.",
+    "evidence": "https://www.district.in/dining/goa/segundo-bairro-goan-restaurant-panaji"
+  },
+  {
+    "id": "sonam-cafe-siolim",
+    "verdict": "changed",
+    "what": "Hours filled from the opening_hours tag on its OpenStreetMap page (10 am to 10 pm daily). No phone or price on any listing found.",
+    "evidence": "https://www.openstreetmap.org/node/4302838393"
+  },
+  {
+    "id": "soul-curry",
+    "verdict": "ok",
+    "what": "LBB still shows the phone and address. No page gives hours or a cost for two (an LBB review only gives a ₹1,000 to ₹3,000 spend), so both stay empty.",
+    "evidence": "https://lbb.in/places/Soul-Curry-Hotel-Purushottam-mapusa-9500b9"
+  },
+  {
+    "id": "susegado-candolim",
+    "verdict": "ok",
+    "what": "Open per Wanderlog; hours, phone and pin match. EazyDiner still says ₹1,400 for two. Its own site loads but is blank.",
+    "evidence": "https://wanderlog.com/place/details/828230"
+  },
+  {
+    "id": "tataki",
+    "verdict": "ok",
+    "what": "District shows it open; phone, pin, hours and ₹2,000 for two match.",
+    "evidence": "https://www.district.in/dining/goa/tataki-immersive-asian-dining-panaji"
+  },
+  {
+    "id": "terttulia",
+    "verdict": "changed",
+    "what": "Phone filled from its District listing. Hours stay empty: District has 11:30 am to 12:30 am daily, EazyDiner noon to midnight with no Tuesday.",
+    "evidence": "https://www.district.in/dining/goa/terttulia-panaji"
+  },
+  {
+    "id": "tin-tin-tibet",
+    "verdict": "ok",
+    "what": "Open per Wanderlog; hours match there and on its OSM tag. No listing prints a phone or a cost for two.",
+    "evidence": "https://wanderlog.com/place/details/10316883/tin-tin-in-tibet"
+  },
+  {
+    "id": "wonton-pan-asian",
+    "verdict": "ok",
+    "what": "Still approximate: the pin is the Chicalim suburb node. The only page found is an ItsGoa feature with no address, phone or hours, so the gaps stay.",
+    "evidence": "https://itsgoa.com/wonton-pan-asian-kitchen"
+  },
+  {
+    "id": "zeebop",
+    "verdict": "ok",
+    "what": "Open per Wanderlog; hours and phone match, and its own site carries the same phone and WhatsApp link. No holiday notice on its site.",
+    "evidence": "https://zeebop.in/"
+  },
+  {
+    "id": "teja-vagator",
+    "verdict": "ok",
+    "what": "District shows it open; hours, phone, pin and ₹200 for two match.",
+    "evidence": "https://www.district.in/dining/goa/teja-restaurant-vagator"
+  },
+  {
+    "id": "cafe-ritz-panjim",
+    "verdict": "changed",
+    "what": "Phone filled from a March 2025 Gomantak Times feature on this branch. A search summary of a Trip.com listing showed another number (0832 222 7335) that I could not open to check.",
+    "evidence": "https://www.gomantaktimes.com/videos/for-a-classic-goan-fish-thali-visit-cafe-ritz-in-panjim"
+  },
+  {
+    "id": "gyatso-ashwem",
+    "verdict": "ok",
+    "what": "District lists it as operating with the hours and phone in the record, and does not mark it closed; the tip already says to call first. District says ₹1,000 for two, LBB ₹1,200, the same band.",
+    "evidence": "https://www.district.in/dining/goa/gyatso-by-ladakh-sarai-ashwem"
+  },
+  {
+    "id": "heliconia",
+    "verdict": "ok",
+    "what": "District shows it open; hours, phone, pin and ₹3,300 for two match.",
+    "evidence": "https://www.district.in/dining/goa/heliconia-jw-marriott-vagator"
+  },
+  {
+    "id": "hello-sunshine",
+    "verdict": "ok",
+    "what": "magicpin still shows the pin, phone, ₹1,000 for two and the Wednesday closure.",
+    "evidence": "https://magicpin.in/Goa/Anjuna/Restaurant/Hello-Sunshine/store/15738c2/menu"
+  },
+  {
+    "id": "infantaria",
+    "verdict": "changed",
+    "what": "Phone filled from its District listing, which shows it open. District opens it at 7 am, the OSM tag in the record at 7:30 am; left as is.",
+    "evidence": "https://www.district.in/dining/goa/infantaria-calangute"
+  },
+  {
+    "id": "local-table-candolim",
+    "verdict": "changed",
+    "what": "Price band 1 filled from its District listing, whose hours and phone match the record.",
+    "evidence": "https://www.district.in/dining/goa/the-local-table-candolim"
+  },
+  {
+    "id": "mafia-cocktail",
+    "verdict": "changed",
+    "what": "Price band 1 filled from its District listing. Open per Wanderlog; phone matches.",
+    "evidence": "https://www.district.in/dining/goa/mafia-cocktail-nerul"
+  },
+  {
+    "id": "navtara",
+    "verdict": "changed",
+    "what": "Hours (7 am to 10:30 pm daily) and phone filled from its District listing, which now prints both.",
+    "evidence": "https://www.district.in/dining/goa/navtara-veg-restaurant-calangute"
+  },
+  {
+    "id": "noronhas-corner",
+    "verdict": "ok",
+    "what": "LBB still gives the phone and says it serves until about 4 am, with no start time or prices, so hours and price stay empty.",
+    "evidence": "https://lbb.in/goa/roadside-stalls-stop-post-midnight-quick-bite-goa"
+  },
+  {
+    "id": "nuste-curry-canca",
+    "verdict": "ok",
+    "what": "District shows it operating; hours, phone, pin and ₹700 for two match.",
+    "evidence": "https://www.district.in/dining/goa/nuste-curry-1-mapusa"
+  },
+  {
+    "id": "o-coqueiro",
+    "verdict": "ok",
+    "what": "LBB still gives the phone; the OSM pin was checked in March 2026.",
+    "evidence": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+  },
+  {
+    "id": "omio-gelato",
+    "verdict": "ok",
+    "what": "District shows it open until 2 am; phone, pin and ₹300 for two match.",
+    "evidence": "https://www.district.in/dining/goa/omio-gelateria-porvorim"
+  },
+  {
+    "id": "ouzo-del-mar",
+    "verdict": "ok",
+    "what": "District shows it open; hours, phone, pin and ₹2,000 for two match.",
+    "evidence": "https://www.district.in/dining/goa/ouzo-delmar-varca"
+  },
+  {
+    "id": "pings-bia-hoi",
+    "verdict": "ok",
+    "what": "District shows it operating; hours, phone and pin match. District says ₹3,000 for two, LBB ₹1,700 without alcohol, the same band.",
+    "evidence": "https://www.district.in/dining/goa/pings-bia-hoi-saligao"
+  },
+  {
+    "id": "poee-and-co",
+    "verdict": "changed",
+    "what": "Hours filled as round the clock from its EazyDiner listing; The Goan (March 2025) also calls it a 24-hour eatery. LBB prints 9 am to midnight beside the words 24/7.",
+    "evidence": "https://www.eazydiner.com/goa/poee-co-panaji-north-goa-699214"
+  },
+  {
+    "id": "prana-cafe",
+    "verdict": "ok",
+    "what": "Own site still says 8 am to 11 pm daily, the same phone and bookings for four or more only. No holiday notice.",
+    "evidence": "https://pranagoa.com/"
+  },
+  {
+    "id": "robins-ark",
+    "verdict": "ok",
+    "what": "District shows it open; hours, phone and ₹2,000 for two match.",
+    "evidence": "https://www.district.in/dining/goa/robins-ark-cavelossim"
+  },
+  {
+    "id": "sanil-porvorim",
+    "verdict": "owner",
+    "what": "Zomato, District and magicpin mark it permanently closed and a 2022 review says the family reopened nearby as Sai Krupa, yet Time Out's thali list (November 2025, updated May 2026) and a February 2026 Reddit comment still send people to Sanil: remove it, or replace it with Sai Krupa?",
+    "evidence": "https://www.zomato.com/goa/sanil-bar-restaurant-porvorim"
+  },
+  {
+    "id": "tamil-table",
+    "verdict": "ok",
+    "what": "LBB still gives the phone, hours and ₹1,000 for two.",
+    "evidence": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+  },
+  {
+    "id": "vinayak-assagao",
+    "verdict": "ok",
+    "what": "LBB still gives the phone, hours and ₹1,100 for two; the OSM pin was checked in February 2026.",
+    "evidence": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+  },
+  {
+    "id": "lovefools-by-the-sea",
+    "verdict": "ok",
+    "what": "Open. Hours and price stay empty: District has 4 to 11 pm daily and ₹3,200 for two; Time Out has it shut on Tuesdays at ₹2,000 to ₹3,000. Phone and pin match District.",
+    "evidence": "https://www.district.in/dining/goa/lovefools-by-the-sea-majorda"
+  },
+  {
+    "id": "ninety7",
+    "verdict": "ok",
+    "what": "Open. Hours and price stay empty: District has 9 am to 10 pm daily and ₹2,000 for two; Time Out has it shut on Wednesdays at ₹1,000. Phone and pin match District.",
+    "evidence": "https://www.district.in/dining/goa/ninety-7-mapusa"
+  },
+  {
+    "id": "kesar-bagh",
+    "verdict": "changed",
+    "what": "Price corrected: the District listing it cites says ₹2,500 for two (band 3), not ₹4,800 (band 4). Time Out says ₹3,000. Hours and phone match its own site, which announces nothing for the holidays.",
+    "evidence": "https://www.district.in/dining/goa/kesar-bagh-by-azaan-qureshi-assagao"
+  },
+  {
+    "id": "prana-palate",
+    "verdict": "ok",
+    "what": "Time Out still gives the hours and ₹1,600 for two. No phone found. The pin is the Quitula village node, so it is approximate although it is not on the approximate list.",
+    "evidence": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+  },
+  {
+    "id": "spillhouse",
+    "verdict": "ok",
+    "what": "District shows it open; hours, phone, pin and ₹1,400 for two match.",
+    "evidence": "https://www.district.in/dining/goa/spillhouse-siolim"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "the-lizard-king",
+    "verdict": "changed",
+    "what": "Exact coordinates from the LBB listing (172/3-B Diwan Bhatti), replacing the neighbourhood centre; hours, price, phone and walk-in policy re-read and unchanged.",
+    "evidence": "https://lbb.in/goa/lizard-king-brewing-goa"
+  },
+  {
+    "id": "wineyard",
+    "verdict": "changed",
+    "what": "Exact coordinates from an Urbanaut event listing whose venue is the Wineyard (about 600 m from the old Merces-centre pin); tip now notes the garden closes at 10pm. Time Out still gives Tue to Sun 5pm to 11pm and Rs 1,800 for two; The Nod has the same phone.",
+    "evidence": "https://urbanaut.app/spot/discoery-selectors-gathering"
+  },
+  {
+    "id": "goa-brewing-co",
+    "verdict": "changed",
+    "what": "Coordinates now the ones the LBB listing prints for the brewery on Chogm Road, not a point on the road; no visiting hours or price are published, so both stay unconfirmed.",
+    "evidence": "https://lbb.in/goa/goa-brewing-company-eight-finger-eddie-brewery-tour"
+  },
+  {
+    "id": "guru-bar-anjuna",
+    "verdict": "changed",
+    "what": "Added its real website, the WhatsApp number and map listing from its own pages, plus a tip that tables are reservable on regular days only. Phone and Rs 1,800 for two still match District; hours kept at the listings' 9:00 to 23:45 although its site says 8am to 1am 'for today'.",
+    "evidence": "https://linktr.ee/gurubargoa"
+  },
+  {
+    "id": "miski",
+    "verdict": "changed",
+    "what": "Price filled (Rs 1,300 for two, band 2) from the District listing, whose menu was updated two weeks ago; hours moved to its daily 12:00 to 23:00, replacing Wanderlog's odd Monday 9am opening (Wanderlog has 13:00 on other days).",
+    "evidence": "https://www.district.in/dining/goa/miski-bar-panaji"
+  },
+  {
+    "id": "susegado-beer",
+    "verdict": "ok",
+    "what": "EazyDiner still lists the Mopa airport bar: same coordinates, Rs 1,500 for two, open midnight to 23:30; the only phone shown is EazyDiner's own, so contact stays unconfirmed.",
+    "evidence": "https://www.eazydiner.com/goa/susegado-microbrewery-arambol-north-goa-715129"
+  },
+  {
+    "id": "after-dinner-pisco",
+    "verdict": "changed",
+    "what": "Found the bar's own District listing: hours filled (daily 21:30 to 02:00), price filled (Rs 1,300 for two, band 2) and the phone switched from Pisco's number to the bar's own; tip rewritten to match.",
+    "evidence": "https://www.district.in/dining/goa/after-dinner-anjuna"
+  },
+  {
+    "id": "all-about-alcohol-museum",
+    "verdict": "ok",
+    "what": "Wanderlog still shows it operating 11:00 to 21:00 with the same phone. No page I could open prints the entry fee (search summaries point to about Rs 300 a head with tasting), so price stays unconfirmed.",
+    "evidence": "https://wanderlog.com/place/details/1932489/aaa-all-about-alcohol-museum"
+  },
+  {
+    "id": "amber-cocktail-bar",
+    "verdict": "changed",
+    "what": "Price filled (Rs 1,200 for two, band 2) from the District listing; Wanderlog still shows it operating with the same hours and Tuesday closed. No phone on either listing, so contact stays unconfirmed.",
+    "evidence": "https://www.district.in/dining/goa/amber-cocktail-bar-ashwem"
+  },
+  {
+    "id": "aram-bar",
+    "verdict": "changed",
+    "what": "Found its District listing: exact coordinates, phone and price (Rs 1,000 for two, band 2) filled. Hours left at Curly Tales' 7pm to 1am; the listing says 6pm to 3am, a disagreement only a call can settle.",
+    "evidence": "https://www.district.in/dining/goa/aram-bar-vagator"
+  },
+  {
+    "id": "ashwe-351",
+    "verdict": "changed",
+    "what": "Hours filled from the resort's own dining page (daily 8:00 to 22:30), website now points at that page and dinner added to slots; price still not published as a for-two figure.",
+    "evidence": "https://palmagoa.com/ashwe351/"
+  },
+  {
+    "id": "bebde-panjim",
+    "verdict": "changed",
+    "what": "Hours filled from the District listing (daily 18:00 to 23:45); first tip now says the after-11pm stretch is short. Phone, price and coordinates match the listing.",
+    "evidence": "https://www.district.in/dining/goa/bebde-panaji"
+  },
+  {
+    "id": "chapora-lane",
+    "verdict": "ok",
+    "what": "A street of bars, not one venue, so hours, contact and price rightly stay empty; the pin is the OpenStreetMap way for Chapora Market Road and the tips match the Reddit threads.",
+    "evidence": "https://www.openstreetmap.org/way/1180277075"
+  },
+  {
+    "id": "hungry-hornbill",
+    "verdict": "ok",
+    "what": "EazyDiner still lists it open 13:00 to 23:59, Rs 1,000 for two, same coordinates; the only phone shown is EazyDiner's call centre and a search found no number of its own, so contact stays unconfirmed.",
+    "evidence": "https://www.eazydiner.com/goa/the-hungry-hornbill-by-fat-panda-candolim-north-goa-700612"
+  },
+  {
+    "id": "kala-bahia",
+    "verdict": "ok",
+    "what": "Own site still gives 9am to 11pm, closed Wednesdays, and the same phone; it now presents itself only as a wedding venue, which the first tip already warns about. No price published.",
+    "evidence": "https://www.kalabahia.com/"
+  },
+  {
+    "id": "kiki-by-the-sea",
+    "verdict": "ok",
+    "what": "District listing matches: noon to 1am daily, Rs 2,900 for two, same phone, coordinates and booking link.",
+    "evidence": "https://www.district.in/dining/goa/kiki-by-the-sea-vagator"
+  },
+  {
+    "id": "seven-rivers",
+    "verdict": "ok",
+    "what": "District listing matches: 11:00 to 23:00, closed Mondays, Rs 2,100 for two; its pin is within 60 m of the OpenStreetMap brewery node.",
+    "evidence": "https://www.district.in/dining/goa/seven-rivers-brewing-co-taj-holiday-village-candolim"
+  },
+  {
+    "id": "treize",
+    "verdict": "ok",
+    "what": "Time Out and The Nod still agree on 4pm to 11pm, Rs 3,500 for two, the phone and calling ahead. No listing or OpenStreetMap entry prints coordinates for Treize or Vaz Enterprises in Anjuna, so the pin stays the approximate village-centre one.",
+    "evidence": "https://thenodmag.com/content/treize-anjuna-goa-bar-cocktails-liquor-tasting-review"
+  },
+  {
+    "id": "zacs-taverna",
+    "verdict": "ok",
+    "what": "The Nod's November 2026 round-up confirms the opening; Silva Heritage's own site does not mention the bar and no listing gives hours, a phone or prices, so all three stay unconfirmed.",
+    "evidence": "https://thenodmag.com/content/goa-new-restuarants-bars-food-menus-experiences"
+  },
+  {
+    "id": "bar-high-five",
+    "verdict": "owner",
+    "what": "District (menu last updated three years ago) and a 2023 Curly Tales piece both give 11am to 8pm, which does not fit the late-night Bollywood bar the record describes, and the Reddit mention was unsure of the name. Set those hours and drop the 'late' slot, or leave hours blank?",
+    "evidence": "https://www.district.in/dining/goa/bar-high-five-vagator"
+  },
+  {
+    "id": "chafe-braz",
+    "verdict": "changed",
+    "what": "Added the cafe's own page on the CIPA site (it also lists upcoming shows). Time Out and Wanderlog still agree on Mon to Sat 10:00 to 19:00, Rs 600 for two and the phone; the District listing predates the reopening.",
+    "evidence": "https://www.cipagoa.com/chafebraz2/"
+  },
+  {
+    "id": "cuebebar",
+    "verdict": "changed",
+    "what": "Hours filled from the District listing (daily 12:00 to 22:00); phone, Rs 2,200 for two and coordinates match it.",
+    "evidence": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem"
+  },
+  {
+    "id": "paulos-chapora",
+    "verdict": "changed",
+    "what": "Price filled (Rs 1,000 for two, band 2) from the District listing, which agrees on 6pm to midnight and the location; no phone listed, so contact stays unconfirmed.",
+    "evidence": "https://www.district.in/dining/goa/paulos-antique-bar-vagator"
+  },
+  {
+    "id": "sogo",
+    "verdict": "changed",
+    "what": "Price filled (Rs 2,200 for two, band 3) from the District listing; same phone, coordinates and Tuesday closure. District shows a 22:00 close against Wanderlog's 23:30, so the record's hours are left as they were.",
+    "evidence": "https://www.district.in/dining/goa/bar-sogo-varca"
+  },
+  {
+    "id": "soro",
+    "verdict": "ok",
+    "what": "District listing confirms it open 18:00 to 02:00 daily with the same phone and location; it quotes Rs 2,100 for two against Magicpin's Rs 1,600, the same price band.",
+    "evidence": "https://www.district.in/dining/goa/soro-the-village-pub-assagao"
+  },
+  {
+    "id": "the-lab-amaraanth",
+    "verdict": "changed",
+    "what": "Hours filled (daily noon to midnight) from the hotel's Mr & Mrs Smith listing, whose restaurant times match the hotel's own page; that page confirms the bar, its curator and the phone but prints no bar hours or prices.",
+    "evidence": "https://www.mrandmrssmith.com/luxury-hotels/amaraanth"
+  },
+  {
+    "id": "verre",
+    "verdict": "ok",
+    "what": "Time Out still gives 5pm to 2am daily and Rs 4,000 for two. The Vivanta site refuses automated readers; a press piece carries a table-booking number (8956597859) but that is not the hotel's own page, so contact stays unconfirmed.",
+    "evidence": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+  }
+]

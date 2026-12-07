@@ -1,0 +1,266 @@
+[
+  {
+    "id": "cavatina",
+    "verdict": "ok",
+    "what": "District still shows the same hours, phone, price, coordinates and booking; top-50 rank re-checked. OpenStreetMap has lunch to 3pm, the record keeps District's 2pm.",
+    "evidence": "https://www.district.in/dining/goa/cavatina-benaulim"
+  },
+  {
+    "id": "bomras",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/bomras-anjuna"
+  },
+  {
+    "id": "petisco",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Booking link and top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/petisco-goa-panaji"
+  },
+  {
+    "id": "second-house",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/the-second-house-saligao"
+  },
+  {
+    "id": "jamun",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Booking link and top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/jamun-assagao"
+  },
+  {
+    "id": "hosa",
+    "verdict": "changed",
+    "what": "Hours now follow its own reservations page (open daily, lunch 12 to 4pm, dinner 7 to 11pm) instead of District's last-seating times; phone and booking link re-confirmed there.",
+    "evidence": "https://www.hosarestaurant.com/goa/contact-goa"
+  },
+  {
+    "id": "izumi-assagao",
+    "verdict": "owner",
+    "what": "District now lists Tuesday as open, but Google's hours (via Wanderlog) and the 50 Best listing both show it closed on Tuesdays. Record keeps Tuesday closed, now cites Wanderlog for hours and warns in a tip. Is Izumi open on Tuesdays?",
+    "evidence": "https://wanderlog.com/place/details/7467624/izumi-assagao"
+  },
+  {
+    "id": "bhatti-village",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/bhatti-village-family-restaurant-bar-nerul"
+  },
+  {
+    "id": "ritz-classic",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/ritz-classic-panaji"
+  },
+  {
+    "id": "sakana",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/sakana-vagator"
+  },
+  {
+    "id": "spice-goa",
+    "verdict": "ok",
+    "what": "Own site still gives the Mapusa hours (12 to 4:30pm, 7 to 11pm), phone and WhatsApp in the record; District price unchanged.",
+    "evidence": "https://spicegoa.in/mapusa/"
+  },
+  {
+    "id": "tukaram-thali-mapusa",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/tukaram-bar-and-restaurant-mapusa"
+  },
+  {
+    "id": "baba-au-rhum",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/baba-au-rhum-baga"
+  },
+  {
+    "id": "babka",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/babka-anjuna"
+  },
+  {
+    "id": "bandekar-agonda",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/bandekar-bar-and-restaurant-agonda"
+  },
+  {
+    "id": "beno",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/beno-breakfast-bar-benaulim"
+  },
+  {
+    "id": "black-sheep-bistro",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/blacksheepbistro"
+  },
+  {
+    "id": "bombil",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/bombil-restaurant-panaji"
+  },
+  {
+    "id": "cafe-bhonsle",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/cafe-bhonsle-panaji"
+  },
+  {
+    "id": "copperleaf",
+    "verdict": "ok",
+    "what": "Own site still gives the same hours and phone and recommends reservations; District price and coordinates unchanged.",
+    "evidence": "https://www.copperleafgoa.com/"
+  },
+  {
+    "id": "cota-cozinha",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/cota-cozinha-betalbatim"
+  },
+  {
+    "id": "dropadi-palolem",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/dropadi-palolem"
+  },
+  {
+    "id": "florentine",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/florentine-saligao"
+  },
+  {
+    "id": "home-made-goan-fish-curry-anjuna",
+    "verdict": "ok",
+    "what": "Wanderlog still shows it operating with the same lunch-only hours and phone; no listing prints a price, so price stays unconfirmed.",
+    "evidence": "https://wanderlog.com/place/details/5955829/home-made-goan-fish-curry"
+  },
+  {
+    "id": "larder-and-folk",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/larder-folk-panaji"
+  },
+  {
+    "id": "mill-cafe",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/the-mill-palolem"
+  },
+  {
+    "id": "padaria-prazeres",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates. Top-50 rank re-checked.",
+    "evidence": "https://www.district.in/dining/goa/padaria-prazeres-panaji"
+  },
+  {
+    "id": "sharda-classic",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/sharda-classic-margao"
+  },
+  {
+    "id": "avos-kitchen",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/avos-kitchen-assagao"
+  },
+  {
+    "id": "cafe-kashish-palolem",
+    "verdict": "owner",
+    "what": "Hours left empty: District now prints 11:00-16:00 and 19:00-22:00, which clashes with its breakfast reputation, and a second listing reportedly shows 9:30am-9:30pm (that page blocked reading). Which hours are right?",
+    "evidence": "https://www.district.in/dining/goa/cafe-kashish-cancona"
+  },
+  {
+    "id": "cafe-osa",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/cafe-osa-morjim"
+  },
+  {
+    "id": "caravela",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/caravela-cafe-bistro-panaji"
+  },
+  {
+    "id": "casanoni",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/casanoni-trattoria-panaji"
+  },
+  {
+    "id": "da-tita",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/da-tita-by-magic-italy-majorda"
+  },
+  {
+    "id": "fatimas-corner-agonda",
+    "verdict": "ok",
+    "what": "Wanderlog still shows it operating with the same hours and phone; it gives only Google's 'inexpensive' level, not a rupee figure, so price stays unconfirmed.",
+    "evidence": "https://wanderlog.com/place/details/2275680/fatima-bar--restaurant"
+  },
+  {
+    "id": "fishermans-wharf",
+    "verdict": "changed",
+    "what": "Added its own website (confirms the Mobor phone); branch tip corrected, since it has more Goa branches than the one in Campal.",
+    "evidence": "https://www.thefishermanswharf.in/"
+  },
+  {
+    "id": "goan-room",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/the-goan-room-panaji"
+  },
+  {
+    "id": "goan-spice",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/goan-spice-anjuna"
+  },
+  {
+    "id": "juju",
+    "verdict": "owner",
+    "what": "District marks it 'Temporarily closed for dining' and no longer takes bookings; its own site, EazyDiner and Google's status show it open daily. Record now uses own-site hours, contact, website and booking form, with a call-first tip. Can you ring to confirm it is open for the trip?",
+    "evidence": "https://www.district.in/dining/goa/juju-colva"
+  },
+  {
+    "id": "kodi",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/kodi-benaulim"
+  },
+  {
+    "id": "kokum-curry",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/kokum-curry-candolim"
+  },
+  {
+    "id": "martins-corner",
+    "verdict": "changed",
+    "what": "Added its own website; own site confirms the hours and recommends table reservations, so the book-ahead note now says so.",
+    "evidence": "https://martinscornergoa.com/"
+  },
+  {
+    "id": "mon-petit-frere",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/mon-petit-fr%C3%A8re-bar-cafe-colva"
+  },
+  {
+    "id": "pentagon-majorda",
+    "verdict": "ok",
+    "what": "District listing is live and still shows the same hours, phone, price and coordinates.",
+    "evidence": "https://www.district.in/dining/goa/pentagon-majorda"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "palolem-sea-kayaking",
+    "verdict": "ok",
+    "what": "Pin matches OpenStreetMap's Palolem Beach and the cited lists still load. Kayaks are hired from beach vendors with no page of their own, so hours, price and contact stay empty.",
+    "evidence": "https://www.openstreetmap.org/relation/8111859"
+  },
+  {
+    "id": "butterfly-beach-boat-trip",
+    "verdict": "ok",
+    "what": "Pin matches OpenStreetMap's Butterfly Beach and the cited trip report still loads. Boats are hired from boatmen on the sand, so hours, price and contact stay empty.",
+    "evidence": "https://www.openstreetmap.org/way/409238682"
+  },
+  {
+    "id": "scuba-evolution-india",
+    "verdict": "changed",
+    "what": "Price filled from its own course page (Discover Scuba Diving Rs 9,999 with taxes, band 4); third tip and duration now say the beginner programme takes two days. Its footer says open Monday to Sunday but a course note says Tuesdays off; the record keeps Tuesday closed.",
+    "evidence": "https://www.scubaevolutionindia.com/course-detail/index.php?i=Mw=="
+  },
+  {
+    "id": "surf-wala",
+    "verdict": "changed",
+    "what": "Price note now cites its own lessons page (Rs 3,000 one day, Rs 8,000 three days, Rs 12,000 five) instead of LBB. Hours, phone and booking link re-confirmed; pin stays approximate, the site says only that it is next to Surf Club.",
+    "evidence": "https://surfwala.com/surfing-lessons/"
+  },
+  {
+    "id": "blive-ebike-tours",
+    "verdict": "owner",
+    "what": "BLive's own site is now an electric-fleet company page with no tours, though booking sites still list the Divar ride: keep it, or drop it until a booking can be confirmed?",
+    "evidence": "https://blive.co.in/"
+  },
+  {
+    "id": "octopus-surf-school",
+    "verdict": "ok",
+    "what": "Own site still shows Tuesday to Sunday 8am to 8pm, batches at 8, 10 and 12, Rs 2,000 (Rs 1,500 for members) and the same phone. It names the S2 Beach Shack as its base, which is the pin.",
+    "evidence": "https://octopus-surf.squarespace.com/faq"
+  },
+  {
+    "id": "terra-conscious",
+    "verdict": "changed",
+    "what": "Its website is now only a 'coming soon' holding page. Nothing shows it closed and LBB still lists the phone, so the record stays, with a ring-first tip in place of the monsoon tip. Hours still empty, pin still approximate.",
+    "evidence": "https://terraconscious.com/"
+  },
+  {
+    "id": "vaayu-kula",
+    "verdict": "changed",
+    "what": "Phone now cited to its own about page instead of LBB; price note adds the Rs 500 an hour board hire its site gives. Hours stay empty: the site only names the best surf times.",
+    "evidence": "https://vaayukula.com/about-us/"
+  },
+  {
+    "id": "johns-boat-tours",
+    "verdict": "changed",
+    "what": "Pin moved about 500 m south, from a supermarket landmark to the map on its own contact page (Murrod Vaddo, Candolim); phone re-confirmed. Its trip pages give no price or times, so those stay empty.",
+    "evidence": "https://www.johnboattours.com/contact.php"
+  },
+  {
+    "id": "salim-ali-bird-sanctuary",
+    "verdict": "ok",
+    "what": "Ministry of Tourism page still gives 6am to 6pm and no closure notice turned up. Listing sites disagree on the entry fee (Rs 10 or Rs 20) and none is official, so price and contact stay empty.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/dr-salim-ali-bird-sanctuary"
+  },
+  {
+    "id": "agonda-backwater-kayaking",
+    "verdict": "ok",
+    "what": "No operator page exists; the pin is still the Saleri hamlet on OpenStreetMap, so it stays approximate and the gaps stay.",
+    "evidence": "https://www.openstreetmap.org/node/10230189135"
+  },
+  {
+    "id": "bat-island-pequeno",
+    "verdict": "ok",
+    "what": "OpenStreetMap still has the islet at the pin (spelled Pikene Island there). Trips are sold by many boat operators, so there is no single hours, price or contact to confirm.",
+    "evidence": "https://www.openstreetmap.org/way/19852707"
+  },
+  {
+    "id": "dudhsagar-falls-trek",
+    "verdict": "ok",
+    "what": "Pin matches the falls. No official page for the trek's fee or timings could be reached, so the gaps stay.",
+    "evidence": "https://www.openstreetmap.org/node/1241285499"
+  },
+  {
+    "id": "goa-diving-bogmalo",
+    "verdict": "changed",
+    "what": "Price filled from its own offer page (first dive Rs 6,000, two fun dives Rs 7,000, before GST; band 4); phone and WhatsApp re-confirmed. Its address, beside Bogmalo Panchayat, is not on OpenStreetMap, so the pin stays approximate and hours stay empty.",
+    "evidence": "https://www.goadiving.com/our-offer"
+  },
+  {
+    "id": "mumu-surf-school",
+    "verdict": "changed",
+    "what": "Pin moved about 850 m south to the Saxony guest house, the base LBB's listing names, in place of the middle of the beach road. LBB still shows the phone and Rs 1,800; hours stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/2630197177"
+  },
+  {
+    "id": "swell-cats-surf-club",
+    "verdict": "ok",
+    "what": "LBB still lists it with the same phone and Rs 2,500. No site of its own was found, so hours stay empty and the pin stays at Ashwem village.",
+    "evidence": "https://lbb.in/goa/surfing-classes-in-goa"
+  },
+  {
+    "id": "beatroute-explorers-mangrove-kayaking",
+    "verdict": "changed",
+    "what": "Its own booking page puts the paddle on the Nerul-Candolim road, so the pin and area moved from Siolim, about 15 km away, to Nerul (still approximate); why and tips reworded. Time Out says Siolim and Chapora. Price and phone re-confirmed.",
+    "evidence": "https://www.beatroutexplorers.fun/service-page/mangrove-kayaking"
+  },
+  {
+    "id": "cola-beach-lagoon-kayaking",
+    "verdict": "ok",
+    "what": "Pin matches OpenStreetMap's Cola Beach. Kayaks are run by vendors at the lagoon with no page, so hours, price and contact stay empty.",
+    "evidence": "https://www.openstreetmap.org/way/256543711"
+  },
+  {
+    "id": "goa-surf-school-arambol",
+    "verdict": "ok",
+    "what": "LBB still lists it with the same phone and Rs 4,000. No site of its own was found, so hours stay empty and the pin stays at Arambol village.",
+    "evidence": "https://lbb.in/goa/surfing-classes-in-goa"
+  },
+  {
+    "id": "socorro-plateau-trail",
+    "verdict": "changed",
+    "what": "Pin moved about 4 km to the meeting point mapped on its own tour page, so the area is now porvorim. Price now cited to that page (from Rs 1,800), duration cut to its 2 hours plus the drive, and a tip added on the 8am start.",
+    "evidence": "https://makeithappen.co.in/tour/socorro-plateau-trail/"
+  },
+  {
+    "id": "old-goa",
+    "verdict": "changed",
+    "what": "First tip now carries the church hours the Ministry of Tourism lists (Bom Jesus 9am to 6:30pm, from 10:30am on Sundays; Se Cathedral 7:30am to 6pm). Pin re-checked; an area has no single hours, fee or phone, so those stay empty.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/basilica-of-bom-jesus"
+  },
+  {
+    "id": "divar-island",
+    "verdict": "changed",
+    "what": "Price filled from the River Navigation Department's ferry page (walkers and two-wheelers free, cars Rs 7 to Rs 10) and the first tip now gives ferry hours. A search result cited a 17 April 2026 notice shutting the St Pedro (Ribandar) ferry for ramp repairs; the notice would not load, so it is not in the record.",
+    "evidence": "https://rnd.goa.gov.in/ferry-routes/"
+  },
+  {
+    "id": "dudhsagar-jeep-safari",
+    "verdict": "changed",
+    "what": "Operators' portal re-read: Rs 600 and Rs 4,200 stand, plus Rs 259 at the forest gate and a photo ID; it now says online booking will be compulsory but is still not switched on. Price note, first tip and booking note updated; counter pin still approximate.",
+    "evidence": "https://stag.dudhsagarjeeps.com/"
+  },
+  {
+    "id": "chorao-island",
+    "verdict": "changed",
+    "what": "Price filled from the River Navigation Department's ferry page (Ribandar ferry free on foot or two-wheeler, Rs 10 a car) and the first tip now gives its hours, 6am to 2am.",
+    "evidence": "https://rnd.goa.gov.in/ferry-routes/"
+  },
+  {
+    "id": "bhagwan-mahavir-sanctuary-walks",
+    "verdict": "ok",
+    "what": "OpenStreetMap still gives 8:30am to 4pm at the pin. No official fee or phone page could be reached, so those stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/4548108303"
+  },
+  {
+    "id": "cotigao-wildlife-sanctuary",
+    "verdict": "ok",
+    "what": "Listing still shows 7am to 5:30pm and the same phone, and the Ministry of Tourism page agrees on hours. No official entry fee found, so price stays empty.",
+    "evidence": "https://wanderlog.com/place/details/294392"
+  },
+  {
+    "id": "sahakari-spice-farm",
+    "verdict": "ok",
+    "what": "Own site still shows the phone and the listing still shows 9am to 4:30pm daily. Neither gives the entry price, so it stays empty.",
+    "evidence": "https://sahakarispicefarm.com/"
+  },
+  {
+    "id": "dandeli",
+    "verdict": "changed",
+    "what": "The why said 88 km past the Goa border; road routing gives about 75 km from Mollem, roughly 60 from the border, so the figure is corrected.",
+    "evidence": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=15.375%2C74.227%3B15.249%2C74.6236"
+  },
+  {
+    "id": "dudhsagar-train-view",
+    "verdict": "owner",
+    "what": "Same falls and same pin as dudhsagar-falls-trek: keep the train view as its own entry, or fold it into the trek or jeep record as a tip?",
+    "evidence": null
+  },
+  {
+    "id": "netravali-sanctuary-trails",
+    "verdict": "changed",
+    "what": "Contact filled with the forest corporation's Netravali booking line and booking page; its Rs 100 entry fee re-confirmed. Hours stay empty: the page gives waterfall trail times, not gate hours.",
+    "evidence": "https://goafdc.goa.gov.in/?p=11476"
+  },
+  {
+    "id": "savari-waterfall-netravali",
+    "verdict": "ok",
+    "what": "Forest corporation page still shows walkers 8am to 4pm, jeeps 7am to 4:30pm, Rs 570 all in and the same phone.",
+    "evidence": "https://goafdc.goa.gov.in/?p=11476"
+  },
+  {
+    "id": "tanshikar-spice-farm",
+    "verdict": "ok",
+    "what": "Own packages page still shows Rs 600 and Rs 1,550 and the same phone. It publishes no opening hours, so they stay empty.",
+    "evidence": "https://tanshikarspicefarm.com/packages/"
+  },
+  {
+    "id": "bamanbudo-waterfall",
+    "verdict": "ok",
+    "what": "OpenStreetMap still has the waterfall at the pin. No page gives hours, a fee or a contact.",
+    "evidence": "https://www.openstreetmap.org/node/4290216992"
+  },
+  {
+    "id": "chorla-ghat-treks",
+    "verdict": "ok",
+    "what": "Pin is a viewpoint on the ghat road on OpenStreetMap. A road and forest area has no hours, fee or phone to confirm.",
+    "evidence": "https://www.openstreetmap.org/node/7004095385"
+  },
+  {
+    "id": "gokarna",
+    "verdict": "ok",
+    "what": "Pin matches the town. Road routing gives about 85 km from Palolem, which fits the record's 69 km from the Polem border.",
+    "evidence": "https://www.openstreetmap.org/node/245628061"
+  },
+  {
+    "id": "amboli",
+    "verdict": "ok",
+    "what": "Pin matches the town. Road routing gives about 65 km from Arambol, close to the record's 60 km.",
+    "evidence": "https://www.openstreetmap.org/node/245633887"
+  },
+  {
+    "id": "fort-aguada",
+    "verdict": "owner",
+    "what": "OpenStreetMap says the fort shuts at 5:30pm (the record's hours) and the Ministry of Tourism page says 5pm: which closing time should the record carry?",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/fort-aguada"
+  },
+  {
+    "id": "mainapi-waterfall-trek",
+    "verdict": "ok",
+    "what": "Forest corporation page still shows walkers 8am to 2pm, jeeps 7am to 4:30pm, Rs 570 all in and the same phone.",
+    "evidence": "https://goafdc.goa.gov.in/?p=11476"
+  },
+  {
+    "id": "netravali-bubbling-lake",
+    "verdict": "ok",
+    "what": "OpenStreetMap still has the pond at the pin under its Konkani name. No page gives hours, a fee or a contact.",
+    "evidence": "https://www.openstreetmap.org/way/388669361"
+  },
+  {
+    "id": "salaulim-dam",
+    "verdict": "ok",
+    "what": "Pin matches the dam. The forest corporation's garden page gives no hours or fee, and The Goan's June 2024 report of Rs 60 an adult is too old to fill the price.",
+    "evidence": "https://goafdc.goa.gov.in/glimpses-of-botanical-garden/"
+  }
+]

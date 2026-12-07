@@ -1,0 +1,1096 @@
+[
+  {
+    "id": "scuba-evolution-india",
+    "name": "Scuba Evolution India",
+    "category": "adventure",
+    "tags": [
+      "scuba",
+      "island"
+    ],
+    "area": "baga",
+    "lat": 15.56134,
+    "lng": 73.75372,
+    "tier": 2,
+    "why": "PADI dive centre diving the reefs around Grande Island, picked out by divers as a safety-first operator rather than a combo boat.",
+    "tips": [
+      "Book a dive-only trip rather than a beach water-sports package; travellers say that is where safety slips.",
+      "The centre is off on Tuesdays, and dive teams head out at 7am.",
+      "The beginner programme takes two days: a pool session from 2pm the day before, then the boat from 7:30am to about 3pm."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 450,
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
+    "price": 4,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Scuba%20Evolution%20India%2C%20Hotel%20Lua%20Nova%2C%20Baga%2C%20Goa",
+      "phone": "+917261942119",
+      "whatsapp": "917261942002",
+      "website": "https://www.scubaevolutionindia.com",
+      "instagram": "https://www.instagram.com/scubaevolutionindia/"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
+          "note": "One of four dive-only operators recommended for safety; pricier than combo deals."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1d5pzkq/do_not_book_for_scuba_diving/",
+          "note": "Diver who logged 10+ dives here rates gear and briefings as on par with abroad."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o4gj1r/water_sports/",
+          "note": "Pointed out as PADI-certified and a good first dive for novices."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+          "note": "Listed among the certified centres for Grande Island dives."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2656687939",
+        "hours": "https://www.scubaevolutionindia.com",
+        "contact": "https://www.scubaevolutionindia.com",
+        "price": "https://www.scubaevolutionindia.com/course-detail/index.php?i=Mw=="
+      },
+      "unconfirmed": []
+    },
+    "priceNote": "Discover Scuba Diving, a pool session and one Grande Island dive, is Rs 9,999 a person on its site, taxes included."
+  },
+  {
+    "id": "surf-wala",
+    "name": "Surf Wala",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "solo",
+      "family"
+    ],
+    "area": "arambol",
+    "lat": 15.67652,
+    "lng": 73.70702,
+    "tier": 2,
+    "why": "One of Goa's original surf schools, teaching small groups on Arambol's morning waves from September to May.",
+    "tips": [
+      "Lessons run in two morning batches, so plan the afternoon for something else.",
+      "A 3- or 5-day course is the way to actually stand up; non-swimmers can ask for a private lesson.",
+      "Kids' lessons are offered too."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "One-day course, a 90-minute lesson, Rs 3,000; three days Rs 8,000 and five days Rs 12,000, per its site.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Surf%20Wala%2C%20Arambol%2C%20Goa",
+      "phone": "+919146118015",
+      "booking": "https://www.surfwala.com/book/",
+      "website": "https://www.surfwala.com",
+      "instagram": "https://www.instagram.com/surfwala/"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet names it among Goa's best-known surf schools, mornings outside the monsoon."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Solotravelindia/comments/1q94j59/which_beach_for_surfing_in_goa/",
+          "note": "Strongly recommended by a commenter for learning the basics."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB roundup: small groups, private lessons for non-swimmers, multi-day courses."
+        },
+        {
+          "source": "web",
+          "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
+          "note": "Surf Atlas recommends it as one of the area's original, well-rated schools."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/3214384661",
+        "hours": "https://www.surfwala.com/book/",
+        "contact": "https://www.surfwala.com",
+        "price": "https://surfwala.com/surfing-lessons/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "terra-conscious",
+    "name": "Terra Conscious",
+    "category": "adventure",
+    "tags": [
+      "dolphin",
+      "boat",
+      "wildlife",
+      "family"
+    ],
+    "area": "vagator",
+    "lat": 15.60597,
+    "lng": 73.73938,
+    "tier": 2,
+    "why": "Ethical dolphin trips in Chapora Bay: trained boatmen cut engines near the pods and never chase, unlike the cheap beach boats.",
+    "tips": [
+      "Expect a short briefing before boarding; the trip takes most of a morning.",
+      "Ring before you plan around it: its own website showed only a holding page in December 2026.",
+      "The same team also runs mangrove kayaking and a forest cycling trail ending in breakfast."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Listed from Rs 2,000 to Rs 3,000 on a responsible-tourism operator listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Terra%20Conscious%2C%20Chapora%2C%20Goa",
+      "phone": "+918308600699"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/best-beaches-in-goa",
+          "note": "Lonely Planet names it as the responsible pick for dolphin boat rides in North Goa."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/amp/story/destinations/india/go-goa-go-green",
+          "note": "Writer's trip in Chapora Bay: boats kept their distance, eight or nine humpbacks seen."
+        },
+        {
+          "source": "web",
+          "url": "https://thebetterindia.com/150908/eco-ethical-water-sports-goa-dolphin-boat",
+          "note": "Explains the rules: engines off near pods, no chasing, no music, no swimming with dolphins."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/now-can-watch-beautiful-dolphins-without-harming-goa/",
+          "note": "Morning trip of about four hours on a small boat; closed in the monsoon."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/202763387",
+        "price": "https://www.responsibletourismindia.com/operators/terra-conscious/411",
+        "contact": "https://lbb.in/goa/now-can-watch-beautiful-dolphins-without-harming-goa/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "vaayu-kula",
+    "name": "Vaayu Kula",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "beachfront",
+      "new-year"
+    ],
+    "area": "mandrem",
+    "lat": 15.66399,
+    "lng": 73.71299,
+    "tier": 2,
+    "why": "Mandrem beach resort whose in-house school has ISA-certified instructors for surf and paddleboard sessions on gentle waves.",
+    "tips": [
+      "Surf in the morning, roughly 9 to noon; afternoon winds from January suit kitesurfing instead.",
+      "Book at reception or ahead; boards rent by the hour if you already surf.",
+      "Its Prana beach club throws a New Year's Eve party that North Goa's clubbers rate."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Surf sessions from Rs 2,500, or board hire at Rs 500 an hour, per its site.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vaayu%20Kula%2C%20Mandrem%2C%20Goa",
+      "phone": "+919850050403",
+      "website": "https://vaayukula.com",
+      "instagram": "https://www.instagram.com/vaayukula"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet lists it among Goa's popular surf schools."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wrn2k7/where_do_single_3040s_actually_hang_out_in_north/pch8bhx/",
+          "note": "Named on a list of bars where single thirty-somethings actually go."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: ISA-certified instructors, plus stand-up paddle and kitesurf."
+        },
+        {
+          "source": "web",
+          "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
+          "note": "Surf Atlas: hotel school with lessons and board hire on learner-friendly waves."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripadvisor.in/Attraction_Review-g1010240-d5888183-Reviews-or10-Vaayu-Mandrem_North_Goa_District_Goa.html",
+          "note": "Well rated for surf, SUP, kayak and kite lessons with certified instructors."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11349418335",
+        "price": "https://vaayukula.com/surf-school/",
+        "contact": "https://vaayukula.com/about-us/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "johns-boat-tours",
+    "name": "John's Boat Tours",
+    "category": "adventure",
+    "tags": [
+      "boat",
+      "dolphin",
+      "wildlife"
+    ],
+    "area": "candolim",
+    "lat": 15.51355,
+    "lng": 73.76665,
+    "tier": 2,
+    "why": "Candolim boat outfit whose backwater trip runs up the Mandovi to see mugger crocodiles basking along the Cumbarjua canal.",
+    "tips": [
+      "The crocodile trip takes 4-5 hours with birding and snacks; prices are given only on enquiry, so ring ahead.",
+      "Its dolphin trip runs on a no-dolphin, no-pay promise.",
+      "Boarding can be disorganised and starts late, so leave slack in the day."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 270,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=John%27s%20Boat%20Tours%2C%20Candolim%2C%20Goa",
+      "phone": "+917030554400",
+      "website": "https://www.johnboattours.com"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet's tip for seeing muggers: its backwater tour with birding and snacks."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/llbgoa-dolphin-sighting-e6a599/",
+          "note": "Dolphin trip: friendly crew, beer and food, good life jackets, but a late, messy start."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/things-to-do/crocodile-spotting-in-goa",
+          "note": "Route past Chorao and Divar into the canal where dozens of crocodiles live."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.johnboattours.com/contact.php",
+        "contact": "https://www.johnboattours.com/contact.php"
+      },
+      "unconfirmed": [
+        "hours",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "goa-diving-bogmalo",
+    "name": "Goa Diving Centre",
+    "category": "adventure",
+    "tags": [
+      "scuba",
+      "island"
+    ],
+    "area": "bogmalo",
+    "lat": 15.36937,
+    "lng": 73.83412,
+    "tier": 2,
+    "why": "PADI dive school on Bogmalo beach running first dives to nearby islands; travellers rank it with the safety-minded operators.",
+    "tips": [
+      "Pick a dive-only school like this over a water-sports combo boat.",
+      "Certified divers can ask about overnight trips south to Netrani island.",
+      "Booking is by phone or WhatsApp; there is no online booking."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 4,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20Diving%20Centre%2C%20Bogmalo%2C%20Goa",
+      "phone": "+918390862942",
+      "whatsapp": "918390862942",
+      "website": "https://www.goadiving.com",
+      "instagram": "https://www.instagram.com/goadiving"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
+          "note": "One of four scuba-only operators named for their safety focus."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+          "note": "Holidify: PADI courses, beginner island dives and overnight Netrani trips."
+        },
+        {
+          "source": "web",
+          "url": "https://www.tripadvisor.co.uk/Attraction_Review-g1204880-d3846940-Reviews-Goa_diving-Vasco_da_Gama_South_Goa_District_Goa.html",
+          "note": "Well rated; a first-timer in 2025 loved the intro dive from the beach."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/44130848",
+        "contact": "https://www.goadiving.com",
+        "price": "https://www.goadiving.com/our-offer"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    },
+    "priceNote": "Discover Scuba Diving Rs 6,000 and a two-dive fun trip Rs 7,000 a person before GST, per its site."
+  },
+  {
+    "id": "mumu-surf-school",
+    "name": "Mumu Surf School",
+    "category": "adventure",
+    "tags": [
+      "surf",
+      "solo"
+    ],
+    "area": "agonda",
+    "lat": 15.03413,
+    "lng": 73.9908,
+    "tier": 2,
+    "why": "One of the few surf schools in South Goa, on Agonda beach, with board, rash guard and instructor included in the lesson.",
+    "tips": [
+      "Five- and ten-day packages bring the per-lesson price down.",
+      "Lessons are in the morning and stop for the monsoon."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 90,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Beginner lessons from Rs 1,800, per LBB's listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mumu%20Surf%20School%2C%20Saxony%20Cottages%2C%20Agonda%2C%20Goa",
+      "phone": "+919789844191"
+    },
+    "signal": {
+      "score": 5,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+          "note": "Lonely Planet's South Goa pick among popular surf schools."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/surfing-classes-in-goa",
+          "note": "LBB: lesson includes board, rash guard and instructor; discounted packages."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2630197177",
+        "price": "https://lbb.in/goa/surfing-classes-in-goa",
+        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "beatroute-explorers-mangrove-kayaking",
+    "name": "Mangrove Kayaking with Beatroute Explorers",
+    "category": "adventure",
+    "tags": [
+      "kayak",
+      "nature",
+      "wildlife"
+    ],
+    "area": "nerul",
+    "lat": 15.50934,
+    "lng": 73.78467,
+    "tier": 2,
+    "why": "Naturalist-led kayak trip through mangrove channels in North Goa's backwaters, starting from the Nerul-Candolim road.",
+    "tips": [
+      "Take the evening session if you can; it is the one Time Out singles out.",
+      "Book ahead and ask for the exact meeting point: its booking page says only Nerul-Candolim road.",
+      "The same team runs khazan land walks, tide-pool walks and night walks on the plateaus."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 3,
+    "priceNote": "Mangrove kayaking from Rs 1,912 on its booking page.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Beatroute%20Explorers%20mangrove%20kayaking%2C%20Nerul%2C%20Goa",
+      "phone": "+917666597702",
+      "whatsapp": "917666597702",
+      "booking": "https://www.beatroutexplorers.fun/book-online",
+      "website": "https://www.beatroutexplorers.fun"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+          "note": "Time Out pick: guided mangrove paddle in Siolim and Chapora, evening slot recommended."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1687185073",
+        "price": "https://www.beatroutexplorers.fun/service-page/mangrove-kayaking",
+        "contact": "https://www.beatroutexplorers.fun"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "socorro-plateau-trail",
+    "name": "Socorro Plateau Trail with Make It Happen",
+    "category": "adventure",
+    "tags": [
+      "nature",
+      "trek",
+      "wildlife"
+    ],
+    "area": "porvorim",
+    "lat": 15.54275,
+    "lng": 73.82167,
+    "tier": 2,
+    "why": "Naturalist-led walk over a laterite plateau north of Panjim to spot birds, wild orchids and insect-eating plants.",
+    "tips": [
+      "Walks set out at 8am from a meeting point a 10-minute drive from the trail, so bring your own transport.",
+      "Bring binoculars, and wear long trousers and sturdy shoes.",
+      "Walks run only on set dates, so reserve early."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": 3,
+    "priceNote": "From Rs 1,800 a person, per its tour page.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=15.54275%2C73.82167",
+      "phone": "+919764972646",
+      "whatsapp": "919764972646",
+      "booking": "https://makeithappen.co.in/tours/",
+      "website": "https://www.makeithappen.co.in",
+      "instagram": "https://www.instagram.com/makeithappen.co.in/"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+          "note": "Time Out pick: guided plateau walk for birds, orchids and carnivorous plants."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
+        "price": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
+        "contact": "https://www.makeithappen.co.in"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "old-goa",
+    "name": "Old Goa",
+    "category": "daytrip",
+    "tags": [
+      "heritage",
+      "church",
+      "tourist-classic",
+      "family"
+    ],
+    "area": "old-goa",
+    "lat": 15.50233,
+    "lng": 73.91174,
+    "tier": 1,
+    "why": "The old Portuguese capital: Bom Jesus with St Francis Xavier's relics and Se Cathedral, UNESCO-listed and a road apart.",
+    "tips": [
+      "Go in the morning and dress modestly for the churches: Bom Jesus opens 9am to 6:30pm (from 10:30am on Sundays), Se Cathedral 7:30am to 6pm.",
+      "Cover Bom Jesus, Se Cathedral, St Francis of Assisi and the St Augustine tower; the archaeological museum is in the same complex.",
+      "Pair it with Divar: the Old Goa ferry crosses to the island, so you can go in via Ribandar and come out here."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Old%20Goa%2C%20Goa"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: visit in the morning, dress modestly, and consider a local guided heritage walk."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1utzqdb/",
+          "note": "A reply to a photo post lists the essentials: Bom Jesus and the saint's relics, St Francis of Assisi, Se Cathedral, St Augustine tower."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ngucjc/",
+          "note": "Used as the exit of a Divar loop, ferry in at Ribandar and out at Old Goa, so both fit one outing."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wqoppz/",
+          "note": "A couple's full-day taxi tour from Candolim took in Old Goa, Harvalem falls and Aguada for about Rs 6,000."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Tops Outlook Traveller's day-trip list for Bom Jesus, the cathedral opposite, its chapels and the museum."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/245632163"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "divar-island",
+    "name": "Divar Island",
+    "category": "daytrip",
+    "tags": [
+      "island",
+      "heritage",
+      "church",
+      "quiet",
+      "hidden-gem"
+    ],
+    "area": "divar",
+    "lat": 15.52509,
+    "lng": 73.90782,
+    "tier": 1,
+    "why": "A ferry hop from Panjim to paddy fields, Portuguese-era houses and a hilltop church, with village life still unhurried.",
+    "tips": [
+      "Cross on the Ribandar (St Pedro) ferry and leave by the Old Goa one to loop the island; both run from about 6am until after midnight and need no booking.",
+      "Bring a scooter or bicycle: the island is too spread out to walk and public transport is thin.",
+      "It is a lived-in village rather than an attraction, so keep the noise down and respect residents' privacy."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Divar%20Island%2C%20Goa"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ngucjc/",
+          "note": "Monsoon visitor's route: car ferry from Ribandar, out by the Old Goa ferry; 1.5 to 2 hours covers the lanes and hilltop church."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1useao6/",
+          "note": "Popular post from someone who stayed on Divar and island-hopped by bicycle and ferry."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/",
+          "note": "Local advice: hire a scooter in Panjim, see Chorao first, then cross to Divar and ride round."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rzll7c/",
+          "note": "Is it hype? Sincere replies call it a quiet day of history and small bars for explorers; one found little to do."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uf1wee/",
+          "note": "Locals mention a Kadamba bus loop from the Old Goa ferry point and long car queues at the ferries."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/17864734",
+        "price": "https://rnd.goa.gov.in/ferry-routes/"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free to visit. The ferries carry walkers and two-wheelers free; a car pays Rs 7 to Rs 10 a crossing, per the River Navigation Department."
+  },
+  {
+    "id": "dudhsagar-jeep-safari",
+    "name": "Dudhsagar Falls jeep safari",
+    "category": "daytrip",
+    "tags": [
+      "waterfall",
+      "nature",
+      "tourist-classic",
+      "crowded",
+      "family"
+    ],
+    "area": "mollem",
+    "lat": 15.33714,
+    "lng": 74.24275,
+    "tier": 2,
+    "why": "Shared jeeps run from Collem through the forest to the foot of the 300 m Dudhsagar falls, with about 90 minutes at the pool.",
+    "tips": [
+      "Be at the Collem counter early with an original photo ID: queues build fast in season and the last booking is taken at 2:30pm.",
+      "Jeeps run roughly October to May; the route shuts in the monsoon and the falls thin out by April, so check status a day ahead.",
+      "Several websites claim to be the official booking site amid an operators' dispute, so confirm before paying anyone online."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 240,
+    "hours": null,
+    "price": 2,
+    "priceNote": "Shared seat Rs 600 a person or Rs 4,200 for a seven-seat jeep, plus Rs 259 at the forest gate and life-jacket hire.",
+    "bookAhead": true,
+    "bookAheadNote": "Slots fill in peak season. The operators' portal says online booking will become compulsory, but on 7 December 2026 it was still not switched on: check the portal, and otherwise be at the counter early.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa",
+      "phone": "+918806727889",
+      "whatsapp": "918806727889"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+          "note": "Nat Geo Traveller pick: access rules change by season and only authorised 4WDs go in; start early."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1jcqegj/",
+          "note": "Local operator: October to May the jeeps leave Kulem and the round trip is about three hours."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xkxbft/",
+          "note": "November 2026 advice: nothing to do online, just reach Kulem early because slots go quickly."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xi55iv/",
+          "note": "A reply quotes about Rs 4,200 for a seven-seat jeep plus a per-head entry fee, paid at the pickup point."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1qdhsp7/",
+          "note": "January advice: join the ticket queue around 6am to be done by early afternoon."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1707049631",
+        "price": "https://stag.dudhsagarjeeps.com/",
+        "contact": "https://stag.dudhsagarjeeps.com/"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  },
+  {
+    "id": "chorao-island",
+    "name": "Chorao Island",
+    "category": "daytrip",
+    "tags": [
+      "island",
+      "nature",
+      "wildlife",
+      "heritage",
+      "quiet"
+    ],
+    "area": "chorao",
+    "lat": 15.54731,
+    "lng": 73.87778,
+    "tier": 2,
+    "why": "A Mandovi island a short ferry ride from Ribandar, with the Salim Ali bird sanctuary's mangroves, old churches and quiet lanes.",
+    "tips": [
+      "Take the Ribandar ferry, which carries vehicles and runs from about 6am to 2am; you will want a scooter or car on the island.",
+      "For birds, take the hour-long boat or canoe trip into the mangroves of the Salim Ali sanctuary, arranged at the forest counter.",
+      "Combine it with Divar: ride back to Ribandar and take the separate Divar ferry."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Chorao%20Island%2C%20Goa"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/",
+          "note": "Local plan: Ribandar ferry over, the bird sanctuary and lanes, then back to Ribandar for the Divar ferry."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/explore/inspiration/chorao-island-in-is-where-you-can-experience-goas-susegaad-life",
+          "note": "Outlook Traveller: no bridge, ferries from early morning, an old church, a temple, taverns and a birding boat ride."
+        },
+        {
+          "source": "web",
+          "url": "https://itsgoa.com/chorao-island-goa-guide",
+          "note": "Local guide: vehicle ferry from Ribandar, 16th-century churches, a village drive and canoe trips in the mangroves."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/7-best-day-trips-from-goa-for-an-unforgettable-escape",
+          "note": "Outlook Traveller pairs it with Divar as a rural break on the Mandovi."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1979829714362704031",
+          "note": "October 2025 post on a new roll-on roll-off ferry between Ribandar and Chorao."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4270043361",
+        "price": "https://rnd.goa.gov.in/ferry-routes/"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free to visit. The Ribandar ferry carries walkers and two-wheelers free and charges a car Rs 10, per the River Navigation Department."
+  },
+  {
+    "id": "dandeli",
+    "name": "Dandeli",
+    "category": "daytrip",
+    "tags": [
+      "nature",
+      "kayak"
+    ],
+    "area": "mollem",
+    "lat": 15.24903,
+    "lng": 74.6236,
+    "outsideGoa": true,
+    "tier": 2,
+    "why": "A Karnataka forest town on the Kali river, roughly 75 km by road beyond Mollem, known for white-water rafting and kayaking.",
+    "tips": [
+      "Commenters suggest it as a weekend trip rather than a single day, given the drive."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 600,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dandeli%2C%20Karnataka"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1rvvqyz/",
+          "note": "Two commenters name it as a weekend escape from Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usa9h8/",
+          "note": "One commenter rates Goa's own monsoon rafting above Dandeli's."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/ampstories/destinations/india/places-to-visit-near-goa",
+          "note": "Outlook Traveller's places-near-Goa list: river and forest adventure town with rafting and kayaking."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/612546262"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "netravali-sanctuary-trails",
+    "name": "Netravali Wildlife Sanctuary",
+    "category": "daytrip",
+    "tags": [
+      "wildlife",
+      "nature",
+      "trek",
+      "hidden-gem"
+    ],
+    "area": "chandor",
+    "lat": 15.13369,
+    "lng": 74.25113,
+    "tier": 2,
+    "why": "A big Western Ghats sanctuary in Sanguem with forest trails, the Savari and Mainapi falls and winter birdlife, far from the coast.",
+    "tips": [
+      "Come with your own transport: no buses reach the gates.",
+      "Winter is the season for birds; expect leeches on muddy trails after rain.",
+      "Combine it with Cotigao or Bamanbudo waterfall from a South Goa base."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 300,
+    "hours": null,
+    "price": 1,
+    "priceNote": "Forest entry fee Rs 100, as itemised in the forest corporation's safari price.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Wildlife%20Sanctuary%2C%20Sanguem%2C%20Goa",
+      "phone": "+918326689067",
+      "booking": "https://goafdc.goa.gov.in/?p=11476"
+    },
+    "signal": {
+      "score": 6,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uo583u/",
+          "note": "Named with Bamanbudo and Cotigao as the inland side of a South Goa stay."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1guyldf/",
+          "note": "A 2026 commenter rates the sanctuary trails for forest and wildlife on a trekking day."
+        },
+        {
+          "source": "web",
+          "url": "https://roundglasssustain.com/travel/netravali-wildlife-sanctuary-guide",
+          "note": "Roundglass guide: entry at the Matoni or Dhargini gate, no public transport, winter for birds, leeches after rain."
+        },
+        {
+          "source": "web",
+          "url": "https://www.outlooktraveller.com/destinations/india/your-perfect-3-day-south-goa-itinerary",
+          "note": "Outlook Traveller's South Goa itinerary lists it with Cotigao for trails and wildlife."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1913453462333112622",
+          "note": "An April visitor hiked in and swam in a waterfall pool here."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/relation/19619039",
+        "price": "https://goafdc.goa.gov.in/?p=11476",
+        "contact": "https://goafdc.goa.gov.in/?p=11476"
+      },
+      "unconfirmed": [
+        "hours"
+      ]
+    }
+  }
+]

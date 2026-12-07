@@ -74,7 +74,9 @@
     "priceNote": "Time Out puts it at about Rs 2,000 for two before drinks.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Elephant%20%26%20Co.%2C%20Anjuna%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Elephant%20%26%20Co.%2C%20Anjuna%2C%20Goa",
+      "phone": "+917666361130",
+      "booking": "https://www.district.in/dining/goa/elephant-co-1-anjuna/book"
     },
     "signal": {
       "score": 11,
@@ -107,15 +109,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/elephant-and-co-anjuna-beach-anjuna-683088",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
-        "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
+        "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+        "contact": "https://www.district.in/dining/goa/elephant-co-1-anjuna"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -138,7 +139,7 @@
     "tips": [
       "Start with the cocktails, then move to the sound room once the DJ gets going.",
       "The door favours mixed groups; big all-male groups are often turned away.",
-      "A common plan is drinks at Hideaway first, then JUNA for the later hours."
+      "Closed on Tuesdays. Listings disagree on the close, from 1am to 3.30am, so check the night before a late arrival."
     ],
     "slots": [
       "dinner",
@@ -146,7 +147,7 @@
     ],
     "durationMin": 180,
     "hours": null,
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=JUNA%2C%20Anjuna%2C%20Goa",
@@ -184,16 +185,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/9740568/juna",
-        "contact": "https://wanderlog.com/place/details/9740568/juna"
+        "contact": "https://wanderlog.com/place/details/9740568/juna",
+        "price": "https://www.district.in/dining/goa/juna-anjuna"
       },
       "unconfirmed": [
-        "hours",
-        "price"
+        "hours"
       ]
-    }
+    },
+    "priceNote": "District lists about Rs 1,200 for two."
   },
   {
     "id": "titos-baga",
@@ -206,7 +208,8 @@
       "late-night",
       "crowded",
       "tourist-classic",
-      "groups"
+      "groups",
+      "new-year"
     ],
     "area": "baga",
     "lat": 15.55633,
@@ -216,7 +219,7 @@
     "tips": [
       "Saturday is the big night, and weekend queues get long.",
       "Expect Bollywood and chart music rather than underground electronic sets.",
-      "Cafe Mambo next door belongs to the same group, so the two pair easily."
+      "New Year's Eve is ticketed, 6pm to 3am; buy ahead on its events site. Cafe Mambo next door sells separate tickets."
     ],
     "slots": [
       "late"
@@ -268,12 +271,14 @@
     },
     "price": 3,
     "priceNote": "LBB lists cover of about Rs 2,500 for a man alone and Rs 2,100 for a couple.",
-    "bookAhead": false,
+    "bookAhead": true,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Club%20Tito%27s%2C%20Baga%2C%20Goa",
-      "phone": "+919923586659",
-      "website": "https://www.titos.in/",
-      "instagram": "https://www.instagram.com/clubtitosgoaofficial/"
+      "phone": "+919657570428",
+      "website": "https://titosgoa.com/",
+      "instagram": "https://www.instagram.com/clubtitosgoaofficial/",
+      "whatsapp": "919657570428",
+      "booking": "https://www.titos.in/events"
     },
     "signal": {
       "score": 10,
@@ -306,15 +311,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4692590591",
-        "hours": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "contact": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "price": "https://lbb.in/goa/best-night-clubs-in-goa/"
+        "hours": "https://titosgoa.com/",
+        "contact": "https://titosgoa.com/",
+        "price": "https://lbb.in/goa/best-night-clubs-in-goa/",
+        "dates": "https://www.titos.in/goa-new-year-parties"
       },
       "unconfirmed": []
-    }
+    },
+    "bookAheadNote": "Its own site says weekends sell out and sells New Year's Eve by ticket; book through its events page."
   },
   {
     "id": "unvrs",
@@ -329,9 +336,9 @@
       "groups",
       "new-year"
     ],
-    "area": "anjuna",
-    "lat": 15.58414,
-    "lng": 73.73903,
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
     "tier": 1,
     "why": "Large Bollywood and Punjabi club between Anjuna and Vagator, open nightly from 10pm to 5am with guest Indian DJs.",
     "tips": [
@@ -387,7 +394,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 4,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=UNVRS%2C%20Anjuna%2C%20Goa",
@@ -427,16 +434,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/10744007246",
+        "location": "https://www.district.in/dining/goa/unvrs-vagator",
         "hours": "https://unvrsgoa.com/",
-        "contact": "https://unvrsgoa.com/"
+        "contact": "https://unvrsgoa.com/",
+        "price": "https://www.district.in/dining/goa/unvrs-vagator"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 6,400 for two."
   },
   {
     "id": "dynamo",
@@ -451,8 +458,8 @@
       "groups"
     ],
     "area": "vagator",
-    "lat": 15.59113,
-    "lng": 73.73421,
+    "lat": 15.5911739,
+    "lng": 73.7341972,
     "tier": 2,
     "why": "Hilltop lounge in Vagator that turns into a big open-air techno and EDM party after dark, with touring techno acts on its calendar.",
     "tips": [
@@ -513,7 +520,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Dynamo%2C%20Vagator%2C%20Goa",
-      "instagram": "https://www.instagram.com/dynamo.goa/"
+      "instagram": "https://www.instagram.com/dynamo.goa/",
+      "phone": "+917777851212"
     },
     "signal": {
       "score": 9,
@@ -546,13 +554,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://exa.ai/library/place/yb8hxxq346c",
-        "hours": "https://lbb.in/goa/best-night-clubs-in-goa/"
+        "location": "https://www.district.in/dining/goa/dynamo-vagator",
+        "hours": "https://lbb.in/goa/best-night-clubs-in-goa/",
+        "contact": "https://www.district.in/dining/goa/dynamo-vagator"
       },
       "unconfirmed": [
-        "contact",
         "price"
       ]
     }
@@ -569,7 +577,8 @@
       "crowded",
       "rooftop",
       "splurge",
-      "groups"
+      "groups",
+      "new-year"
     ],
     "area": "baga",
     "lat": 15.56507,
@@ -579,20 +588,64 @@
     "tips": [
       "Buy entry online; the door costs more, and stag groups can be refused on busy weekends.",
       "Women pay far less than men or couples, especially before about 10:30pm.",
-      "This is the Baga club; Hammerzz Makarena in Vagator is a separate venue."
+      "New Year's Eve (31 Dec, 9.30pm to 3.30am) is a ticketed night on District from Rs 4,000, for over-21s."
     ],
     "slots": [
       "late"
     ],
     "durationMin": 240,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "1": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "2": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "3": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "4": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "5": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "6": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ]
+    },
     "price": 4,
     "priceNote": "District lists about Rs 4,000 for two.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Hammerzz%20Nightclub%2C%20Baga%2C%20Goa",
       "phone": "+919112211491",
-      "instagram": "https://www.instagram.com/hammerzznightclub/"
+      "instagram": "https://www.instagram.com/hammerzznightclub/",
+      "booking": "https://www.district.in/dining/goa/hammerzz-baga/book"
     },
     "signal": {
       "score": 9,
@@ -625,15 +678,15 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10821335864",
         "contact": "https://www.district.in/dining/goa/hammerzz-baga",
-        "price": "https://www.district.in/dining/goa/hammerzz-baga"
+        "price": "https://www.district.in/dining/goa/hammerzz-baga",
+        "hours": "https://www.district.in/dining/goa/hammerzz-baga",
+        "dates": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -665,7 +718,9 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=House%20of%20Chapora%2C%20Chapora%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=House%20of%20Chapora%2C%20Chapora%2C%20Goa",
+      "phone": "+919834228035",
+      "website": "https://www.houseofchapora.co.in/"
     },
     "signal": {
       "score": 8,
@@ -698,13 +753,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/9565656217"
+        "location": "https://www.openstreetmap.org/node/9565656217",
+        "contact": "https://yappe.in/goa/chapora/house-of-chapora/977540"
       },
       "unconfirmed": [
         "hours",
-        "contact",
         "price"
       ]
     }
@@ -727,7 +782,7 @@
     "tier": 2,
     "why": "Poolside party venue on Ozran Beach Road with house and techno from guest DJs, a favourite for nights away from Bollywood.",
     "tips": [
-      "Check the night's line-up and book a ride home; parties run until dawn.",
+      "Listed hours end at 1am, but party nights run towards dawn; check the line-up and book a ride home.",
       "Stag entry can be hard; couples and mixed groups get in more easily.",
       "Reported shut in May 2026 and running again by October; check before going."
     ],
@@ -735,12 +790,57 @@
       "late"
     ],
     "durationMin": 300,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "19:00",
+          "01:00"
+        ]
+      ]
+    },
+    "price": 4,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Raeeth%2C%20Vagator%2C%20Goa",
-      "instagram": "https://www.instagram.com/raeethgoa/"
+      "instagram": "https://www.instagram.com/raeethgoa/",
+      "phone": "+919112212355",
+      "booking": "https://www.district.in/dining/goa/raeeth-vagator/book"
     },
     "signal": {
       "score": 8,
@@ -773,16 +873,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/9556734917"
+        "location": "https://www.openstreetmap.org/node/9556734917",
+        "hours": "https://www.district.in/dining/goa/raeeth-vagator",
+        "price": "https://www.district.in/dining/goa/raeeth-vagator",
+        "contact": "https://www.district.in/dining/goa/raeeth-vagator"
       },
-      "unconfirmed": [
-        "hours",
-        "contact",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 3,200 for two."
   },
   {
     "id": "shiva-valley",
@@ -885,14 +985,58 @@
       "late"
     ],
     "durationMin": 240,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "6": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "District lists about Rs 2,500 for two.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=SinQ%20Nightclub%2C%20Candolim%2C%20Goa",
       "phone": "+918308000080",
-      "instagram": "https://www.instagram.com/sinqnightclub/"
+      "instagram": "https://www.instagram.com/sinqnightclub/",
+      "website": "https://sinq.in/our-nightclubs-pubs/sinq-nightclub/"
     },
     "signal": {
       "score": 8,
@@ -925,15 +1069,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/sinqgoa",
         "contact": "https://www.district.in/dining/sinqgoa",
-        "price": "https://www.district.in/dining/sinqgoa"
+        "price": "https://www.district.in/dining/sinqgoa",
+        "hours": "https://www.district.in/dining/sinqgoa"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -1000,7 +1143,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Cajy%20Bar%2C%20Arpora%2C%20Goa",
@@ -1038,16 +1181,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/1866856/cajy-bar",
         "hours": "https://wanderlog.com/place/details/1866856/cajy-bar",
-        "contact": "https://wanderlog.com/place/details/1866856/cajy-bar"
+        "contact": "https://wanderlog.com/place/details/1866856/cajy-bar",
+        "price": "https://www.district.in/dining/goa/cajy-bar-baga"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 800 for two."
   },
   {
     "id": "cavala",
@@ -1146,7 +1289,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Cavala%2C%20Baga%2C%20Goa",
@@ -1185,16 +1328,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4290721092",
         "hours": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "contact": "https://www.cavala.com/"
+        "contact": "https://www.cavala.com/",
+        "price": "https://www.district.in/dining/goa/cavala-baga"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District and LBB both list about Rs 2,000 for two."
   },
   {
     "id": "darlings-chapora",
@@ -1261,7 +1404,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Darling%27s%20Bar%2C%20Chapora%2C%20Goa",
@@ -1299,16 +1442,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/2015595/darlings-bar",
         "hours": "https://wanderlog.com/place/details/2015595/darlings-bar",
-        "contact": "https://wanderlog.com/place/details/2015595/darlings-bar"
+        "contact": "https://wanderlog.com/place/details/2015595/darlings-bar",
+        "price": "https://www.district.in/dining/goa/darlings-bar-vagator"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 1,900 for two."
   },
   {
     "id": "don-robs",
@@ -1322,8 +1465,8 @@
       "groups"
     ],
     "area": "vagator",
-    "lat": 15.59857,
-    "lng": 73.74081,
+    "lat": 15.5973475,
+    "lng": 73.7416613,
     "tier": 2,
     "why": "Vagator bar and kitchen known for karaoke nights, Bollywood songs included, and a lively crowd that stays late.",
     "tips": [
@@ -1340,7 +1483,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Don%20Rob%27s%20Bar%20%26%20Kitchen%2C%20Vagator%2C%20Goa",
-      "instagram": "https://www.instagram.com/donrobsgoa_vagator/"
+      "instagram": "https://www.instagram.com/donrobsgoa_vagator/",
+      "phone": "+917977371008"
     },
     "signal": {
       "score": 7,
@@ -1373,14 +1517,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/985854404",
-        "price": "https://lbb.in/goa/top-bars-in-goa"
+        "location": "https://www.district.in/dining/goa/don-robs-bar-kitchen-vagator",
+        "price": "https://lbb.in/goa/top-bars-in-goa",
+        "contact": "https://lbb.in/goa/top-bars-in-goa"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },
@@ -1457,12 +1601,14 @@
         ]
       ]
     },
-    "price": null,
+    "price": 4,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Las%20Olas%2C%20Baga%2C%20Goa",
       "website": "https://lasolasbaga.com/",
-      "instagram": "https://www.instagram.com/lasolasbaga/"
+      "instagram": "https://www.instagram.com/lasolasbaga/",
+      "phone": "+917045045045",
+      "booking": "https://lasolas.nitelife.app/"
     },
     "signal": {
       "score": 7,
@@ -1490,16 +1636,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10821335860",
-        "hours": "https://www.thenoxclubs.com/india/goa/las-olas-goa"
+        "hours": "https://www.thenoxclubs.com/india/goa/las-olas-goa",
+        "contact": "https://www.district.in/dining/goa/las-olas-baga",
+        "price": "https://www.district.in/dining/goa/las-olas-baga"
       },
-      "unconfirmed": [
-        "contact",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 3,300 for two."
   },
   {
     "id": "makarena",
@@ -1514,10 +1660,10 @@
       "new-year"
     ],
     "area": "vagator",
-    "lat": 15.59887,
-    "lng": 73.74244,
+    "lat": 15.5948229,
+    "lng": 73.7370822,
     "tier": 2,
-    "why": "Big open-air Hammerzz club on Vagator Beach Road with Bollywood, EDM and house, VIP seating and a large dance floor.",
+    "why": "Big open-air Hammerzz club in Vagator with Bollywood, EDM and house nights, VIP seating and a large dance floor.",
     "tips": [
       "Entry is for over-21s.",
       "On New Year's Eve be inside by 10:30pm, as Vagator's roads jam.",
@@ -1527,11 +1673,55 @@
       "late"
     ],
     "durationMin": 240,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "1": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "2": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "3": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "4": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "5": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ],
+      "6": [
+        [
+          "21:00",
+          "04:00"
+        ]
+      ]
+    },
+    "price": 3,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Hammerzz%20Makarena%2C%20Vagator%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Hammerzz%20Makarena%2C%20Vagator%2C%20Goa",
+      "phone": "+919820770350"
     },
     "signal": {
       "score": 7,
@@ -1559,16 +1749,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/202708264"
+        "location": "https://www.district.in/dining/goa/makarena-vagator",
+        "hours": "https://www.district.in/dining/goa/makarena-vagator",
+        "price": "https://www.district.in/dining/goa/makarena-vagator",
+        "contact": "https://www.district.in/dining/goa/makarena-vagator"
       },
-      "unconfirmed": [
-        "hours",
-        "contact",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 2,400 for two."
   },
   {
     "id": "noah",
@@ -1974,7 +2164,8 @@
       "maps": "https://www.google.com/maps/search/?api=1&query=Soho%2C%20Panjim%2C%20Goa",
       "phone": "+919168383800",
       "booking": "https://www.district.in/dining/goa/soho-panaji",
-      "instagram": "https://www.instagram.com/soho_goa/"
+      "instagram": "https://www.instagram.com/soho_goa/",
+      "website": "https://sinq.in/our-nightclubs-pubs/soho/"
     },
     "signal": {
       "score": 7,
@@ -2002,7 +2193,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/soho-panaji",
         "hours": "https://www.district.in/dining/goa/soho-panaji",
@@ -2377,7 +2568,8 @@
     "tags": [
       "club",
       "dj",
-      "late-night"
+      "late-night",
+      "new-year"
     ],
     "area": "vagator",
     "lat": 15.5948221,
@@ -2387,7 +2579,7 @@
     "tips": [
       "Entry is 21 and over, with photo ID checked at the door.",
       "Drinks are pricey, so many arrive having had a few elsewhere.",
-      "Tickets are sold per night on District; check what is on before going."
+      "Tickets are sold per night on District; New Year's Eve (31 Dec, 9pm to 5am) starts at Rs 3,000."
     ],
     "slots": [
       "late"
@@ -2397,7 +2589,8 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=D-Dropp%20Hammerzz%2C%20Vagator%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=D-Dropp%20Hammerzz%2C%20Vagator%2C%20Goa",
+      "booking": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
     },
     "signal": {
       "score": 6,
@@ -2420,9 +2613,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
+        "location": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
       },
       "unconfirmed": [
         "hours",
@@ -2562,7 +2756,7 @@
     "tier": 2,
     "why": "Vagator's open-air psytrance ground, the name most tied to Goa trance; at its fullest on Sundays, full moons and New Year's Eve.",
     "tips": [
-      "It runs on scheduled parties and festivals rather than every night; check the listings before heading up.",
+      "It runs on scheduled parties, not every night; a festival listing has SeptOM here from 27 to 29 December 2026.",
       "Noise rules have shut it before (two months in early 2026), so nights can end early.",
       "Entry depends on the event, from a few hundred to a few thousand rupees, and drinks are expensive."
     ],
@@ -2611,11 +2805,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2349835663",
         "price": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "contact": "https://lbb.in/goa/best-night-clubs-in-goa/"
+        "contact": "https://lbb.in/goa/best-night-clubs-in-goa/",
+        "dates": "https://www.technoairlines.com/festival/septom-festival-vagator-goa-india-2026"
       },
       "unconfirmed": [
         "hours"
@@ -3094,7 +3289,8 @@
     "priceNote": "EazyDiner lists about Rs 1,500 for two.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Avtar%20Bar%20%26%20Kitchen%2C%20Chapora%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Avtar%20Bar%20%26%20Kitchen%2C%20Chapora%2C%20Goa",
+      "phone": "+917028788960"
     },
     "signal": {
       "score": 5,
@@ -3112,15 +3308,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/avtar-bar-kitchen-anjuna-north-goa-701529",
         "hours": "https://www.eazydiner.com/goa/avtar-bar-kitchen-anjuna-north-goa-701529",
-        "price": "https://www.eazydiner.com/goa/avtar-bar-kitchen-anjuna-north-goa-701529"
+        "price": "https://www.eazydiner.com/goa/avtar-bar-kitchen-anjuna-north-goa-701529",
+        "contact": "https://www.district.in/dining/goa/avtar-bar-kitchen-vagator"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -3483,7 +3678,7 @@
   },
   {
     "id": "boomerang-colva",
-    "name": "Boomerang Bar",
+    "name": "Boomerang Beach Bar & Restaurant",
     "category": "party",
     "tags": [
       "shack",
@@ -3498,18 +3693,61 @@
     "why": "Easy-going Colva beach shack with live bands and karaoke in the evenings, plus pool tables and sport on the screens.",
     "tips": [
       "Go in the evening, when the live music starts.",
-      "Expect it to wind down around midnight, like most of South Goa."
+      "Listings give an 11pm close, so plan an evening here rather than a late night."
     ],
     "slots": [
-      "dinner",
-      "late"
+      "dinner"
     ],
     "durationMin": 120,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 2,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Boomerang%20Bar%2C%20Colva%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Boomerang%20Bar%2C%20Colva%2C%20Goa",
+      "phone": "+918767458665"
     },
     "signal": {
       "score": 4,
@@ -3532,16 +3770,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/1002504916"
+        "location": "https://www.openstreetmap.org/node/1002504916",
+        "hours": "https://www.district.in/dining/goa/boomerang-beach-restaurant-colva",
+        "price": "https://www.district.in/dining/goa/boomerang-beach-restaurant-colva",
+        "contact": "https://yappe.in/goa/colva/boomerang-beach-bar-restaurant/798129"
       },
-      "unconfirmed": [
-        "hours",
-        "price",
-        "contact"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "District lists about Rs 1,400 for two."
   },
   {
     "id": "cafe-mambo",
@@ -3553,7 +3791,8 @@
       "bollywood",
       "crowded",
       "tourist-classic",
-      "late-night"
+      "late-night",
+      "new-year"
     ],
     "area": "baga",
     "lat": 15.55606,
@@ -3563,7 +3802,7 @@
     "tips": [
       "Start here around 9pm, then move on to Tito's next door.",
       "Weekend covers are higher than weekdays, and stag entry costs the most.",
-      "Weekends are the busiest nights."
+      "New Year's Eve is a separate ticketed party, 6pm to 3am, with unlimited drinks and food charged extra; buy ahead."
     ],
     "slots": [
       "dinner",
@@ -3616,11 +3855,12 @@
     },
     "price": 3,
     "priceNote": "District lists about Rs 1,700 for two.",
-    "bookAhead": false,
+    "bookAhead": true,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Mambo%2C%20Baga%2C%20Goa",
       "phone": "+919822765002",
-      "website": "https://titosgoa.com/cafe-mambo"
+      "website": "https://titosgoa.com/cafe-mambo",
+      "booking": "https://www.titos.in/events"
     },
     "signal": {
       "score": 4,
@@ -3653,15 +3893,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1321187281",
         "hours": "https://www.district.in/dining/goa/cafe-mambo-baga",
         "price": "https://www.district.in/dining/goa/cafe-mambo-baga",
-        "contact": "https://www.district.in/dining/goa/cafe-mambo-baga"
+        "contact": "https://www.district.in/dining/goa/cafe-mambo-baga",
+        "dates": "https://www.titos.in/goa-new-year-parties"
       },
       "unconfirmed": []
-    }
+    },
+    "bookAheadNote": "Its own page advises reserving in peak season, and New Year's Eve entry is by ticket from the Tito's events site."
   },
   {
     "id": "club-cubana",
@@ -3881,8 +4123,8 @@
       "hidden-gem"
     ],
     "area": "mapusa",
-    "lat": 15.60076,
-    "lng": 73.846,
+    "lat": 15.6008635,
+    "lng": 73.8461042,
     "tier": 2,
     "why": "Family-run bar and kitchen in an old Portuguese-style house in Moira, with live music or karaoke on most nights.",
     "tips": [
@@ -3955,9 +4197,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/13582965185",
+        "location": "https://www.district.in/dining/goa/7-short-1-long-restaurant-moira",
         "hours": "https://lbb.in/goa/goan-off-beat-bars",
         "price": "https://lbb.in/goa/goan-off-beat-bars",
         "contact": "https://lbb.in/goa/goan-off-beat-bars"
@@ -4075,7 +4317,50 @@
       "late"
     ],
     "durationMin": 180,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "1": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "2": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "3": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "4": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "5": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ],
+      "6": [
+        [
+          "21:00",
+          "03:00"
+        ]
+      ]
+    },
     "price": 4,
     "priceNote": "District lists about Rs 3,400 for two; covers vary by night.",
     "bookAhead": true,
@@ -4102,15 +4387,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://sohogoa.com",
         "contact": "https://sohogoa.com",
-        "price": "https://www.district.in/dining/goa/soho-goa-calangute"
+        "price": "https://www.district.in/dining/goa/soho-goa-calangute",
+        "hours": "https://sohogoa.com"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -4122,7 +4406,8 @@
       "sunset-view",
       "live-music",
       "dj",
-      "couples"
+      "couples",
+      "new-year"
     ],
     "area": "ashwem",
     "lat": 15.641657,
@@ -4131,7 +4416,7 @@
     "why": "Greek-themed beach venue at Ashwem where sunset brings live shows, Greek dancing and deep house, plus big festival nights.",
     "tips": [
       "Arrive before sunset; the shows start once the sun is down.",
-      "Check its events: an Anjunadeep open air is listed for 31 December 2026 and a reggae festival for mid January.",
+      "Anjunadeep Open Air is here on 31 December 2026, 4pm to 3am, ticketed on District; a reggae festival follows in mid January.",
       "Stay for the Greek dance and fire acts after dark."
     ],
     "slots": [
@@ -4222,12 +4507,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/thalassa-beach-ashwem",
         "hours": "https://www.district.in/dining/goa/thalassa-beach-ashwem",
         "price": "https://www.district.in/dining/goa/thalassa-beach-ashwem",
-        "contact": "https://www.district.in/dining/goa/thalassa-beach-ashwem"
+        "contact": "https://www.district.in/dining/goa/thalassa-beach-ashwem",
+        "dates": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets"
       },
       "unconfirmed": []
     }
@@ -4241,15 +4527,15 @@
       "techno",
       "dj"
     ],
-    "area": "anjuna",
-    "lat": 15.58165,
-    "lng": 73.75782,
+    "area": "assagao",
+    "lat": 15.5854164,
+    "lng": 73.7593635,
     "tier": 2,
     "why": "Small house and techno room inside a boutique hotel in Anjuna, with vinyl-leaning DJs and one of the busiest calendars this season.",
     "tips": [
       "Buy tickets ahead on Skillboxes; the door is strictly 21+.",
       "Nights start around 9 or 10pm and some finish near midnight.",
-      "Check Cats Can Dance or Techno Airlines for the week's line-up."
+      "Techno Airlines lists a Room 303 night on 30 December from 10pm; check it or Cats Can Dance for other dates."
     ],
     "slots": [
       "late"
@@ -4259,7 +4545,8 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Loft%20at%20Anamiva%2C%20Gaonwadi%2C%20Anjuna%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Loft%20at%20Anamiva%2C%20Gaonwadi%2C%20Anjuna%2C%20Goa",
+      "phone": "+918080542393"
     },
     "signal": {
       "score": 4,
@@ -4282,14 +4569,15 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/10738752733"
+        "location": "https://yappe.in/goa/anjuna/the-loft-at-anamiva/1944246",
+        "contact": "https://yappe.in/goa/anjuna/the-loft-at-anamiva/1944246",
+        "dates": "https://www.technoairlines.com/events/goa"
       },
       "unconfirmed": [
         "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   }

@@ -131,7 +131,7 @@
     "tips": [
       "Order a rum cocktail; the shelf is the point of the place.",
       "Arrive near sunset and take your drink out to the small beach.",
-      "Reserve on weekends; it stays busy from sunset to midnight."
+      "Reserve, above all on weekends: the bar then sends directions, as map apps go wrong on the last stretch."
     ],
     "slots": [
       "sunset",
@@ -216,7 +216,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/bar-outrigger-panaji",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -1596,13 +1596,14 @@
       "couples"
     ],
     "area": "assagao",
-    "lat": 15.59219,
-    "lng": 73.77371,
+    "lat": 15.59207,
+    "lng": 73.77374,
     "tier": 2,
     "why": "Assagao art and cocktail bar from the Bloody Dangerous team, liked for its cocktails and bar snacks.",
     "tips": [
       "Drop Dead Sexy and Bloody Dangerous are on the same floor, so it pairs easily with either.",
-      "Order a cocktail with the bar snacks; both get praise."
+      "Order a cocktail with the bar snacks; both get praise.",
+      "One listing gives an 8pm opening and no fixed closing time; take that as a guide, not a timetable."
     ],
     "slots": [
       "dinner",
@@ -1610,10 +1611,12 @@
     ],
     "durationMin": 90,
     "hours": null,
-    "price": null,
+    "price": 3,
+    "priceNote": "About ₹2,000 for two per Esquire India.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Room%20One%2C%20Assagao%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Room%20One%2C%20Assagao%2C%20Goa",
+      "instagram": "https://www.instagram.com/roomonegoa/"
     },
     "signal": {
       "score": 10,
@@ -1641,14 +1644,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.timeout.com/india/restaurants/bloody-dangerous"
+        "location": "https://urbanaut.app/spot/room-one-cocktail-bar",
+        "price": "https://www.esquireindia.co.in/food-and-drinks/where-to-drink/best-cocktail-bars-in-goa-beyond-the-beach-shacks-boilermaker-joseph-bar-hideaway-more"
       },
       "unconfirmed": [
         "hours",
-        "contact",
-        "price"
+        "contact"
       ]
     }
   },
@@ -1669,14 +1672,78 @@
     "why": "Cashew feni maker near Cansaulim whose tasting visits end at a table set in a freshwater spring.",
     "tips": [
       "Book the floating feni tasting in advance; it is an arranged visit, not a walk-in bar.",
-      "Pick up a bottle of Cazulo cashew feni to take home; locals call it the genuine article."
+      "Pick up a bottle of Cazulo cashew feni to take home; locals call it the genuine article.",
+      "Sessions start at 11.30am and 2.30pm and last two hours, for two people or more; eat first, as the platter is not a meal."
     ],
     "slots": [
       "day"
     ],
-    "durationMin": 180,
-    "hours": null,
-    "price": null,
+    "durationMin": 120,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "14:30",
+          "16:30"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "Floating feni tasting, per person: ₹3,000 for one or two, ₹2,800 for three or four, ₹2,500 for five or more.",
     "bookAhead": true,
     "bookAheadNote": "Tastings run as booked experiences through the listing's booking page rather than as walk-ins.",
     "links": {
@@ -1716,15 +1783,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/2133529/cazulo-premium-feni",
-        "contact": "https://wanderlog.com/place/details/2133529/cazulo-premium-feni"
+        "hours": "https://urbanaut.app/spot/luxury-water-experience-at-fazenda-cazulo",
+        "contact": "https://wanderlog.com/place/details/2133529/cazulo-premium-feni",
+        "price": "https://urbanaut.app/spot/luxury-water-experience-at-fazenda-cazulo"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -2201,7 +2267,8 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
+    "priceNote": "Under ₹1,000 for two per a 2025 Unsobered guide.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bobby%27s%20Bar%2C%20Agonda%2C%20Goa",
@@ -2238,14 +2305,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/11696551269",
-        "hours": "https://wanderlog.com/place/details/7632217/bobbys-bar"
+        "hours": "https://wanderlog.com/place/details/7632217/bobbys-bar",
+        "price": "https://unsobered.com/sunset-to-sunrise-5-best-beach-bars-in-south-goa"
       },
       "unconfirmed": [
-        "contact",
-        "price"
+        "contact"
       ]
     }
   },
@@ -2319,7 +2386,8 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
+    "priceNote": "About ₹800 to ₹1,200 for two per Esquire India.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Joseph+Bar%2C+Sao+Tome%2C+Rua+31+de+Janeiro%2C+Altinho%2C+Panaji%2C+Goa+403001%2C+India&query_place_id=ChIJlYXf6YXAvzsR-byEcRSW9fA",
@@ -2357,15 +2425,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/5279901413",
         "hours": "https://wanderlog.com/place/details/734667",
-        "contact": "https://wanderlog.com/place/details/734667"
+        "contact": "https://wanderlog.com/place/details/734667",
+        "price": "https://www.esquireindia.co.in/food-and-drinks/where-to-drink/best-cocktail-bars-in-goa-beyond-the-beach-shacks-boilermaker-joseph-bar-hideaway-more"
       },
-      "unconfirmed": [
-        "price"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -2635,12 +2702,7 @@
           "01:00"
         ]
       ],
-      "3": [
-        [
-          "19:00",
-          "01:00"
-        ]
-      ],
+      "3": [],
       "4": [
         [
           "19:00",
@@ -2661,7 +2723,7 @@
       ]
     },
     "price": 3,
-    "priceNote": "About Rs 2,000 for two with drinks.",
+    "priceNote": "About ₹2,000 for two with drinks per The Nod and District; Time Out says ₹3,000.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20Stoned%20Pig%2C%20Anjuna%2C%20Goa",
@@ -2683,10 +2745,10 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/slow-tide-anjuna",
-        "hours": "https://thenodmag.com/content/bar-stoned-pig-slow-tide-cocktails-review-anjuna-goa",
+        "hours": "https://www.district.in/dining/goa/stoned-pig-anjuna",
         "contact": "https://thenodmag.com/content/bar-stoned-pig-slow-tide-cocktails-review-anjuna-goa",
         "price": "https://thenodmag.com/content/bar-stoned-pig-slow-tide-cocktails-review-anjuna-goa"
       },
@@ -2703,8 +2765,8 @@
       "late-night"
     ],
     "area": "assagao",
-    "lat": 15.58805,
-    "lng": 73.76325,
+    "lat": 15.59207,
+    "lng": 73.77374,
     "tier": 2,
     "why": "Speakeasy opened in 2026 on the Assagao to Mapusa road: macabre art, red lamps and a cocktail list critics rate.",
     "tips": [
@@ -2787,9 +2849,9 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1021034184",
+        "location": "https://urbanaut.app/spot/room-one-cocktail-bar",
         "hours": "https://www.timeout.com/india/restaurants/bloody-dangerous",
         "price": "https://www.timeout.com/india/restaurants/bloody-dangerous"
       },
@@ -2950,13 +3012,13 @@
       "1": [
         [
           "18:00",
-          "00:00"
+          "01:00"
         ]
       ],
       "2": [
         [
           "18:00",
-          "00:00"
+          "01:00"
         ]
       ],
       "3": [
@@ -2990,7 +3052,8 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Miguel%27s%2C%20Panjim%2C%20Goa",
       "phone": "+919112222584",
-      "website": "https://www.miguels.in/"
+      "website": "https://www.miguels.in/",
+      "instagram": "https://www.instagram.com/miguelsgoa/"
     },
     "signal": {
       "score": 7,
@@ -3023,10 +3086,10 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/miguels-cocktails-petiscos-panaji",
-        "hours": "https://wanderlog.com/place/details/791612",
+        "hours": "https://www.miguels.in/locations-hours.html",
         "contact": "https://www.district.in/dining/goa/miguels-cocktails-petiscos-panaji",
         "price": "https://www.district.in/dining/goa/miguels-cocktails-petiscos-panaji"
       },
@@ -3044,8 +3107,8 @@
       "groups"
     ],
     "area": "arpora",
-    "lat": 15.56193,
-    "lng": 73.76417,
+    "lat": 15.5602138,
+    "lng": 73.7649648,
     "tier": 2,
     "why": "Small Arpora brewpub, opened late 2025, pouring its own beers and dry ciders to a rock soundtrack; walk-in only.",
     "tips": [
@@ -3130,9 +3193,9 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/11327947364",
+        "location": "https://lbb.in/goa/lizard-king-brewing-goa",
         "hours": "https://travellersworldonline.com/lizard-king-brewing-co-roars-open-in-goa/",
         "contact": "https://lbb.in/goa/lizard-king-brewing-goa",
         "price": "https://travellersworldonline.com/lizard-king-brewing-co-roars-open-in-goa/"
@@ -3150,13 +3213,13 @@
       "couples"
     ],
     "area": "panjim",
-    "lat": 15.48283,
-    "lng": 73.85386,
+    "lat": 15.4868888,
+    "lng": 73.8501845,
     "tier": 2,
     "why": "Wine bar in the garden of an old Merces mansion facing paddy fields, with two dozen wines by the glass; dogs welcome.",
     "tips": [
       "Ask which wines are open by the glass that evening.",
-      "Come at opening for the garden and the paddy-field light.",
+      "Come at opening for the garden and the paddy-field light; The Nod says the outdoor area shuts at 10pm.",
       "It is self-service: you fetch your own bottles and glasses."
     ],
     "slots": [
@@ -3226,9 +3289,9 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/4270026560",
+        "location": "https://urbanaut.app/spot/discoery-selectors-gathering",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
         "contact": "https://thenodmag.com/content/the-wineyard-goa-new-wine-bar-restaurant-pet-friendly",
         "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
@@ -3245,8 +3308,8 @@
       "local-goods"
     ],
     "area": "saligao",
-    "lat": 15.54578,
-    "lng": 73.80419,
+    "lat": 15.5450279,
+    "lng": 73.806075,
     "tier": 2,
     "why": "Brewery in an old Sangolda house that makes People's Lager and Eight Finger Eddie IPA; visits by arrangement only.",
     "tips": [
@@ -3286,9 +3349,9 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/430928026",
+        "location": "https://lbb.in/goa/goa-brewing-company-eight-finger-eddie-brewery-tour",
         "contact": "https://lbb.in/goa/goa-brewing-company-eight-finger-eddie-brewery-tour"
       },
       "unconfirmed": [
@@ -3315,7 +3378,8 @@
     "why": "Seafront Anjuna bar going since 1967, known for live bands and an easygoing crowd; good for a sunset drink that turns into a gig.",
     "tips": [
       "Check the gig schedule before you go; the rock bands are the draw.",
-      "Come for a pina colada at sunset and stay for the music."
+      "Come for a pina colada at sunset and stay for the music.",
+      "Its own links page takes table reservations on regular days only; ask on WhatsApp how big nights such as 31 December work."
     ],
     "slots": [
       "sunset",
@@ -3370,9 +3434,10 @@
     "priceNote": "About Rs 1,800 for two.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Guru%20Bar%2C%20Anjuna%2C%20Goa",
+      "maps": "https://g.page/gurubargoa",
       "phone": "+919823383257",
-      "website": "https://linktr.ee/gurubargoa"
+      "website": "https://gurubargoa.in/",
+      "whatsapp": "919960803045"
     },
     "signal": {
       "score": 6,
@@ -3400,11 +3465,11 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/7485822085",
         "hours": "https://wanderlog.com/place/details/791616/guru-bar",
-        "contact": "https://www.district.in/dining/goa/guru-bar-anjuna",
+        "contact": "https://linktr.ee/gurubargoa",
         "price": "https://www.district.in/dining/goa/guru-bar-anjuna"
       },
       "unconfirmed": []
@@ -3437,48 +3502,48 @@
     "hours": {
       "0": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ],
       "1": [
         [
-          "09:00",
+          "12:00",
           "23:00"
         ]
       ],
       "2": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ],
       "3": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ],
       "4": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ],
       "5": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ],
       "6": [
         [
-          "13:00",
+          "12:00",
           "23:00"
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Miski%2C%20Panjim%2C%20Goa",
@@ -3505,16 +3570,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/7268242",
-        "hours": "https://wanderlog.com/place/details/7268242",
-        "contact": "https://wanderlog.com/place/details/7268242"
+        "hours": "https://www.district.in/dining/goa/miski-bar-panaji",
+        "contact": "https://wanderlog.com/place/details/7268242",
+        "price": "https://www.district.in/dining/goa/miski-bar-panaji"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,300 for two."
   },
   {
     "id": "susegado-beer",
@@ -3638,19 +3703,62 @@
     "why": "Tiny living-room cocktail bar tucked inside Pisco by the Beach in Anjuna; the second stop after a beachside sunset.",
     "tips": [
       "Have sunset and dinner by the beach first, then move here for drinks.",
-      "It only opens late in the evening; phone Pisco to check the start time.",
+      "It opens at 9:30pm and runs to 2am, so make it the last stop of the night.",
       "Drinks reviewers name: Lollipops and Rainbows (gin and strawberry) and Banana Pancakes."
     ],
     "slots": [
       "late"
     ],
     "durationMin": 90,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "21:30",
+          "02:00"
+        ]
+      ]
+    },
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=After%20Dinner%2C%20Anjuna%2C%20Goa",
-      "phone": "+919665378055"
+      "phone": "+919112024100"
     },
     "signal": {
       "score": 5,
@@ -3668,16 +3776,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12238203263",
-        "contact": "https://www.district.in/dining/goa/pisco-by-the-beach-anjuna"
+        "contact": "https://www.district.in/dining/goa/after-dinner-anjuna",
+        "hours": "https://www.district.in/dining/goa/after-dinner-anjuna",
+        "price": "https://www.district.in/dining/goa/after-dinner-anjuna"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,300 for two."
   },
   {
     "id": "all-about-alcohol-museum",
@@ -3853,7 +3961,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Amber%20Cocktail%20Bar%2C%20Ashwem%2C%20Goa"
@@ -3874,16 +3982,17 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/5916185",
-        "hours": "https://wanderlog.com/place/details/5916185"
+        "hours": "https://wanderlog.com/place/details/5916185",
+        "price": "https://www.district.in/dining/goa/amber-cocktail-bar-ashwem"
       },
       "unconfirmed": [
-        "contact",
-        "price"
+        "contact"
       ]
-    }
+    },
+    "priceNote": "About Rs 1,200 for two."
   },
   {
     "id": "aram-bar",
@@ -3895,8 +4004,8 @@
       "hidden-gem"
     ],
     "area": "vagator",
-    "lat": 15.60357,
-    "lng": 73.74182,
+    "lat": 15.603607,
+    "lng": 73.7417531,
     "tier": 2,
     "why": "Small village bar on Chapora's main lane, liked for its flavoured shots and, in the cashew season, fresh urrak.",
     "tips": [
@@ -3952,11 +4061,12 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Aram%20Bar%2C%20Chapora%2C%20Goa",
-      "instagram": "https://www.instagram.com/arambar_chapora/"
+      "instagram": "https://www.instagram.com/arambar_chapora/",
+      "phone": "+919049466228"
     },
     "signal": {
       "score": 5,
@@ -3974,16 +4084,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/10819590937",
-        "hours": "https://curlytales.com/goa-on-your-mind-spend-a-night-in-chaporas-buzzing-hotspots-for-your-dose-of-fun-adventure"
+        "location": "https://www.district.in/dining/goa/aram-bar-vagator",
+        "hours": "https://curlytales.com/goa-on-your-mind-spend-a-night-in-chaporas-buzzing-hotspots-for-your-dose-of-fun-adventure",
+        "price": "https://www.district.in/dining/goa/aram-bar-vagator",
+        "contact": "https://www.district.in/dining/goa/aram-bar-vagator"
       },
-      "unconfirmed": [
-        "contact",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,000 for two."
   },
   {
     "id": "ashwe-351",
@@ -4007,17 +4117,61 @@
     "slots": [
       "breakfast",
       "day",
-      "sunset"
+      "sunset",
+      "dinner"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "22:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Ashw%C3%A9%20351%2C%20Palma%20Beach%20Resort%2C%20Ashwem%2C%20Goa",
       "phone": "+918484804496",
       "whatsapp": "918484804496",
-      "website": "https://www.palmagoa.com/",
+      "website": "https://palmagoa.com/ashwe351/",
       "instagram": "https://www.instagram.com/palmagoa/"
     },
     "signal": {
@@ -4036,13 +4190,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://urbanaut.app/spot/palma-beach-resort",
-        "contact": "https://www.palmagoa.com/"
+        "contact": "https://www.palmagoa.com/",
+        "hours": "https://palmagoa.com/ashwe351/"
       },
       "unconfirmed": [
-        "hours",
         "price"
       ]
     }
@@ -4061,7 +4215,7 @@
     "tier": 2,
     "why": "Panjim bar by the Old Patto Bridge said to put on a different live band each night, with the mood shifting after 11pm.",
     "tips": [
-      "Go late: the regular who recommends it says the place changes character after 11pm.",
+      "Go late: the regular who recommends it says the mood changes after 11pm, and the listing has it shutting at 11:45pm.",
       "Works as one stop on a relaxed Panjim bar evening rather than a full night out."
     ],
     "slots": [
@@ -4069,7 +4223,50 @@
       "late"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "1": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "2": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "3": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "4": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "5": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ],
+      "6": [
+        [
+          "18:00",
+          "23:45"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About ₹1,600 for two",
     "bookAhead": false,
@@ -4093,15 +4290,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/bebde-panaji",
         "contact": "https://www.district.in/dining/goa/bebde-panaji",
-        "price": "https://www.district.in/dining/goa/bebde-panaji"
+        "price": "https://www.district.in/dining/goa/bebde-panaji",
+        "hours": "https://www.district.in/dining/goa/bebde-panaji"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -4898,7 +5094,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1f%C3%A9%20Braz%2C%20Dayanand%20Bandodkar%20Marg%2C%20Panaji%2C%20Goa",
-      "phone": "+919011494624"
+      "phone": "+919011494624",
+      "website": "https://www.cipagoa.com/chafebraz2/"
     },
     "signal": {
       "score": 4,
@@ -4911,7 +5108,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/5383434",
         "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
@@ -4948,7 +5145,50 @@
       "dinner"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About ₹2,200 for two",
     "bookAhead": false,
@@ -4977,15 +5217,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem",
         "contact": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem",
-        "price": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem"
+        "price": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem",
+        "hours": "https://www.district.in/dining/goa/cuebebar-on-the-beach-1-ashwem"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -5056,7 +5295,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Paulos%20Antique%20Bar%2C%20Chapora%2C%20Goa",
@@ -5093,16 +5332,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4262378090",
-        "hours": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales"
+        "hours": "https://curlytales.com/best-tavern-bars-in-goa-to-experience-cocktail-trails-and-culinary-tales",
+        "price": "https://www.district.in/dining/goa/paulos-antique-bar-vagator"
       },
       "unconfirmed": [
-        "contact",
-        "price"
+        "contact"
       ]
-    }
+    },
+    "priceNote": "About Rs 1,000 for two."
   },
   {
     "id": "sogo",
@@ -5168,7 +5408,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20SoGo%2C%20Langottem%20Road%2C%20Fatrade%2C%20Varca%2C%20Goa",
@@ -5191,16 +5431,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/7632600/barsogo",
         "hours": "https://wanderlog.com/place/details/7632600/barsogo",
-        "contact": "https://wanderlog.com/place/details/7632600/barsogo"
+        "contact": "https://wanderlog.com/place/details/7632600/barsogo",
+        "price": "https://www.district.in/dining/goa/bar-sogo-varca"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 2,200 for two."
   },
   {
     "id": "soro",
@@ -5346,7 +5586,50 @@
       "dinner"
     ],
     "durationMin": 90,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -5370,13 +5653,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://urbanaut.app/spot/amaraanth",
-        "contact": "https://urbanaut.app/spot/amaraanth"
+        "contact": "https://urbanaut.app/spot/amaraanth",
+        "hours": "https://www.mrandmrssmith.com/luxury-hotels/amaraanth"
       },
       "unconfirmed": [
-        "hours",
         "price"
       ]
     }

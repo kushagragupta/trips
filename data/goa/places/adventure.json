@@ -160,12 +160,12 @@
     "tips": [
       "Book a dive-only trip rather than a beach water-sports package; travellers say that is where safety slips.",
       "The centre is off on Tuesdays, and dive teams head out at 7am.",
-      "Certified divers can go on to advanced and nitrox courses here."
+      "The beginner programme takes two days: a pool session from 2pm the day before, then the boat from 7:30am to about 3pm."
     ],
     "slots": [
       "day"
     ],
-    "durationMin": 360,
+    "durationMin": 450,
     "hours": {
       "0": [
         [
@@ -205,7 +205,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 4,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Scuba%20Evolution%20India%2C%20Hotel%20Lua%20Nova%2C%20Baga%2C%20Goa",
@@ -240,16 +240,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2656687939",
         "hours": "https://www.scubaevolutionindia.com",
-        "contact": "https://www.scubaevolutionindia.com"
+        "contact": "https://www.scubaevolutionindia.com",
+        "price": "https://www.scubaevolutionindia.com/course-detail/index.php?i=Mw=="
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "Discover Scuba Diving, a pool session and one Grande Island dive, is Rs 9,999 a person on its site, taxes included."
   },
   {
     "id": "surf-wala",
@@ -319,7 +319,7 @@
       ]
     },
     "price": 3,
-    "priceNote": "Beginner lessons from about Rs 3,000, per LBB's listing.",
+    "priceNote": "One-day course, a 90-minute lesson, Rs 3,000; three days Rs 8,000 and five days Rs 12,000, per its site.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Surf%20Wala%2C%20Arambol%2C%20Goa",
@@ -354,12 +354,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/3214384661",
         "hours": "https://www.surfwala.com/book/",
         "contact": "https://www.surfwala.com",
-        "price": "https://lbb.in/goa/surfing-classes-in-goa"
+        "price": "https://surfwala.com/surfing-lessons/"
       },
       "unconfirmed": []
     }
@@ -550,7 +550,7 @@
     "why": "Ethical dolphin trips in Chapora Bay: trained boatmen cut engines near the pods and never chase, unlike the cheap beach boats.",
     "tips": [
       "Expect a short briefing before boarding; the trip takes most of a morning.",
-      "It does not run in the monsoon.",
+      "Ring before you plan around it: its own website showed only a holding page in December 2026.",
       "The same team also runs mangrove kayaking and a forest cycling trail ending in breakfast."
     ],
     "slots": [
@@ -591,7 +591,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/202763387",
         "price": "https://www.responsibletourismindia.com/operators/terra-conscious/411",
@@ -628,7 +628,7 @@
     "durationMin": 120,
     "hours": null,
     "price": 3,
-    "priceNote": "Surf sessions from Rs 2,500, per its site.",
+    "priceNote": "Surf sessions from Rs 2,500, or board hire at Rs 500 an hour, per its site.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Vaayu%20Kula%2C%20Mandrem%2C%20Goa",
@@ -667,11 +667,11 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/11349418335",
         "price": "https://vaayukula.com/surf-school/",
-        "contact": "https://lbb.in/goa/surfing-classes-in-goa"
+        "contact": "https://vaayukula.com/about-us/"
       },
       "unconfirmed": [
         "hours"
@@ -688,8 +688,8 @@
       "wildlife"
     ],
     "area": "candolim",
-    "lat": 15.51791,
-    "lng": 73.76792,
+    "lat": 15.51355,
+    "lng": 73.76665,
     "tier": 2,
     "why": "Candolim boat outfit whose backwater trip runs up the Mandovi to see mugger crocodiles basking along the Cumbarjua canal.",
     "tips": [
@@ -730,9 +730,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/13279695701",
+        "location": "https://www.johnboattours.com/contact.php",
         "contact": "https://www.johnboattours.com/contact.php"
       },
       "unconfirmed": [
@@ -1061,7 +1061,7 @@
     ],
     "durationMin": 240,
     "hours": null,
-    "price": null,
+    "price": 4,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Goa%20Diving%20Centre%2C%20Bogmalo%2C%20Goa",
@@ -1091,16 +1091,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/44130848",
-        "contact": "https://www.goadiving.com"
+        "contact": "https://www.goadiving.com",
+        "price": "https://www.goadiving.com/our-offer"
       },
       "unconfirmed": [
-        "hours",
-        "price"
+        "hours"
       ]
-    }
+    },
+    "priceNote": "Discover Scuba Diving Rs 6,000 and a two-dive fun trip Rs 7,000 a person before GST, per its site."
   },
   {
     "id": "mumu-surf-school",
@@ -1111,8 +1112,8 @@
       "solo"
     ],
     "area": "agonda",
-    "lat": 15.04173,
-    "lng": 73.99344,
+    "lat": 15.03413,
+    "lng": 73.9908,
     "tier": 2,
     "why": "One of the few surf schools in South Goa, on Agonda beach, with board, rash guard and instructor included in the lesson.",
     "tips": [
@@ -1147,9 +1148,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/53806154",
+        "location": "https://www.openstreetmap.org/node/2630197177",
         "price": "https://lbb.in/goa/surfing-classes-in-goa",
         "contact": "https://lbb.in/goa/surfing-classes-in-goa"
       },
@@ -1222,14 +1223,14 @@
       "nature",
       "wildlife"
     ],
-    "area": "siolim",
-    "lat": 15.62702,
-    "lng": 73.76569,
+    "area": "nerul",
+    "lat": 15.50934,
+    "lng": 73.78467,
     "tier": 2,
-    "why": "Naturalist-led paddle through the mangrove channels of the Siolim and Chapora backwaters, with morning and evening slots.",
+    "why": "Naturalist-led kayak trip through mangrove channels in North Goa's backwaters, starting from the Nerul-Candolim road.",
     "tips": [
       "Take the evening session if you can; it is the one Time Out singles out.",
-      "Sessions run by prior booking only.",
+      "Book ahead and ask for the exact meeting point: its booking page says only Nerul-Candolim road.",
       "The same team runs khazan land walks, tide-pool walks and night walks on the plateaus."
     ],
     "slots": [
@@ -1242,7 +1243,7 @@
     "priceNote": "Mangrove kayaking from Rs 1,912 on its booking page.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Beatroute%20Explorers%2C%20Siolim%2C%20Goa",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Beatroute%20Explorers%20mangrove%20kayaking%2C%20Nerul%2C%20Goa",
       "phone": "+917666597702",
       "whatsapp": "917666597702",
       "booking": "https://www.beatroutexplorers.fun/book-online",
@@ -1259,9 +1260,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/1894932463",
+        "location": "https://www.openstreetmap.org/node/1687185073",
         "price": "https://www.beatroutexplorers.fun/service-page/mangrove-kayaking",
         "contact": "https://www.beatroutexplorers.fun"
       },
@@ -1406,25 +1407,26 @@
       "trek",
       "wildlife"
     ],
-    "area": "mapusa",
-    "lat": 15.57302,
-    "lng": 73.83929,
+    "area": "porvorim",
+    "lat": 15.54275,
+    "lng": 73.82167,
     "tier": 2,
     "why": "Naturalist-led walk over a laterite plateau north of Panjim to spot birds, wild orchids and insect-eating plants.",
     "tips": [
-      "Bring binoculars.",
+      "Walks set out at 8am from a meeting point a 10-minute drive from the trail, so bring your own transport.",
+      "Bring binoculars, and wear long trousers and sturdy shoes.",
       "Walks run only on set dates, so reserve early."
     ],
     "slots": [
       "day"
     ],
-    "durationMin": 180,
+    "durationMin": 150,
     "hours": null,
     "price": 3,
-    "priceNote": "From Rs 1,800 a person, per Time Out.",
+    "priceNote": "From Rs 1,800 a person, per its tour page.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Socorro%20Plateau%2C%20Socorro%2C%20Goa",
+      "maps": "https://www.google.com/maps/search/?api=1&query=15.54275%2C73.82167",
       "phone": "+919764972646",
       "whatsapp": "919764972646",
       "booking": "https://makeithappen.co.in/tours/",
@@ -1442,10 +1444,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/relation/16019800",
-        "price": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
+        "location": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
+        "price": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
         "contact": "https://www.makeithappen.co.in"
       },
       "unconfirmed": [

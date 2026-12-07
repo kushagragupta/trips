@@ -1,0 +1,979 @@
+[
+  {
+    "id": "mandrem-beach",
+    "name": "Mandrem Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "sunset-view",
+      "couples",
+      "family"
+    ],
+    "area": "mandrem",
+    "lat": 15.66005,
+    "lng": 73.71313,
+    "tier": 1,
+    "why": "A wide, calm northern beach reached over a small footbridge, and one of the few in the north still relaxed in late December.",
+    "tips": [
+      "Go in the morning, when it is quietest; you can walk the sand north to Arambol for breakfast.",
+      "Take care in the water, above all at low tide: locals advise against swimming here despite the lifeguard.",
+      "Goa Tourism announced a Blue Flag for it for 2026-27, alongside Galgibaga."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 150,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mandrem%20Beach%2C%20Mandrem%2C%20Goa&query_place_id=ChIJ0YVAXejuvzsRwE5XWdcQbO4"
+    },
+    "signal": {
+      "score": 14,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides calls it largely empty and unspoiled even in December and January, crossed to by a wooden footbridge."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y2gqev/bikinifriendly_beaches_in_south_goa_couple_3030/",
+          "note": "Named the one northern beach that stays calm in late December; it empties after sunset."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1umcqf3/which_beaches_in_north_goa_has_the_best_morning/",
+          "note": "Among the quietest northern beaches in the morning; jog to Arambol for breakfast and back."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wgswri/wife_wants_to_wear_bikini/",
+          "note": "Repeat picks, one calling it the best beach in Goa after several visits; few people around."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xv08yy/trip_report_from_recent_trip_bikini_friendliness/",
+          "note": "Trip report rates it 4 of 5 for a thin crowd, but a local warns against swimming, mainly at low tide."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/199363593",
+        "hours": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "agonda-beach",
+    "name": "Agonda Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "couples",
+      "family",
+      "nature",
+      "wildlife",
+      "sunset-view"
+    ],
+    "area": "agonda",
+    "lat": 15.04232,
+    "lng": 73.98652,
+    "tier": 1,
+    "why": "A long, clean bay between wooded hills that stays low-key when Palolem fills up; turtles nest here, so nights are quiet.",
+    "tips": [
+      "Swim at low tide, when the slope is gentle; currents are strong at high tide and a swimmer was rescued here.",
+      "It goes silent after 10pm for the turtles; commenters advise not lingering late on the dark stretches.",
+      "Christmas to early January is its busiest spell, so book a room well ahead."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 180,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Agonda%20Beach%2C%20Agonda%2C%20Goa&query_place_id=ChIJKznjWqBPvjsRb5hTiHKBo4Q"
+    },
+    "signal": {
+      "score": 13,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides lists it as a quiet, clean bay framed by hills and forest, low-key even in peak season."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pr4rqe/palolem_beach_too_crowded/",
+          "note": "Four commenters send a couple here from Palolem: thinner crowds even in late December."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wgswri/wife_wants_to_wear_bikini/",
+          "note": "Several vouch for clear water, a few shacks and privacy; the right-hand end is most peaceful."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y2gqev/bikinifriendly_beaches_in_south_goa_couple_3030/",
+          "note": "Many late-November reports of an empty beach; one warns it fills from 25 December to 10 January."
+        },
+        {
+          "source": "web",
+          "url": "https://travelynnfamily.com/agonda-with-kids/",
+          "note": "Family blog: gentle at low tide and good for small children, rough at high tide; book early for New Year."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/128594641",
+        "price": "https://www.holidify.com/places/goa/agonda-beach-sightseeing-1836.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free entry, per its Holidify listing."
+  },
+  {
+    "id": "morjim-beach",
+    "name": "Morjim Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "nature",
+      "wildlife",
+      "family",
+      "sunset-view"
+    ],
+    "area": "morjim",
+    "lat": 15.6225,
+    "lng": 73.72986,
+    "tier": 1,
+    "why": "Broad, calm sand at the Chapora river mouth where fishermen haul nets at dawn and turtles nest; quiet even around New Year.",
+    "tips": [
+      "Come early for a walk or run on the wide sand, then breakfast at a beach cafe.",
+      "The river-mouth end is the place for birds, and for turtle nests from late November to February.",
+      "Parents who did New Year here with small children say it stayed manageable."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 150,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Morjim%20Beach%2C%20Morjim%2C%20Goa&query_place_id=ChIJr4aj2XbpvzsR0tYp5LuuRh8"
+    },
+    "signal": {
+      "score": 13,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides: a fairly isolated beach where fishermen pull in nets at dawn; good for birds and turtles."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1umcqf3/which_beaches_in_north_goa_has_the_best_morning/",
+          "note": "Picked for wide sand and calm mornings, a run and an easy breakfast."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y02hrl/goa_over_new_years_with_a_toddler_go_or_cancel/",
+          "note": "A parent based in Siolim found Morjim and Mandrem worked well over New Year with a toddler."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wlde7k/if_you_know_goa_beyond_the_tourist_spots_i_need/",
+          "note": "Recommended for the spot where the river meets the sea, with a small shack and cottages."
+        },
+        {
+          "source": "web",
+          "url": "https://www.beach.com/?p=25262",
+          "note": "Over two miles of sand with small hotels and bars; look for turtles on the Chapora river side."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/156967124",
+        "price": "https://www.holidify.com/places/goa/morjim-beach-sightseeing-1858.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free entry, per its Holidify listing."
+  },
+  {
+    "id": "butterfly-beach",
+    "name": "Butterfly Beach",
+    "category": "beach",
+    "tags": [
+      "hidden-gem",
+      "crowded",
+      "nature",
+      "boat",
+      "trek"
+    ],
+    "area": "palolem",
+    "lat": 15.01947,
+    "lng": 74.00163,
+    "tier": 2,
+    "why": "A tiny forest-ringed cove between Palolem and Agonda with no road to the sand; lovely at dawn, packed once the boats land.",
+    "tips": [
+      "Arrive before 7am: boats start landing soon after and it fills within half an hour.",
+      "Swimming is risky or barred: the water deepens fast and waves funnel between the hills.",
+      "Boat trips allow only a short stop and reviewers call them overpriced; the trek is the alternative."
+    ],
+    "slots": [
+      "breakfast",
+      "day"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Butterfly%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJ8YfoFopPvjsRJzVErf5JQok"
+    },
+    "signal": {
+      "score": 10,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides: a roadless cove for weekday-morning swims; the sand can vanish at high tide."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y8490n/first_and_only_one_at_butterfly_beach_at_640am/",
+          "note": "Alone at 6:40am; boats arrived from 7:15 and it was crowded within half an hour."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1to5n0b/butterfly_beach_in_goa_honestly_looks_too/",
+          "note": "Mostly let-down visitors: tiny, crowded, littered, no swimming, short boat stops."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1naqxom/just_got_back_from_5_days_in_south_goa_and_have/",
+          "note": "Trip report puts it first among southern sights and says go by the trek."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/collections/hidden-beaches-in-Goa",
+          "note": "Forest-ringed cove reached mostly by boat; clear shallows with crabs early in the day."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/409238682",
+        "price": "https://www.holidify.com/places/goa/butterfly-beach-sightseeing-1841.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free entry, per its Holidify listing; the boat ride there is paid separately."
+  },
+  {
+    "id": "arossim-beach",
+    "name": "Arossim Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "family",
+      "dolphin"
+    ],
+    "area": "majorda",
+    "lat": 15.33513,
+    "lng": 73.89291,
+    "tier": 2,
+    "why": "A quiet, clean resort-fronted beach by Cansaulim where dolphins are often seen close to shore in the morning.",
+    "tips": [
+      "Look for dolphins between about 6 and 10am.",
+      "Watch for jellyfish and strong currents, and swim near the lifeguard.",
+      "Best if you are staying at a resort nearby and mostly staying put."
+    ],
+    "slots": [
+      "breakfast",
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Arossim%20Beach%2C%20Cansaulim%2C%20Goa&query_place_id=ChIJQ9ZQTgG3vzsRLIz5EfHN7pA"
+    },
+    "signal": {
+      "score": 9,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y19g0c/spotted_dolphins_at_arossim_beach/",
+          "note": "Dolphins seen close in one morning; locals say 6 to 10am; one jellyfish sting reported."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y2gqev/bikinifriendly_beaches_in_south_goa_couple_3030/",
+          "note": "Named with Benaulim as a beach without much of a crowd."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y02hrl/goa_over_new_years_with_a_toddler_go_or_cancel/",
+          "note": "Suggested with Cavelossim for a calm New Year week with a toddler."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wudrp6/planning_a_peaceful_goa_trip_with_kids_north_or/",
+          "note": "A yearly visitor with a child recommends a resort stay here: thin crowds."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Reviews: secluded and clean with a lifeguard, good sunsets; jellyfish and currents."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/1002534290",
+        "hours": "https://www.holidify.com/places/goa/arossim-beach-sightseeing-123860.html"
+      },
+      "unconfirmed": [
+        "price",
+        "contact"
+      ]
+    }
+  },
+  {
+    "id": "mobor-beach",
+    "name": "Mobor Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "couples"
+    ],
+    "area": "cavelossim",
+    "lat": 15.15639,
+    "lng": 73.94572,
+    "tier": 2,
+    "why": "A clean, almost empty stretch in front of the big southern resorts, with watersports nearby but few people on the sand.",
+    "tips": [
+      "The sand in front of the St Regis is the emptiest part, two visitors say.",
+      "Betul beach at the river mouth is just south if you want to walk on."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mobor%20Beach%2C%20Cavelossim%2C%20Goa&query_place_id=ChIJqXb8dYZMvjsRxawF2w4G7zU"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wgswri/wife_wants_to_wear_bikini/",
+          "note": "Two visitors found the stretch by the St Regis nearly empty."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xw0crb/beaches_near_taj_exotica_and_hotel_feedback/",
+          "note": "The big resorts here front a good, empty beach."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uzwwzi/recent_goa_beaches_situation/",
+          "note": "Suggested as a quiet southern base."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wji95y/this_southern_goas_cola_beach_is_too_good/",
+          "note": "Rated above busy Cola alongside Galgibaga."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-beaches-in-south-goa",
+          "note": "Peaceful and very clean, beside the Leela and Holiday Inn."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/place/details/1610826"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "sinquerim-beach",
+    "name": "Sinquerim Beach",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "fort",
+      "family",
+      "dolphin"
+    ],
+    "area": "sinquerim",
+    "lat": 15.50141,
+    "lng": 73.76747,
+    "tier": 2,
+    "why": "The beach below Fort Aguada, calmer than Candolim next door, with watersports and rocks by the Taj for sunset.",
+    "tips": [
+      "Walk further along to lose the crowd; the far end turns rocky, so watch your step.",
+      "Watch sunset from the rocks by the Taj and pair it with Fort Aguada.",
+      "Parking is tight in peak season, when fort visitors fill it."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sinquerim%20Beach%2C%20Candolim%2C%20Goa&query_place_id=ChIJn5OqQp7BvzsR7YB4KherD64"
+    },
+    "signal": {
+      "score": 8,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xucdbq/what_are_the_skippable_places_of_goa/",
+          "note": "One of the few northern beaches called worth the trip."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nvffgb/urgent_its_my_last_day_in_north_goawanted_to_know/",
+          "note": "Quieter if you walk on; rocky at the far end."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1usu515/sinquerim_beach_is_so_fine_but_disgusted_by_how/",
+          "note": "Poster likes it but is put off by litter."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Tops a quiet-beach list; clean and calm, parking poor."
+        },
+        {
+          "source": "web",
+          "url": "https://www.holidify.com/collections/hidden-beaches-in-Goa",
+          "note": "Watersports beach by Aguada; busy in peak, calm otherwise."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/128565250",
+        "hours": "https://www.holidify.com/places/goa/sinquerim-beach-sightseeing-122937.html"
+      },
+      "unconfirmed": [
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "pebble-beach-cabo-de-rama",
+    "name": "Pebble Beach, Cabo de Rama",
+    "category": "beach",
+    "tags": [
+      "hidden-gem",
+      "nature",
+      "fort",
+      "quiet"
+    ],
+    "area": "cabo-de-rama",
+    "lat": 15.08741,
+    "lng": 73.91993,
+    "tier": 2,
+    "why": "A pebbled cove below Cabo de Rama fort, reached by steps from inside the walls; a scenic add-on to the fort.",
+    "tips": [
+      "Take the signposted stairs down from inside the fort, or drive about ten minutes from Cabo de Rama beach.",
+      "Keep the day to a few southern stops; fort, Pebble Beach and Butterfly is plenty.",
+      "The 80 to 90 uneven stone steps start inside the fort, which lists 09:30 to 17:30, so head down well before closing."
+    ],
+    "slots": [
+      "day"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pebble%20Beach%2C%20Cabo%20de%20Rama%2C%20Goa"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1uzwwzi/recent_goa_beaches_situation/",
+          "note": "Reach it on foot through the fort for a different kind of shore."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tbr8kb/cola_and_cabo_de_rama/",
+          "note": "Directions: stairs from inside the fort or a short drive."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wywh9r/cabo_de_rama_sunset_really_said_main_character/",
+          "note": "Kept on a trimmed South Goa day plan with the fort."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xl025p/best_places_in_south_goa/",
+          "note": "On a short list of South Goa's best places."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/265848074"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "coco-beach",
+    "name": "Coco Beach",
+    "category": "beach",
+    "tags": [
+      "quiet",
+      "dolphin",
+      "boat",
+      "sunset-view"
+    ],
+    "area": "nerul",
+    "lat": 15.49979,
+    "lng": 73.79187,
+    "tier": 2,
+    "why": "Small river-mouth beach at Nerul, calm and little visited, with dolphin boats and a good sunset; not for swimming.",
+    "tips": [
+      "Do not swim: reviews warn the tides at the river mouth are unpredictable.",
+      "Take a dolphin boat from here, or stay for sunset."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Coco%20Beach%2C%20Nerul%2C%20Goa&query_place_id=ChIJmcGWUAbBvzsRFXNgLNBgAxo"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wlde7k/if_you_know_goa_beyond_the_tourist_spots_i_need/",
+          "note": "One of the calmest in the north; cleanliness questioned."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/place/details/582501/coco-beach",
+          "note": "Calm and quieter; sunset and dolphin boats; swimming discouraged."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/152822719"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dona-paula-viewpoint",
+    "name": "Dona Paula Jetty",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "tourist-classic",
+      "couples"
+    ],
+    "area": "dona-paula",
+    "lat": 15.45189,
+    "lng": 73.80303,
+    "tier": 2,
+    "why": "Panjim's jetty viewpoint where two rivers meet the sea, with a promenade, stalls and a local legend; best at sunset.",
+    "tips": [
+      "Go for sunset. Listings call it a locals' spot, but The Goan counts it among Goa's most visited sights.",
+      "Visitors pay Rs 50 per adult at the gate and Goa residents enter free; parking is charged too.",
+      "A rebuild of the vendor stalls was announced in July 2026, so parts of the jetty may be fenced off for works."
+    ],
+    "slots": [
+      "sunset"
+    ],
+    "durationMin": 45,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dona%20Paula%20Jetty%2C%20Dona%20Paula%2C%20Goa&query_place_id=ChIJjT1iKCzHvzsRMBCaKdKkFf4"
+    },
+    "signal": {
+      "score": 4,
+      "mentions": [
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Jetty sunset spot used mostly by locals; entry and parking charges."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+          "note": "Sea-view promenade with a legend, watersports and stalls."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1277753795062218752",
+          "note": "Older post: the known sunset point where two rivers meet the sea."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+        "price": "https://www.thegoan.net/goa-news/after-2023-reopening-dona-paula-jetty-set-for-redevelopment-again/150926.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Rs 50 per adult for visitors since the 2023 reopening, free for Goa residents, per The Goan (July 2026)."
+  },
+  {
+    "id": "anjuna-beach",
+    "name": "Anjuna Beach",
+    "category": "beach",
+    "tags": [
+      "tourist-classic",
+      "crowded",
+      "sunset-view"
+    ],
+    "area": "anjuna",
+    "lat": 15.5761,
+    "lng": 73.74018,
+    "tier": 3,
+    "why": "Red cliffs and rock shelves frame the beach where Goa's party scene began; busy, but it calms down in the late afternoon.",
+    "tips": [
+      "Wednesday flea-market days and party nights bring the biggest crowds.",
+      "Visitors find it calmer after about 5pm; at high tide the sand can disappear.",
+      "Over New Year, traffic jams the Anjuna-Vagator lanes from early evening, so plan to walk."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": 1,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Beach%2C%20Anjuna%2C%20Goa&query_place_id=ChIJmQGrEY_pvzsRof_MwgLMd9c"
+    },
+    "signal": {
+      "score": 3,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides lists it for its red cliffs, rocks and party past, warning of crowds on flea-market days and party nights."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1y4593c/bikinifriendly_beaches_in_goa_our_experiences/",
+          "note": "A woman commenter felt at ease in swimwear here; people left her alone."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1nvffgb/urgent_its_my_last_day_in_north_goawanted_to_know/",
+          "note": "A poster after a clean, empty swim did not like Anjuna or Vagator."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/gridlock-noise-and-enforcement-gaps-mark-new-year’s-eve-in-north-goa/141290.html",
+          "note": "Local paper on New Year 2025: evening gridlock, parked cars blocking lanes and days of loud club music around Anjuna and Vagator."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Reviews say it is quieter after 5pm, though stalls crowd the paths and high tide can cover the sand."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/128565248",
+        "price": "https://www.holidify.com/places/goa/anjuna-beach-sightseeing-1837.html"
+      },
+      "unconfirmed": [
+        "hours",
+        "contact"
+      ]
+    },
+    "priceNote": "Free entry, per its Holidify listing."
+  },
+  {
+    "id": "vagator-beach",
+    "name": "Vagator Beach",
+    "category": "beach",
+    "tags": [
+      "sunset-view",
+      "tourist-classic",
+      "crowded"
+    ],
+    "area": "vagator",
+    "lat": 15.60228,
+    "lng": 73.73375,
+    "tier": 3,
+    "why": "A broad beach under red cliffs and Chapora Fort, known for its sunsets; day-trip coaches keep it busy.",
+    "tips": [
+      "Come for sunset, when the red cliffs light up.",
+      "Stay off the wet rocks at the water's edge; lifeguards say that is where visitors get into trouble.",
+      "Around New Year the main road jams from early evening, so arrive early or on foot."
+    ],
+    "slots": [
+      "day",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "hours": null,
+    "price": null,
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%2C%20Vagator%2C%20Goa&query_place_id=ChIJrwFB_W7pvzsRAxuEMqa-5x8"
+    },
+    "signal": {
+      "score": 2,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.roughguides.com/india/best-beaches-goa/",
+          "note": "Rough Guides likes the broad beach below Chapora Fort and its sunsets, but warns coach parties make it a poor pick for quiet."
+        },
+        {
+          "source": "web",
+          "url": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa",
+          "note": "Reviewers call it clean and fine for families, with gentle water, parking and cafes."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/spotlight/drowning-deaths-lifeguards-blame-risky-behaviour-not-waves/150273.html",
+          "note": "A Vagator lifeguard says visitors climb the wave-washed rocks for photos and ignore warnings to move back."
+        },
+        {
+          "source": "web",
+          "url": "https://www.thegoan.net/goa-news/gridlock-noise-and-enforcement-gaps-mark-new-year’s-eve-in-north-goa/141290.html",
+          "note": "Local paper on New Year 2025: a long queue on Vagator's main road by 7pm and loud club noise all week."
+        },
+        {
+          "source": "x",
+          "url": "https://x.com/i/status/1873984036915327487",
+          "note": "A visitor over New Year 2024 found Vagator fine while Calangute and Baga were packed."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/90307703"
+      },
+      "unconfirmed": [
+        "hours",
+        "price",
+        "contact"
+      ]
+    }
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "se-cathedral",
+    "verdict": "changed",
+    "what": "Filled price (free entry) from its Holidify listing. Recorded hours (07:30 to 18:00) match the cited Incredible India page and Holidify, but its map listing on Wanderlog says Mon to Sat 09:00 to 17:00 and Sun 11:00 to 15:00, so the tip now warns about closing time. Owner question: which hours should a must-do show? Pin and the Cardinal tip check out. No page gives a phone.",
+    "evidence": "https://www.holidify.com/places/goa/se-cathedral-sightseeing-1864.html"
+  },
+  {
+    "id": "basilica-of-bom-jesus",
+    "verdict": "changed",
+    "what": "Filled price (free entry) from its Holidify listing. Recorded hours (to 18:30, Sundays from 10:30) match the cited state page, Incredible India and Holidify, but its map listing on Wanderlog closes at 17:00 (Sundays 11:00 to 17:00), so the tip now says so. Owner question: which closing time should a must-do show? The archdiocese site carries no December 2026 closure notice. No page gives a phone.",
+    "evidence": "https://www.holidify.com/places/goa/basilica-of-bom-jesus-sightseeing-1840.html"
+  },
+  {
+    "id": "braganza-house",
+    "verdict": "changed",
+    "what": "Filled hours (daily 10:00 to 17:00) and price (Rs 450 per adult, one wing) from the LetsGoa ticket page; its map listing on Wanderlog gives the same hours on all seven days. Older articles said 09:00 and Monday to Saturday. The phone is the state listing's; that page was rate-limited today, and a search result quoting it shows the same number.",
+    "evidence": "https://letsgoa.co.in/ActivityDetails/ActivityPackageDetail/museum-and-amusement-park/menezes-braganca-house"
+  },
+  {
+    "id": "museum-of-goa",
+    "verdict": "ok",
+    "what": "Own site still says Tuesday to Sunday 10:00 to 18:00, Rs 300 adults, Rs 200 children, Rs 150 Wednesday student ticket, phone and ticket link as recorded. No Christmas or New Year closure announced.",
+    "evidence": "https://www.museumofgoa.com/"
+  },
+  {
+    "id": "tambdi-surla-temple",
+    "verdict": "changed",
+    "what": "Filled hours (daily 08:30 to 17:30) from Incredible India; its map listing on Wanderlog gives the same. ItsGoa prints 8 am to 8 pm and, on the same page, no timings, so it was not used.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/sri-mahadev-temple"
+  },
+  {
+    "id": "palacio-do-deao",
+    "verdict": "ok",
+    "what": "Own contact page still says visits by appointment only, with the same phone and WhatsApp. It states no hours or prices, so those stay empty.",
+    "evidence": "http://palaciododeao.com/contacts.html"
+  },
+  {
+    "id": "reis-magos-fort",
+    "verdict": "changed",
+    "what": "Hours changed to its map listing on Wanderlog (Tuesday to Sunday 09:30 to 17:00), which also supplied the phone. The record had 11:00 to 17:30 from Incredible India; Holidify prints 09:30 to 17:30, closed Fridays. Owner question: three listings disagree, so confirm by phone if it matters. Fee appears only in reviews (Rs 50), so price stays empty.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1494216"
+  },
+  {
+    "id": "aguada-jail-museum",
+    "verdict": "changed",
+    "what": "Filled price from the ticket page its own site links to: general entry Rs 300, international visitors Rs 600, heritage walk combo Rs 800. Hours, phone and booking link match the site. Christmas-fair tip softened: its events page lists nothing for December 2026.",
+    "evidence": "https://pages.razorpay.com/pl_MZO2EossLKijxt/view"
+  },
+  {
+    "id": "chapora-fort",
+    "verdict": "changed",
+    "what": "Filled price (free entry) from the Holidify forts listing. Its OSM page still carries 09:00 to 17:00; the Wanderlog map listing opens an hour later, 10:00 to 17:00. No phone published.",
+    "evidence": "https://www.holidify.com/collections/forts-in-goa"
+  },
+  {
+    "id": "goa-chitra-museum",
+    "verdict": "ok",
+    "what": "Own visit page still says open all week 09:00 to 18:00, Rs 150, 250 and 300 for one, two and three museums with a guided tour, and the same phone.",
+    "evidence": "https://goachitramuseums.com/index.php/plan-your-visit/"
+  },
+  {
+    "id": "immaculate-conception-church-panjim",
+    "verdict": "changed",
+    "what": "Filled interior visiting hours (Mon to Fri 09:30 to 12:30 and 15:00 to 17:30, Sat morning only, shut Sundays) and the phone from its map listing on Wanderlog; first tip now says the outside can be seen at any time.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1491808"
+  },
+  {
+    "id": "mangeshi-temple",
+    "verdict": "changed",
+    "what": "Filled hours (daily 05:30 to 21:30) and the phone from its map listing on Wanderlog. ItsGoa and TravelTriangle print 6 am to 10 pm, half an hour later at each end; TravelTriangle also mentions an afternoon shut, now a tip. No own site was found.",
+    "evidence": "https://wanderlog.com/place/details/129163/shree-mangesh-mandir-mangeshi"
+  },
+  {
+    "id": "shantadurga-temple-kavlem",
+    "verdict": "changed",
+    "what": "Filled hours (daily 06:00 to 20:30) from Incredible India; its map listing on Wanderlog gives the same hours and supplied the phone.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/shri-shanta-durga-temple"
+  },
+  {
+    "id": "asi-museum-old-goa",
+    "verdict": "changed",
+    "what": "Price note sharpened from \"about Rs 10\" to the listed fee (adults Rs 10, children up to 15 free); hours and price now cite Incredible India, which agrees with the OSM tags (09:00 to 17:00, closed Fridays).",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/the-archaeological-museum-old-goa"
+  },
+  {
+    "id": "museum-of-christian-art",
+    "verdict": "changed",
+    "what": "Phone corrected to the mobile and WhatsApp number on the museum's own contact page (it was a landline from LBB). Christmas tip now says the carol concert has run on 18 and 19 December. Hours and prices match the visit page.",
+    "evidence": "https://museumofchristianart.com/contact-us"
+  },
+  {
+    "id": "big-foot-museum",
+    "verdict": "changed",
+    "what": "Price note replaced with the listed ticket (Rs 150 per adult on LetsGoa, which also gives 09:00 to 18:00 every day). Phone matches its own site.",
+    "evidence": "https://letsgoa.co.in/ActivityDetails/ActivityPackageDetail/museum-and-amusement-park/a-museum-of-traditions-at-loutolim"
+  },
+  {
+    "id": "chandreshwar-bhootnath-temple",
+    "verdict": "changed",
+    "what": "Filled hours (daily 05:30 to 20:30) from the ItsGoa temple listing, the only page found that states them.",
+    "evidence": "https://itsgoa.com/famous-temples-in-goa"
+  },
+  {
+    "id": "make-it-happen-walks",
+    "verdict": "changed",
+    "what": "Filled hours from the booking page: four walks every day at 08:30, 10:30, 16:30 and 18:00, each about 2.5 hours. Third tip now names its Christmas walk (Rs 2,000, two hours). Price, phone and WhatsApp match.",
+    "evidence": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/"
+  },
+  {
+    "id": "chapel-of-our-lady-of-the-mount",
+    "verdict": "ok",
+    "what": "Pin is the OSM chapel building. No page gives hours, a fee or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/44016384"
+  },
+  {
+    "id": "church-of-st-cajetan",
+    "verdict": "changed",
+    "what": "Filled hours (daily 09:00 to 19:00) from its map listing on Wanderlog, a page the record already cites; map search now says \"Old Goa\" in place of the area slug. No fee or phone published.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1491808"
+  },
+  {
+    "id": "church-of-st-francis-of-assisi",
+    "verdict": "changed",
+    "what": "Filled hours (Monday to Saturday 09:00 to 17:00) from its map listing on Wanderlog, a page the record already cites. Incredible India prints 07:30 to 18:30 with no closed day; the narrower listing was used. Owner question: is it open on Sundays? Map search now says \"Old Goa\" in place of the area slug.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1491808"
+  },
+  {
+    "id": "don-bosco-panjim-midnight-mass",
+    "verdict": "ok",
+    "what": "Pin is the named school on OSM. No page gives the 2026 mass time, so hours stay empty.",
+    "evidence": "https://www.openstreetmap.org/way/1020178831"
+  },
+  {
+    "id": "guirim-hilltop-midnight-mass",
+    "verdict": "changed",
+    "what": "Coordinates moved from the hill's peak marker to the church building mapped beside it on OpenStreetMap, about 20 m away. The building carries no name there, so the map link stays a name search.",
+    "evidence": "https://www.openstreetmap.org/way/1205537749"
+  },
+  {
+    "id": "soul-travelling",
+    "verdict": "changed",
+    "what": "Start-time tip corrected: both of its pages now give 3:00 pm (the record said they disagreed). Other-trails price is now Rs 999, as its booking cards show (was Rs 799), and the third tip keeps only trails inside the trip dates. Dates 20 and 24 December, Rs 2,899 and phone match.",
+    "evidence": "https://www.soultravelling.in/12-days-of-christmas"
+  },
+  {
+    "id": "chandor-village",
+    "verdict": "ok",
+    "what": "Pin is the village node on OSM; nothing to confirm for a village.",
+    "evidence": "https://www.openstreetmap.org/node/1633003380"
+  },
+  {
+    "id": "customs-museum-panjim",
+    "verdict": "ok",
+    "what": "Kept the museum's own catalogue hours (Tuesday to Sunday 10:00 to 17:00) and fees. Map listings print 09:30 opening and up to 17:30 closing; the recorded window sits inside them. No phone found.",
+    "evidence": "https://nacin.gov.in/Documents/e-Books/Vadodara/Dharohar%20Catalogue%20Final_07th%20June%202022.pdf"
+  },
+  {
+    "id": "fontainhas",
+    "verdict": "ok",
+    "what": "Pin is the quarter's OSM node; an open neighbourhood, so nothing to confirm.",
+    "evidence": "https://www.openstreetmap.org/node/1687185066"
+  },
+  {
+    "id": "houses-of-goa",
+    "verdict": "changed",
+    "what": "Price note updated: Incredible India lists adults Rs 100, students Rs 50 (the record had children Rs 25 from LBB) and reviewers now report Rs 150. The tip sending people to Reis Magos Fort \"at around 4 or 5 pm\" now says by 4 pm, since the fort shuts at 17:00 or 17:30. Own contact page still gives 10:00 to 19:30, closed Monday, and the same phone and WhatsApp.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/houses-of-goa"
+  },
+  {
+    "id": "mahalsa-temple-mardol",
+    "verdict": "changed",
+    "what": "Filled hours (daily 06:30 to 20:30) from Incredible India and the phone from its map listing on Wanderlog, which gives slightly wider hours (6 am to 9 pm). ItsGoa prints 12:30 pm to 8:30 pm, which reads as a slip. mahalasa.org belongs to a different Mahalasa temple in Karnataka and was not used.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/sri-mahalsa-temple"
+  },
+  {
+    "id": "south-goa-christmas-cribs",
+    "verdict": "ok",
+    "what": "The guided crib-hopping evening is still listed for 27 December at 5:00 pm. This is a village round, not one address, so the Benaulim pin stays approximate.",
+    "evidence": "https://www.soultravelling.in/12-days-of-christmas"
+  },
+  {
+    "id": "tiracol-fort",
+    "verdict": "changed",
+    "what": "Added the hotel's phone and website: forttiracol.in now redirects to Saraca Hotels, which runs the fort. Its page does not say whether day visitors may enter or when, so hours and price stay empty.",
+    "evidence": "https://saracahotels.com/fort-tiracol-goa/"
+  },
+  {
+    "id": "usgalimal-rock-carvings",
+    "verdict": "ok",
+    "what": "Coordinates match the Wikipedia page; an open rock site with no hours, fee or phone published.",
+    "evidence": "https://en.wikipedia.org/wiki/Usgalimal_rock_engravings"
+  },
+  {
+    "id": "mallikarjun-temple-canacona",
+    "verdict": "ok",
+    "what": "Coordinates match the Wikipedia page. No page reached gives hours or a phone.",
+    "evidence": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Goa"
+  },
+  {
+    "id": "maruti-temple-panjim",
+    "verdict": "changed",
+    "what": "Filled hours (daily 05:00 to 20:00) from the ItsGoa temple listing, the only page found that states them.",
+    "evidence": "https://itsgoa.com/famous-temples-in-goa"
+  },
+  {
+    "id": "naval-aviation-museum",
+    "verdict": "changed",
+    "what": "Added the phone from its map listing on Wanderlog; LBB lists a different landline (0832 2585384). Hours (09:30 to 17:30, closed Mondays) match Incredible India and the map listing. LBB says entry is free but reviewers paid Rs 100 to 150, so price stays empty.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1494216"
+  },
+  {
+    "id": "partagali-math",
+    "verdict": "ok",
+    "what": "The cited listing still gives 5 am to 9 pm all week and the same coordinates.",
+    "evidence": "https://www.bhaktibharat.com/en/mandir/shri-saunsthan-gokarn-partagali-jeevottam-math"
+  },
+  {
+    "id": "reis-magos-church",
+    "verdict": "ok",
+    "what": "Pin is the named OSM church; the mass tips match the mentions. No page gives hours or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/618726579"
+  },
+  {
+    "id": "st-augustine-tower",
+    "verdict": "ok",
+    "what": "Pin is the named OSM ruin. No page reached gives hours or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/1349501088"
+  },
+  {
+    "id": "viceroys-arch",
+    "verdict": "ok",
+    "what": "Pin is the OSM gateway; a roadside monument with nothing to confirm.",
+    "evidence": "https://www.openstreetmap.org/way/1349279010"
+  },
+  {
+    "id": "archbishops-house-midnight-mass",
+    "verdict": "ok",
+    "what": "The 2025 timing in the tip matches the local paper (prayer 11:30 pm, service at midnight). The archdiocese site has not yet posted 2026 Christmas times.",
+    "evidence": "https://www.thegoan.net/goa-news/festivity-grips-goa-midnight-services-usher-in-christmas/140996.html"
+  },
+  {
+    "id": "figueiredo-house",
+    "verdict": "ok",
+    "what": "Own museum page still gives the same phone and states no hours or price. A Wanderlog reviewer reports a 12:30 to 3 pm shut, which the lunch-break tip already covers.",
+    "evidence": "https://www.figueiredohouse.com/museum"
+  },
+  {
+    "id": "gallery-gitanjali",
+    "verdict": "changed",
+    "what": "Added the phone from its Wanderlog listing so the owner can ring. The listing still tags it temporarily closed and its own site blocks automated readers. Owner question: keep it with the warning tip, or drop it?",
+    "evidence": "https://wanderlog.com/list/geoCategory/1494216"
+  },
+  {
+    "id": "goa-state-museum",
+    "verdict": "ok",
+    "what": "Own site still says Monday to Friday 9:45 to 1:15 and 2:00 to 5:30, free entry, Old Secretariat, same phone.",
+    "evidence": "https://museum.goa.gov.in/"
+  },
+  {
+    "id": "kamakshi-temple-shiroda",
+    "verdict": "changed",
+    "what": "Coordinates now exact: decoded from the plus code 82CM+8WV on the temple's own site (the old pin was the roadside arch, about 150 m west); map link is the listing that site links to. Filled hours (05:30 to 20:30) from the temple-supplied Utsav page; ItsGoa adds a midday break, which the tip already mentions.",
+    "evidence": "https://www.shreekamakshisaunsthan.org/home"
+  },
+  {
+    "id": "laxmi-narasimha-temple-veling",
+    "verdict": "changed",
+    "what": "Added the phone from its map listing on Wanderlog (same pin as the record). The cited ItsGoa listing still prints 6:30 to 12:45 and 4:30 to 8:30.",
+    "evidence": "https://wanderlog.com/place/details/788597/shri-lakshminarasimha-mandir"
+  },
+  {
+    "id": "rachol-fort",
+    "verdict": "ok",
+    "what": "Pin is the named OSM fort. No page reached gives hours or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/1425373389"
+  },
+  {
+    "id": "san-thome-museum",
+    "verdict": "changed",
+    "what": "Filled hours (daily 09:30 to 17:30) from its Wanderlog listing and added the WhatsApp number from its own site, which also confirms the phone. A reviewer mentions a Rs 200 fee; no listing states one, so price stays empty.",
+    "evidence": "https://wanderlog.com/place/details/1603869/san-thome-museum"
+  },
+  {
+    "id": "saptakoteshwar-temple-narve",
+    "verdict": "changed",
+    "what": "Coordinates refined to the temple building on OpenStreetMap, which sits on the point Wikipedia gives (Incredible India prints a pin about 90 m north). Filled hours (daily 07:00 to 19:00) from Incredible India; ItsGoa says it opens at 6.",
+    "evidence": "https://www.incredibleindia.gov.in/en/goa/goa/shri-saptakoteshwar-temple"
+  },
+  {
+    "id": "mati-earth-mandrem",
+    "verdict": "changed",
+    "what": "The workshop's booking page now reads \"not available, please contact\"; the studio itself is active and still lists it at Rs 3,200. Tip and bookAhead now say to phone for a date.",
+    "evidence": "https://www.matiearth.com/service-page/colours-of-earth"
+  }
+]

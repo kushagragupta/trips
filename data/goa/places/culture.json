@@ -17,7 +17,7 @@
     "why": "Old Goa's vast 16th-century cathedral, with fifteen altars and the Golden Bell, facing Bom Jesus across the square.",
     "tips": [
       "Cover shoulders and knees: the Old Goa churches hold visitors to a dress code.",
-      "Go in the morning, before the heat builds on the open square.",
+      "Go in the morning: it is cooler, and listings disagree on whether it shuts at 5 or 6 pm.",
       "At Christmas the Cardinal leads the midnight mass here, a calmer pick than the crowds at Bom Jesus."
     ],
     "slots": [
@@ -68,7 +68,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20Cathedral%2C%20Old%20Goa%2C%20Goa"
@@ -104,16 +104,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/201243945",
-        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/se-cathedral"
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/se-cathedral",
+        "price": "https://www.holidify.com/places/goa/se-cathedral-sightseeing-1864.html"
       },
       "unconfirmed": [
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "basilica-of-bom-jesus",
@@ -134,7 +135,7 @@
     "why": "Holds the tomb and relics of St Francis Xavier in a church finished in 1605, a pilgrimage site for Catholics across Asia.",
     "tips": [
       "Wear long clothes or carry a shawl; the dress code is said to be enforced strictly.",
-      "Go on a weekday morning: weekends are crowded and afternoons hot.",
+      "Go on a weekday morning: weekends are crowded, afternoons hot, and one map listing has it shutting at 5 pm.",
       "The Christmas midnight mass draws thousands, so arrive early for the carols."
     ],
     "slots": [
@@ -185,7 +186,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Bom%20Jesus%2C%20Old%20Goa%2C%20Goa"
@@ -221,16 +222,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/3569663",
-        "hours": "https://www.goa.gov.in/places/basilica-church-for-churches/"
+        "hours": "https://www.goa.gov.in/places/basilica-church-for-churches/",
+        "price": "https://www.holidify.com/places/goa/basilica-of-bom-jesus-sightseeing-1840.html"
       },
       "unconfirmed": [
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "braganza-house",
@@ -250,14 +252,57 @@
     "tips": [
       "The house is split into two family wings shown separately; see both if you have time.",
       "Look for the east wing's small chapel, which keeps a relic of St Francis Xavier.",
-      "Carry cash: the family asks visitors for an entry donation or fee."
+      "Carry cash: each wing charges separately. Phone ahead if you want to be sure both are open."
     ],
     "slots": [
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Braganza%20House%2C%20Chandor%2C%20Goa",
@@ -294,16 +339,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1408882771",
-        "contact": "https://www.goa.gov.in/places/braganza-house/"
+        "contact": "https://www.goa.gov.in/places/braganza-house/",
+        "hours": "https://letsgoa.co.in/ActivityDetails/ActivityPackageDetail/museum-and-amusement-park/menezes-braganca-house",
+        "price": "https://letsgoa.co.in/ActivityDetails/ActivityPackageDetail/museum-and-amusement-park/menezes-braganca-house"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "Rs 450 per adult for the Menezes Braganza wing on the LetsGoa booking portal; the other wing asks its own fee or donation."
   },
   {
     "id": "museum-of-goa",
@@ -443,7 +488,50 @@
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -480,12 +568,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1209242187"
+        "location": "https://www.openstreetmap.org/way/1209242187",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/sri-mahadev-temple"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -595,46 +683,47 @@
     "hours": {
       "0": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ],
       "1": [],
       "2": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ],
       "3": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ],
       "4": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ],
       "5": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ],
       "6": [
         [
-          "11:00",
-          "17:30"
+          "09:30",
+          "17:00"
         ]
       ]
     },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Reis%20Magos%20Fort%2C%20Reis%20Magos%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Reis%20Magos%20Fort%2C%20Reis%20Magos%2C%20Goa",
+      "phone": "+918275025195"
     },
     "signal": {
       "score": 11,
@@ -667,14 +756,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/194550880",
-        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/reis-magos-fort"
+        "hours": "https://wanderlog.com/list/geoCategory/1494216",
+        "contact": "https://wanderlog.com/list/geoCategory/1494216"
       },
       "unconfirmed": [
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -697,7 +786,7 @@
     "tips": [
       "It is a separate site from the hilltop fort; take the lower road in via Candolim.",
       "It stays open until 8 pm, so it pairs well with sunset at Fort Aguada above.",
-      "At Christmas it hosts the Christmas by the Sea fair with bands, carols and food stalls."
+      "Past Decembers brought a Christmas by the Sea fair here; none was on its events page in early December 2026, so check first."
     ],
     "slots": [
       "day",
@@ -748,7 +837,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Aguad%20Port%20%26%20Jail%20Complex%2C%20Sinquerim%2C%20Goa",
@@ -788,16 +877,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/6411430",
         "hours": "https://www.aguad.in/",
-        "contact": "https://www.aguad.in/"
+        "contact": "https://www.aguad.in/",
+        "price": "https://pages.razorpay.com/pl_MZO2EossLKijxt/view"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "General entry Rs 300; international visitors Rs 600; entry with the one-hour heritage walk Rs 800."
   },
   {
     "id": "chapora-fort",
@@ -867,7 +956,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Chapora%20Fort%2C%20Vagator%2C%20Goa"
@@ -903,16 +992,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/15959326",
-        "hours": "https://www.openstreetmap.org/relation/15959326"
+        "hours": "https://www.openstreetmap.org/relation/15959326",
+        "price": "https://www.holidify.com/collections/forts-in-goa"
       },
       "unconfirmed": [
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "goa-chitra-museum",
@@ -1048,7 +1138,7 @@
     "tier": 2,
     "why": "Panjim's white landmark church above the main square, reached by zigzag stairs; first built in the 1540s and floodlit at night.",
     "tips": [
-      "Treat it as a short stop: the facade and stairs are the sight, and the interior is sometimes shut.",
+      "The facade and stairs can be seen at any hour; the interior opens only for short morning and afternoon spells, and not on Sundays.",
       "Come back after dark, when the facade is floodlit.",
       "Christmas midnight mass here is packed and said in Konkani; arrive early."
     ],
@@ -1057,11 +1147,70 @@
       "dinner"
     ],
     "durationMin": 30,
-    "hours": null,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "12:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Our%20Lady%20of%20the%20Immaculate%20Conception%20Church%2C%20Panjim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Our%20Lady%20of%20the%20Immaculate%20Conception%20Church%2C%20Panjim%2C%20Goa",
+      "phone": "+918322426939"
     },
     "signal": {
       "score": 10,
@@ -1094,14 +1243,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/429448104"
+        "location": "https://www.openstreetmap.org/way/429448104",
+        "hours": "https://wanderlog.com/list/geoCategory/1491808",
+        "contact": "https://wanderlog.com/list/geoCategory/1491808"
       },
       "unconfirmed": [
-        "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -1122,17 +1271,62 @@
     "why": "A major Ponda temple that commenters call a must for temple-goers, calm and easy to pair with Old Goa on the way to Panjim.",
     "tips": [
       "Pair it with the Shantadurga temple at Kavlem; both are in Ponda taluka.",
-      "Expect a walk of about 500 m and a few steps from the car park."
+      "Expect a walk of about 500 m and a few steps from the car park.",
+      "One listing says it shuts for a couple of hours in the afternoon, so go in the morning or evening."
     ],
     "slots": [
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "05:30",
+          "21:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Manguesh%20Temple%2C%20Mangeshi%2C%20Ponda%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Manguesh%20Temple%2C%20Mangeshi%2C%20Ponda%2C%20Goa",
+      "phone": "+917666429814"
     },
     "signal": {
       "score": 10,
@@ -1165,14 +1359,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/614843591"
+        "location": "https://www.openstreetmap.org/way/614843591",
+        "hours": "https://wanderlog.com/place/details/129163/shree-mangesh-mandir-mangeshi",
+        "contact": "https://wanderlog.com/place/details/129163/shree-mangesh-mandir-mangeshi"
       },
       "unconfirmed": [
-        "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -1200,11 +1394,55 @@
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Shantadurga%20Temple%2C%20Kavlem%2C%20Ponda%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Shantadurga%20Temple%2C%20Kavlem%2C%20Ponda%2C%20Goa",
+      "phone": "+918322312557"
     },
     "signal": {
       "score": 10,
@@ -1237,14 +1475,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1185058830"
+        "location": "https://www.openstreetmap.org/way/1185058830",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/shri-shanta-durga-temple",
+        "contact": "https://wanderlog.com/list/geoCategory/1491808"
       },
       "unconfirmed": [
-        "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -1311,7 +1549,7 @@
       ]
     },
     "price": 1,
-    "priceNote": "Entry is about Rs 10.",
+    "priceNote": "Adults Rs 10; children up to 15 free.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Archaeological%20Museum%2C%20Old%20Goa%2C%20Goa",
@@ -1348,11 +1586,11 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4532503789",
-        "hours": "https://www.openstreetmap.org/node/4532503789",
-        "price": "https://lbb.in/goa/museums-in-goa",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/the-archaeological-museum-old-goa",
+        "price": "https://www.incredibleindia.gov.in/en/goa/goa/the-archaeological-museum-old-goa",
         "contact": "https://lbb.in/goa/museums-in-goa"
       },
       "unconfirmed": []
@@ -1375,7 +1613,7 @@
     "tips": [
       "Walk up Holy Hill from the main Old Goa churches; the convent church is free to enter.",
       "The ticket counter closes at 4:30 pm.",
-      "Look out for its concerts and shows around Christmas."
+      "Its Carols on the Hill concert has fallen on 18 and 19 December in recent years; check What's On for anything later in the month."
     ],
     "slots": [
       "day"
@@ -1430,10 +1668,11 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Christian%20Art%2C%20Old%20Goa%2C%20Goa",
-      "phone": "+918322285299",
+      "phone": "+918308805399",
       "booking": "https://museumofchristianart.com/book-tickets/",
       "website": "https://www.museumofchristianart.com/",
-      "instagram": "https://www.instagram.com/mocagoaofficial"
+      "instagram": "https://www.instagram.com/mocagoaofficial",
+      "whatsapp": "918308805399"
     },
     "signal": {
       "score": 9,
@@ -1466,12 +1705,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/11623115969",
         "hours": "https://museumofchristianart.com/plan-a-visit",
         "price": "https://museumofchristianart.com/plan-a-visit",
-        "contact": "https://lbb.in/goa/museums-in-goa"
+        "contact": "https://museumofchristianart.com/contact-us"
       },
       "unconfirmed": []
     }
@@ -1545,7 +1784,7 @@
       ]
     },
     "price": 1,
-    "priceNote": "Entry is well under Rs 500 a head.",
+    "priceNote": "Rs 150 per adult on the LetsGoa booking portal.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Big%20Foot%2C%20Loutolim%2C%20Goa",
@@ -1584,11 +1823,11 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4270094091",
         "hours": "https://lbb.in/goa/museums-in-goa",
-        "price": "https://lbb.in/goa/museums-in-goa",
+        "price": "https://letsgoa.co.in/ActivityDetails/ActivityPackageDetail/museum-and-amusement-park/a-museum-of-traditions-at-loutolim",
         "contact": "https://www.bigfootgoa.com/"
       },
       "unconfirmed": []
@@ -1618,7 +1857,50 @@
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -1655,12 +1937,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1259742396"
+        "location": "https://www.openstreetmap.org/way/1259742396",
+        "hours": "https://itsgoa.com/famous-temples-in-goa"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -1684,7 +1966,7 @@
     "tips": [
       "The Fontainhas walk meets at the Panjim head post office, with slots at 8:30, 10:30, 16:30 and 18:00.",
       "Walkers say it ends with a short music set and sweets, and keeps photos to spots residents allow.",
-      "The same outfit runs Old Goa, Divar island and Chandor walks if you want another."
+      "For Christmas it also sells a two-hour Fontainhas Christmas Walk from Rs 2,000, with carols and home-made sweets."
     ],
     "slots": [
       "breakfast",
@@ -1692,7 +1974,78 @@
       "sunset"
     ],
     "durationMin": 150,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "Fontainhas walk from Rs 1,400 per adult and Rs 700 per child aged 5 to 12.",
     "bookAhead": true,
@@ -1736,15 +2089,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1155877316",
         "price": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/",
-        "contact": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/"
+        "contact": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/",
+        "hours": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -1839,11 +2191,54 @@
       "day"
     ],
     "durationMin": 30,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Cajetan%2C%20old-goa%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Cajetan%2C%20Old%20Goa%2C%20Goa"
     },
     "signal": {
       "score": 7,
@@ -1876,12 +2271,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1467001285"
+        "location": "https://www.openstreetmap.org/way/1467001285",
+        "hours": "https://wanderlog.com/list/geoCategory/1491808"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -1910,11 +2305,49 @@
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Francis%20of%20Assisi%2C%20old-goa%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Francis%20of%20Assisi%2C%20Old%20Goa%2C%20Goa"
     },
     "signal": {
       "score": 7,
@@ -1942,12 +2375,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1467001287"
+        "location": "https://www.openstreetmap.org/way/1467001287",
+        "hours": "https://wanderlog.com/list/geoCategory/1491808"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -2029,8 +2462,8 @@
       "hidden-gem"
     ],
     "area": "saligao",
-    "lat": 15.56306,
-    "lng": 73.80036,
+    "lat": 15.56293,
+    "lng": 73.8002,
     "tier": 2,
     "why": "A Christmas midnight mass in English on the Monte Guirim hilltop, which one local rates best of five for its setting.",
     "tips": [
@@ -2069,9 +2502,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/9417116298"
+        "location": "https://www.openstreetmap.org/way/1205537749"
       },
       "unconfirmed": [
         "hours",
@@ -2097,8 +2530,8 @@
     "why": "Small-group trails by a local firm; at Christmas its Festa de Natal walk takes in Fontainhas' lights, carols and sweets.",
     "tips": [
       "In 2026 Festa de Natal runs on 20 and 24 December, starting at Petisco opposite the Municipal Garden.",
-      "Its own pages give the start as both 3:00 pm and 4:30 pm, so confirm the time when you book.",
-      "It also runs a South Goa crib-hopping evening on 27 December and Christmas food crawls in Margao and Panjim."
+      "It starts at 3 pm and lasts about three hours; book on the site or by WhatsApp.",
+      "It also runs a Panjim Christmas food trail on 23 December and a South Goa crib-hopping evening on 27 December."
     ],
     "slots": [
       "day",
@@ -2107,7 +2540,7 @@
     "durationMin": 180,
     "hours": null,
     "price": 4,
-    "priceNote": "Festa de Natal Rs 2,899 per person plus 18% GST; other Christmas trails from Rs 799 plus GST.",
+    "priceNote": "Festa de Natal Rs 2,899 per person plus 18% GST; its other Christmas trails start at Rs 999 plus GST.",
     "bookAhead": true,
     "bookAheadNote": "Christmas trails run on set dates and are booked through the site or on WhatsApp.",
     "links": {
@@ -2149,7 +2582,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/petisco-goa-panaji",
         "price": "https://www.soultravelling.in/service-page/festa-de-natal-christmas-celebrations-in-goa",
@@ -2409,7 +2842,7 @@
     "why": "Architect Gerard da Cunha's ship-shaped museum on how Goan houses are built, with a gallery of Mario Miranda drawings.",
     "tips": [
       "Closed on Mondays.",
-      "A good way to spend a hot afternoon indoors before Reis Magos Fort at around 4 or 5 pm.",
+      "A good way to spend a hot afternoon indoors before Reis Magos Fort; reach the fort by 4 pm, as it shuts around 5.",
       "Do not skip the Mario Miranda gallery, which reviewers single out."
     ],
     "slots": [
@@ -2456,7 +2889,7 @@
       ]
     },
     "price": 1,
-    "priceNote": "Rs 100 for adults, Rs 25 for children.",
+    "priceNote": "Adults Rs 100 and students Rs 50, per Incredible India; recent reviewers report paying Rs 150 with a cafe coupon.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Houses%20of%20Goa%20Museum%2C%20Torda%2C%20Goa",
@@ -2491,12 +2924,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/430464484",
         "hours": "https://www.museumhousesofgoa.com/contact.html",
         "contact": "https://www.museumhousesofgoa.com/contact.html",
-        "price": "https://lbb.in/goa/museums-in-goa"
+        "price": "https://www.incredibleindia.gov.in/en/goa/goa/houses-of-goa"
       },
       "unconfirmed": []
     }
@@ -2524,11 +2957,55 @@
       "sunset"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:30",
+          "20:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mahalasa%20Narayani%20Temple%2C%20Mardol%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Mahalasa%20Narayani%20Temple%2C%20Mardol%2C%20Goa",
+      "phone": "+918322343421"
     },
     "signal": {
       "score": 6,
@@ -2551,14 +3028,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/615283031"
+        "location": "https://www.openstreetmap.org/way/615283031",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/sri-mahalsa-temple",
+        "contact": "https://wanderlog.com/place/details/129173/shri-mahalasa-narayani-temple"
       },
       "unconfirmed": [
-        "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -2646,7 +3123,7 @@
     "why": "A small Portuguese fort on a cliff at Goa's northern tip, reached by river ferry from Querim, with views down the coast.",
     "tips": [
       "Take the river ferry across from Querim to reach it.",
-      "Much of it is now a heritage hotel; the restaurant setting is praised but it is pricey.",
+      "It is run as a heritage hotel, now by Saraca Hotels; the restaurant setting is praised but it is pricey.",
       "Listings disagree on visiting hours and on whether there is a fee, so go in daylight."
     ],
     "slots": [
@@ -2657,7 +3134,9 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Fort%20Tiracol%2C%20Tiracol%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Fort%20Tiracol%2C%20Tiracol%2C%20Goa",
+      "phone": "+917720056799",
+      "website": "https://saracahotels.com/fort-tiracol-goa/"
     },
     "signal": {
       "score": 6,
@@ -2690,14 +3169,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/1894979424"
+        "location": "https://www.openstreetmap.org/node/1894979424",
+        "contact": "https://saracahotels.com/fort-tiracol-goa/"
       },
       "unconfirmed": [
         "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -2840,7 +3319,50 @@
       "sunset"
     ],
     "durationMin": 30,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -2867,12 +3389,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1155891473"
+        "location": "https://www.openstreetmap.org/way/1155891473",
+        "hours": "https://itsgoa.com/famous-temples-in-goa"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -2941,7 +3463,8 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Naval%20Aviation%20Museum%2C%20Bogmalo%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Naval%20Aviation%20Museum%2C%20Bogmalo%2C%20Goa",
+      "phone": "+917028730385"
     },
     "signal": {
       "score": 5,
@@ -2964,14 +3487,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/280416231",
-        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/naval-aviation-museum"
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/naval-aviation-museum",
+        "contact": "https://wanderlog.com/list/geoCategory/1494216"
       },
       "unconfirmed": [
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -3390,7 +3913,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Gallery%20Gitanjali%2C%20Panjim%2C%20Goa",
-      "website": "http://www.gallerygitanjali.com/"
+      "website": "http://www.gallerygitanjali.com/",
+      "phone": "+918322494204"
     },
     "signal": {
       "score": 4,
@@ -3413,14 +3937,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/6684063721"
+        "location": "https://www.openstreetmap.org/node/6684063721",
+        "contact": "https://wanderlog.com/list/geoCategory/1494216"
       },
       "unconfirmed": [
         "hours",
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -3552,8 +4076,8 @@
       "heritage"
     ],
     "area": "loutolim",
-    "lat": 15.32072,
-    "lng": 74.03336,
+    "lat": 15.32086,
+    "lng": 74.0348,
     "tier": 2,
     "why": "Shiroda temple with a pagoda-like octagonal tower, a big tank and a tall lamp tower, busiest on new-moon days.",
     "tips": [
@@ -3565,11 +4089,54 @@
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "05:30",
+          "20:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Kamakshi%20Temple%2C%20Shiroda%2C%20Goa",
+      "maps": "https://maps.google.com/?cid=14441855050207643540",
       "phone": "+918322306225",
       "website": "https://www.shreekamakshisaunsthan.org/home"
     },
@@ -3589,13 +4156,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1180744863",
-        "contact": "https://utsav.gov.in/view-darshan/kamakshi-temple-shiroda"
+        "location": "https://www.shreekamakshisaunsthan.org/home",
+        "contact": "https://utsav.gov.in/view-darshan/kamakshi-temple-shiroda",
+        "hours": "https://utsav.gov.in/view-darshan/kamakshi-temple-shiroda"
       },
       "unconfirmed": [
-        "hours",
         "price"
       ]
     }
@@ -3698,7 +4265,8 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Laxmi%20Narasimha%20Temple%2C%20Veling%2C%20Ponda%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Laxmi%20Narasimha%20Temple%2C%20Veling%2C%20Ponda%2C%20Goa",
+      "phone": "+918322343428"
     },
     "signal": {
       "score": 4,
@@ -3716,14 +4284,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/169716280",
-        "hours": "https://itsgoa.com/famous-temples-in-goa"
+        "hours": "https://itsgoa.com/famous-temples-in-goa",
+        "contact": "https://wanderlog.com/place/details/788597/shri-lakshminarasimha-mandir"
       },
       "unconfirmed": [
-        "price",
-        "contact"
+        "price"
       ]
     }
   },
@@ -3802,13 +4370,57 @@
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=San%20Thome%20Museum%20Back%20in%20Time%2C%20Chadwado%2C%20Varca%2C%20Goa",
       "phone": "+919822363917",
-      "website": "https://goamuseum.com/"
+      "website": "https://goamuseum.com/",
+      "whatsapp": "919822363917"
     },
     "signal": {
       "score": 4,
@@ -3826,13 +4438,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/1603869/san-thome-museum",
-        "contact": "https://wanderlog.com/place/details/1603869/san-thome-museum"
+        "contact": "https://goamuseum.com/",
+        "hours": "https://wanderlog.com/place/details/1603869/san-thome-museum"
       },
       "unconfirmed": [
-        "hours",
         "price"
       ]
     }
@@ -3846,8 +4458,8 @@
       "heritage"
     ],
     "area": "divar",
-    "lat": 15.554,
-    "lng": 73.937,
+    "lat": 15.5542,
+    "lng": 73.93717,
     "tier": 2,
     "why": "Shiva temple once favoured by the Kadamba kings, mixing a Mughal-style dome, a European-style hall and a tall lamp tower.",
     "tips": [
@@ -3858,7 +4470,50 @@
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -3880,12 +4535,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://en.wikipedia.org/wiki/Saptakoteshwar_Temple"
+        "location": "https://www.openstreetmap.org/way/1381700802",
+        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/shri-saptakoteshwar-temple"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -3909,7 +4564,7 @@
     "tips": [
       "Lunch from the studio's vegetarian home kitchen is included, and you take home a set of pigments.",
       "Wear clothes you do not mind staining.",
-      "It runs only on set dates, so check the booking page for sessions in your week."
+      "Its booking page showed no open sessions in early December 2026 and says to contact the studio, so phone to ask for a date."
     ],
     "slots": [
       "day"
@@ -3918,7 +4573,7 @@
     "hours": null,
     "price": 4,
     "priceNote": "Rs 3,200 per person, materials and lunch included.",
-    "bookAhead": false,
+    "bookAhead": true,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Mati%20Earth%20Initiatives%2C%20Junaswada%2C%20Mandrem%2C%20Goa",
       "phone": "+918468890544",
@@ -3936,7 +4591,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.matiearth.com/service-page/colours-of-earth",
         "contact": "https://www.matiearth.com/service-page/colours-of-earth",
@@ -3946,6 +4601,7 @@
         "hours",
         "dates"
       ]
-    }
+    },
+    "bookAheadNote": "Sessions are by arrangement: the booking page says to contact the studio."
   }
 ]

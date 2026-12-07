@@ -99,7 +99,50 @@
       "sunset"
     ],
     "durationMin": 150,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -136,12 +179,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/199363593"
+        "location": "https://www.openstreetmap.org/way/199363593",
+        "hours": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -175,7 +218,7 @@
     ],
     "durationMin": 180,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Agonda%20Beach%2C%20Agonda%2C%20Goa&query_place_id=ChIJKznjWqBPvjsRb5hTiHKBo4Q"
@@ -211,16 +254,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/128594641"
+        "location": "https://www.openstreetmap.org/way/128594641",
+        "price": "https://www.holidify.com/places/goa/agonda-beach-sightseeing-1836.html"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "morjim-beach",
@@ -250,7 +294,7 @@
     ],
     "durationMin": 150,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Morjim%20Beach%2C%20Morjim%2C%20Goa&query_place_id=ChIJr4aj2XbpvzsR0tYp5LuuRh8"
@@ -286,16 +330,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/156967124"
+        "location": "https://www.openstreetmap.org/way/156967124",
+        "price": "https://www.holidify.com/places/goa/morjim-beach-sightseeing-1858.html"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "patnem-beach",
@@ -1033,7 +1078,7 @@
     ],
     "durationMin": 120,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Butterfly%20Beach%2C%20Canacona%2C%20Goa&query_place_id=ChIJ8YfoFopPvjsRJzVErf5JQok"
@@ -1069,16 +1114,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/409238682"
+        "location": "https://www.openstreetmap.org/way/409238682",
+        "price": "https://www.holidify.com/places/goa/butterfly-beach-sightseeing-1841.html"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing; the boat ride there is paid separately."
   },
   {
     "id": "cavelossim-beach",
@@ -1251,7 +1297,50 @@
       "sunset"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -1288,12 +1377,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/1002534290"
+        "location": "https://www.openstreetmap.org/node/1002534290",
+        "hours": "https://www.holidify.com/places/goa/arossim-beach-sightseeing-123860.html"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -1888,8 +1977,8 @@
       "couples"
     ],
     "area": "cavelossim",
-    "lat": 15.15731,
-    "lng": 73.94627,
+    "lat": 15.15639,
+    "lng": 73.94572,
     "tier": 2,
     "why": "A clean, almost empty stretch in front of the big southern resorts, with watersports nearby but few people on the sand.",
     "tips": [
@@ -1905,7 +1994,7 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Mobor%20Beach%2C%20Cavelossim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mobor%20Beach%2C%20Cavelossim%2C%20Goa&query_place_id=ChIJqXb8dYZMvjsRxawF2w4G7zU"
     },
     "signal": {
       "score": 8,
@@ -1938,9 +2027,9 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://lbb.in/goa/best-beaches-in-south-goa"
+        "location": "https://wanderlog.com/place/details/1610826"
       },
       "unconfirmed": [
         "hours",
@@ -1974,7 +2063,50 @@
       "sunset"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -2011,12 +2143,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/128565250"
+        "location": "https://www.openstreetmap.org/way/128565250",
+        "hours": "https://www.holidify.com/places/goa/sinquerim-beach-sightseeing-122937.html"
       },
       "unconfirmed": [
-        "hours",
         "contact",
         "price"
       ]
@@ -2252,7 +2384,8 @@
     "why": "A pebbled cove below Cabo de Rama fort, reached by steps from inside the walls; a scenic add-on to the fort.",
     "tips": [
       "Take the signposted stairs down from inside the fort, or drive about ten minutes from Cabo de Rama beach.",
-      "Keep the day to a few southern stops; fort, Pebble Beach and Butterfly is plenty."
+      "Keep the day to a few southern stops; fort, Pebble Beach and Butterfly is plenty.",
+      "The 80 to 90 uneven stone steps start inside the fort, which lists 09:30 to 17:30, so head down well before closing."
     ],
     "slots": [
       "day"
@@ -2290,7 +2423,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/265848074"
       },
@@ -2894,7 +3027,7 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Coco%20Beach%2C%20Nerul%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Coco%20Beach%2C%20Nerul%2C%20Goa&query_place_id=ChIJmcGWUAbBvzsRFXNgLNBgAxo"
     },
     "signal": {
       "score": 4,
@@ -2912,7 +3045,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/152822719"
       },
@@ -2936,17 +3069,18 @@
     "lat": 15.45189,
     "lng": 73.80303,
     "tier": 2,
-    "why": "Panjim's jetty viewpoint where two rivers meet the sea; calm, mostly local, and best at sunset.",
+    "why": "Panjim's jetty viewpoint where two rivers meet the sea, with a promenade, stalls and a local legend; best at sunset.",
     "tips": [
-      "Go for sunset; it is used mostly by locals and rarely crowded.",
-      "Expect small entry and parking charges."
+      "Go for sunset. Listings call it a locals' spot, but The Goan counts it among Goa's most visited sights.",
+      "Visitors pay Rs 50 per adult at the gate and Goa residents enter free; parking is charged too.",
+      "A rebuild of the vendor stalls was announced in July 2026, so parts of the jetty may be fenced off for works."
     ],
     "slots": [
       "sunset"
     ],
     "durationMin": 45,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Dona%20Paula%20Jetty%2C%20Dona%20Paula%2C%20Goa&query_place_id=ChIJjT1iKCzHvzsRMBCaKdKkFf4"
@@ -2972,16 +3106,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+        "location": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa",
+        "price": "https://www.thegoan.net/goa-news/after-2023-reopening-dona-paula-jetty-set-for-redevelopment-again/150926.html"
       },
       "unconfirmed": [
         "hours",
-        "contact",
-        "price"
+        "contact"
       ]
-    }
+    },
+    "priceNote": "Rs 50 per adult for visitors since the 2023 reopening, free for Goa residents, per The Goan (July 2026)."
   },
   {
     "id": "japanese-garden-sada",
@@ -3282,10 +3417,10 @@
     ],
     "durationMin": 120,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Beach%2C%20Anjuna%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Beach%2C%20Anjuna%2C%20Goa&query_place_id=ChIJmQGrEY_pvzsRof_MwgLMd9c"
     },
     "signal": {
       "score": 3,
@@ -3318,16 +3453,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/128565248"
+        "location": "https://www.openstreetmap.org/way/128565248",
+        "price": "https://www.holidify.com/places/goa/anjuna-beach-sightseeing-1837.html"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free entry, per its Holidify listing."
   },
   {
     "id": "vagator-beach",
@@ -3357,7 +3493,7 @@
     "price": null,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%2C%20Vagator%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Vagator%20Beach%2C%20Vagator%2C%20Goa&query_place_id=ChIJrwFB_W7pvzsRAxuEMqa-5x8"
     },
     "signal": {
       "score": 2,
@@ -3390,7 +3526,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/90307703"
       },

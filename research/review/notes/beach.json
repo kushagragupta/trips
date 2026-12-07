@@ -1,0 +1,278 @@
+[
+  {
+    "id": "galgibaga-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; undertow and turtle claims match Rough Guides; the 2026-27 Blue Flag is now confirmed in a PTI report. No listing gives hours, a fee or a phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/256543728"
+  },
+  {
+    "id": "mandrem-beach",
+    "verdict": "changed",
+    "what": "Hours filled: its Wanderlog listing shows it open all day, every day. Pin, footbridge and Blue Flag claims re-checked and unchanged; price and contact still empty.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+  },
+  {
+    "id": "agonda-beach",
+    "verdict": "changed",
+    "what": "Price filled: its Holidify listing says there is no entry fee. Pin and turtle claim re-checked and unchanged; hours and contact still empty.",
+    "evidence": "https://www.holidify.com/places/goa/agonda-beach-sightseeing-1836.html"
+  },
+  {
+    "id": "morjim-beach",
+    "verdict": "changed",
+    "what": "Price filled: its Holidify listing says there is no entry fee. Hours left empty because listings disagree (OpenStreetMap tag 08:30-18:30, Wanderlog open all day); the only phone on a listing is a Tourism Department line, not added.",
+    "evidence": "https://www.holidify.com/places/goa/morjim-beach-sightseeing-1858.html"
+  },
+  {
+    "id": "patnem-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; the steep-shelving and calm claims match Rough Guides. Its Holidify listing prints no hours, fee or phone, so the gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/128594643"
+  },
+  {
+    "id": "kakolem-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach and matches the Wanderlog pin; a search found no report of the path being closed. No listing gives hours, a fee or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/314569394"
+  },
+  {
+    "id": "palolem-beach",
+    "verdict": "ok",
+    "what": "Pin inside the cited OpenStreetMap beach; Time Out still reports sixth place in the Beach.com Global Beach Index 2026. No listing gives hours, a fee or a phone.",
+    "evidence": "https://www.timeout.com/india/news/goas-palolem-beach-ranks-sixth-among-the-worlds-top-25-beaches-110926"
+  },
+  {
+    "id": "querim-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/relation/15418171"
+  },
+  {
+    "id": "talpona-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; the river crossing and dunes match Rough Guides. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/way/256543722"
+  },
+  {
+    "id": "cabo-de-rama-fort",
+    "verdict": "ok",
+    "what": "Hours re-checked: Wanderlog and LBB both still give 09:30 to 17:30 daily. Pin sits on the cited OpenStreetMap fort. No page read states an entry fee or a phone, so those gaps stay.",
+    "evidence": "https://lbb.in/goa/witness-history-cabo-de-rama-fort"
+  },
+  {
+    "id": "rajbag-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/128594644"
+  },
+  {
+    "id": "ashwem-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; The Goan report does describe four swimmers rescued at Ashwem in one weekend. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.thegoan.net/goa-news/18-rescued-from-drowning-along-goa-coast-over-weekend/144761.html"
+  },
+  {
+    "id": "benaulim-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/397058623"
+  },
+  {
+    "id": "butterfly-beach",
+    "verdict": "changed",
+    "what": "Price filled: its Holidify listing says no entry fee. The same listing prints 06:00-22:00, which makes no sense for a cove with no road, so hours stay empty.",
+    "evidence": "https://www.holidify.com/places/goa/butterfly-beach-sightseeing-1841.html"
+  },
+  {
+    "id": "cavelossim-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/397058898"
+  },
+  {
+    "id": "cola-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach. Its Wanderlog listing shows a mobile number of unknown ownership and no hours; not added, so the gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/256543711"
+  },
+  {
+    "id": "arossim-beach",
+    "verdict": "changed",
+    "what": "Hours filled: its Holidify listing gives 24 hours. Price and contact still empty.",
+    "evidence": "https://www.holidify.com/places/goa/arossim-beach-sightseeing-123860.html"
+  },
+  {
+    "id": "cabo-de-rama-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/314569393"
+  },
+  {
+    "id": "ozran-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach and matches the Wanderlog pin. No listing gives hours, a fee or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/90307697"
+  },
+  {
+    "id": "varca-beach",
+    "verdict": "ok",
+    "what": "Pin is the cited OpenStreetMap beach node; The Goan report confirms a rescue at Varca. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/node/2635792802"
+  },
+  {
+    "id": "arambol-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach (mapped as Harmal Beach, its other name); The Goan report confirms the rip-current and red-flag rescues. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/way/199370623"
+  },
+  {
+    "id": "betalbatim-beach",
+    "verdict": "ok",
+    "what": "Pin is the cited OpenStreetMap beach node. Wanderlog shows 24 hours only for a different listing (Gonsua Betalbatim Beach), so hours stay empty; no fee or phone found.",
+    "evidence": "https://www.openstreetmap.org/node/2637221112"
+  },
+  {
+    "id": "betul-beach",
+    "verdict": "ok",
+    "what": "Pin equals the one printed on the cited Wanderlog list. Its Holidify listing prints no hours, fee or phone, so the gaps stay.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa"
+  },
+  {
+    "id": "kalacha-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/199311213"
+  },
+  {
+    "id": "majorda-beach",
+    "verdict": "ok",
+    "what": "Pin equals the one printed on the cited Wanderlog list. Its Holidify listing prints no hours, fee or phone, so the gaps stay.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa"
+  },
+  {
+    "id": "mobor-beach",
+    "verdict": "changed",
+    "what": "Exact coordinates: its Wanderlog listing prints 15.156389, 73.945718 (about 110 m from the old pin) and a map place id, now in links.maps. No longer approximate. Hours, price and contact still empty.",
+    "evidence": "https://wanderlog.com/place/details/1610826"
+  },
+  {
+    "id": "sinquerim-beach",
+    "verdict": "changed",
+    "what": "Hours filled: its Holidify listing gives 24 hours. Price and contact still empty.",
+    "evidence": "https://www.holidify.com/places/goa/sinquerim-beach-sightseeing-122937.html"
+  },
+  {
+    "id": "utorda-beach",
+    "verdict": "ok",
+    "what": "Pin is the cited OpenStreetMap beach node; The Goan report confirms a 2026 rescue at Utorda. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/node/2634447620"
+  },
+  {
+    "id": "calangute-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/relation/6423948"
+  },
+  {
+    "id": "palolem-sunset-point",
+    "verdict": "ok",
+    "what": "Pin is the centre of the cited OpenStreetMap island (Canacona Island, also mapped as Palolem Island). A stretch of shore has no hours, fee or phone to find.",
+    "evidence": "https://www.openstreetmap.org/relation/8087599"
+  },
+  {
+    "id": "pebble-beach-cabo-de-rama",
+    "verdict": "changed",
+    "what": "Coordinates stay approximate (the fort pin): five geocode spellings, an OpenStreetMap area query and two searches found no page that prints them. Added a tip on the steps and the fort gate hours.",
+    "evidence": "https://lbb.in/goa/witness-history-cabo-de-rama-fort"
+  },
+  {
+    "id": "zalor-beach",
+    "verdict": "ok",
+    "what": "Pin is the cited OpenStreetMap beach node. No listing page found for it, so hours, price and contact stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/2637221317"
+  },
+  {
+    "id": "hollant-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; Holidify also calls it Goa's sunrise beach. Its listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/way/1043498139"
+  },
+  {
+    "id": "bogmalo-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; its Holidify listing prints no hours, fee or phone, so the three gaps stay.",
+    "evidence": "https://www.openstreetmap.org/way/44130848"
+  },
+  {
+    "id": "canaguinim-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach and matches the Wanderlog pin. No listing gives hours, a fee or a phone.",
+    "evidence": "https://www.openstreetmap.org/way/314569356"
+  },
+  {
+    "id": "cansaulim-beach",
+    "verdict": "owner",
+    "what": "Question: cansaulim-beach and velsao-beach are pinned 45 m apart on one unbroken strand (OpenStreetMap draws a single beach named Cansaulim; the map listing for Velsao Beach sits in Cansaulim village). Keep both, or merge them into one record?",
+    "evidence": "https://www.openstreetmap.org/way/90864112"
+  },
+  {
+    "id": "colva-beach",
+    "verdict": "ok",
+    "what": "Pin is the cited OpenStreetMap beach node. Its Holidify listing prints no hours, fee or phone, so the gaps stay.",
+    "evidence": "https://www.openstreetmap.org/node/493623284"
+  },
+  {
+    "id": "baga-beach",
+    "verdict": "ok",
+    "what": "Pin sits on the cited OpenStreetMap beach; The Goan report confirms the 2026 rip-current rescue. Its Holidify listing prints no hours, fee or phone.",
+    "evidence": "https://www.openstreetmap.org/relation/6423947"
+  },
+  {
+    "id": "candolim-beach",
+    "verdict": "ok",
+    "what": "Hours re-checked: the cited Wanderlog list still shows it open all day. The Goan report confirms three rip-current rescues in one weekend. No fee or phone found.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+  },
+  {
+    "id": "coco-beach",
+    "verdict": "changed",
+    "what": "links.maps now carries the map place id printed on its cited Wanderlog listing. That listing has no hours; its phone is a Tourism Department line, not added.",
+    "evidence": "https://wanderlog.com/place/details/582501/coco-beach"
+  },
+  {
+    "id": "dona-paula-viewpoint",
+    "verdict": "changed",
+    "what": "Open: reopened February 2023 with a notified Rs 50 visitor fee (price filled). A new stall rebuild was announced in July 2026 and vendors were still negotiating in November, so a tip warns of works; the \"rarely crowded\" claim is toned down. Its Holidify listing still says closed for construction and is out of date, so its hours were not used.",
+    "evidence": "https://www.thegoan.net/goa-news/after-2023-reopening-dona-paula-jetty-set-for-redevelopment-again/150926.html"
+  },
+  {
+    "id": "japanese-garden-sada",
+    "verdict": "owner",
+    "what": "Question: the record shows 09:00-21:00 from Wanderlog, but Holidify lists 05:00-20:00 and a search turned up a third window (10:00-17:00); none is the garden's own page. Keep the Wanderlog hours or blank them?",
+    "evidence": "https://www.holidify.com/places/goa/japanese-garden-goa-sightseeing-1253439.html"
+  },
+  {
+    "id": "vainguinim-beach",
+    "verdict": "ok",
+    "what": "Pin equals the one printed on the cited Wanderlog list. No listing gives hours, a fee or a phone, so the gaps stay.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1559663/best-quiet-beaches-in-goa"
+  },
+  {
+    "id": "velsao-beach",
+    "verdict": "ok",
+    "what": "Hours re-checked: the cited Wanderlog list still shows it open all day; its phone there is a Tourism Department line, not added. Its pin is 45 m from cansaulim-beach: see the owner question on that record.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
+  },
+  {
+    "id": "anjuna-beach",
+    "verdict": "changed",
+    "what": "Price filled: its Holidify listing says entry is free. links.maps now carries the map place id printed on the Wanderlog list. Hours and contact still empty.",
+    "evidence": "https://www.holidify.com/places/goa/anjuna-beach-sightseeing-1837.html"
+  },
+  {
+    "id": "vagator-beach",
+    "verdict": "changed",
+    "what": "links.maps now carries the map place id printed on the Wanderlog list (pin 80 m from the record). No listing gives hours, a fee or a phone for the beach itself.",
+    "evidence": "https://wanderlog.com/list/geoCategory/1585148/best-unexplored-beaches-in-goa"
+  }
+]

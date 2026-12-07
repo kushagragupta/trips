@@ -1,0 +1,152 @@
+[
+  {
+    "id": "j-wellness-circle-taj-exotica",
+    "verdict": "changed",
+    "what": "Filled hours (9am to 9pm daily) and price (60-minute massage Rs 7,000) from the spa's own menu; it asks for advance booking, so bookAhead is now true. Pin moved about 95 m from the hotel node to the spa's own map listing. Phone re-confirmed.",
+    "evidence": "https://assets.tajhotels.com/en-in/hotels/taj-exotica-goa/j-wellness-circle/taj-exotica-goa-jwc-spa-menu.pdf"
+  },
+  {
+    "id": "mojigao",
+    "verdict": "changed",
+    "what": "Filled spa hours (10am to 8pm) and price (60-minute massages Rs 3,000 to 3,200) from the spa menu on its own site. Slots cut to day because class times are not published. Phone, WhatsApp and pin re-confirmed.",
+    "evidence": "https://www.mojigao.com/wp-content/uploads/2026/08/MOJIGAO-SPA-MENU-NEW-1.pdf"
+  },
+  {
+    "id": "a-and-a-spa-panjim",
+    "verdict": "changed",
+    "what": "Open: its own site is live with the same address and phone. Added the website and the map listing, plus a tip on finding it. The site prints no hours or prices, so both stay unconfirmed.",
+    "evidence": "https://aasalonspagoa.com/"
+  },
+  {
+    "id": "goasian-wellness-spa",
+    "verdict": "changed",
+    "what": "Found its own site: name corrected to GoAsian Wellness Spa, hours (9am to 9pm daily) and 2026 prices filled, Arambol branch confirmed. Pin was the centre of Anjuna; now the spa's map listing at Bobby Bar junction, about 2 km away, which puts it nearest Assagao.",
+    "evidence": "https://goasianspa.com/prices-page/"
+  },
+  {
+    "id": "shiva-yoga-arambol",
+    "verdict": "ok",
+    "what": "The school's sign-up form still gives 9:30am Monday to Saturday at Dragonfly, Rs 500 with a mat, and the same map pin. No end time or contact number is printed, so hours and contact stay unconfirmed.",
+    "evidence": "https://docs.google.com/forms/d/e/1FAIpQLSe7IMthr1-LegHFCoHhRz8rhjMMdTKwfmo4jzckIkPa7rFQcQ/viewform"
+  },
+  {
+    "id": "snip-salon-spa",
+    "verdict": "ok",
+    "what": "Its site still shows Porvorim at 10am to 9pm with the same phone, and the 2026 Porvorim menu file is still up.",
+    "evidence": "https://www.snip.co.in/"
+  },
+  {
+    "id": "sukho-thai",
+    "verdict": "ok",
+    "what": "The chain's Goa page still lists the Calangute outlet with the same address, phone and map pin. The outlet page prints no opening hours for Goa, so hours stay unconfirmed; prices are still chain-wide.",
+    "evidence": "https://www.sukhothai.in/spa_location/sukho-thai-calangute/IN010"
+  },
+  {
+    "id": "tattva-spa",
+    "verdict": "changed",
+    "what": "Filled price from Tattva's own outlet page (60-minute massage Rs 4,200). Hours match. The own page prints a different booking number (+91 9999120413) from the listing's; the listing's outlet number is kept.",
+    "evidence": "https://tattvaspa.com/locations/day-spa-in-goa/tattva-wellness-spa-radisson-resort-baga-goa/"
+  },
+  {
+    "id": "arti-spa",
+    "verdict": "ok",
+    "what": "Nothing new: no page of its own, no hours, prices or phone found (one search). Maps show two or three Arti Spa pins along the Morjim-Ashwem-Mandrem road; the record's pin is the southern one, which matches OpenStreetMap.",
+    "evidence": "https://www.openstreetmap.org/node/10286129553"
+  },
+  {
+    "id": "arambolians",
+    "verdict": "ok",
+    "what": "The dance directory listing is unchanged: behind Pirata Pizza, Saturdays 7 to 10pm, also Tuesdays and Thursdays, Rs 500, same pin.",
+    "evidence": "https://ecstaticdance.org/dance/ecstatic-dance-12"
+  },
+  {
+    "id": "spa-by-loccitane-jw-marriott-goa",
+    "verdict": "changed",
+    "what": "Filled contact with the hotel line printed on Marriott's page, which confirms the spa is on site. No spa hours or prices are published. The 2024 and 2025 award wins re-checked.",
+    "evidence": "https://www.marriott.com/en-us/hotels/goivm-jw-marriott-goa/experiences/"
+  },
+  {
+    "id": "bhakti-kutir",
+    "verdict": "changed",
+    "what": "Filled price from the Ayurveda price list linked on its own yoga page (massage Rs 1,800). Hours stay unconfirmed: the site's hidden page data says 7am to 9pm but also carries a wrong longitude, so it is not trusted.",
+    "evidence": "https://www.bhaktikutir.com/s/Ayurveda-Massage-Pricelist.pdf"
+  },
+  {
+    "id": "kaya-kalp-itc-grand-goa",
+    "verdict": "ok",
+    "what": "ITC's spa page is live and describes the same courtyard suites and couples suite. It prints no hours, prices or spa number, so the gaps stay.",
+    "evidence": "https://www.itchotels.com/in/en/itcgrandgoa-goa/wellbeing/kayakalp-the-royal-spa"
+  },
+  {
+    "id": "shamana-spa-grand-hyatt",
+    "verdict": "ok",
+    "what": "Hyatt's spa contact page still gives 9am to 9pm and the same phone. No prices published.",
+    "evidence": "https://www.hyatt.com/en-US/spas/Shamana-Spa/contact"
+  },
+  {
+    "id": "all-india-institute-of-ayurveda-goa",
+    "verdict": "changed",
+    "what": "Filled price from the hospital's charges page (registration Rs 10, therapies Rs 100 to 150). OPD timetable and hospital phone still match.",
+    "evidence": "https://aiiagoa.org/hospital-charges/"
+  },
+  {
+    "id": "andaz-arambol",
+    "verdict": "ok",
+    "what": "The listing is live with the same Temple Road address, phone and pin; reviews still mention yoga sessions. No class times or fees published.",
+    "evidence": "https://wanderlog.com/place/details/6539965/andaz-arambol-247"
+  },
+  {
+    "id": "blue-terra-spa",
+    "verdict": "changed",
+    "what": "Exact pin: the map listing embedded on its own Goa page (first floor, Sunkissed Plaza, Fort Aguada Road), about 30 m from the old approximate one. Phone matches. No prices on the page. The hours source now sits behind a login and could not be re-read.",
+    "evidence": "https://blueterra.in/goa/"
+  },
+  {
+    "id": "gaia-fit-lab-morjim",
+    "verdict": "ok",
+    "what": "Its page still shows 6am to 8pm daily, drop-ins at Rs 700 to 1,000, the Rs 500 gym day pass, yoga at 10am Monday to Saturday and the free sparring club. Pin matches its map listing.",
+    "evidence": "https://www.gaiahostels.com/fitlab.html"
+  },
+  {
+    "id": "neomis-salon",
+    "verdict": "changed",
+    "what": "Exact pin from the branch's map listing in Dempo Towers, 15 m from the old one. Hours, Monday closing and phone match its site. The Patto menu link on the site is dead, so price stays unconfirmed.",
+    "evidence": "https://www.neomissalonandspa.com/"
+  },
+  {
+    "id": "zoya-thai-spa",
+    "verdict": "ok",
+    "what": "The listing is live with the same Tito's Lane address, phone and pin. The website it names no longer resolves, and no hours or prices are published anywhere reachable.",
+    "evidence": "https://magicpin.in/Goa/Baga/Other/Zoya-Thai-Spa/store/1a5b590"
+  },
+  {
+    "id": "aum-yoga-anjuna",
+    "verdict": "changed",
+    "what": "Its site lists an evening beginners' class (Monday, Wednesday, Friday, 4:30 to 5:45pm) the record lacked; hours, slots and tip corrected. Exact pin from the map listing on its own page, about 140 m from the old one. No class price published.",
+    "evidence": "https://www.aumyoga.in/"
+  },
+  {
+    "id": "aym-yoga-arambol",
+    "verdict": "changed",
+    "what": "Exact pin from the map listing embedded on its own drop-in page, about 210 m from the old one (which was the restaurant in front). Class times, Rs 400 price and phone still match.",
+    "evidence": "https://yogateachertraininggoa.com/yoga-classes-in-goa/"
+  },
+  {
+    "id": "balu-ashtanga-yoga-arambol",
+    "verdict": "changed",
+    "what": "Its own site has the 2026-27 season: filled hours, drop-in prices (Rs 500 to 850) and phone; bookAhead set because it asks for registration a day ahead. Tip added: no Mysore class on 24 December (full moon). Pin matches its map listing.",
+    "evidence": "https://www.baluashtangayogashala.com/Goa-Season/Schedule.htm"
+  },
+  {
+    "id": "divine-retreats-arambol",
+    "verdict": "changed",
+    "what": "Pin was a petrol pump at Querim; its map listing (DR MudBath, same street address as the newspaper feature) is in Arambol, about 3 km south, so lat, lng and area corrected. Phone added from that feature's details box. Hours stay empty: the feature gives two different closing times. The second mention's link is a different centre's article; the right one is the evidence link here.",
+    "evidence": "https://www.gomantaktimes.com/best-of-goa/wellness/dive-into-a-mud-bath-in-goas-arambol-and-be-rejuvenated"
+  },
+  {
+    "id": "kalpaka-spa-palolem",
+    "verdict": "changed",
+    "what": "Filled price from its own therapy list (60 minutes Rs 2,200). Exact pin from the map listing on its contact page, about 40 m from the hotel node used before. Phone and WhatsApp are still on its site and the booking form loads. No hours published.",
+    "evidence": "https://kalpakaspa.com/relaxation-therapies/"
+  }
+]

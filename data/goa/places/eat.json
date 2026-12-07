@@ -660,71 +660,71 @@
       "0": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "1": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "2": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "3": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "4": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "5": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ],
       "6": [
         [
           "12:00",
-          "15:45"
+          "16:00"
         ],
         [
           "19:00",
-          "22:45"
+          "23:00"
         ]
       ]
     },
@@ -769,10 +769,10 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12234326456",
-        "hours": "https://www.district.in/dining/goa/hosa-siolim",
+        "hours": "https://www.hosarestaurant.com/goa/contact-goa",
         "contact": "https://www.hosarestaurant.com/goa",
         "price": "https://www.district.in/dining/goa/hosa-siolim"
       },
@@ -796,7 +796,7 @@
     "tips": [
       "Sit where you can watch the sushi counter.",
       "A booking guide reports weekend tables going fast and long waits for walk-ins, so reserve.",
-      "Closed on Tuesdays. A local's caveat: it also has branches in Mumbai and Bangalore."
+      "Listings disagree on whether it opens on Tuesdays, so check first. A local's caveat: it also has branches in Mumbai and Bangalore."
     ],
     "slots": [
       "day",
@@ -906,10 +906,10 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12296445106",
-        "hours": "https://www.district.in/dining/goa/izumi-assagao-assagao",
+        "hours": "https://wanderlog.com/place/details/7467624/izumi-assagao",
         "contact": "https://www.district.in/dining/goa/izumi-assagao-assagao",
         "price": "https://www.district.in/dining/goa/izumi-assagao-assagao"
       },
@@ -1603,7 +1603,7 @@
     "area": "anjuna",
     "lat": 15.57651,
     "lng": 73.75558,
-    "tier": 1,
+    "tier": 2,
     "why": "French bakery-cafe among the paddy fields between Anjuna and Arpora: croissants and breakfast plates, then pizzas and steaks.",
     "tips": [
       "Come for breakfast or brunch; the French bakes are the draw.",
@@ -4328,7 +4328,7 @@
     "tips": [
       "Try the mini chorizo kulcha or a prawn recheado.",
       "Live music plays on some afternoons and evenings.",
-      "There is a second branch in Campal, Panjim; several reviewers find both pricey."
+      "Its other Goa branches include Campal in Panjim and Calangute; several reviewers find it pricey."
     ],
     "slots": [
       "day",
@@ -4385,7 +4385,8 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Fisherman%27s%20Wharf%2C%20Cavelossim%2C%20Goa",
       "phone": "+919011018866",
-      "booking": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim"
+      "booking": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim",
+      "website": "https://www.thefishermanswharf.in/"
     },
     "signal": {
       "score": 7,
@@ -4418,7 +4419,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4280446567",
         "hours": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim",
@@ -4699,8 +4700,8 @@
     "why": "Modern Indian cooking near Colva from a known chef, with inventive plates such as duck bondas and good cocktails.",
     "tips": [
       "Try the duck bondas.",
-      "Tables can be booked online.",
-      "Lunch ends at 3:15pm; dinner runs 7 to 11:15pm."
+      "Its own site lists lunch from 12:30 to 3:30pm and dinner from 7 to 11:30pm, every day.",
+      "One booking listing marked it temporarily closed in early December 2026, so call before you go."
     ],
     "slots": [
       "day",
@@ -4711,71 +4712,71 @@
       "0": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "1": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "2": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "3": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "4": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "5": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ],
       "6": [
         [
           "12:30",
-          "15:15"
+          "15:30"
         ],
         [
           "19:00",
-          "23:15"
+          "23:30"
         ]
       ]
     },
@@ -4785,8 +4786,9 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Juju%2C%20Colva%2C%20Goa",
       "phone": "+918956691430",
-      "booking": "https://www.district.in/dining/goa/juju-colva",
-      "instagram": "https://www.instagram.com/juju.goa/"
+      "booking": "https://jujugoa.com/#home-book-a-table",
+      "instagram": "https://www.instagram.com/juju.goa/",
+      "website": "https://jujugoa.com/"
     },
     "signal": {
       "score": 7,
@@ -4814,11 +4816,11 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/juju-colva",
-        "hours": "https://www.district.in/dining/goa/juju-colva",
-        "contact": "https://www.district.in/dining/goa/juju-colva",
+        "hours": "https://jujugoa.com/contact/",
+        "contact": "https://jujugoa.com/contact/",
         "price": "https://www.district.in/dining/goa/juju-colva"
       },
       "unconfirmed": []
@@ -5193,11 +5195,12 @@
     "price": 3,
     "priceNote": "About Rs 1,600 for two, per its District listing.",
     "bookAhead": true,
-    "bookAheadNote": "A city guide says it is crowded all day and commenters report hour-long waits; call ahead.",
+    "bookAheadNote": "Its own site recommends reserving a table, and commenters report hour-long waits; call ahead.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Martin%27s%20Corner%2C%20Betalbatim%2C%20Goa",
       "phone": "+918322880413",
-      "instagram": "https://www.instagram.com/martinscornergoa/"
+      "instagram": "https://www.instagram.com/martinscornergoa/",
+      "website": "https://martinscornergoa.com/"
     },
     "signal": {
       "score": 7,
@@ -5230,7 +5233,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/3148966211",
         "hours": "https://www.district.in/dining/goa/martins-corner-betalbatim",
@@ -5621,7 +5624,45 @@
       "dinner"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "23:59"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About Rs 2,200 for two, per its District listing.",
     "bookAhead": true,
@@ -5662,15 +5703,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/8496208417",
         "contact": "https://www.district.in/dining/goa/the-southern-deck-beach-bar-and-bistro-benaulim",
-        "price": "https://www.district.in/dining/goa/the-southern-deck-beach-bar-and-bistro-benaulim"
+        "price": "https://www.district.in/dining/goa/the-southern-deck-beach-bar-and-bistro-benaulim",
+        "hours": "https://www.district.in/dining/goa/the-southern-deck-beach-bar-and-bistro-benaulim"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -5697,7 +5737,50 @@
       "sunset"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "2": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "3": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "4": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "21:45"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About Rs 3,000 for two, per its District listing.",
     "bookAhead": false,
@@ -5737,15 +5820,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/8516137018",
         "contact": "https://www.district.in/dining/goa/the-cape-goa-3-cavelossim",
-        "price": "https://www.district.in/dining/goa/the-cape-goa-3-cavelossim"
+        "price": "https://www.district.in/dining/goa/the-cape-goa-3-cavelossim",
+        "hours": "https://www.district.in/dining/goa/the-cape-goa-3-cavelossim"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -5815,8 +5897,8 @@
         ]
       ]
     },
-    "price": 2,
-    "priceNote": "About Rs 1,200 for two, per its EazyDiner listing.",
+    "price": 3,
+    "priceNote": "Its District listing says Rs 2,400 for two; EazyDiner shows about Rs 1,200.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Tomato%27s%20Beachside%20Kitchen%20%26%20Bar%2C%20Morjim%2C%20Goa",
@@ -5848,12 +5930,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/tomatos-beachside-kitchen-and-bar-morjim-north-goa-669601",
         "hours": "https://www.eazydiner.com/goa/tomatos-beachside-kitchen-and-bar-morjim-north-goa-669601",
         "contact": "https://lbb.in/places/Tomatos-morjim-b86ce5",
-        "price": "https://www.eazydiner.com/goa/tomatos-beachside-kitchen-and-bar-morjim-north-goa-669601"
+        "price": "https://www.district.in/dining/goa/tomatos-beachside-kitchen-and-bar-morjim"
       },
       "unconfirmed": []
     }
@@ -5928,7 +6010,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Artjuna%2C%20Market%20Road%2C%20Anjuna%2C%20Goa",
@@ -5967,16 +6049,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4560482192",
         "hours": "https://www.artjuna.com",
-        "contact": "https://www.artjuna.com"
+        "contact": "https://www.artjuna.com",
+        "price": "https://www.district.in/dining/goa/artjuna-anjuna"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,800 for two, per its District listing."
   },
   {
     "id": "bean-me-up",
@@ -6047,8 +6129,8 @@
         ]
       ]
     },
-    "price": 2,
-    "priceNote": "About Rs 1,200 for two, per its EazyDiner listing.",
+    "price": 3,
+    "priceNote": "Its District listing says Rs 2,300 for two; EazyDiner shows about Rs 1,200.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bean%20Me%20Up%2C%20Ozran%20Beach%20Road%2C%20Vagator%2C%20Goa",
@@ -6077,12 +6159,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4484635089",
         "hours": "https://www.eazydiner.com/goa/bean-me-up-vagator-north-goa-696903",
         "contact": "https://beanmeup.in/",
-        "price": "https://www.eazydiner.com/goa/bean-me-up-vagator-north-goa-696903"
+        "price": "https://www.district.in/dining/goa/bean-me-up-vagator"
       },
       "unconfirmed": []
     }
@@ -6112,7 +6194,50 @@
       "day"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "07:30",
+          "20:30"
+        ]
+      ]
+    },
     "price": 1,
     "priceNote": "About Rs 300 for two, per its District listing.",
     "bookAhead": false,
@@ -6151,15 +6276,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/14078309583",
         "contact": "https://www.district.in/dining/goa/cafe-tato-since-1913-1-panaji",
-        "price": "https://www.district.in/dining/goa/cafe-tato-since-1913-1-panaji"
+        "price": "https://www.district.in/dining/goa/cafe-tato-since-1913-1-panaji",
+        "hours": "https://www.district.in/dining/goa/cafe-tato-since-1913-1-panaji"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6188,7 +6312,50 @@
       "dinner"
     ],
     "durationMin": 90,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About Rs 2,100 for two, per its District listing.",
     "bookAhead": false,
@@ -6227,15 +6394,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4692565190",
         "contact": "https://www.district.in/dining/goa/fat-fish-baga",
-        "price": "https://www.district.in/dining/goa/fat-fish-baga"
+        "price": "https://www.district.in/dining/goa/fat-fish-baga",
+        "hours": "https://www.district.in/dining/goa/fat-fish-baga"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6255,7 +6421,7 @@
     "tips": [
       "Pizza is the thing to order; the house Goodfellas pizza and the tiramisu get the most praise.",
       "Come on a Sunday for live music; the espresso martini stands out at the bar.",
-      "Lunch and dinner are separate sittings with a break in the afternoon."
+      "Lunch is about 1pm to 3:30pm, dinner from 7pm. Phone first: listings disagree on the day off and District marks its entry closed."
     ],
     "slots": [
       "day",
@@ -6263,7 +6429,7 @@
     ],
     "durationMin": 90,
     "hours": null,
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Goodfellas%2C%20Benaulim%20Beach%20Road%2C%20Benaulim%2C%20Goa",
@@ -6300,16 +6466,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/865786",
-        "contact": "https://wanderlog.com/place/details/865786"
+        "contact": "https://wanderlog.com/place/details/865786",
+        "price": "https://magicpin.in/Goa/Benaulim/Restaurant/Goodfellas-Italian-Restaurant/store/12391a"
       },
       "unconfirmed": [
-        "hours",
-        "price"
+        "hours"
       ]
-    }
+    },
+    "priceNote": "About Rs 1,200 for two, per its magicpin listing."
   },
   {
     "id": "gunpowder",
@@ -6334,7 +6501,69 @@
       "dinner"
     ],
     "durationMin": 90,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About Rs 2,200 for two, per its District listing.",
     "bookAhead": false,
@@ -6373,15 +6602,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4148241590",
         "contact": "https://www.district.in/dining/goa/gunpowder-assagao",
-        "price": "https://www.district.in/dining/goa/gunpowder-assagao"
+        "price": "https://www.district.in/dining/goa/gunpowder-assagao",
+        "hours": "https://www.district.in/dining/goa/gunpowder-assagao"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6556,9 +6784,52 @@
       "dinner"
     ],
     "durationMin": 90,
-    "hours": null,
-    "price": 2,
-    "priceNote": "About Rs 1,500 for two without alcohol, per LBB.",
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "2": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "3": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "23:59"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "Its District listing says Rs 2,200 for two; LBB put it at about Rs 1,500 without alcohol.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Lazy%20Goose%2C%20Nerul%2C%20Goa",
@@ -6595,15 +6866,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12259289557",
         "contact": "https://lbb.in/places/The-Lazy-Goose-candolim-b249c4",
-        "price": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+        "price": "https://www.district.in/dining/goa/the-lazy-goose-nerul",
+        "hours": "https://www.district.in/dining/goa/the-lazy-goose-nerul"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6633,8 +6903,51 @@
       "dinner"
     ],
     "durationMin": 90,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Joecons%20Beach%20Shack%2C%20Benaulim%2C%20Goa",
@@ -6664,16 +6977,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2306074620",
-        "contact": "https://joeconsbeachshack.com/"
+        "contact": "https://joeconsbeachshack.com/",
+        "hours": "https://www.district.in/dining/goa/joecons-beach-shack-benaulim",
+        "price": "https://www.district.in/dining/goa/joecons-beach-shack-benaulim"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,800 for two, per its District listing."
   },
   {
     "id": "mister-merchants",
@@ -6699,7 +7012,78 @@
       "dinner"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ]
+    },
     "price": 3,
     "priceNote": "About Rs 2,400 for two, per its District listing.",
     "bookAhead": false,
@@ -6724,15 +7108,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/mister-merchants-moira",
         "contact": "https://www.district.in/dining/goa/mister-merchants-moira",
-        "price": "https://www.district.in/dining/goa/mister-merchants-moira"
+        "price": "https://www.district.in/dining/goa/mister-merchants-moira",
+        "hours": "https://www.district.in/dining/goa/mister-merchants-moira"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6758,7 +7141,50 @@
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ]
+    },
     "price": 1,
     "priceNote": "About Rs 300 for two, per its District listing.",
     "bookAhead": false,
@@ -6797,15 +7223,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/mother-recipes-benaulim",
         "contact": "https://www.district.in/dining/goa/mother-recipes-benaulim",
-        "price": "https://www.district.in/dining/goa/mother-recipes-benaulim"
+        "price": "https://www.district.in/dining/goa/mother-recipes-benaulim",
+        "hours": "https://www.district.in/dining/goa/mother-recipes-benaulim"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -6921,77 +7346,6 @@
     }
   },
   {
-    "id": "olive-bar-kitchen",
-    "name": "Olive Bar & Kitchen",
-    "category": "eat",
-    "tags": [
-      "sunset-view",
-      "cocktails",
-      "couples",
-      "splurge"
-    ],
-    "area": "vagator",
-    "lat": 15.59992,
-    "lng": 73.73417,
-    "tier": 2,
-    "why": "Clifftop restaurant above Vagator beach for Mediterranean mezze, carpaccio and spritzes, with lounge beds for a long sunset.",
-    "tips": [
-      "Order the mezze platter and beef carpaccio, with a sangria or spritz at sunset.",
-      "Book ahead for a special dinner; one birthday guest who did rated every dish.",
-      "District listed it as temporarily closed for dining on 1 December 2026, so check before you go."
-    ],
-    "slots": [
-      "day",
-      "sunset",
-      "dinner"
-    ],
-    "durationMin": 120,
-    "hours": null,
-    "price": 4,
-    "priceNote": "About Rs 3,500 for two, per its District listing.",
-    "bookAhead": false,
-    "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Olive%20Bar%20%26%20Kitchen%2C%20Vagator%2C%20Goa",
-      "phone": "+917888037772"
-    },
-    "signal": {
-      "score": 6,
-      "mentions": [
-        {
-          "source": "reddit",
-          "url": "https://www.reddit.com/r/goatravel/comments/1gwix7w/special_birthday_dinner_recommendations/",
-          "note": "Strongly recommended for a beachfront birthday dinner if booked early; the asker went and loved it."
-        },
-        {
-          "source": "reddit",
-          "url": "https://www.reddit.com/r/goatravel/comments/1l2ksql/my_personal_favourites_recommendations_nightclubs/",
-          "note": "Named as the restaurant looking over Vagator beach."
-        },
-        {
-          "source": "web",
-          "url": "https://lbb.in/goa/must-visit-restaurants-in-goa",
-          "note": "City guide: mezze, carpaccio and lounge beds by the beach."
-        },
-        {
-          "source": "web",
-          "url": "https://unsobered.com/best-bars-in-north-goa-for-sunset-drinks",
-          "note": "Sunset-drinks guide picks its polished clifftop set-up for spritzes."
-        }
-      ]
-    },
-    "verified": {
-      "on": "2026-12-01",
-      "sources": {
-        "location": "https://www.openstreetmap.org/node/11159462403",
-        "contact": "https://www.district.in/dining/goa/olive-bar-and-kitchen-vagator",
-        "price": "https://www.district.in/dining/goa/olive-bar-and-kitchen-vagator"
-      },
-      "unconfirmed": [
-        "hours"
-      ]
-    }
-  },
-  {
     "id": "peep-kitchen",
     "name": "Peep Kitchen",
     "category": "eat",
@@ -7015,12 +7369,75 @@
       "dinner"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "15:45"
+        ],
+        [
+          "19:00",
+          "22:45"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "About Rs 1,000 for two, per its EazyDiner listing.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Peep%20Kitchen%2C%20Taleigao%20Market%20Road%2C%20Panjim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Peep%20Kitchen%2C%20Taleigao%20Market%20Road%2C%20Panjim%2C%20Goa",
+      "phone": "+918806180123"
     },
     "signal": {
       "score": 6,
@@ -7048,15 +7465,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/peep-kitchen-panaji-north-goa-639452",
-        "price": "https://www.eazydiner.com/goa/peep-kitchen-panaji-north-goa-639452"
+        "price": "https://www.eazydiner.com/goa/peep-kitchen-panaji-north-goa-639452",
+        "hours": "https://www.district.in/dining/goa/peep-kitchen-panaji",
+        "contact": "https://www.district.in/dining/goa/peep-kitchen-panaji"
       },
-      "unconfirmed": [
-        "hours",
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -7074,7 +7490,7 @@
     "why": "Pan-Asian lounge in Assagao for sushi, ramen and dim sum, plus its signature deconstructed sushi served on crunchy crackers.",
     "tips": [
       "Try the sushi on crackers, the drunken noodles and the nama chocolate.",
-      "It is a dinner place: doors open in the evening and it runs late."
+      "EazyDiner lists it 7pm to 1am; District also shows a noon to 4pm lunch and an 11:30pm close, so phone before a lunch or late visit."
     ],
     "slots": [
       "dinner",
@@ -7125,11 +7541,12 @@
         ]
       ]
     },
-    "price": 2,
-    "priceNote": "About Rs 1,500 for two, per its EazyDiner listing.",
+    "price": 3,
+    "priceNote": "Its District listing says Rs 2,000 for two; EazyDiner shows about Rs 1,500.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Sak%C3%A9%20The%20Asian%20Lounge%2C%20Assagao%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Sak%C3%A9%20The%20Asian%20Lounge%2C%20Assagao%2C%20Goa",
+      "phone": "+918484946760"
     },
     "signal": {
       "score": 6,
@@ -7152,15 +7569,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12296445118",
         "hours": "https://www.eazydiner.com/goa/sake-the-asian-lounge-assagao-north-goa-684680",
-        "price": "https://www.eazydiner.com/goa/sake-the-asian-lounge-assagao-north-goa-684680"
+        "price": "https://www.district.in/dining/goa/sake-the-asian-lounge-assagao",
+        "contact": "https://www.district.in/dining/goa/sake-the-asian-lounge-assagao"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -7180,7 +7596,7 @@
     "why": "Candlelit vegan and vegetarian cafe on Agonda beach road for bowls, tofu tikka, raw desserts and an unhurried sunset glass of wine.",
     "tips": [
       "Try the tofu tikka and leave room for the cakes or raw desserts.",
-      "It closes for the monsoon off-season; sister outlets run in Palolem and Patnem.",
+      "It closes for the monsoon off-season; sister cafes run in Talpona and Patnem.",
       "Better for a slow, quiet evening than a quick bite."
     ],
     "slots": [
@@ -7238,7 +7654,8 @@
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Zest%2C%20Agonda%20Beach%20Road%2C%20Agonda%2C%20Goa",
-      "phone": "+918806607919"
+      "phone": "+918806607919",
+      "website": "https://zestcafegoa.com/"
     },
     "signal": {
       "score": 6,
@@ -7266,11 +7683,11 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10845331290",
-        "hours": "https://www.openstreetmap.org/node/10845331290",
-        "contact": "https://www.openstreetmap.org/node/10845331290"
+        "hours": "https://zestcafegoa.com/",
+        "contact": "https://zestcafegoa.com/"
       },
       "unconfirmed": [
         "price"
@@ -7347,7 +7764,8 @@
     "priceNote": "About Rs 800 for two, per its EazyDiner listing.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Aangan%2C%20Mala%2C%20Panjim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Aangan%2C%20Mala%2C%20Panjim%2C%20Goa",
+      "phone": "+919209337667"
     },
     "signal": {
       "score": 5,
@@ -7365,15 +7783,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/aangan-panaji-north-goa-689693",
         "hours": "https://www.eazydiner.com/goa/aangan-panaji-north-goa-689693",
-        "price": "https://www.eazydiner.com/goa/aangan-panaji-north-goa-689693"
+        "price": "https://www.eazydiner.com/goa/aangan-panaji-north-goa-689693",
+        "contact": "https://wanderlog.com/place/details/9740594/aangan-restaurant"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -7776,16 +8193,54 @@
     "tips": [
       "Other outlets are listed at Morjim and Dona Paula; Reddit regulars also name Nerul and rate its setting best.",
       "The meat burgers get the praise; one commenter found the veg ones only okay.",
-      "Phone before going: listings disagree on the hours and the weekly day off."
+      "Closed on Wednesdays. District has it shutting at 10pm, Wanderlog at 10:30pm."
     ],
     "slots": [
       "day",
       "dinner"
     ],
     "durationMin": 45,
-    "hours": null,
-    "price": 2,
-    "priceNote": "About Rs 1,100 for two, per EazyDiner.",
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "Its District listing says Rs 2,000 for two; EazyDiner shows about Rs 1,100.",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Burger%20Factory%2C%20Anjuna%20Mapusa%20Road%2C%20Anjuna%2C%20Goa",
@@ -7823,15 +8278,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4290799295",
         "contact": "https://wanderlog.com/place/details/745456/burger-factory",
-        "price": "https://www.eazydiner.com/goa/burger-factory-anjuna-north-goa-638245"
+        "price": "https://www.district.in/dining/goa/burger-factory-anjuna",
+        "hours": "https://www.district.in/dining/goa/burger-factory-anjuna"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -7850,7 +8304,7 @@
     "why": "Daytime cafe on Candolim's Fort Aguada Road that one regular calls the best breakfast in Goa, whatever you order.",
     "tips": [
       "Go for breakfast; it is a short walk from Candolim beach.",
-      "Check it is open first: a past visitor was unsure it still ran, and most listings show Tuesday off."
+      "Closed on Tuesdays. A past visitor was unsure it still ran, but District listed it open in December 2026."
     ],
     "slots": [
       "breakfast",
@@ -7919,7 +8373,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2639990508",
         "hours": "https://wanderlog.com/place/details/58202",
@@ -8091,7 +8545,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 3,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Lento%2C%20next%20to%20The%20Second%20House%2C%20Saligao%2C%20Goa",
@@ -8113,16 +8567,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://lbb.in/goa/cafe-lento-goa-review",
         "hours": "https://lbb.in/goa/cafe-lento-goa-review",
-        "contact": "https://lbb.in/goa/cafe-lento-goa-review"
+        "contact": "https://lbb.in/goa/cafe-lento-goa-review",
+        "price": "https://www.district.in/dining/goa/cafe-lento-saligao"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 2,000 for two, per its District listing."
   },
   {
     "id": "chocolate-house",
@@ -8192,7 +8646,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Chocolate%20House%2C%20Colva%2C%20Goa",
@@ -8215,16 +8669,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/2021580",
         "hours": "https://wanderlog.com/place/details/2021580",
-        "contact": "https://wanderlog.com/place/details/2021580"
+        "contact": "https://wanderlog.com/place/details/2021580",
+        "price": "https://www.district.in/dining/goa/chocolate-house-colva"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 500 for two, per its District listing."
   },
   {
     "id": "cinnamon-benaulim",
@@ -8341,7 +8795,8 @@
     "tier": 2,
     "why": "Goan and Mangalorean kitchen opposite Margao railway station, named on Reddit for fish thali and as a good recent opening.",
     "tips": [
-      "Go at lunch for the fish thali; one listing review found it sold out later in the day."
+      "Go at lunch for the fish thali; one listing review found it sold out later in the day.",
+      "District lists a break from about 3:15pm to 7pm and no breakfast, so aim for lunch or dinner hours."
     ],
     "slots": [
       "day",
@@ -8415,7 +8870,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12598770901",
         "hours": "https://yappe.in/goa/margao/the-coastal-tawa/1255818",
@@ -8498,15 +8953,58 @@
     "why": "Main-road Candolim restaurant that regulars keep on their dinner lists, broad on Goan seafood and busy well past midnight.",
     "tips": [
       "Listing reviewers pick the Goan seafood: kingfish tawa fry, squid recheado, fish curry rice.",
-      "Reviews describe it lively around 1am; confirm the hours by phone."
+      "Its District listing has it open from 9am to 4am, and reviews describe it lively around 1am."
     ],
     "slots": [
       "dinner",
       "late"
     ],
     "durationMin": 75,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ]
+    },
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=De%20Candolim%20Deck%2C%20Candolim%2C%20Goa",
@@ -8528,16 +9026,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2641263672",
-        "contact": "https://wanderlog.com/place/details/766214/de-candolim-deck-restaurant--bar"
+        "contact": "https://wanderlog.com/place/details/766214/de-candolim-deck-restaurant--bar",
+        "hours": "https://www.district.in/dining/goa/de-candolim-deck-candolim",
+        "price": "https://www.district.in/dining/goa/de-candolim-deck-candolim"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 1,300 for two, per its District listing."
   },
   {
     "id": "dinhas",
@@ -8554,7 +9052,8 @@
     "why": "Open-air breakfast spot on Benaulim's beach road; pancakes, omelettes and a full English are what people come for.",
     "tips": [
       "Order the banana pancakes or the English breakfast.",
-      "Spicing runs mild; ask if you want more heat."
+      "Spicing runs mild; ask if you want more heat.",
+      "Wanderlog lists it open to 10pm but District has it closing at 3pm, so go for breakfast or lunch."
     ],
     "slots": [
       "breakfast",
@@ -8605,7 +9104,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Dinha%27s%20Restaurant%2C%20Vasvaddo%20Beach%20Road%2C%20Benaulim%2C%20Goa",
@@ -8627,16 +9126,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4299624811",
         "hours": "https://wanderlog.com/place/details/1880705/dinhas-restaurant",
-        "contact": "https://wanderlog.com/place/details/1880705/dinhas-restaurant"
+        "contact": "https://wanderlog.com/place/details/1880705/dinhas-restaurant",
+        "price": "https://www.district.in/dining/goa/dinhas-benaulim"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 500 for two, per its District listing."
   },
   {
     "id": "dsilvas-miramar",
@@ -8851,17 +9350,63 @@
     "lng": 73.76822,
     "tier": 2,
     "why": "Main-road Candolim restaurant one regular calls a good bet on a strip of tourist traps; another finds it slightly overrated.",
-    "tips": [],
+    "tips": [
+      "District marks a second Fisherman's Cove by Candolim market as permanently closed; this is the main-road one."
+    ],
     "slots": [
       "dinner"
     ],
     "durationMin": 75,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "23:00"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "About Rs 700 for two, per EazyDiner.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Fisherman%27s%20Cove%2C%20Main%20Candolim%20Road%2C%20Candolim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Fisherman%27s%20Cove%2C%20Main%20Candolim%20Road%2C%20Candolim%2C%20Goa",
+      "phone": "+919822143376"
     },
     "signal": {
       "score": 5,
@@ -8879,15 +9424,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2641263705",
-        "price": "https://www.eazydiner.com/goa/fisherman-s-cove-candolim-north-goa-639841"
+        "price": "https://www.eazydiner.com/goa/fisherman-s-cove-candolim-north-goa-639841",
+        "hours": "https://www.district.in/dining/goa/fishermans-cove-1-candolim",
+        "contact": "https://www.district.in/dining/goa/fishermans-cove-1-candolim"
       },
-      "unconfirmed": [
-        "hours",
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -8911,7 +9455,50 @@
       "dinner"
     ],
     "durationMin": 75,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "About Rs 800 for two, per EazyDiner.",
     "bookAhead": false,
@@ -8935,15 +9522,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/3150078430",
         "contact": "https://lbb.in/goa/vindaloo-magic-bacon-wrapped-prawns-fish-ka-betalbatim",
-        "price": "https://www.eazydiner.com/goa/fish-ka-betalbatim-south-goa-638495"
+        "price": "https://www.eazydiner.com/goa/fish-ka-betalbatim-south-goa-638495",
+        "hours": "https://www.eazydiner.com/goa/fish-ka-betalbatim-south-goa-638495"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -9014,7 +9600,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=German%20Bakery%2C%20Ourem%20Road%2C%20Palolem%2C%20Goa",
@@ -9036,16 +9622,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2614415392",
         "hours": "https://wanderlog.com/place/details/1067181/german-bakery",
-        "contact": "https://wanderlog.com/place/details/1067181/german-bakery"
+        "contact": "https://wanderlog.com/place/details/1067181/german-bakery",
+        "price": "https://www.district.in/dining/goa/german-bakery-palolem"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About Rs 400 for two, per its District listing."
   },
   {
     "id": "girija-ghar-jewon",
@@ -9181,7 +9767,50 @@
       "dinner"
     ],
     "durationMin": 75,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "1": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "2": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "3": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "4": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "5": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ],
+      "6": [
+        [
+          "08:30",
+          "23:59"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "Rs 1,200 for two, per magicpin.",
     "bookAhead": false,
@@ -9205,15 +9834,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/791432/johncy-restaurant--bar",
         "contact": "https://wanderlog.com/place/details/791432/johncy-restaurant--bar",
-        "price": "https://magicpin.in/Goa/Benaulim/Restaurant/Johncy/store/1231c9/menu"
+        "price": "https://magicpin.in/Goa/Benaulim/Restaurant/Johncy/store/1231c9/menu",
+        "hours": "https://www.district.in/dining/goa/johncy-benaulim"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -9387,7 +10015,8 @@
     "priceNote": "About ₹1,000 for two before taxes",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Kailash%20Parbat%2C%20Midas%20Touch%2C%20Fatorda%2C%20Margao%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Kailash%20Parbat%2C%20Midas%20Touch%2C%20Fatorda%2C%20Margao%2C%20Goa",
+      "phone": "+918007474288"
     },
     "signal": {
       "score": 5,
@@ -9405,15 +10034,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/kailash-parbat-margao",
         "hours": "https://curlytales.com/food/new-restaurants-in-goa-that-promise-rock-music-riverside-dining-timeless-goan-flavours-this-november/",
-        "price": "https://curlytales.com/food/new-restaurants-in-goa-that-promise-rock-music-riverside-dining-timeless-goan-flavours-this-november/"
+        "price": "https://curlytales.com/food/new-restaurants-in-goa-that-promise-rock-music-riverside-dining-timeless-goan-flavours-this-november/",
+        "contact": "https://www.district.in/dining/goa/kailash-parbat-margao"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -9427,21 +10055,64 @@
       "crowded"
     ],
     "area": "old-goa",
-    "lat": 15.50036,
-    "lng": 73.89728,
+    "lat": 15.49776,
+    "lng": 73.89088,
     "tier": 2,
     "why": "No-frills lunch room in Sao Pedro, between Ribandar and Old Goa, for a home-style fish thali before the hype arrives.",
     "tips": [
       "Be there by 12:30; it fills at lunch and you may have to wait.",
       "Order the fish thali.",
-      "Treat it as lunch only and ring first: its listing shows it shutting at 3:30 pm."
+      "Lunch, noon to 3:30 pm, is the sure thing. One listing adds dinner from 7 pm and another does not, so ring before an evening visit."
     ],
     "slots": [
       "day"
     ],
     "durationMin": 60,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "15:30"
+        ]
+      ]
+    },
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Kuttikar%20Bar%20and%20Restaurant%2C%20Sao%20Pedro%2C%20Old%20Goa%2C%20Goa",
@@ -9463,16 +10134,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1309926836",
-        "contact": "https://yappe.in/goa/velha-goa/kuttikar-bar-and-restaurant/1260293"
+        "location": "https://www.district.in/dining/goa/kuttikar-bar-and-restaurant-old-goa",
+        "contact": "https://yappe.in/goa/velha-goa/kuttikar-bar-and-restaurant/1260293",
+        "hours": "https://www.district.in/dining/goa/kuttikar-bar-and-restaurant-old-goa",
+        "price": "https://www.district.in/dining/goa/kuttikar-bar-and-restaurant-old-goa"
       },
-      "unconfirmed": [
-        "hours",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹400 for two"
   },
   {
     "id": "little-banana",
@@ -9488,18 +10159,83 @@
     "tier": 2,
     "why": "Small Benaulim restaurant that South Goa regulars call a must-try when asked for a thali and real Goan cooking.",
     "tips": [
-      "Come at lunch for the thali, which two Redditors call a must-try."
+      "Come at lunch for the thali, which two Redditors call a must-try.",
+      "Lunch runs 12:30 to 3:30 pm and dinner from 7 pm; it shuts in between.",
+      "Its District listing shows it closed on Mondays, while an older listing has it open daily, so ring first on a Monday."
     ],
     "slots": [
       "day",
       "dinner"
     ],
     "durationMin": 60,
-    "hours": null,
-    "price": null,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ]
+    },
+    "price": 1,
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Little%20Banana%2C%20Benaulim%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Little%20Banana%2C%20Benaulim%2C%20Goa",
+      "phone": "+919822217973"
     },
     "signal": {
       "score": 5,
@@ -9517,16 +10253,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/12828137802"
+        "location": "https://www.openstreetmap.org/node/12828137802",
+        "hours": "https://www.district.in/dining/goa/little-banana-goan-restaurant-benaulim",
+        "price": "https://www.district.in/dining/goa/little-banana-goan-restaurant-benaulim",
+        "contact": "https://www.district.in/dining/goa/little-banana-goan-restaurant-benaulim"
       },
-      "unconfirmed": [
-        "hours",
-        "contact",
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹300 for two"
   },
   {
     "id": "mahesh-bar-ponda",
@@ -9655,7 +10391,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Mango%20Tree%20Bar%20%26%20Restaurant%2C%20Vagator%20Beach%20Road%2C%20Vagator%2C%20Goa",
@@ -9692,16 +10428,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2649454950",
         "hours": "https://wanderlog.com/place/details/780847",
-        "contact": "https://lbb.in/places/The-Mango-Tree-vagator-734fb1"
+        "contact": "https://lbb.in/places/The-Mango-Tree-vagator-734fb1",
+        "price": "https://www.district.in/dining/goa/mango-tree-vagator"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹1,500 for two"
   },
   {
     "id": "olives-palolem",
@@ -9958,7 +10694,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 2,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Rice%20Bowl%2C%20Seraulim%2C%20Colva%20Road%2C%20Goa",
@@ -9980,16 +10716,16 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/2989725",
         "hours": "https://wanderlog.com/place/details/2989725",
-        "contact": "https://wanderlog.com/place/details/2989725"
+        "contact": "https://wanderlog.com/place/details/2989725",
+        "price": "https://www.district.in/dining/goa/rice-bowl-colva"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹800 for two"
   },
   {
     "id": "segundo-bairro",
@@ -10006,9 +10742,9 @@
     "tier": 2,
     "why": "Small Goan kitchen in the Dona Paula back lanes whose fish thali several locals call the ideal one.",
     "tips": [
-      "The chonak thali and the prawn curry draw the most praise.",
+      "The chonak thali and the prawn curry draw the most praise; ask for local brown rice if you prefer it.",
       "Beyond the thali: crab sukke, pork vindaloo, stuffed squid, then caramel pudding.",
-      "You can ask for local brown rice with the thali."
+      "Ring before a Monday visit: one listing shows it shut that day, another open with a shorter lunch."
     ],
     "slots": [
       "day",
@@ -10091,7 +10827,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/4348295/segundo-bairro-goan-restaurant-and-bar",
         "hours": "https://wanderlog.com/place/details/4348295/segundo-bairro-goan-restaurant-and-bar",
@@ -10123,7 +10859,50 @@
       "dinner"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -10145,12 +10924,12 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/4302838393"
+        "location": "https://www.openstreetmap.org/node/4302838393",
+        "hours": "https://www.openstreetmap.org/node/4302838393"
       },
       "unconfirmed": [
-        "hours",
         "contact",
         "price"
       ]
@@ -10429,7 +11208,7 @@
     "why": "Pune import on the Miramar road: all-day dining, a long cocktail list and a Reddit vote for its steak.",
     "tips": [
       "Steak is what Reddit names it for; the barbecue pork ribs get press praise too.",
-      "Opens at noon. Listings disagree on closing, midnight or 1 am, so check before a late visit.",
+      "Opens around noon. Listings disagree on closing, midnight or about 12:30 am, and one leaves out Tuesdays, so check before a late or Tuesday visit.",
       "The coffee shop on site opens earlier, at 9 am."
     ],
     "slots": [
@@ -10442,7 +11221,8 @@
     "priceNote": "About ₹1,500 for two",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Terttulia%2C%20Dayanand%20Bandodkar%20Marg%2C%20Miramar%2C%20Panaji%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Terttulia%2C%20Dayanand%20Bandodkar%20Marg%2C%20Miramar%2C%20Panaji%2C%20Goa",
+      "phone": "+918928024518"
     },
     "signal": {
       "score": 5,
@@ -10460,14 +11240,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/terttulia-panaji-north-goa-687217",
-        "price": "https://www.eazydiner.com/goa/terttulia-panaji-north-goa-687217"
+        "price": "https://www.eazydiner.com/goa/terttulia-panaji-north-goa-687217",
+        "contact": "https://www.district.in/dining/goa/terttulia-panaji"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },
@@ -10908,7 +11688,8 @@
     "priceNote": "₹700 to ₹900 for two",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Ritz%2C%20Rua%20Cunha%20Rivara%2C%20Panaji%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Ritz%2C%20Rua%20Cunha%20Rivara%2C%20Panaji%2C%20Goa",
+      "phone": "+918322220238"
     },
     "signal": {
       "score": 4,
@@ -10926,15 +11707,14 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4463113592",
         "hours": "https://www.timeout.com/india/goa/best-seafood-thalis-goa",
-        "price": "https://www.timeout.com/india/goa/best-seafood-thalis-goa"
+        "price": "https://www.timeout.com/india/goa/best-seafood-thalis-goa",
+        "contact": "https://www.gomantaktimes.com/videos/for-a-classic-goan-fish-thali-visit-cafe-ritz-in-panjim"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -11334,7 +12114,8 @@
     "priceNote": "About ₹1,600 for two",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Infantaria%2C%20Calangute%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Infantaria%2C%20Calangute%2C%20Goa",
+      "phone": "+918323291290"
     },
     "signal": {
       "score": 4,
@@ -11352,15 +12133,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1688110025",
         "hours": "https://www.openstreetmap.org/node/1688110025",
-        "price": "https://www.district.in/blog/early-breakfast-spots-goa"
+        "price": "https://www.district.in/blog/early-breakfast-spots-goa",
+        "contact": "https://www.district.in/dining/goa/infantaria-calangute"
       },
-      "unconfirmed": [
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -11459,7 +12239,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Local%20Table%2C%20Orda%2C%20Candolim%2C%20Goa",
@@ -11481,16 +12261,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/3958570/the-local-table",
         "hours": "https://wanderlog.com/place/details/3958570/the-local-table",
-        "contact": "https://wanderlog.com/place/details/3958570/the-local-table"
+        "contact": "https://wanderlog.com/place/details/3958570/the-local-table",
+        "price": "https://www.district.in/dining/goa/the-local-table-candolim"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹200 for two, per its District listing"
   },
   {
     "id": "mafia-cocktail",
@@ -11588,7 +12368,7 @@
         ]
       ]
     },
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Mafia%20Cocktail%2C%20Pilerne%2C%20Goa",
@@ -11615,16 +12395,16 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://wanderlog.com/place/details/2385910",
         "hours": "https://wanderlog.com/place/details/2385910",
-        "contact": "https://lbb.in/goa/best-restaurants-for-goan-food"
+        "contact": "https://lbb.in/goa/best-restaurants-for-goan-food",
+        "price": "https://www.district.in/dining/goa/mafia-cocktail-nerul"
       },
-      "unconfirmed": [
-        "price"
-      ]
-    }
+      "unconfirmed": []
+    },
+    "priceNote": "About ₹300 for two, per its District listing"
   },
   {
     "id": "navtara",
@@ -11651,12 +12431,56 @@
       "dinner"
     ],
     "durationMin": 45,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "22:30"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "About ₹1,000 for two",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Navtara%20Veg%20Restaurant%2C%20Calangute%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Navtara%20Veg%20Restaurant%2C%20Calangute%2C%20Goa",
+      "phone": "+919226077623"
     },
     "signal": {
       "score": 4,
@@ -11689,15 +12513,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/navtara-veg-restaurant-calangute",
-        "price": "https://www.district.in/blog/early-breakfast-spots-goa"
+        "price": "https://www.district.in/blog/early-breakfast-spots-goa",
+        "hours": "https://www.district.in/dining/goa/navtara-veg-restaurant-calangute",
+        "contact": "https://www.district.in/dining/goa/navtara-veg-restaurant-calangute"
       },
-      "unconfirmed": [
-        "hours",
-        "contact"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -12326,7 +13149,7 @@
     "why": "Panjim diner on Malaca Road mixing Goan bread and global comfort food, from poee burgers to katsu, and open late.",
     "tips": [
       "Try the chicken katsu poee or the veg poee burger.",
-      "Handy after dark: listings agree it runs to at least midnight, and some say round the clock."
+      "Handy at any hour: its listing and a local paper have it open round the clock, though one guide prints 9 am to midnight."
     ],
     "slots": [
       "day",
@@ -12334,7 +13157,50 @@
       "late"
     ],
     "durationMin": 60,
-    "hours": null,
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
     "price": 2,
     "priceNote": "About ₹1,000 to ₹1,200 for two",
     "bookAhead": false,
@@ -12358,15 +13224,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/poee-co-panaji-north-goa-699214",
         "price": "https://lbb.in/goa/must-visit-restaurants-in-goa",
-        "contact": "https://lbb.in/goa/must-visit-restaurants-in-goa"
+        "contact": "https://lbb.in/goa/must-visit-restaurants-in-goa",
+        "hours": "https://www.eazydiner.com/goa/poee-co-panaji-north-goa-699214"
       },
-      "unconfirmed": [
-        "hours"
-      ]
+      "unconfirmed": []
     }
   },
   {
@@ -13100,8 +13965,8 @@
         ]
       ]
     },
-    "price": 4,
-    "priceNote": "About Rs 4,800 for two, per its District listing.",
+    "price": 3,
+    "priceNote": "About ₹2,500 for two, per its District listing",
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps?cid=2182709103341852087",
@@ -13121,7 +13986,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://kesarbagh.in/",
         "hours": "https://kesarbagh.in/",

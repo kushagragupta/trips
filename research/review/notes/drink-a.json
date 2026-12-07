@@ -1,0 +1,170 @@
+[
+  {
+    "id": "hideaway-vagator",
+    "verdict": "ok",
+    "what": "Listing is live; hours (Tue shut), phone and pin match District, and Time Out still says ₹1,200, Wed and Sat music and a cover on big nights. District prices it at ₹1,900.",
+    "evidence": "https://www.district.in/dining/goa/hideaway-vagator"
+  },
+  {
+    "id": "bar-outrigger",
+    "verdict": "changed",
+    "what": "Facts hold: Time Out's review confirms it shuts on Tuesdays (District shows Tuesday open). Third tip now says to reserve so the bar sends directions, as Time Out advises.",
+    "evidence": "https://www.timeout.com/india/bars-and-pubs/bar-outrigger"
+  },
+  {
+    "id": "grumps",
+    "verdict": "ok",
+    "what": "Listing is live; hours with weekend lunch and Tue shut match Time Out and OpenStreetMap, phone and ₹2,000 match District.",
+    "evidence": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
+  },
+  {
+    "id": "boilermaker",
+    "verdict": "owner",
+    "what": "Is it shut on Wednesdays? Time Out's list (the record's source) says Thu to Tue; Time Out's own review, District and OpenStreetMap show 6pm to 12.30am daily. Record left as it was.",
+    "evidence": "https://www.timeout.com/india/bars-and-pubs/boilermaker"
+  },
+  {
+    "id": "for-the-record",
+    "verdict": "ok",
+    "what": "Listing is live; hours, Wed shut, ₹2,700 and the Tuesday gypsy jazz match Time Out, phone and pin match District. District starts Sunday at 12.30pm, Time Out at 10am.",
+    "evidence": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
+  },
+  {
+    "id": "slow-tide",
+    "verdict": "ok",
+    "what": "Listing is live; hours, phone, ₹2,200 and pin all match District.",
+    "evidence": "https://www.district.in/dining/goa/slow-tide-anjuna"
+  },
+  {
+    "id": "pablos-bar",
+    "verdict": "ok",
+    "what": "Listing is live; hours, phone, ₹900 and pin all match District.",
+    "evidence": "https://www.district.in/dining/goa/pablos-assagao"
+  },
+  {
+    "id": "bar-cold-drinks",
+    "verdict": "ok",
+    "what": "Listing is live; Mon shut, 5pm to 11pm and ₹1,800 match Time Out and District, phone and pin match District.",
+    "evidence": "https://www.district.in/dining/goa/bar-cold-drinks-moira"
+  },
+  {
+    "id": "doolally-goa",
+    "verdict": "ok",
+    "what": "Listing is live; 11am to 1.30am and ₹1,500 match Time Out, phone and pin match District (which closes it at 1am and prices it at ₹1,900).",
+    "evidence": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+  },
+  {
+    "id": "down-the-road-panjim",
+    "verdict": "ok",
+    "what": "Listing is live; noon to 3am, phone and ₹1,700 match District; pin matches the OpenStreetMap node.",
+    "evidence": "https://www.district.in/dining/goa/down-the-road-panaji"
+  },
+  {
+    "id": "mofo",
+    "verdict": "ok",
+    "what": "Listing is live; hours and phone match District. No price found, and the pin stays approximate: District prints a rounded point and the bar keeps its address private.",
+    "evidence": "https://www.district.in/dining/goa/mofo-benaulim"
+  },
+  {
+    "id": "mtw",
+    "verdict": "ok",
+    "what": "Hours and ₹2,000 match Time Out and District. No phone on either listing or in one search, so contact stays unconfirmed.",
+    "evidence": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
+  },
+  {
+    "id": "drop-dead-sexy",
+    "verdict": "ok",
+    "what": "Still listed by Time Out (Nov 2026) in the building it shares with Room One and Bloody Dangerous; pin agrees with Room One's listing. No hours, phone or price found in two searches and two articles.",
+    "evidence": "https://www.timeout.com/india/restaurants/bloody-dangerous"
+  },
+  {
+    "id": "pisco-by-the-beach",
+    "verdict": "ok",
+    "what": "Listing is live; hours, phone, ₹2,100 and pin match District.",
+    "evidence": "https://www.district.in/dining/goa/pisco-by-the-beach-anjuna"
+  },
+  {
+    "id": "room-one",
+    "verdict": "changed",
+    "what": "Price filled (band 3, ₹2,000 for two per Esquire India); exact pin and Instagram link from its Urbanaut listing; tip on the 8pm opening. Hours and phone still not found: that listing's hours table is garbled.",
+    "evidence": "https://urbanaut.app/spot/room-one-cocktail-bar"
+  },
+  {
+    "id": "cazulo-feni",
+    "verdict": "changed",
+    "what": "Hours and price filled from the booking page: sessions 11.30am and 2.30pm, two hours, ₹2,500 to ₹3,000 a person. Its details say closed Sundays while its calendar field says all days; the record follows the details.",
+    "evidence": "https://urbanaut.app/spot/luxury-water-experience-at-fazenda-cazulo"
+  },
+  {
+    "id": "cohiba",
+    "verdict": "ok",
+    "what": "Listing is live; Tue shut, 12.30pm to 2am, phone, ₹2,200 and pin match District.",
+    "evidence": "https://www.district.in/dining/goa/cohiba-candolim"
+  },
+  {
+    "id": "feli",
+    "verdict": "owner",
+    "what": "Which hours and phone are right? District (the record's source): shut Mon, 5pm to 11pm, but 9.30pm on Fri and Sat, +91 86683 60967. Wanderlog: 5pm to midnight daily, +91 96739 90601. Record left as it was.",
+    "evidence": "https://wanderlog.com/place/details/7584572/feli-tavern"
+  },
+  {
+    "id": "feni-house",
+    "verdict": "ok",
+    "what": "Hours and ₹1,000 match Time Out. No phone found in two searches; the pin is still the Mazal Vaddo ward point, as no listing prints coordinates.",
+    "evidence": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026"
+  },
+  {
+    "id": "art-resort-palolem",
+    "verdict": "ok",
+    "what": "Phone, ₹1,200 and pin match District. District shows \"Temporarily closed for dining\" and the resort site is a placeholder, but visitors reported dinner and live music there up to 29 Nov 2026. Hours still not found.",
+    "evidence": "https://www.district.in/dining/goa/art-resort-palolem"
+  },
+  {
+    "id": "bobbys-bar-agonda",
+    "verdict": "changed",
+    "what": "Price filled (band 2, under ₹1,000 for two per Unsobered, July 2025). Hours match Wanderlog. No phone on any listing.",
+    "evidence": "https://unsobered.com/sunset-to-sunrise-5-best-beach-bars-in-south-goa"
+  },
+  {
+    "id": "joseph-bar",
+    "verdict": "changed",
+    "what": "Price filled (band 2, ₹800 to ₹1,200 for two per Esquire India, Nov 2026). Hours and phone match Wanderlog.",
+    "evidence": "https://www.esquireindia.co.in/food-and-drinks/where-to-drink/best-cocktail-bars-in-goa-beyond-the-beach-shacks-boilermaker-joseph-bar-hideaway-more"
+  },
+  {
+    "id": "rice-mill",
+    "verdict": "owner",
+    "what": "Does it stay open in the evening on days other than Saturday? Wanderlog (the record's source) closes it at 6.30pm; District and OpenStreetMap say 11pm. Record left as it was.",
+    "evidence": "https://www.district.in/dining/goa/the-rice-mill-morjim"
+  },
+  {
+    "id": "backroom",
+    "verdict": "ok",
+    "what": "Hours and pin match EazyDiner. Its ₹500 for two and phone are the site's own placeholders, so price and contact stay unconfirmed.",
+    "evidence": "https://www.eazydiner.com/goa/backroom-anjuna-north-goa-713311"
+  },
+  {
+    "id": "bar-stoned-pig",
+    "verdict": "changed",
+    "what": "Hours corrected: shut on Wednesdays, per its District listing and Time Out (the record had it open daily). Price note now gives both figures.",
+    "evidence": "https://www.district.in/dining/goa/stoned-pig-anjuna"
+  },
+  {
+    "id": "bloody-dangerous",
+    "verdict": "changed",
+    "what": "Pin moved about 1.2 km to the building at 544/2 Mapusa Road that Time Out gives as its address; the old pin was a point on the road line. Coordinates come from Room One's listing at the same address. No phone found.",
+    "evidence": "https://urbanaut.app/spot/room-one-cocktail-bar"
+  },
+  {
+    "id": "jolene",
+    "verdict": "ok",
+    "what": "Listing is live; phone, ₹2,400 and booking link match District, which closes it at 11.45pm against the record's 11.59pm.",
+    "evidence": "https://www.district.in/dining/goa/jolene-by-the-sea-bardez"
+  },
+  {
+    "id": "miguels",
+    "verdict": "changed",
+    "what": "Mon and Tue closing corrected to 1am from the bar's own hours page, now the hours source; Instagram link added from the same site. A reserve pop-up on that site shows older, shorter hours.",
+    "evidence": "https://www.miguels.in/locations-hours.html"
+  }
+]

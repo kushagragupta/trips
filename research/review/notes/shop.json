@@ -1,0 +1,272 @@
+[
+  {
+    "id": "saturday-night-market-arpora",
+    "verdict": "owner",
+    "what": "Is it running this season? An Airbnb place page titled Arpora Night market reads permanently closed (its pin is 1.2 km from ours), the market's old site snmgoa.com is now a casino page, and no 2026 page confirms it open. Hours stay empty: LBB says 4 to 11pm, Outlook Traveller 4pm to 3am.",
+    "evidence": "https://www.airbnb.co.in/things-to-do/places/907400"
+  },
+  {
+    "id": "anjuna-flea-market",
+    "verdict": "ok",
+    "what": "OpenStreetMap marketplace matches the pin. Hours stay empty: LBB (9am to 7pm) and Outlook Traveller (8am to midnight) disagree and the market has no page of its own.",
+    "evidence": "https://www.openstreetmap.org/way/1312974191"
+  },
+  {
+    "id": "mapusa-market",
+    "verdict": "ok",
+    "what": "OpenStreetMap still tags Mo-Sa 08:30-18:30 and the pin; a public market has no phone or price to record.",
+    "evidence": "https://www.openstreetmap.org/way/156504125"
+  },
+  {
+    "id": "literati-bookshop",
+    "verdict": "ok",
+    "what": "Own page confirms Monday to Saturday 10am to 6:30pm, 074474 37768 with a WhatsApp link, and the map link; the LBB listing prints the record's coordinates. No notice for the trip window; its listed event was 6 December.",
+    "evidence": "https://www.literatigoa.com/"
+  },
+  {
+    "id": "no-nasties",
+    "verdict": "ok",
+    "what": "Own stores page: Assagao 11am to 9pm every day, +91 74990 80266; the Panjim and Morjim shops are still listed.",
+    "evidence": "https://www.nonasties.in/pages/stores"
+  },
+  {
+    "id": "arambol-market-road",
+    "verdict": "ok",
+    "what": "LBB listing still prints the pin and says every day, all day; no fixed hours or contact exist to record.",
+    "evidence": "https://lbb.in/places/Hippy-Market-arambol-1da6ad"
+  },
+  {
+    "id": "broadway-book-centre-panjim",
+    "verdict": "ok",
+    "what": "GoGoaNow listing confirms the 18th June Road branch and its GPS; it prints no hours or phone, and OpenStreetMap has only the Candolim branch.",
+    "evidence": "https://gogoanow.com/item/broadway-book-centre/"
+  },
+  {
+    "id": "dogears-bookshop-margao",
+    "verdict": "ok",
+    "what": "Own page: Monday to Saturday 9:30am to 6:30pm, Sunday 10am to 1pm, WhatsApp +919922974479; the OpenStreetMap node matches the pin.",
+    "evidence": "https://www.thedogearsbookshop.com/"
+  },
+  {
+    "id": "zantyes-cashew",
+    "verdict": "ok",
+    "what": "OpenStreetMap still marks the Patto shop. The firm's own site lists no outlet hours and only a head-office line, so hours and contact stay empty.",
+    "evidence": "https://www.zantyes.com/"
+  },
+  {
+    "id": "calangute-market-square",
+    "verdict": "ok",
+    "what": "LBB listing prints the pin. Hours stay empty: LBB (10am to 10pm) and Outlook Traveller (9am to 8pm) disagree.",
+    "evidence": "https://lbb.in/places/Calangute-Market-Square-calangute-436938"
+  },
+  {
+    "id": "delfinos-supermarket",
+    "verdict": "changed",
+    "what": "Added the chain's own site, which confirms 7am to 10pm every day and the Candolim number; hours and contact now cite it.",
+    "evidence": "https://delfinos.in/"
+  },
+  {
+    "id": "mr-baker-1922-panjim",
+    "verdict": "changed",
+    "what": "Filled the phone, +918322224622, from the Urbanaut listing. Wanderlog still shows the split hours. The lunch tip gains the listing's advice to go before lunch.",
+    "evidence": "https://urbanaut.app/spot/mr-baker-1922"
+  },
+  {
+    "id": "simonias-bakery",
+    "verdict": "changed",
+    "what": "Filled hours from the shop's own contact page: 9:30am to 2pm and 3 to 7pm, closed Sunday. Phone confirmed there too.",
+    "evidence": "https://simoniasgoa.com/contact-us/"
+  },
+  {
+    "id": "goa-collective-bazaar",
+    "verdict": "changed",
+    "what": "Tips now give the 4pm start every guide agrees on and the Rs 100 entry LBB printed. Hours stay empty: closing is 1am, 2am or 3am depending on the guide, and two listings print different phones.",
+    "evidence": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+  },
+  {
+    "id": "mario-gallery-panjim",
+    "verdict": "ok",
+    "what": "Yappe listing (checked January 2026) confirms 10am to 10pm daily and +91 832 242 1776; the OpenStreetMap node matches the pin.",
+    "evidence": "https://yappe.in/goa/panaji/mario-gallery/1892899"
+  },
+  {
+    "id": "omo-panjim",
+    "verdict": "changed",
+    "what": "Filled hours, 10:30am to 7:30pm daily, from Nod Mag (July 2026); Urbanaut agrees, one LBB guide says Monday to Saturday, which a tip now notes. Name set to the listings' spelling, OMO.",
+    "evidence": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+  },
+  {
+    "id": "rangeela-assagao",
+    "verdict": "ok",
+    "what": "Own site confirms the landline, the WhatsApp number and a map pin equal to ours; Nod Mag still gives 10am to 9:30pm daily.",
+    "evidence": "https://rangeelagoa.com/"
+  },
+  {
+    "id": "the-flame-store",
+    "verdict": "ok",
+    "what": "LBB listing prints the pin and phone; Nod Mag (July 2026) gives 10am to 10pm daily and the three branches.",
+    "evidence": "https://lbb.in/places/The-Flame-Store-candolim-ac6c10"
+  },
+  {
+    "id": "280-siolim-savio-jon",
+    "verdict": "changed",
+    "what": "Filled hours from the designer's own site, whose business data gives Monday to Saturday 9am to 5:30pm; visits are still by appointment. Contact now cites his contact page; website moved to https.",
+    "evidence": "https://www.saviojon.com/contact"
+  },
+  {
+    "id": "mackies-night-bazaar",
+    "verdict": "ok",
+    "what": "LBB listing and Outlook Traveller both give Saturdays 6pm to midnight. Nothing found confirms the 2026-27 season, which the tip already warns about.",
+    "evidence": "https://lbb.in/places/Mackies-Saturday-Night-Market-baga-395af0"
+  },
+  {
+    "id": "margao-municipal-market",
+    "verdict": "ok",
+    "what": "OpenStreetMap marketplace (MMC New Market) matches the pin; no page gives hours.",
+    "evidence": "https://www.openstreetmap.org/way/322213261"
+  },
+  {
+    "id": "mario-gallery-calangute",
+    "verdict": "changed",
+    "what": "Its cited page, mariodemiranda.com/contact-us, now returns 404. Sources moved to the LBB and Yappe listings, and hours filled: 10am to 10pm daily (Yappe, checked January 2026; LBB's south Goa guide agrees).",
+    "evidence": "https://yappe.in/goa/calangute/mario-gallery/1892948"
+  },
+  {
+    "id": "palolem-market",
+    "verdict": "ok",
+    "what": "Still approximate: the pin is the beach-entrance car park on OpenStreetMap. No listing for the stalls prints coordinates or hours.",
+    "evidence": "https://www.openstreetmap.org/way/439857462"
+  },
+  {
+    "id": "ranji-moira",
+    "verdict": "ok",
+    "what": "LBB listing prints the record's pin at 240 Moira and no phone; Nod Mag and LBB both say by appointment.",
+    "evidence": "https://lbb.in/places/Ranjis-moira-c6f983"
+  },
+  {
+    "id": "sachas-shop-panjim",
+    "verdict": "ok",
+    "what": "LBB listing prints the pin and +917666039443; Nod Mag gives Monday to Saturday 10am to 7pm.",
+    "evidence": "https://lbb.in/places/Sachas-Shop-panjim-490987"
+  },
+  {
+    "id": "that-book-store-porvorim",
+    "verdict": "ok",
+    "what": "OpenStreetMap node matches the pin and The Goan (2026) confirms the Socorro shop; no page gives hours or a phone.",
+    "evidence": "https://www.openstreetmap.org/node/13700545557"
+  },
+  {
+    "id": "velha-goa-galeria",
+    "verdict": "ok",
+    "what": "Own site confirms the Rua de Ourem shop and 0832 2426628; LBB still gives Monday to Saturday 9:30am to 1pm and 3 to 7pm.",
+    "evidence": "http://velhagoa.net/"
+  },
+  {
+    "id": "whalesong-parra",
+    "verdict": "ok",
+    "what": "LBB listing prints the pin and phone. Nod Mag (July 2026) gives Tuesday to Sunday 11am to 6pm, an older LBB guide Monday to Friday, as the tip warns.",
+    "evidence": "https://lbb.in/places/Whalesong-goa-00ba5a"
+  },
+  {
+    "id": "champaca-anjuna",
+    "verdict": "remove",
+    "what": "Champaca's own site now lists only its two Bengaluru shops and its Goa page returns 404; the Wanderlog listing marks the Anjuna shop temporarily closed.",
+    "evidence": "https://wanderlog.com/place/details/7833351"
+  },
+  {
+    "id": "good-karma-treasure-shop",
+    "verdict": "ok",
+    "what": "OpenStreetMap node still tags 11am to 9pm daily and +917972246605.",
+    "evidence": "https://www.openstreetmap.org/node/10973478287"
+  },
+  {
+    "id": "grab-for-less",
+    "verdict": "ok",
+    "what": "OpenStreetMap node marks the Mapusa shop; no page gives hours or a phone.",
+    "evidence": "https://www.openstreetmap.org/node/12598438851"
+  },
+  {
+    "id": "panjim-municipal-market",
+    "verdict": "ok",
+    "what": "OpenStreetMap tags Mo-Su 08:00-20:00; LBB and Outlook Traveller say 7:30am to 8pm, close enough to leave.",
+    "evidence": "https://www.openstreetmap.org/way/1323657968"
+  },
+  {
+    "id": "pascoal-mapusa",
+    "verdict": "changed",
+    "what": "Pin moved to the coordinates its Slurrp listing prints, inside Mapusa market; it was a Dangui Colony centroid 1.5 km north. The same listing prints a Duler Ground Road address, so a tip says to ask. Owner question raised.",
+    "evidence": "https://www.slurrp.com/article/top-10-spots-to-have-bebinca-in-goa-as-recommended-by-local-foodies-1703072035568"
+  },
+  {
+    "id": "wendell-rodricks-panjim",
+    "verdict": "changed",
+    "what": "Filled contact: the Design Space page prints the label's customer-care number, +91 8291424541, with a WhatsApp link. Hours are still unpublished and the pin still approximate (Kala Academy, opposite).",
+    "evidence": "https://www.wendellrodricks.com/i/wendell-rodricks-design-space"
+  },
+  {
+    "id": "casa-jaali",
+    "verdict": "changed",
+    "what": "The boutique's own page now presents one shop, in Patnem, so the tip about a second Agonda shop is replaced with what that page says it stocks. Phone confirmed on jaaligoa.com.",
+    "evidence": "https://jaaliboutique.com/"
+  },
+  {
+    "id": "farmers-market-navelim",
+    "verdict": "ok",
+    "what": "Still approximate (the Navelim suburb node). No listing found with coordinates, hours or a phone.",
+    "evidence": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa"
+  },
+  {
+    "id": "galeria-azulejos",
+    "verdict": "changed",
+    "what": "Filled hours from the Yappe listing: Monday to Saturday 10am to 6pm, closed Sunday (its check is dated January 2024). Added the gallery's own site, which confirms the phone.",
+    "evidence": "https://yappe.in/goa/panaji/galeria-azulejos-de-goa/805941"
+  },
+  {
+    "id": "gandhi-market-margao",
+    "verdict": "changed",
+    "what": "Pin moved to the GPS on its GoGoaNow listing; it had shared the municipal market's. The rose-tea direction tip is not in the cited thread and is replaced with what the mentions say.",
+    "evidence": "https://gogoanow.com/item/gandhi-market/"
+  },
+  {
+    "id": "kramonde-margao",
+    "verdict": "changed",
+    "what": "Own visit page: closed on Tuesdays (the record said daily) and a different phone, 9511731268, also on WhatsApp. Exact pin from the LBB listing; website added.",
+    "evidence": "https://kramonde.com/visit/"
+  },
+  {
+    "id": "maikai-aldona",
+    "verdict": "changed",
+    "what": "Filled contact from the label's own site: +91 9152727911, weekdays 10am to 5pm; website and Instagram added. That site lists only a Mumbai office, not the Carona studio Nod Mag describes, so an owner question is raised. Pin still the village centre.",
+    "evidence": "https://maikaiclothing.com/pages/contact-us"
+  },
+  {
+    "id": "pilerne-thursday-heritage-market",
+    "verdict": "ok",
+    "what": "The Goan (December 2025) shows it running with a Christmas edition. Nothing found for December 2026, so hours stay empty and the pin stays the church.",
+    "evidence": "https://www.thegoan.net/goa-news/pilerne-thursday-heritage-market-spreads-christmas-cheer/140788.html"
+  },
+  {
+    "id": "saltylulla-parra",
+    "verdict": "ok",
+    "what": "Nod Mag (July 2026) still gives the Gamma Waddo address and Monday to Saturday 10:30am to 6:30pm. No own page or listing with a phone or coordinates found, so the pin stays the village centre.",
+    "evidence": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+  },
+  {
+    "id": "siesta-oclock",
+    "verdict": "changed",
+    "what": "Own boutiques page confirms 11am to 6pm, closed Sundays, and now sources the hours; added the phone it prints, and the tip carries the Assagao corner's hours. Pin still approximate.",
+    "evidence": "https://www.siestaoclock.com/pages/goa-boutiques"
+  },
+  {
+    "id": "sosas-panjim",
+    "verdict": "changed",
+    "what": "Exact pin from the LBB listing (GoGoaNow's GPS agrees within a few metres), replacing the Rua de Ourem road centroid.",
+    "evidence": "https://lbb.in/places/Sosas-panjim-730bfc"
+  },
+  {
+    "id": "whim-assagao",
+    "verdict": "ok",
+    "what": "Nod Mag (July 2026) gives 45 Assagao Road and 11am to 9pm daily. A Gomantak Times piece prints another house number and no listing has coordinates or a phone, so the pin stays approximate.",
+    "evidence": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
+  }
+]

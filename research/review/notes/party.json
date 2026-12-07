@@ -1,0 +1,272 @@
+[
+  {
+    "id": "elephant-and-co",
+    "verdict": "changed",
+    "what": "Phone filled (District and Wanderlog give the same number) and District booking link added. Hours, price and pin re-checked: Time Out and District both say 12:30 to 23:30; EazyDiner and Wanderlog show a later close (00:30 to 01:00). The phone on EazyDiner is its own helpline, not used.",
+    "evidence": "https://www.district.in/dining/goa/elephant-co-1-anjuna"
+  },
+  {
+    "id": "juna",
+    "verdict": "changed",
+    "what": "Price band filled from District. Phone and pin re-checked. Hours left empty: District says 8pm to 1am, Wanderlog 7pm to 2am (3.30am Wed to Sat), a nightlife guide says Saturdays run to 6am; all agree it is shut on Tuesdays, now a tip. Owner: which hours to show?",
+    "evidence": "https://www.district.in/dining/goa/juna-anjuna"
+  },
+  {
+    "id": "titos-baga",
+    "verdict": "changed",
+    "what": "Phone switched to the number on its own site (titos.in's mobile menu shows a dummy number, 98765 43210, so the website link now points at titosgoa.com); WhatsApp and booking link added; New Year's Eve ticketing put in a tip and bookAhead set. Hours (6pm to 3am), cover prices and pin still match their pages.",
+    "evidence": "https://titosgoa.com/"
+  },
+  {
+    "id": "unvrs",
+    "verdict": "changed",
+    "what": "Pin moved about 850 m: the old one was the centre of the D'Mello Vaddo neighbourhood, the new one is the District listing's. Price band filled. Hours, phone and WhatsApp still match its own site, which lists DJs up to 20 December and nothing yet for New Year's Eve.",
+    "evidence": "https://www.district.in/dining/goa/unvrs-vagator"
+  },
+  {
+    "id": "dynamo",
+    "verdict": "changed",
+    "what": "Phone filled and the pin now cites the District listing, which prints the same coordinates. Price left empty: District says Rs 3,000 for two, LBB Rs 5,000, which are different bands. District lists dining hours (12:30 to 15:30, 18:30 to midnight, shut Tuesday); the record keeps LBB 4pm to 2am.",
+    "evidence": "https://www.district.in/dining/goa/dynamo-vagator"
+  },
+  {
+    "id": "hammerzz",
+    "verdict": "changed",
+    "what": "Hours filled from District (9pm to 4am daily; LBB agrees bar a typo). New Year's Eve ticket night added as a tip, with the District booking link.",
+    "evidence": "https://www.district.in/dining/goa/hammerzz-baga"
+  },
+  {
+    "id": "house-of-chapora",
+    "verdict": "changed",
+    "what": "Phone and own website filled (Yappe and Wanderlog agree). Hours left empty: Wanderlog says 8pm to 7am daily, Yappe says shut Monday and Tuesday. No price found.",
+    "evidence": "https://yappe.in/goa/chapora/house-of-chapora/977540"
+  },
+  {
+    "id": "raeeth",
+    "verdict": "changed",
+    "what": "Hours, price band and phone filled from its District listing (menu updated two weeks ago, so it is trading). The listing closes at 1am while party nights run later, so the first tip now says so.",
+    "evidence": "https://www.district.in/dining/goa/raeeth-vagator"
+  },
+  {
+    "id": "shiva-valley",
+    "verdict": "ok",
+    "what": "Open. Hours stay empty: OpenStreetMap says 09:30 to 03:00, District 8am to midnight, Nox 10am to midnight. Phone and price still match.",
+    "evidence": "https://www.district.in/dining/goa/shiva-valley-anjuna"
+  },
+  {
+    "id": "sinq",
+    "verdict": "changed",
+    "what": "Hours filled: 9pm to 3am, to 4am on Friday and Saturday (District and LBB agree). Own page added as website; it confirms the phone.",
+    "evidence": "https://www.district.in/dining/sinqgoa"
+  },
+  {
+    "id": "cajys-bar",
+    "verdict": "changed",
+    "what": "Price band filled from District. Wanderlog still shows it open, shut on Tuesdays.",
+    "evidence": "https://www.district.in/dining/goa/cajy-bar-baga"
+  },
+  {
+    "id": "cavala",
+    "verdict": "changed",
+    "what": "Price band filled (District and LBB agree). Phone still on its own site.",
+    "evidence": "https://www.district.in/dining/goa/cavala-baga"
+  },
+  {
+    "id": "darlings-chapora",
+    "verdict": "changed",
+    "what": "Price band filled from District, which also confirms the phone and the Monday closure.",
+    "evidence": "https://www.district.in/dining/goa/darlings-bar-vagator"
+  },
+  {
+    "id": "don-robs",
+    "verdict": "changed",
+    "what": "Exact pin from its District listing (the old one was the Vagator village centre, about 160 m off) and phone filled (LBB and District agree). Hours left empty: LBB says 7pm to 4am, District 11am to 11pm.",
+    "evidence": "https://www.district.in/dining/goa/don-robs-bar-kitchen-vagator"
+  },
+  {
+    "id": "las-olas",
+    "verdict": "changed",
+    "what": "Phone and price band filled from District; booking link from its own site, which lists parties for 11 to 13 December.",
+    "evidence": "https://www.district.in/dining/goa/las-olas-baga"
+  },
+  {
+    "id": "makarena",
+    "verdict": "changed",
+    "what": "Hours, price band, phone and an exact pin filled from its District listing. The pin moved about 730 m: the old one was a point on Vagator Beach Road; the listing address (House 600/3) is by the football ground off Ozran Beach Road, so the road name is dropped from the description.",
+    "evidence": "https://www.district.in/dining/goa/makarena-vagator"
+  },
+  {
+    "id": "noah",
+    "verdict": "ok",
+    "what": "Open; hours, price, phone and pin still match District.",
+    "evidence": "https://www.district.in/dining/goa/noah-vagator"
+  },
+  {
+    "id": "ocean-pirate-cafe",
+    "verdict": "ok",
+    "what": "Open; facts still match District, and its trance gathering on 31 December from 4pm is still listed.",
+    "evidence": "https://www.technoairlines.com/events/goa"
+  },
+  {
+    "id": "orion-beach-club",
+    "verdict": "ok",
+    "what": "Open (District menu updated two weeks ago); hours, price and phone still match.",
+    "evidence": "https://www.district.in/dining/goa/orion-beach-restaurant-morjim"
+  },
+  {
+    "id": "soho-panjim",
+    "verdict": "changed",
+    "what": "Own page added as website; it confirms the phone but prints no hours. Owner: District (the record's source) says it opens at 8am, LBB says 7pm; both close at 3am. Which opening time?",
+    "evidence": "https://sinq.in/our-nightclubs-pubs/soho/"
+  },
+  {
+    "id": "thalassa-siolim",
+    "verdict": "ok",
+    "what": "Open (District menu updated four days ago); phone and price match. Its own site answered 429 today, so the 12:00 to 01:00 hours were not re-read; District shows 9am to 2am.",
+    "evidence": "https://www.district.in/dining/goa/thalassa-siolim"
+  },
+  {
+    "id": "twice-in-nature",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District.",
+    "evidence": "https://www.district.in/dining/goa/twice-in-nature-arambol"
+  },
+  {
+    "id": "curlies",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District.",
+    "evidence": "https://www.district.in/dining/goa/curlies-anjuna"
+  },
+  {
+    "id": "d-dropp-hammerzz",
+    "verdict": "changed",
+    "what": "New Year's Eve night (9pm to 5am, from Rs 3,000, over-21s) added as a tip with its ticket link. No listing found for regular hours, price or a phone.",
+    "evidence": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
+  },
+  {
+    "id": "gypsea",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District.",
+    "evidence": "https://www.district.in/dining/goa/gypsea-beach-club-anjuna"
+  },
+  {
+    "id": "hilltop-vagator",
+    "verdict": "changed",
+    "what": "A three-day festival listed here for 27 to 29 December added to the first tip. Hours stay empty: LBB says Friday and Sunday 4pm to 3am, Nox Friday and Sunday 5pm to 10pm. Phone and price still match LBB.",
+    "evidence": "https://www.technoairlines.com/festival/septom-festival-vagator-goa-india-2026"
+  },
+  {
+    "id": "leopard-valley",
+    "verdict": "ok",
+    "what": "Open. Hours stay empty: LBB says 7pm to 2am (9pm to 4am Friday and Saturday), District prints 7am openings. Phone and price match.",
+    "evidence": "https://www.district.in/dining/goa/leopard-valley-palolem"
+  },
+  {
+    "id": "misfit-saligao",
+    "verdict": "ok",
+    "what": "Open (District menu updated three days ago); hours, price and phone match District. LBB differs (5:30pm to 1am, Rs 950, another phone) but looks older.",
+    "evidence": "https://www.district.in/dining/goa/misfit-saligao"
+  },
+  {
+    "id": "purple-martini",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District.",
+    "evidence": "https://www.district.in/dining/goa/purple-martini-seaside-lounge-and-restobar-anjuna"
+  },
+  {
+    "id": "aura-beach-cafe",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District. Morning slots kept: the draw is the after-party from sunrise.",
+    "evidence": "https://www.district.in/dining/goa/aura-beach-cafe-anjuna"
+  },
+  {
+    "id": "avatar-chapora",
+    "verdict": "changed",
+    "what": "Phone filled from its District listing, which agrees on the 8pm to 5am hours. The number on EazyDiner is its own helpline, not used.",
+    "evidence": "https://www.district.in/dining/goa/avtar-bar-kitchen-vagator"
+  },
+  {
+    "id": "masaya",
+    "verdict": "ok",
+    "what": "Open (District menu updated two weeks ago); hours, price and phone match.",
+    "evidence": "https://www.district.in/dining/goa/masaya-vagator"
+  },
+  {
+    "id": "mirnest",
+    "verdict": "ok",
+    "what": "Nothing beyond its OpenStreetMap pin could be found; hours, price and contact stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/11563158178"
+  },
+  {
+    "id": "titlie",
+    "verdict": "ok",
+    "what": "Open; hours, price and phone still match District.",
+    "evidence": "https://www.district.in/dining/goa/titlie-vagator"
+  },
+  {
+    "id": "antares",
+    "verdict": "owner",
+    "what": "District still marks it temporarily closed for dining on 7 December and its menu was last updated two years ago; LBB still lists it. Keep it with the warning tip, or drop it?",
+    "evidence": "https://www.district.in/dining/goa/antares-vagator"
+  },
+  {
+    "id": "boomerang-colva",
+    "verdict": "changed",
+    "what": "Name set to the listings' spelling; hours (08:30 to 23:00, Yappe and District agree), price band and phone filled; the late slot removed because it shuts at 11pm. The Yappe pin is the same spot as the OpenStreetMap one. District prints a different phone (+91 85529 19266).",
+    "evidence": "https://yappe.in/goa/colva/boomerang-beach-bar-restaurant/798129"
+  },
+  {
+    "id": "cafe-mambo",
+    "verdict": "changed",
+    "what": "New Year's Eve ticket night added as a tip, bookAhead set from its own page. Hours left as District's 6pm to 3am: its own page says it opens at 11am but gives both 1am and 3am as the close.",
+    "evidence": "https://www.titos.in/goa-new-year-parties"
+  },
+  {
+    "id": "club-cubana",
+    "verdict": "ok",
+    "what": "Open on District. Hours stay empty: District says 1pm to 6pm and 9pm to 4am daily, Nox says Wednesday to Sunday from 9.30pm. Its own site did not answer.",
+    "evidence": "https://www.district.in/dining/goa/club-cubana-anjuna"
+  },
+  {
+    "id": "lpk-waterfront",
+    "verdict": "ok",
+    "what": "Open. Hours stay empty: LBB says 8.30pm to 5am, District 9am to 3.30am, Nox 8pm to 4am. Phone and price match District.",
+    "evidence": "https://www.district.in/dining/goa/lpk-waterfront-nerul"
+  },
+  {
+    "id": "origens",
+    "verdict": "owner",
+    "what": "Its pin is 15 m from Dynamo on the same Vagator hilltop plot (survey 213/6, the address UNVRS also gives). No listing or own page found. Is Origens still a separate venue, or an older name for the Dynamo site?",
+    "evidence": "https://www.openstreetmap.org/node/4723793089"
+  },
+  {
+    "id": "seven-short-one-long",
+    "verdict": "changed",
+    "what": "Exact pin from its District listing (the old one was the Raint Vaddo neighbourhood centre, about 15 m away). District also lists lunch, 12:30 to 14:30; evening hours, price and phone match.",
+    "evidence": "https://www.district.in/dining/goa/7-short-1-long-restaurant-moira"
+  },
+  {
+    "id": "silent-noise-palolem",
+    "verdict": "ok",
+    "what": "No 2026-27 dates published anywhere found; its own domains are parked. The tip already says to confirm before going. No phone found.",
+    "evidence": "https://www.holidify.com/places/goa/silent-noise-palolem-sightseeing-125324.html"
+  },
+  {
+    "id": "soho-calangute",
+    "verdict": "changed",
+    "what": "Hours filled from its own site (9pm to 3am daily). District prints 9am to 11.45pm, which cannot be right for a nightclub.",
+    "evidence": "https://sohogoa.com"
+  },
+  {
+    "id": "thalassa-ashwem",
+    "verdict": "changed",
+    "what": "New Year's Eve event confirmed on its ticket page and the tip now gives the times and where to buy. Hours, price and phone match District.",
+    "evidence": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets"
+  },
+  {
+    "id": "the-loft-anjuna",
+    "verdict": "changed",
+    "what": "Exact pin (three listings print the same coordinates; the old one was the Gaum Vaddi neighbourhood centre, about 450 m off) and phone filled. A 30 December night added to a tip. It opens for events only, so hours and price stay empty.",
+    "evidence": "https://yappe.in/goa/anjuna/the-loft-at-anamiva/1944246"
+  }
+]

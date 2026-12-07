@@ -15,7 +15,7 @@
     "tier": 1,
     "why": "The old Portuguese capital: Bom Jesus with St Francis Xavier's relics and Se Cathedral, UNESCO-listed and a road apart.",
     "tips": [
-      "Go in the morning, when it is cooler and the cloisters are quiet, and dress modestly for the churches.",
+      "Go in the morning and dress modestly for the churches: Bom Jesus opens 9am to 6:30pm (from 10:30am on Sundays), Se Cathedral 7:30am to 6pm.",
       "Cover Bom Jesus, Se Cathedral, St Francis of Assisi and the St Augustine tower; the archaeological museum is in the same complex.",
       "Pair it with Divar: the Old Goa ferry crosses to the island, so you can go in via Ribandar and come out here."
     ],
@@ -60,7 +60,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/245632163"
       },
@@ -88,7 +88,7 @@
     "tier": 1,
     "why": "A ferry hop from Panjim to paddy fields, Portuguese-era houses and a hilltop church, with village life still unhurried.",
     "tips": [
-      "Cross on the Ribandar ferry and leave by the Old Goa one to loop the island; ferries keep a timetable and need no booking.",
+      "Cross on the Ribandar (St Pedro) ferry and leave by the Old Goa one to loop the island; both run from about 6am until after midnight and need no booking.",
       "Bring a scooter or bicycle: the island is too spread out to walk and public transport is thin.",
       "It is a lived-in village rather than an attraction, so keep the noise down and respect residents' privacy."
     ],
@@ -97,7 +97,7 @@
     ],
     "durationMin": 180,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Divar%20Island%2C%20Goa"
@@ -133,16 +133,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/relation/17864734"
+        "location": "https://www.openstreetmap.org/relation/17864734",
+        "price": "https://rnd.goa.gov.in/ferry-routes/"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free to visit. The ferries carry walkers and two-wheelers free; a car pays Rs 7 to Rs 10 a crossing, per the River Navigation Department."
   },
   {
     "id": "dudhsagar-jeep-safari",
@@ -161,7 +162,7 @@
     "tier": 2,
     "why": "Shared jeeps run from Collem through the forest to the foot of the 300 m Dudhsagar falls, with about 90 minutes at the pool.",
     "tips": [
-      "Be at the Collem counter early: in season queues build fast, and the operators stop booking at 2:30pm.",
+      "Be at the Collem counter early with an original photo ID: queues build fast in season and the last booking is taken at 2:30pm.",
       "Jeeps run roughly October to May; the route shuts in the monsoon and the falls thin out by April, so check status a day ahead.",
       "Several websites claim to be the official booking site amid an operators' dispute, so confirm before paying anyone online."
     ],
@@ -171,9 +172,9 @@
     "durationMin": 240,
     "hours": null,
     "price": 2,
-    "priceNote": "Shared seat Rs 600 a person or Rs 4,200 for a seven-seat jeep, plus forest entry, counter fees and a compulsory life jacket.",
+    "priceNote": "Shared seat Rs 600 a person or Rs 4,200 for a seven-seat jeep, plus Rs 259 at the forest gate and life-jacket hire.",
     "bookAhead": true,
-    "bookAheadNote": "Slots fill in peak season. The operators say online booking is coming but it was not live in late 2026, so arrive at the counter early.",
+    "bookAheadNote": "Slots fill in peak season. The operators' portal says online booking will become compulsory, but on 7 December 2026 it was still not switched on: check the portal, and otherwise be at the counter early.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa",
       "phone": "+918806727889",
@@ -210,7 +211,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1707049631",
         "price": "https://stag.dudhsagarjeeps.com/",
@@ -238,7 +239,7 @@
     "tier": 2,
     "why": "A Mandovi island a short ferry ride from Ribandar, with the Salim Ali bird sanctuary's mangroves, old churches and quiet lanes.",
     "tips": [
-      "Take the Ribandar ferry, which carries vehicles from early morning; you will want a scooter or car on the island.",
+      "Take the Ribandar ferry, which carries vehicles and runs from about 6am to 2am; you will want a scooter or car on the island.",
       "For birds, take the hour-long boat or canoe trip into the mangroves of the Salim Ali sanctuary, arranged at the forest counter.",
       "Combine it with Divar: ride back to Ribandar and take the separate Divar ferry."
     ],
@@ -247,7 +248,7 @@
     ],
     "durationMin": 180,
     "hours": null,
-    "price": null,
+    "price": 1,
     "bookAhead": false,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Chorao%20Island%2C%20Goa"
@@ -283,16 +284,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/node/4270043361"
+        "location": "https://www.openstreetmap.org/node/4270043361",
+        "price": "https://rnd.goa.gov.in/ferry-routes/"
       },
       "unconfirmed": [
         "hours",
-        "price",
         "contact"
       ]
-    }
+    },
+    "priceNote": "Free to visit. The Ribandar ferry carries walkers and two-wheelers free and charges a car Rs 10, per the River Navigation Department."
   },
   {
     "id": "bhagwan-mahavir-sanctuary-walks",
@@ -652,7 +654,7 @@
     "lng": 74.6236,
     "outsideGoa": true,
     "tier": 2,
-    "why": "A Karnataka forest town on the Kali river, about 88 km past the Goa border, known for white-water rafting and kayaking.",
+    "why": "A Karnataka forest town on the Kali river, roughly 75 km by road beyond Mollem, known for white-water rafting and kayaking.",
     "tips": [
       "Commenters suggest it as a weekend trip rather than a single day, given the drive."
     ],
@@ -687,7 +689,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/612546262"
       },
@@ -786,7 +788,9 @@
     "priceNote": "Forest entry fee Rs 100, as itemised in the forest corporation's safari price.",
     "bookAhead": false,
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Wildlife%20Sanctuary%2C%20Sanguem%2C%20Goa"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Netravali%20Wildlife%20Sanctuary%2C%20Sanguem%2C%20Goa",
+      "phone": "+918326689067",
+      "booking": "https://goafdc.goa.gov.in/?p=11476"
     },
     "signal": {
       "score": 6,
@@ -819,14 +823,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/19619039",
-        "price": "https://goafdc.goa.gov.in/?p=11476"
+        "price": "https://goafdc.goa.gov.in/?p=11476",
+        "contact": "https://goafdc.goa.gov.in/?p=11476"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },

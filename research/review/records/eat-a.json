@@ -1,0 +1,696 @@
+[
+  {
+    "id": "hosa",
+    "name": "Hosa",
+    "category": "eat",
+    "tags": [
+      "fine-dining",
+      "splurge",
+      "couples"
+    ],
+    "area": "siolim",
+    "lat": 15.61475,
+    "lng": 73.76936,
+    "tier": 1,
+    "why": "Modern South Indian cooking in an old Siolim bungalow; four stars from national critics and No. 27 on a 2026 top-50 list.",
+    "tips": [
+      "Mutton pepper roast and crab fry are the dishes a city guide names.",
+      "Vegetarians do well here: mushroom varuval and the filter-coffee ice cream are singled out.",
+      "Reservations are taken by phone or email."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About Rs 4,700 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Hosa%2C%20Vaddy%2C%20Siolim%2C%20Goa",
+      "phone": "+917498627977",
+      "booking": "https://www.hosarestaurant.com/goa/contact-goa",
+      "website": "https://www.hosarestaurant.com/goa",
+      "instagram": "https://www.instagram.com/hosaindia"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.esquireindia.co.in/food-and-drinks/what-to-eat/goa-has-13-of-indias-50-best-restaurants-in-2026-heres-where-to-eat",
+          "note": "No. 27 on the 2026 national top-50 restaurant awards, for modern South Indian food."
+        },
+        {
+          "source": "list",
+          "url": "https://www.tatlerasia.com/dining/food/tatler-best-20-restaurants-india-2026",
+          "note": "On a magazine's 20 best in India for 2026, for updated regional South Indian dishes."
+        },
+        {
+          "source": "list",
+          "url": "https://www.tribuneindia.com/news/business/celebrating-culinary-excellence-the-ultimate-star-winners-of-2025-unveiled-by-culinary-culture",
+          "note": "Four stars in a national critics' restaurant rating for 2025."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+          "note": "Named in a best-restaurants thread as a national top-50 entry."
+        },
+        {
+          "source": "web",
+          "url": "https://www.slurrp.com/article/how-to-survive-goa-as-a-vegetarian-a-meat-free-guide-to-the-seafood-states-best-spots-1773754789785",
+          "note": "Vegetarian guide: picks the mushroom varuval and a filter-coffee ice cream."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12234326456",
+        "hours": "https://www.hosarestaurant.com/goa/contact-goa",
+        "contact": "https://www.hosarestaurant.com/goa",
+        "price": "https://www.district.in/dining/goa/hosa-siolim"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "izumi-assagao",
+    "name": "Izumi Assagao",
+    "category": "eat",
+    "tags": [
+      "fine-dining",
+      "splurge",
+      "couples"
+    ],
+    "area": "assagao",
+    "lat": 15.59814,
+    "lng": 73.78731,
+    "tier": 1,
+    "why": "Sushi, robata grill and ramen around a pool garden in Assagao; ranked No. 6 on a 2026 national top-50 restaurant list.",
+    "tips": [
+      "Sit where you can watch the sushi counter.",
+      "A booking guide reports weekend tables going fast and long waits for walk-ins, so reserve.",
+      "Listings disagree on whether it opens on Tuesdays, so check first. A local's caveat: it also has branches in Mumbai and Bangalore."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 120,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ]
+    },
+    "price": 4,
+    "priceNote": "About Rs 4,000 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Izumi%20Assagao%2C%20Saunto%20Waddo%2C%20Assagao%2C%20Goa",
+      "phone": "+919923645569",
+      "booking": "https://www.district.in/dining/goa/izumi-assagao-assagao/book",
+      "instagram": "https://www.instagram.com/izumiassagao/"
+    },
+    "signal": {
+      "score": 11,
+      "mentions": [
+        {
+          "source": "list",
+          "url": "https://www.esquireindia.co.in/food-and-drinks/what-to-eat/goa-has-13-of-indias-50-best-restaurants-in-2026-heres-where-to-eat",
+          "note": "No. 6 on the 2026 national top-50 restaurant awards, for Japanese food."
+        },
+        {
+          "source": "list",
+          "url": "https://www.tribuneindia.com/news/business/celebrating-culinary-excellence-the-ultimate-star-winners-of-2025-unveiled-by-culinary-culture",
+          "note": "Three stars in a national critics' restaurant rating for 2025."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1i392kj/best_restaurants_in_goa/",
+          "note": "Two commenters name it; a local replies that it is a chain with branches in other cities."
+        },
+        {
+          "source": "web",
+          "url": "https://www.district.in/blog/goa-restaurants-reservations",
+          "note": "Booking guide: sushi and robata counters by a pool garden; weekend slots go quickly."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/must-visit-restaurants-in-goa",
+          "note": "City guide: fresh sushi and sashimi, with seats facing the sushi bar."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/12296445106",
+        "hours": "https://wanderlog.com/place/details/7467624/izumi-assagao",
+        "contact": "https://www.district.in/dining/goa/izumi-assagao-assagao",
+        "price": "https://www.district.in/dining/goa/izumi-assagao-assagao"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "juju",
+    "name": "Juju",
+    "category": "eat",
+    "tags": [
+      "fine-dining",
+      "cocktails",
+      "couples"
+    ],
+    "area": "colva",
+    "lat": 15.288938,
+    "lng": 73.920458,
+    "tier": 2,
+    "why": "Modern Indian cooking near Colva from a known chef, with inventive plates such as duck bondas and good cocktails.",
+    "tips": [
+      "Try the duck bondas.",
+      "Its own site lists lunch from 12:30 to 3:30pm and dinner from 7 to 11:30pm, every day.",
+      "One booking listing marked it temporarily closed in early December 2026, so call before you go."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "2": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:30",
+          "15:30"
+        ],
+        [
+          "19:00",
+          "23:30"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 2,200 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Juju%2C%20Colva%2C%20Goa",
+      "phone": "+918956691430",
+      "booking": "https://jujugoa.com/#home-book-a-table",
+      "instagram": "https://www.instagram.com/juju.goa/",
+      "website": "https://jujugoa.com/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1stclxj/restaurant_recommendations/",
+          "note": "Suggested for lunch or dinner in South Goa."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wpr6ps/any_good_thali_places_in_south_goa/",
+          "note": "A commenter found the thali good."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/must-visit-restaurants-in-goa",
+          "note": "City guide lists it as chef-led modern Indian dining that takes bookings."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-restaurants-south-goa",
+          "note": "City guide highlights reworked Indian dishes like duck bondas, plus cocktails."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.district.in/dining/goa/juju-colva",
+        "hours": "https://jujugoa.com/contact/",
+        "contact": "https://jujugoa.com/contact/",
+        "price": "https://www.district.in/dining/goa/juju-colva"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "martins-corner",
+    "name": "Martin's Corner",
+    "category": "eat",
+    "tags": [
+      "goan",
+      "seafood",
+      "live-music",
+      "tourist-classic",
+      "crowded"
+    ],
+    "area": "majorda",
+    "lat": 15.3038,
+    "lng": 73.91442,
+    "tier": 2,
+    "why": "Betalbatim institution for Goan classics and king crab with live music, though many say it now coasts on fame.",
+    "tips": [
+      "Order the pork ribs, king crab in butter garlic, or chicken cafreal.",
+      "Stick to the traditional Goan dishes; the fusion plates get weaker reviews.",
+      "Expect crowds and slow service at peak times; Pentagon in Majorda is a nearby alternative."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "16:00"
+        ],
+        [
+          "18:30",
+          "23:30"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 1,600 for two, per its District listing.",
+    "bookAhead": true,
+    "bookAheadNote": "Its own site recommends reserving a table, and commenters report hour-long waits; call ahead.",
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Martin%27s%20Corner%2C%20Betalbatim%2C%20Goa",
+      "phone": "+918322880413",
+      "instagram": "https://www.instagram.com/martinscornergoa/",
+      "website": "https://martinscornergoa.com/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1wbdhtj/restaurants_in_south_goa/",
+          "note": "Three commenters name it, pointing to the barbecue pork ribs and butter garlic king crab."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1o86nb0/over_hyped_restaurants/",
+          "note": "Called ordinary by the poster; regulars defend it for cafreal and the traditional dishes."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1me7ezn/name_the_worst_restaurantcafe_you_tried_after/",
+          "note": "Several call it the most overhyped: long waits, noise, and food that has slipped."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1vysi89/what_are_your_must_eat_at_spots_in_goa_solo/",
+          "note": "Two name it for food, atmosphere and live music."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-restaurants-for-goan-food",
+          "note": "City guide lists it as a long-running spot for vindaloo, xacuti, sausage and king crab."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/3148966211",
+        "hours": "https://www.district.in/dining/goa/martins-corner-betalbatim",
+        "contact": "https://www.district.in/dining/goa/martins-corner-betalbatim",
+        "price": "https://www.district.in/dining/goa/martins-corner-betalbatim"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "fishermans-wharf",
+    "name": "The Fisherman's Wharf",
+    "category": "eat",
+    "tags": [
+      "goan",
+      "seafood",
+      "live-music",
+      "tourist-classic"
+    ],
+    "area": "cavelossim",
+    "lat": 15.15789,
+    "lng": 73.9518,
+    "tier": 2,
+    "why": "Riverside Goan restaurant in Cavelossim with live music, known for recheado and chorizo; opinions split on value.",
+    "tips": [
+      "Try the mini chorizo kulcha or a prawn recheado.",
+      "Live music plays on some afternoons and evenings.",
+      "Its other Goa branches include Campal in Panjim and Calangute; several reviewers find it pricey."
+    ],
+    "slots": [
+      "day",
+      "dinner"
+    ],
+    "durationMin": 90,
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ]
+    },
+    "price": 3,
+    "priceNote": "About Rs 2,100 for two, per its District listing.",
+    "bookAhead": false,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=The%20Fisherman%27s%20Wharf%2C%20Cavelossim%2C%20Goa",
+      "phone": "+919011018866",
+      "booking": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim",
+      "website": "https://www.thefishermanswharf.in/"
+    },
+    "signal": {
+      "score": 7,
+      "mentions": [
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1pbmd8l/food_places_recommendation_south_goa_only/",
+          "note": "Suggested for South Goa, with the mini chorizo kulcha as the dish to get."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1tp7mq6/recommendations_on_some_good_fine_dining/",
+          "note": "A commenter loves it while noting it is not fine dining."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/goatravel/comments/1ocrw0b/south_goa_food_recommendations/",
+          "note": "Divided: one calls it overrated, another backs it for Goan classics and the setting."
+        },
+        {
+          "source": "reddit",
+          "url": "https://www.reddit.com/r/Goa/comments/1nal6dg/my_honest_take_on_restaurants_around_margao/",
+          "note": "A Margao local found it a cut above but too expensive for what came out."
+        },
+        {
+          "source": "web",
+          "url": "https://lbb.in/goa/best-restaurants-south-goa",
+          "note": "City guide describes the riverside spot, its own fishing boats, and its lobster and prawn dishes."
+        }
+      ]
+    },
+    "verified": {
+      "on": "2026-12-07",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/4280446567",
+        "hours": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim",
+        "contact": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim",
+        "price": "https://www.district.in/dining/goa/the-fishermans-wharf-cavelossim"
+      },
+      "unconfirmed": []
+    }
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "praca-prazeres",
+    "verdict": "ok",
+    "what": "District still shows the same hours (shut Mondays), Rs 2,400 for two, phone and pin.",
+    "evidence": "https://www.district.in/dining/goa/praca-prazeres-panaji"
+  },
+  {
+    "id": "southern-deck",
+    "verdict": "changed",
+    "what": "Filled hours: noon to 11:59pm, shut Tuesdays, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/the-southern-deck-beach-bar-and-bistro-benaulim"
+  },
+  {
+    "id": "the-cape-goa",
+    "verdict": "changed",
+    "what": "Filled hours: 9:30am to 9:45pm daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/the-cape-goa-3-cavelossim"
+  },
+  {
+    "id": "tomatoes",
+    "verdict": "changed",
+    "what": "Price band 2 to 3: District lists Rs 2,400 for two against EazyDiner's Rs 1,200. District also prints another phone (+919999537537); LBB still shows the record's, so the phone stays.",
+    "evidence": "https://www.district.in/dining/goa/tomatos-beachside-kitchen-and-bar-morjim"
+  },
+  {
+    "id": "artjuna",
+    "verdict": "changed",
+    "what": "Filled price: Rs 1,800 for two from District. Its own page still gives 7am to 10:30pm and the same phone.",
+    "evidence": "https://www.district.in/dining/goa/artjuna-anjuna"
+  },
+  {
+    "id": "bean-me-up",
+    "verdict": "changed",
+    "what": "Price band 2 to 3: District lists Rs 2,300 for two against EazyDiner's Rs 1,200. Hours and phone agree.",
+    "evidence": "https://www.district.in/dining/goa/bean-me-up-vagator"
+  },
+  {
+    "id": "cafe-tato",
+    "verdict": "changed",
+    "what": "Filled hours: 7:30am to 8:30pm daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/cafe-tato-since-1913-1-panaji"
+  },
+  {
+    "id": "fat-fish",
+    "verdict": "changed",
+    "what": "Filled hours: noon to 1am daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/fat-fish-baga"
+  },
+  {
+    "id": "goodfellas",
+    "verdict": "changed",
+    "what": "Filled price (Rs 1,200 for two, magicpin). Hours stay empty: listings disagree on the day off. Owner question: District marks its entry permanently closed, while magicpin, Wanderlog and a 17 Oct 2026 Reddit comment show it trading.",
+    "evidence": "https://www.district.in/dining/goa/good-fellas-benaulim"
+  },
+  {
+    "id": "gunpowder",
+    "verdict": "changed",
+    "what": "Filled hours: 12:30 to 4pm and 7 to 11pm, shut Mondays, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/gunpowder-assagao"
+  },
+  {
+    "id": "kokni-kanteen",
+    "verdict": "ok",
+    "what": "Open. District shows lunch to 5pm and dinner to 11pm against the record's 3pm and 11:30pm from LBB; left as is.",
+    "evidence": "https://www.district.in/dining/goa/kokni-kanteen-panaji"
+  },
+  {
+    "id": "lazy-goose",
+    "verdict": "changed",
+    "what": "Filled hours: 12:30pm to 11:59pm daily (District). Price band 2 to 3: District lists Rs 2,200 for two against LBB's Rs 1,500.",
+    "evidence": "https://www.district.in/dining/goa/the-lazy-goose-nerul"
+  },
+  {
+    "id": "joecons",
+    "verdict": "changed",
+    "what": "Filled hours (11am to 11pm daily) and price (Rs 1,800 for two) from its District listing; its own site gives neither.",
+    "evidence": "https://www.district.in/dining/goa/joecons-beach-shack-benaulim"
+  },
+  {
+    "id": "mister-merchants",
+    "verdict": "changed",
+    "what": "Filled hours: noon to 4pm and 7 to 11:30pm daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/mister-merchants-moira"
+  },
+  {
+    "id": "mothers-recipe-benaulim",
+    "verdict": "changed",
+    "what": "Filled hours: 9am to 3pm daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/mother-recipes-benaulim"
+  },
+  {
+    "id": "mums-kitchen",
+    "verdict": "ok",
+    "what": "District still shows noon to 10pm, Rs 2,100 for two and the same phone.",
+    "evidence": "https://www.district.in/dining/goa/mums-kitchen-panaji"
+  },
+  {
+    "id": "olive-bar-kitchen",
+    "verdict": "remove",
+    "what": "Closed: Wanderlog marks it permanently closed, District still says temporarily closed for dining, and the Olive group's own site lists no Goa outlet.",
+    "evidence": "https://wanderlog.com/place/details/774548/olive-bar--kitchen"
+  },
+  {
+    "id": "peep-kitchen",
+    "verdict": "changed",
+    "what": "Filled hours (11:30am to 3:45pm and 7 to 10:45pm, shut Mondays) and phone from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/peep-kitchen-panaji"
+  },
+  {
+    "id": "sake-goa",
+    "verdict": "changed",
+    "what": "Filled phone (District). Price band 2 to 3: District Rs 2,000 against EazyDiner Rs 1,500. Owner question: EazyDiner says 7pm to 1am, District says noon to 4pm and 7 to 11:30pm; hours left as they were, tip now says so.",
+    "evidence": "https://www.district.in/dining/goa/sake-the-asian-lounge-assagao"
+  },
+  {
+    "id": "zest-agonda",
+    "verdict": "changed",
+    "what": "Its own site confirms 8am to 10pm daily and the phone, and names Talpona and Patnem (not Palolem) as the sister cafes; tip fixed and website added. Price still not found.",
+    "evidence": "https://zestcafegoa.com/"
+  },
+  {
+    "id": "aangan-panjim",
+    "verdict": "changed",
+    "what": "Filled phone from its Wanderlog listing.",
+    "evidence": "https://wanderlog.com/place/details/9740594/aangan-restaurant"
+  },
+  {
+    "id": "anand-anjuna",
+    "verdict": "ok",
+    "what": "District shows the same hours (shut Mondays), Rs 900 for two and the same phone.",
+    "evidence": "https://www.district.in/dining/goa/anand-bar-and-restaurant-anjuna"
+  },
+  {
+    "id": "antonio-31",
+    "verdict": "ok",
+    "what": "Open, noon to 11pm on Wanderlog. No listing prints a price for two, so price stays empty.",
+    "evidence": "https://wanderlog.com/place/details/1125190/antonio31"
+  },
+  {
+    "id": "bawri",
+    "verdict": "ok",
+    "what": "District agrees on price, phone and hours, except weekend lunch ending 5:15pm rather than 6pm.",
+    "evidence": "https://www.district.in/dining/goa/bawri-assagao"
+  },
+  {
+    "id": "burger-factory",
+    "verdict": "changed",
+    "what": "Filled hours: District and Wanderlog now agree on 12:30pm opening and Wednesdays off; took District's earlier 10pm close. Price band 2 to 3: District Rs 2,000 against EazyDiner Rs 1,100.",
+    "evidence": "https://www.district.in/dining/goa/burger-factory-anjuna"
+  },
+  {
+    "id": "cafe-chocolatti",
+    "verdict": "changed",
+    "what": "Open: District shows it trading, 9am to 7pm with Tuesdays off, as recorded. Tip no longer casts doubt on it.",
+    "evidence": "https://www.district.in/dining/goa/cafe-chocolatti-candolim"
+  },
+  {
+    "id": "cafe-jazz-candolim",
+    "verdict": "ok",
+    "what": "Open. District shows 9am to 2:30am against the record's 10am to 2am from Wanderlog; same price band.",
+    "evidence": "https://www.district.in/dining/goa/cafe-jazz-candolim"
+  },
+  {
+    "id": "cafe-lento",
+    "verdict": "changed",
+    "what": "Filled price: Rs 2,000 for two from District, which also agrees on 9am to 6pm with Wednesdays off.",
+    "evidence": "https://www.district.in/dining/goa/cafe-lento-saligao"
+  },
+  {
+    "id": "chocolate-house",
+    "verdict": "changed",
+    "what": "Filled price: Rs 500 for two from District.",
+    "evidence": "https://www.district.in/dining/goa/chocolate-house-colva"
+  },
+  {
+    "id": "cinnamon-benaulim",
+    "verdict": "ok",
+    "what": "Open. District shows 7:30am to 11pm and the same phone.",
+    "evidence": "https://www.district.in/dining/goa/cinnamon-1-benaulim"
+  },
+  {
+    "id": "coastal-tawa",
+    "verdict": "changed",
+    "what": "Owner question: District says 11:30am to 3:15pm and 7 to 11pm; Yappe and OpenStreetMap say 7:30am to 11pm. Hours left as they were and a tip added.",
+    "evidence": "https://www.district.in/dining/goa/the-coastal-tawa-3-margao"
+  },
+  {
+    "id": "cotinga",
+    "verdict": "ok",
+    "what": "Open. Hours stay empty: District says 7:30am to 3:30am and EazyDiner 9am to 2am.",
+    "evidence": "https://www.district.in/dining/goa/cafe-cotinga-anjuna"
+  },
+  {
+    "id": "de-candolim-deck",
+    "verdict": "changed",
+    "what": "Filled hours (9am to 4am daily) and price (Rs 1,300 for two) from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/de-candolim-deck-candolim"
+  },
+  {
+    "id": "dinhas",
+    "verdict": "changed",
+    "what": "Filled price: Rs 500 for two from District. Owner question: District says it shuts at 3pm, Wanderlog says 10pm; hours left as they were and a tip added.",
+    "evidence": "https://www.district.in/dining/goa/dinhas-benaulim"
+  },
+  {
+    "id": "dsilvas-miramar",
+    "verdict": "ok",
+    "what": "Open; Wanderlog still shows 11am to 11pm and the same phone.",
+    "evidence": "https://wanderlog.com/place/details/2292243/dsilva-caterers-and-fast-food"
+  },
+  {
+    "id": "farmhouse-colva",
+    "verdict": "ok",
+    "what": "No closure found. No listing prints a price for two, so price stays empty. Its hours page was last checked in March 2024.",
+    "evidence": "https://yappe.in/goa/benaulim/the-farmhouse-restaurant/1150785"
+  },
+  {
+    "id": "fishermans-cove",
+    "verdict": "changed",
+    "what": "Filled hours (12:30pm to 11pm daily) and phone from the District listing whose pin matches. Two other District entries by Candolim market are marked permanently closed; they are another outlet.",
+    "evidence": "https://www.district.in/dining/goa/fishermans-cove-1-candolim"
+  },
+  {
+    "id": "fishkas",
+    "verdict": "changed",
+    "what": "Filled hours: 11am to 11pm daily, from its EazyDiner listing.",
+    "evidence": "https://www.eazydiner.com/goa/fish-ka-betalbatim-south-goa-638495"
+  },
+  {
+    "id": "german-bakery-palolem",
+    "verdict": "changed",
+    "what": "Filled price: Rs 400 for two from District, which agrees on 7am to 11pm and the phone.",
+    "evidence": "https://www.district.in/dining/goa/german-bakery-palolem"
+  },
+  {
+    "id": "girija-ghar-jewon",
+    "verdict": "ok",
+    "what": "Coordinates still approximate (Shristhal village node): no OpenStreetMap match, and its one listing, Restaurant Guru, refused the request (403). Hours, phone and price stay empty.",
+    "evidence": "https://www.openstreetmap.org/node/13669512263"
+  },
+  {
+    "id": "hotel-samrat-saligao",
+    "verdict": "ok",
+    "what": "No listing beyond its OpenStreetMap node, which carries no hours or phone. Gaps stay.",
+    "evidence": "https://www.openstreetmap.org/node/4288366789"
+  },
+  {
+    "id": "johncys",
+    "verdict": "changed",
+    "what": "Filled hours: 8:30am to 11:59pm daily, from its District listing.",
+    "evidence": "https://www.district.in/dining/goa/johncy-benaulim"
+  },
+  {
+    "id": "jugnu",
+    "verdict": "ok",
+    "what": "Open. District shows noon to 1am and Rs 2,500 for two, the same band as recorded.",
+    "evidence": "https://www.district.in/dining/goa/jugnu-assagao"
+  },
+  {
+    "id": "kailash-parbat",
+    "verdict": "changed",
+    "what": "Filled phone from its District listing, which agrees on 11am to 11pm and Rs 1,000 for two.",
+    "evidence": "https://www.district.in/dining/goa/kailash-parbat-margao"
+  }
+]
