@@ -206,6 +206,23 @@ export function openTonight(p: { hours: Hours | null; openDays?: number[] }, now
 }
 
 /**
+ * When the stretch a place is open for now ends, in minutes from today's midnight (past 1440 after midnight). Ranges
+ * that meet are one stretch, so lunch running into dinner shuts at the end of dinner. Null when it is not open or the
+ * hours are unknown; Infinity when it stays open a day or more.
+ */
+export function closesAt(hours: Hours | null, d: Date): number | null {
+  if (!hours) return null
+  const { minutes: m, dow } = goaClock(d)
+  const ranges = [-1, 0, 1, 2].flatMap(n =>
+    hours[String((dow + n + 7) % 7) as keyof Hours].map(([o, c]) => [n * 1440 + toMin(o), n * 1440 + (toMin(c) <= toMin(o) ? toMin(c) + 1440 : toMin(c))]),
+  )
+  let end = ranges.find(([open, close]) => m >= open && m < close)?.[1]
+  if (end === undefined) return null
+  for (let next; (next = ranges.find(([open, close]) => open <= end! && close > end!)); ) end = next[1]
+  return end - m >= 1440 ? Infinity : end
+}
+
+/**
  * The next opening, in minutes from today's midnight (past 1440 for tomorrow). Null when hours are unknown or the
  * next opening is a day or more away: beyond that a bare clock time would be read as today's.
  */

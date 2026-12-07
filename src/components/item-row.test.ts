@@ -21,3 +21,59 @@ describe('the when column of a Now row', () => {
     expect(when({ id: dinner.id, kind: 'place', travelMin: 12 }, dinner, {}, noon).lines).toEqual(['pm, opens', 'about 12 min'])
   })
 })
+
+const at = (day: string, hhmm: string) => goaInstant(day, hhmm)
+const sunsetPoint = getPlace('sample-sunset-point-vagator')!
+const market = getEvent('sample-market-night-dec-27')!
+
+describe('a place in the when column (W19)', () => {
+  it('says Open with the time it shuts when its hours are confirmed', () => {
+    expect(when({ id: dinner.id, kind: 'place', travelMin: 12 }, dinner, {}, at('2026-12-26', '20:00'))).toEqual({ big: 'Open', lines: ['till 11:30 pm', 'about 12 min'] })
+  })
+  it('gives the place\'s own opening time, never the time of the slot the row was ranked for', () => {
+    const late = { ...dinner, hours: { ...dinner.hours!, 6: [['19:30', '23:30']] as [string, string][] } }
+    const row = { id: dinner.id, kind: 'place' as const, slot: 'dinner' as const, at: '2026-12-26T19:00:00+05:30' }
+    expect(when(row, late, {}, at('2026-12-26', '18:30'))).toEqual({ big: '7:30', lines: ['pm, opens'] })
+  })
+  it('names the slot, with no clock time, when nobody confirmed the hours', () => {
+    const row = { id: sunsetPoint.id, kind: 'place' as const, slot: 'sunset' as const, at: '2026-12-26T18:12:00+05:30', travelMin: 5 }
+    expect(when(row, sunsetPoint, {}, at('2026-12-26', '17:00'))).toEqual({ word: 'Sunset', lines: ['hours not confirmed', 'about 5 min'] })
+  })
+  it('names the slot that is on, or the next of the place\'s own, when the row brings none', () => {
+    const cafe = { ...getPlace('sample-breakfast-cafe-assagao')!, hours: null }
+    expect(when({ id: cafe.id, kind: 'place' }, cafe, {}, at('2026-12-26', '12:00')).word).toBe('Daytime')
+    expect(when({ id: cafe.id, kind: 'place' }, cafe, {}, at('2026-12-26', '06:00')).word).toBe('Breakfast')
+    expect(when({ id: cafe.id, kind: 'place' }, cafe, {}, at('2026-12-26', '22:00')).word).toBe('Breakfast')
+  })
+  it('says nothing of open or shut before the trip', () => {
+    expect(when({ id: dinner.id, kind: 'place' }, dinner, {}, at('2026-12-07', '20:00'))).toEqual({ lines: [] })
+    expect(when({ id: sunsetPoint.id, kind: 'place' }, sunsetPoint, {}, at('2026-12-07', '17:00'))).toEqual({ lines: [] })
+  })
+  it('warns on a public holiday that the hours on record may not hold (W24)', () => {
+    expect(when({ id: dinner.id, kind: 'place' }, dinner, {}, at('2026-12-25', '20:00')).lines).toEqual(['till 11:30 pm', 'Holiday: hours may differ'])
+    expect(when({ id: dinner.id, kind: 'place' }, dinner, {}, at('2026-12-31', '17:00')).lines).toEqual(['pm, opens']) // the holiday starts at 6 pm
+    expect(when({ id: dinner.id, kind: 'place' }, dinner, {}, at('2026-12-31', '18:30')).lines).toEqual(['pm, opens', 'Holiday: hours may differ'])
+  })
+})
+
+describe('an event in the when column', () => {
+  it('leads with On now while it runs, and when it ends (W20)', () => {
+    expect(when({ id: gig.id, kind: 'event', travelMin: 8 }, gig, {}, at('2026-12-26', '23:00'))).toEqual({ big: 'On now', lines: ['till 1:00 am', 'about 8 min'] })
+  })
+  it('gives the day it began when that is not today', () => {
+    const rave = { ...gig, start: '2026-12-31T16:00:00+05:30', end: '2027-01-01T09:00:00+05:30' }
+    expect(when({ id: gig.id, kind: 'event' }, rave, {}, at('2027-01-01', '02:00'))).toEqual({ big: 'On now', lines: ['till 9:00 am'] }) // still the night of the 31st
+    expect(when({ id: gig.id, kind: 'event' }, rave, {}, at('2027-01-01', '08:00'))).toEqual({ big: 'On now', lines: ['till 9:00 am', 'since Thu 31'] })
+  })
+  it('gives no closing time nobody announced', () => {
+    const open = { ...gig, end: undefined }
+    expect(when({ id: gig.id, kind: 'event' }, open, {}, at('2026-12-26', '23:00'))).toEqual({ big: 'On now', lines: [] })
+  })
+  it('gives the date and no clock time when the time is not announced (W1)', () => {
+    expect(when({ id: market.id, kind: 'event' }, market, {}, noon)).toEqual({ big: '27', lines: ['Dec', 'Time not announced', 'unconfirmed'] })
+    expect(when({ id: market.id, kind: 'event' }, market, {}, at('2026-12-27', '19:00')).big).toBe('27') // on, but never "On now" from a made-up hour
+  })
+  it('says an event that is over has ended (W30)', () => {
+    expect(when({ id: gig.id, kind: 'event' }, gig, {}, at('2026-12-27', '12:00'))).toEqual({ big: '10:30', lines: ['pm, ended', 'Sat 26 Dec'] })
+  })
+})

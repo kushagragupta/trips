@@ -4,7 +4,7 @@ import { META, getEvent, getPlace } from '@/lib/data'
 import { SLOT_LABEL, TIER_LABEL } from '@/lib/labels'
 import type { GoaEvent, Mention, Place, Slot } from '@/lib/schema'
 import type { ItemState } from '@/lib/store'
-import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, openState, opensAt, phase, tripDay } from '@/lib/time'
+import { closesAt, dayMinute, eventSpan, fmtDay, fmtDur, fmtMin, fmtTime, goaClock, isHoliday, opensAt, phase, slotWindows, sunFor, tripDay } from '@/lib/time'
 import { useStore } from '@/lib/use-store'
 import { ActionBar } from './action-bar'
 import { Flag, Mark, markOf } from './mark'
@@ -12,7 +12,7 @@ import { Flag, Mark, markOf } from './mark'
 /**
  * What a row needs to know. `Ranked` and `Ahead` from `now.ts` both fit, and a screen can build one from an id.
  * `from` names where the ride is measured from when the screen does not say so elsewhere.
- * `slot` with `at`: a place leads with the time its slot comes round, from `slotTime`.
+ * `slot` with `at`: the slot a place is listed for and when it comes round, from `slotTime`. The time pins the arc; the row never shows it as the place's.
  * `planned`: on the plan for the day the list is about, from `rankNow`.
  */
 export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: string; slot?: Slot; leaveBy?: string; travelMin?: number; from?: string; planned?: true }
@@ -20,19 +20,30 @@ export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: 
 export const MEDIUM = 'font-display text-[1.375rem] leading-none font-extrabold'
 export const EVENT_STATUS = { confirmed: undefined, rumoured: 'unconfirmed', 'sold-out': 'sold out', cancelled: 'cancelled' } as const
 
-/** The left column: one large figure or word when there is one, and the small lines under it. A planned row says so last. */
-export function when(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): { big?: string; lines: string[] } {
+/** What the left column says: one large figure or state word (`big`), or a smaller word (`word`), and the small lines under it. */
+export type When = { big?: string; word?: string; lines: string[] }
+
+/** The left column of a row. A planned row says so last. */
+export function when(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): When {
   const w = timing(row, item, mine, now)
   return row.planned ? { ...w, lines: [...w.lines, 'On your plan'] } : w
 }
 
-function timing(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): { big?: string; lines: string[] } {
+/** The slot an unknown-hours place is listed for: the row's own, else the first of the place's slots not yet over today, else its first. */
+function slotFor(row: Row, place: Place, now: Date): Slot {
+  if (row.slot) return row.slot
+  const m = dayMinute(now)
+  return slotWindows(sunFor(tripDay(now), META).sunset).find(([slot, , end]) => end > m && place.slots.includes(slot))?.[0] ?? place.slots[0]
+}
+
+function timing(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): When {
   const about = row.travelMin === undefined ? [] : [`about ${fmtDur(row.travelMin)}`, ...(row.from ? [`from ${row.from}`] : [])]
+  const today = tripDay(now)
   const clock = (iso: string, tag?: string) => {
     const d = new Date(iso)
     const [time, half] = fmtTime(d).split(' ')
     // The date is written only when the time is not on today's trip day, and then as the calendar date.
-    const other = tripDay(d) === tripDay(now) ? [] : [fmtDay(goaClock(d).date)]
+    const other = tripDay(d) === today ? [] : [fmtDay(goaClock(d).date)]
     return { big: time, lines: [tag ? `${half}, ${tag}` : half, ...other] }
   }
   if (mine.done) {
@@ -41,36 +52,61 @@ function timing(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): {
   }
   if (mine.booking) return clock(mine.booking.at, 'booked') // pinned or not, a booked item says when it is booked for
   if (!('name' in item)) {
-    const c = clock(item.start, EVENT_STATUS[item.status])
-    return { big: c.big, lines: [...c.lines, ...about] }
-  }
-  if (row.slot && row.at) {
-    const c = clock(row.at, SLOT_LABEL[row.slot].toLowerCase())
+    const status = EVENT_STATUS[item.status]
+    const tags = status ? [status] : []
+    const span = eventSpan(item)
+    const t = now.getTime()
+    if (span.end <= t) return clock(item.start, 'ended')
+    if (item.timeTba) {
+      // Only the date is known. The clock time on record is a placeholder and is never shown, nor read as "on now".
+      const [, day, month] = fmtDay(item.start.slice(0, 10)).split(' ')
+      return { big: day, lines: [month, 'Time not announced', ...tags, ...about] }
+    }
+    if (span.start <= t) {
+      // An end nobody announced is a guess, so it is not given. The weekday and the date, without the month, fit the column.
+      const till = item.end ? [`till ${fmtTime(new Date(item.end))}`] : []
+      const began = goaClock(new Date(span.start)).date
+      const since = tripDay(new Date(span.start)) === today ? [] : [`since ${fmtDay(began).split(' ', 2).join(' ')}`]
+      return { big: 'On now', lines: [...till, ...since, ...tags, ...about] }
+    }
+    const c = clock(item.start, status)
     return { big: c.big, lines: [...c.lines, ...about] }
   }
   // Whether a place is open is a fact about this minute, so it is only stated during the trip.
-  const state = phase(now, META) === 'during' ? openState(item.hours, now) : 'unknown'
-  if (state === 'open') return { big: 'Open', lines: about }
-  const next = state === 'unknown' ? null : opensAt(item.hours, now)
+  if (phase(now, META) !== 'during') return { lines: about }
+  // The slot a place is listed for has a clock time, and it is not the place's: with no hours on record the slot is named and no time given.
+  if (!item.hours) return { word: SLOT_LABEL[slotFor(row, item, now)], lines: ['hours not confirmed', ...about] }
+  // The weekly hours on record are not the holiday's.
+  const holiday = isHoliday(today, dayMinute(now)) ? ['Holiday: hours may differ'] : []
+  const shuts = closesAt(item.hours, now)
+  if (shuts !== null) return { big: 'Open', lines: [shuts === Infinity ? 'all day' : `till ${fmtMin(shuts)}`, ...holiday, ...about] }
+  const next = opensAt(item.hours, now)
   if (next !== null) {
     const [time, half] = fmtMin(next).split(' ')
-    return { big: time, lines: [`${half}, opens`, ...about] }
+    return { big: time, lines: [`${half}, opens`, ...holiday, ...about] }
   }
-  return state === 'closed' ? { big: 'Closed', lines: about } : { lines: about }
+  return { big: 'Closed', lines: [...holiday, ...about] }
 }
 
 /** An event's proof is the post that announced it. */
 export const announced = (event: GoaEvent): Mention[] => [{ source: /instagram\.com/.test(event.sourceUrl) ? 'instagram' : 'web', url: event.sourceUrl }]
 
-/** The tide-table column: when, in the condensed face. Red when the item leads with a time: red is the next time, never a ride or a word. */
+/**
+ * The tide-table column: when, in the condensed face. Red when the lead row leads with a clock time: red is the next
+ * time, never a date, a ride or a word.
+ */
 export function WhenColumn({ row, item, mine, now, lead }: { row: Row; item: Place | GoaEvent; mine: ItemState; now: Date; lead?: boolean }) {
   const w = when(row, item, mine, now)
-  const time = !!w.big && /\d/.test(w.big)
+  const figure = !!w.big && /\d/.test(w.big)
+  const over = !('name' in item) && eventSpan(item).end <= now.getTime()
   return (
-    <div className={lead && time ? 'text-go' : undefined}>
+    <div className={lead && !over && w.big?.includes(':') ? 'text-go' : undefined}>
       {w.big ? (
         // Times are set larger than status words: "Closed" at the size of a time would not fit the column.
-        <p className={`mb-1 font-display font-extrabold ${time ? 'text-[2.5rem] leading-[0.95]' : 'text-[2.125rem] leading-[1.1]'}`}>{w.big}</p>
+        <p className={`mb-1 font-display font-extrabold ${figure ? 'text-[2.5rem] leading-[0.95]' : 'text-[2.125rem] leading-[1.1]'}`}>{w.big}</p>
+      ) : w.word ? (
+        // A slot's name, at the size of the tier words: "Late night" fits the column.
+        <p className={`mb-1 ${MEDIUM}`}>{w.word}</p>
       ) : !w.lines.length && 'name' in item ? (
         // No time and no ride to state, as on the book-ahead list: how much the place matters.
         <p className={MEDIUM}>{TIER_LABEL[item.tier]}</p>

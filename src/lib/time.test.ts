@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, isHoliday, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { closesAt, dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, isHoliday, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -219,5 +219,23 @@ describe('time', () => {
     expect(holiday('18:00', '2026-12-31')).toBe(true)
     expect(holiday('02:00', '2027-01-02')).toBe(true)
     expect(holiday('03:00', '2027-01-02')).toBe(false)
+  })
+})
+
+describe('closesAt', () => {
+  const week = (ranges: [string, string][]): Hours => ({ 0: ranges, 1: ranges, 2: ranges, 3: ranges, 4: ranges, 5: ranges, 6: ranges })
+  const sat = (hhmm: string) => goaInstant('2026-12-26', hhmm)
+  it('is the minute the range that is open now shuts, past 1440 after midnight', () => {
+    expect(closesAt(week([['19:00', '23:30']]), sat('20:00'))).toBe(23 * 60 + 30)
+    expect(closesAt(week([['18:00', '01:00']]), sat('20:00'))).toBe(1440 + 60)
+    expect(closesAt(week([['18:00', '01:00']]), sat('00:30'))).toBe(60) // last night's range
+  })
+  it('is null when shut or when the hours are unknown', () => {
+    expect(closesAt(week([['19:00', '23:30']]), sat('12:00'))).toBeNull()
+    expect(closesAt(null, sat('12:00'))).toBeNull()
+  })
+  it('runs through ranges that meet: lunch into dinner, and a place that never shuts', () => {
+    expect(closesAt(week([['12:00', '15:00'], ['15:00', '23:00']]), sat('13:00'))).toBe(23 * 60)
+    expect(closesAt(week([['00:00', '00:00']]), sat('13:00'))).toBe(Infinity)
   })
 })
