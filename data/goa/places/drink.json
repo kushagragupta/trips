@@ -1188,6 +1188,7 @@
     "area": "benaulim",
     "lat": 15.25,
     "lng": 73.9219,
+    "approx": true,
     "tier": 2,
     "why": "South Goa speakeasy with a loyal following and cocktails people single out; the address is shared on request.",
     "tips": [
@@ -1276,7 +1277,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/mofo-benaulim",
         "hours": "https://www.district.in/dining/goa/mofo-benaulim",
@@ -1666,6 +1667,7 @@
       "nature"
     ],
     "area": "majorda",
+    "locality": "Cansaulim",
     "lat": 15.36678,
     "lng": 73.8995,
     "tier": 2,
@@ -2028,6 +2030,7 @@
     "area": "anjuna",
     "lat": 15.58451,
     "lng": 73.75175,
+    "approx": true,
     "tier": 2,
     "why": "Anjuna taverna built around 24 house feni and urrak infusions, poured neat or in cocktails.",
     "tips": [
@@ -2115,7 +2118,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10966030471",
         "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
@@ -3590,6 +3593,7 @@
       "local-goods"
     ],
     "area": "siolim",
+    "locality": "Mopa airport",
     "lat": 15.7310502,
     "lng": 73.8690663,
     "tier": 2,
@@ -3675,7 +3679,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.eazydiner.com/goa/susegado-microbrewery-arambol-north-goa-715129",
         "hours": "https://www.eazydiner.com/goa/susegado-microbrewery-arambol-north-goa-715129",
@@ -4811,6 +4815,7 @@
     "area": "anjuna",
     "lat": 15.58514,
     "lng": 73.7416,
+    "approx": true,
     "tier": 2,
     "why": "Thirteen-seat cocktail bar inside an Anjuna liquor store, where any bottle on the shelves can be poured as a tasting.",
     "tips": [
@@ -4891,7 +4896,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/18055283",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",

@@ -157,12 +157,15 @@
       "family"
     ],
     "area": "mollem",
+    "locality": "Collem (Kulem)",
     "lat": 15.33714,
     "lng": 74.24275,
+    "approx": true,
+    "meetAt": "Dudhsagar jeep counter, Collem (Kulem)",
     "tier": 2,
     "why": "Shared jeeps run from Collem through the forest to the foot of the 300 m Dudhsagar falls, with about 90 minutes at the pool.",
     "tips": [
-      "Be at the Collem counter early with an original photo ID: queues build fast in season and the last booking is taken at 2:30pm.",
+      "Seats are sold only at the Collem counter on the day: join the queue around 6am with an original photo ID; the last booking is taken at 2:30pm.",
       "Jeeps run roughly October to May; the route shuts in the monsoon and the falls thin out by April, so check status a day ahead.",
       "Several websites claim to be the official booking site amid an operators' dispute, so confirm before paying anyone online."
     ],
@@ -173,12 +176,10 @@
     "hours": null,
     "price": 2,
     "priceNote": "Shared seat Rs 600 a person or Rs 4,200 for a seven-seat jeep, plus Rs 259 at the forest gate and life-jacket hire.",
-    "bookAhead": true,
-    "bookAheadNote": "Slots fill in peak season. The operators' portal says online booking will become compulsory, but on 7 December 2026 it was still not switched on: check the portal, and otherwise be at the counter early.",
+    "bookAhead": false,
+    "bookAheadNote": "Nothing can be reserved: seats are sold at the Collem counter on the day, first come, first served. The operators' portal says online booking will become compulsory, but on 7 December 2026 it was not switched on.",
     "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa",
-      "phone": "+918806727889",
-      "whatsapp": "918806727889"
+      "maps": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20jeep%20counter%2C%20Collem%2C%20Goa"
     },
     "signal": {
       "score": 9,
@@ -214,11 +215,11 @@
       "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1707049631",
-        "price": "https://stag.dudhsagarjeeps.com/",
-        "contact": "https://stag.dudhsagarjeeps.com/"
+        "price": "https://stag.dudhsagarjeeps.com/"
       },
       "unconfirmed": [
-        "hours"
+        "hours",
+        "contact"
       ]
     }
   },
@@ -417,6 +418,7 @@
       "hidden-gem"
     ],
     "area": "galgibaga",
+    "locality": "Cotigao, Canacona",
     "lat": 14.96116,
     "lng": 74.15125,
     "tier": 2,
@@ -512,7 +514,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/3278226461",
         "hours": "https://wanderlog.com/place/details/294392",
@@ -650,6 +652,7 @@
       "kayak"
     ],
     "area": "mollem",
+    "locality": "Dandeli, Karnataka",
     "lat": 15.24903,
     "lng": 74.6236,
     "outsideGoa": true,
@@ -709,6 +712,7 @@
       "nature"
     ],
     "area": "mollem",
+    "locality": "Collem (Kulem)",
     "lat": 15.31562,
     "lng": 74.31425,
     "tier": 2,
@@ -748,7 +752,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1241285499"
       },
@@ -770,6 +774,7 @@
       "hidden-gem"
     ],
     "area": "chandor",
+    "locality": "Netravali, Sanguem",
     "lat": 15.13369,
     "lng": 74.25113,
     "tier": 2,
@@ -844,6 +849,7 @@
       "trek"
     ],
     "area": "patnem",
+    "locality": "Netravali, Sanguem",
     "lat": 15.06132,
     "lng": 74.23179,
     "tier": 2,
@@ -940,7 +946,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/7236718287",
         "hours": "https://goafdc.goa.gov.in/?p=11476",
@@ -961,6 +967,7 @@
       "quiet"
     ],
     "area": "patnem",
+    "locality": "Netravali, Sanguem",
     "lat": 15.09536,
     "lng": 74.21144,
     "tier": 2,
@@ -1010,7 +1017,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1267946808",
         "price": "https://tanshikarspicefarm.com/packages/",
@@ -1031,6 +1038,7 @@
       "hidden-gem"
     ],
     "area": "patnem",
+    "locality": "Canacona",
     "lat": 15.058,
     "lng": 74.15818,
     "tier": 2,
@@ -1064,7 +1072,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4290216992"
       },
@@ -1084,6 +1092,7 @@
       "trek"
     ],
     "area": "divar",
+    "locality": "Chorla Ghat, Sattari",
     "lat": 15.64963,
     "lng": 74.11913,
     "tier": 2,
@@ -1135,7 +1144,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/7004095385"
       },
@@ -1155,6 +1164,7 @@
       "beachfront"
     ],
     "area": "galgibaga",
+    "locality": "Gokarna, Karnataka",
     "lat": 14.54396,
     "lng": 74.31844,
     "outsideGoa": true,
@@ -1207,7 +1217,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/245628061"
       },
@@ -1227,6 +1237,7 @@
       "waterfall"
     ],
     "area": "querim",
+    "locality": "Amboli, Maharashtra",
     "lat": 15.96672,
     "lng": 74.01053,
     "outsideGoa": true,
@@ -1261,7 +1272,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/245633887"
       },
@@ -1397,6 +1408,7 @@
       "trek"
     ],
     "area": "patnem",
+    "locality": "Netravali, Sanguem",
     "lat": 15.06938,
     "lng": 74.25689,
     "tier": 2,
@@ -1488,7 +1500,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10943523192",
         "hours": "https://goafdc.goa.gov.in/?p=11476",
@@ -1507,6 +1519,7 @@
       "hidden-gem"
     ],
     "area": "patnem",
+    "locality": "Netravali, Sanguem",
     "lat": 15.09422,
     "lng": 74.20911,
     "tier": 2,
@@ -1540,7 +1553,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/388669361"
       },
@@ -1560,6 +1573,7 @@
       "family"
     ],
     "area": "chandor",
+    "locality": "Sanguem",
     "lat": 15.21372,
     "lng": 74.17965,
     "tier": 2,
@@ -1610,7 +1624,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/782347717"
       },

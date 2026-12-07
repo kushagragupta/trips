@@ -5,17 +5,17 @@
     "summary": "Only two taxi apps run in Goa, GoaMiles and Goa Taxi. Beyond them you have tourist and ordinary taxis at agreed fares, motorcycle pilots, Kadamba buses and river ferries that are free on foot or on a two-wheeler.",
     "steps": [
       {
-        "text": "Only two taxi-booking apps operate in Goa, GoaMiles and Goa Taxi, the state Transport Minister told the Assembly in March 2026. Rules for other ride-hailing apps were still a draft then, and the draft admits only Goa-registered taxis with valid permits and drivers with a Goa public-service badge.",
+        "text": "Install GoaMiles before you land. It is an app-taxi service set up as an initiative of the state tourism corporation (GTDC), and it has you load money into an in-app wallet before you ride.",
         "link": {
-          "label": "Goa Assembly answer on taxi apps, 9 Mar 2026",
-          "url": "https://static.goavidhansabha.gov.in/goalpub/docs/question_docs/file_44a6d0db-3ac6-41a6-adf4-f66bfa1c2c4c.pdf"
+          "label": "GoaMiles on the App Store",
+          "url": "https://apps.apple.com/in/app/goamiles/id1414383690"
         }
       },
       {
-        "text": "Install GoaMiles before you land. It is an app-taxi service set up as an initiative of the state tourism corporation (GTDC), and it has you load money into an in-app wallet before you ride.",
+        "text": "On Android, get GoaMiles from Google Play. Its own site, goamiles.com, links to a Play search for its name and not to one listing, so check the publisher before you install.",
         "link": {
-          "label": "GoaMiles",
-          "url": "https://www.goamiles.com/"
+          "label": "GoaMiles on Google Play",
+          "url": "https://play.google.com/store/search?q=goamiles&c=apps"
         }
       },
       {
@@ -23,6 +23,13 @@
         "link": {
           "label": "Goa Taxi on the App Store",
           "url": "https://apps.apple.com/in/app/goa-taxi/id6450746238"
+        }
+      },
+      {
+        "text": "Goa Taxi for Android is on Google Play; the app's own site, goa-taxi.com, links to both stores.",
+        "link": {
+          "label": "Goa Taxi on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.gel.goataxi"
         }
       },
       {
@@ -87,10 +94,21 @@
           "label": "River Navigation Department",
           "url": "https://www.goa.gov.in/department/river-navigation/"
         }
+      },
+      {
+        "text": "Why only these two: the state Transport Minister told the Assembly in March 2026 that GoaMiles and Goa Taxi are the only taxi-booking apps operating in Goa. Rules for other ride-hailing apps were still a draft then, and the draft admits only Goa-registered taxis with valid permits and drivers with a Goa public-service badge.",
+        "link": {
+          "label": "Goa Assembly answer on taxi apps, 9 Mar 2026",
+          "url": "https://static.goavidhansabha.gov.in/goalpub/docs/question_docs/file_44a6d0db-3ac6-41a6-adf4-f66bfa1c2c4c.pdf"
+        }
       }
     ],
+    "related": [
+      "divar-island",
+      "chorao-island"
+    ],
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {},
       "unconfirmed": []
     }
@@ -167,8 +185,12 @@
         "text": "Flying out on 31 December or 1 January? Book your ride a day ahead and leave extra time."
       }
     ],
+    "relatedDays": [
+      "2026-12-20",
+      "2027-01-03"
+    ],
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {},
       "unconfirmed": [
         "hours"
@@ -275,17 +297,17 @@
     "summary": "The falls sit on the Goa–Karnataka border inside the Bhagwan Mahaveer sanctuary near Mollem. Cars stop at the Collem gate, where Forest Department jeeps take visitors in, and GTDC also books guided treks. The department's published rules are old, so check this season's hours before you go.",
     "steps": [
       {
-        "text": "Only jeeps registered with the Goa Forest Department may enter from the Collem gate; private cars and two-wheelers stop there, and each jeep takes at most seven adults. These rules come from the department's public notice, written for the 2015–16 season and still the one on its website.",
-        "link": {
-          "label": "Forest Department notice on the Dudhsagar circuit",
-          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
-        }
-      },
-      {
         "text": "The falls are on the Goa–Karnataka border in the Western Ghats, and Collem, the jeep base, is near Mollem. It is a long drive inland from the coast, so set off soon after sunrise.",
         "link": {
           "label": "Goa government: Dudhsagar",
           "url": "https://www.goa.gov.in/places/dudhsagar-waterfalls/"
+        }
+      },
+      {
+        "text": "Traveller reports, November 2026: another reply says to go straight to Collem (Kulem) with nothing booked online, but early, because the day's slots fill fast in season. Many visitors come on the morning local train from Madgaon, which arrives around 9–9:15 am.",
+        "link": {
+          "label": "r/goatravel thread, 1 Nov 2026",
+          "url": "https://www.reddit.com/r/goatravel/comments/1xkxbft/need_info_regarding_dudhsagar_visit/"
         }
       },
       {
@@ -296,17 +318,17 @@
         }
       },
       {
+        "text": "Private cars and two-wheelers stop at the Collem gate: only jeeps registered with the Forest Department go in, each with at most seven adults. The rule is from the department's public notice for the 2015–16 season, still the one on its website.",
+        "link": {
+          "label": "Forest Department notice on the Dudhsagar circuit",
+          "url": "https://forest.goa.gov.in/sites/default/files/2022-05/PUBNOT.pdf"
+        }
+      },
+      {
         "text": "Traveller reports, November 2026: a reply on 1 November put this season's jeep at ₹4,200 for up to seven people plus a ₹249 entry ticket, bought at the pickup point, and advised arriving early in the morning before the ticket counter gets crowded.",
         "link": {
           "label": "r/goatravel thread, 1 Nov 2026",
           "url": "https://www.reddit.com/r/goatravel/comments/1xi55iv/dudhsagar_falls_jeep_ride/"
-        }
-      },
-      {
-        "text": "Traveller reports, November 2026: another reply says to go straight to Collem (Kulem) with nothing booked online, but early, because the day's slots fill fast in season. Many visitors come on the morning local train from Madgaon, which arrives around 9–9:15 am.",
-        "link": {
-          "label": "r/goatravel thread, 1 Nov 2026",
-          "url": "https://www.reddit.com/r/goatravel/comments/1xkxbft/need_info_regarding_dudhsagar_visit/"
         }
       },
       {
@@ -352,8 +374,13 @@
         }
       }
     ],
+    "related": [
+      "dudhsagar-jeep-safari",
+      "dudhsagar-falls-trek",
+      "dudhsagar-train-view"
+    ],
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {},
       "unconfirmed": [
         "hours",
@@ -643,7 +670,7 @@
   {
     "id": "new-years-eve",
     "title": "New Year's Eve in Goa",
-    "summary": "Pick a party you can walk home from, leave the scooter parked if you're drinking, and know that loudspeakers must stop at midnight.",
+    "summary": "Pick a party you can walk home from, leave the scooter parked if you're drinking, and know that the loudspeaker rule is midnight even though venues advertise later.",
     "steps": [
       {
         "text": "Choose a party within walking distance of your bed, or fix your ride home before you go out."
@@ -677,7 +704,7 @@
         }
       },
       {
-        "text": "Loudspeakers may play past 10 pm, up to midnight, on each night from 26 to 31 December 2026, and only where a permit has been granted. After midnight they must stop.",
+        "text": "The rule: on each night from 26 to 31 December 2026 loudspeakers may be used from 10 pm until midnight, and only under a permit granted on application. Nothing in the notice allows them after midnight. Venues advertise later all the same: most New Year's Eve parties listed in this app give finishing times of 3 am or after. Those are the organisers' times, not permission, so music can be stopped at midnight.",
         "link": {
           "label": "Loudspeaker permission for 2026",
           "url": "https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/"
@@ -722,8 +749,15 @@
         }
       }
     ],
+    "related": [
+      "raeeth",
+      "makarena"
+    ],
+    "relatedDays": [
+      "2026-12-31"
+    ],
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {},
       "unconfirmed": [
         "dates"
@@ -795,8 +829,16 @@
         }
       }
     ],
+    "related": [
+      "basilica-of-bom-jesus",
+      "immaculate-conception-church-panjim"
+    ],
+    "relatedDays": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {},
       "unconfirmed": []
     }

@@ -22,6 +22,21 @@
       "jamun",
       "mister-merchants",
       "for-the-record"
+    ],
+    "ranks": [
+      6,
+      8,
+      16,
+      18,
+      23,
+      25,
+      26,
+      27,
+      28,
+      31,
+      41,
+      45,
+      49
     ]
   },
   {
@@ -107,7 +122,7 @@
       "url": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
       "year": 2026
     },
-    "note": "A Time Out critic's numbered pick of twelve Goa openings from 2026, published late October.",
+    "note": "A Time Out critic's numbered pick of twelve Goa openings from 2026, published 28 October. Eleven are here; the twelfth, the Las Hermanas food truck, has no record in this app.",
     "items": [
       "lovefools-by-the-sea",
       "bloody-dangerous",
@@ -130,7 +145,7 @@
       "url": "https://www.timeout.com/india/things-to-do/best-things-to-do-in-north-goa",
       "year": 2026
     },
-    "note": "A Time Out writer's seven guided experiences in North Goa, from mangrove paddling to village walks, published October 2026.",
+    "note": "A Time Out writer names seven guided experiences in North Goa, published 22 October 2026. The three here are the ones with a record in this app: mangrove kayaking, a clay workshop and a plateau walk.",
     "items": [
       "beatroute-explorers-mangrove-kayaking",
       "mati-earth-mandrem",
@@ -203,6 +218,7 @@
     "items": [
       "cavatina",
       "petisco",
+      "bomras",
       "copperleaf",
       "martins-corner",
       "southern-deck",
@@ -213,12 +229,13 @@
       "treize",
       "thalassa-siolim",
       "soho-calangute",
-      "dudhsagar-jeep-safari",
       "280-siolim-savio-jon",
       "ranji-moira",
       "palacio-do-deao",
       "make-it-happen-walks",
-      "soul-travelling"
+      "soul-travelling",
+      "beatroute-explorers-mangrove-kayaking",
+      "socorro-plateau-trail"
     ]
   },
   {

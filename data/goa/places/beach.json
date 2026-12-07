@@ -2380,6 +2380,7 @@
     "area": "cabo-de-rama",
     "lat": 15.08741,
     "lng": 73.91993,
+    "approx": true,
     "tier": 2,
     "why": "A pebbled cove below Cabo de Rama fort, reached by steps from inside the walls; a scenic add-on to the fort.",
     "tips": [
@@ -2693,6 +2694,7 @@
       "hidden-gem"
     ],
     "area": "bogmalo",
+    "locality": "Cansaulim",
     "lat": 15.35485,
     "lng": 73.8838,
     "tier": 2,
@@ -2727,7 +2729,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/90864112"
       },
@@ -3129,6 +3131,7 @@
       "hidden-gem"
     ],
     "area": "dona-paula",
+    "locality": "Sada, Vasco da Gama",
     "lat": 15.40715,
     "lng": 73.78739,
     "tier": 2,
@@ -3206,7 +3209,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1338898138",
         "hours": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
@@ -3288,6 +3291,7 @@
       "hidden-gem"
     ],
     "area": "majorda",
+    "locality": "Velsao",
     "lat": 15.35447,
     "lng": 73.88397,
     "tier": 2,
@@ -3381,7 +3385,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2634447622",
         "hours": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"

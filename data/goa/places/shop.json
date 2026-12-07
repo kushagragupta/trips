@@ -26,7 +26,20 @@
       "late"
     ],
     "durationMin": 150,
-    "hours": null,
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -63,12 +76,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1155293983"
+        "location": "https://www.openstreetmap.org/way/1155293983",
+        "hours": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -99,7 +112,20 @@
       "day"
     ],
     "durationMin": 120,
-    "hours": null,
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "4": [],
+      "5": [],
+      "6": []
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -136,12 +162,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
-        "location": "https://www.openstreetmap.org/way/1312974191"
+        "location": "https://www.openstreetmap.org/way/1312974191",
+        "hours": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
       },
       "unconfirmed": [
-        "hours",
         "price",
         "contact"
       ]
@@ -1281,7 +1307,20 @@
       "late"
     ],
     "durationMin": 180,
-    "hours": null,
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [
+        [
+          "16:00",
+          "03:00"
+        ]
+      ],
+      "6": []
+    },
     "price": null,
     "bookAhead": false,
     "links": {
@@ -1322,10 +1361,10 @@
       "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/2349835663",
-        "contact": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
+        "contact": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
+        "hours": "https://lbb.in/goa/flea-markets-in-goa-25b8c8"
       },
       "unconfirmed": [
-        "hours",
         "price"
       ]
     }
@@ -2136,6 +2175,7 @@
     "area": "palolem",
     "lat": 15.01185,
     "lng": 74.0214,
+    "approx": true,
     "tier": 2,
     "why": "Laid-back strip of stalls at the Palolem beach entrance selling clothes, jewellery, caps, magnets and terracotta; bargaining expected.",
     "tips": [
@@ -2174,7 +2214,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/439857462"
       },
@@ -2194,6 +2234,7 @@
       "hidden-gem"
     ],
     "area": "mapusa",
+    "locality": "Moira",
     "lat": 15.60001,
     "lng": 73.84675,
     "tier": 2,
@@ -2235,7 +2276,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://lbb.in/goa/local-shopping-spots-goa"
       },
@@ -2977,6 +3018,7 @@
     "area": "panjim",
     "lat": 15.49421,
     "lng": 73.81741,
+    "approx": true,
     "tier": 2,
     "why": "The late designer's house-boutique in Campal, known for organic, naturally dyed clothing and revived Kunbi weave saris.",
     "tips": [
@@ -3157,6 +3199,7 @@
     "area": "margao",
     "lat": 15.25659,
     "lng": 73.96642,
+    "approx": true,
     "tier": 2,
     "why": "A small Navelim store for Goan farm produce, homemade pantry goods and seasonal cashews, sold close to the growers.",
     "tips": [
@@ -3189,7 +3232,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4229438713"
       },
@@ -3463,8 +3506,10 @@
       "quiet"
     ],
     "area": "chorao",
+    "locality": "Aldona",
     "lat": 15.57835,
     "lng": 73.8755,
+    "approx": true,
     "tier": 2,
     "why": "Small-batch slow-fashion studio in Carona village making natural-fibre dresses and swimwear; visits by appointment.",
     "tips": [
@@ -3558,6 +3603,7 @@
     "area": "porvorim",
     "lat": 15.52193,
     "lng": 73.8124,
+    "approx": true,
     "tier": 2,
     "why": "Weekly village market on Thursday evenings where Pilerne residents sell homemade food, sweets, crochet, plants and pottery.",
     "tips": [
@@ -3571,6 +3617,9 @@
     ],
     "durationMin": 90,
     "hours": null,
+    "openDays": [
+      4
+    ],
     "price": null,
     "bookAhead": false,
     "links": {
@@ -3597,7 +3646,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1360227877"
       },
@@ -3619,6 +3668,7 @@
     "area": "mapusa",
     "lat": 15.57366,
     "lng": 73.79317,
+    "approx": true,
     "tier": 2,
     "why": "Parra concept store pairing the founder's bright tropical cotton prints with more than 25 labels run by women.",
     "tips": [
@@ -3683,7 +3733,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4270043841",
         "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"
@@ -3705,6 +3755,7 @@
     "area": "porvorim",
     "lat": 15.54375,
     "lng": 73.83368,
+    "approx": true,
     "tier": 2,
     "why": "Printed organic-cotton shirts and dresses with Goan motifs, made in small runs and sold from the label's Socorro shop.",
     "tips": [
@@ -3888,6 +3939,7 @@
     "area": "assagao",
     "lat": 15.59487,
     "lng": 73.77813,
+    "approx": true,
     "tier": 2,
     "why": "Assagao shop for a decade-old label's playful, Korean-influenced cuts: bright shirts, bubble-hem dresses, roomy trousers.",
     "tips": [
@@ -3958,7 +4010,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1386489656",
         "hours": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide"

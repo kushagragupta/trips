@@ -12,6 +12,7 @@
     "area": "palolem",
     "lat": 15.00931,
     "lng": 74.02423,
+    "meetAt": "Palolem Beach",
     "tier": 1,
     "why": "Palolem's sheltered bay is calm enough for a first-timer to paddle out to the rocky point and stay on the water for sunset.",
     "tips": [
@@ -61,7 +62,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/8111859"
       },
@@ -85,6 +86,7 @@
     "area": "palolem",
     "lat": 15.01947,
     "lng": 74.00163,
+    "meetAt": "Palolem Beach",
     "tier": 1,
     "why": "A boat ride from Palolem, Patnem or Agonda to a small hidden cove, with a fair chance of dolphins on the way out.",
     "tips": [
@@ -133,7 +135,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/409238682"
       },
@@ -263,6 +265,7 @@
     "area": "arambol",
     "lat": 15.67652,
     "lng": 73.70702,
+    "approx": true,
     "tier": 2,
     "why": "One of Goa's original surf schools, teaching small groups on Arambol's morning waves from September to May.",
     "tips": [
@@ -376,6 +379,8 @@
     "area": "old-goa",
     "lat": 15.50009,
     "lng": 73.91435,
+    "approx": true,
+    "meetAt": "Old Goa Residency, Old Goa",
     "tier": 2,
     "why": "Guided three-hour e-bike loop that ferries you over to Divar island for village lanes, old temple ruins and a riverside meal.",
     "tips": [
@@ -419,7 +424,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/11055333864"
       },
@@ -442,6 +447,7 @@
     "area": "ashwem",
     "lat": 15.63396,
     "lng": 73.72216,
+    "meetAt": "S2 Beach Shack, Morjim",
     "tier": 2,
     "why": "Morjim surf school working from the S2 shack since 2012, where shallow water and gentle waves suit a very first lesson.",
     "tips": [
@@ -523,7 +529,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/5276913022",
         "hours": "https://octopus-surf.squarespace.com/faq",
@@ -546,6 +552,7 @@
     "area": "vagator",
     "lat": 15.60597,
     "lng": 73.73938,
+    "approx": true,
     "tier": 2,
     "why": "Ethical dolphin trips in Chapora Bay: trained boatmen cut engines near the pods and never chase, unlike the cheap beach boats.",
     "tips": [
@@ -868,6 +875,7 @@
     "area": "agonda",
     "lat": 15.05892,
     "lng": 73.98538,
+    "approx": true,
     "tier": 2,
     "why": "Calm river paddle about a kilometre inland from Agonda beach, with clear water and far fewer kayaks than Cola's lagoon.",
     "tips": [
@@ -900,7 +908,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10230189135"
       },
@@ -922,6 +930,7 @@
       "hidden-gem"
     ],
     "area": "bogmalo",
+    "locality": "Baina, Vasco da Gama",
     "lat": 15.3759,
     "lng": 73.79578,
     "tier": 2,
@@ -956,7 +965,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/19852707"
       },
@@ -977,8 +986,10 @@
       "nature"
     ],
     "area": "mollem",
+    "locality": "Collem (Kulem)",
     "lat": 15.31562,
     "lng": 74.31425,
+    "meetAt": "Collem (Kulem) village",
     "tier": 2,
     "why": "A guided walk of roughly 12 km each way through forest to the huge Dudhsagar falls, for those who would rather hike than ride the jeep.",
     "tips": [
@@ -1027,7 +1038,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1241285499"
       },
@@ -1049,6 +1060,7 @@
     "area": "bogmalo",
     "lat": 15.36937,
     "lng": 73.83412,
+    "approx": true,
     "tier": 2,
     "why": "PADI dive school on Bogmalo beach running first dives to nearby islands; travellers rank it with the safety-minded operators.",
     "tips": [
@@ -1169,6 +1181,7 @@
     "area": "ashwem",
     "lat": 15.64091,
     "lng": 73.72275,
+    "approx": true,
     "tier": 2,
     "why": "Ashwem surf club with ISA-certified instructors, board hire and three- to eight-day courses for learners.",
     "tips": [
@@ -1203,7 +1216,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1894927605",
         "price": "https://lbb.in/goa/surfing-classes-in-goa",
@@ -1226,6 +1239,7 @@
     "area": "nerul",
     "lat": 15.50934,
     "lng": 73.78467,
+    "approx": true,
     "tier": 2,
     "why": "Naturalist-led kayak trip through mangrove channels in North Goa's backwaters, starting from the Nerul-Candolim road.",
     "tips": [
@@ -1241,7 +1255,8 @@
     "hours": null,
     "price": 3,
     "priceNote": "Mangrove kayaking from Rs 1,912 on its booking page.",
-    "bookAhead": false,
+    "bookAhead": true,
+    "bookAheadNote": "Time Out says the paddle needs prior booking; reserve a session on its own booking page.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Beatroute%20Explorers%20mangrove%20kayaking%2C%20Nerul%2C%20Goa",
       "phone": "+917666597702",
@@ -1283,6 +1298,7 @@
     "area": "agonda",
     "lat": 15.05925,
     "lng": 73.97015,
+    "meetAt": "Cola Beach",
     "tier": 2,
     "why": "A short paddle on the lagoon behind Cola's secluded beach: pretty, but jammed with kayaks in peak season.",
     "tips": [
@@ -1331,7 +1347,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/256543711"
       },
@@ -1353,6 +1369,7 @@
     "area": "arambol",
     "lat": 15.68788,
     "lng": 73.7056,
+    "approx": true,
     "tier": 2,
     "why": "Arambol surf school that teaches all ages and non-swimmers, though its beginner lesson is one of the dearest in Goa.",
     "tips": [
@@ -1387,7 +1404,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/355798208",
         "price": "https://lbb.in/goa/surfing-classes-in-goa",
@@ -1424,7 +1441,8 @@
     "hours": null,
     "price": 3,
     "priceNote": "From Rs 1,800 a person, per its tour page.",
-    "bookAhead": false,
+    "bookAhead": true,
+    "bookAheadNote": "Walks run on set dates only and Time Out advises booking ahead; reserve on Make It Happen's site, which sends the start point afterwards.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=15.54275%2C73.82167",
       "phone": "+919764972646",

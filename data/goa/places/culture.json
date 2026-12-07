@@ -418,7 +418,7 @@
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Goa%2C%20Pilerne%2C%20Goa",
       "phone": "+917722089666",
-      "booking": "https://museumofgoa.com/buy-tickets/",
+      "booking": "https://museumofgoa.com/buy-tickets-and-opening-hours/",
       "website": "https://www.museumofgoa.com/",
       "instagram": "https://www.instagram.com/museumofgoa/"
     },
@@ -453,7 +453,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4288424613",
         "hours": "https://www.museumofgoa.com/",
@@ -475,6 +475,7 @@
       "quiet"
     ],
     "area": "mollem",
+    "locality": "Tambdi Surla",
     "lat": 15.43904,
     "lng": 74.25254,
     "tier": 2,
@@ -591,6 +592,7 @@
       "couples"
     ],
     "area": "chandor",
+    "locality": "Quepem",
     "lat": 15.21387,
     "lng": 74.07356,
     "tier": 2,
@@ -646,7 +648,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1459345782",
         "contact": "http://palaciododeao.com/contacts.html"
@@ -1845,6 +1847,7 @@
       "hidden-gem"
     ],
     "area": "chandor",
+    "locality": "Paroda",
     "lat": 15.21334,
     "lng": 74.03666,
     "tier": 2,
@@ -1961,6 +1964,7 @@
     "area": "panjim",
     "lat": 15.49927,
     "lng": 73.83254,
+    "meetAt": "Head Post Office, Panjim",
     "tier": 2,
     "why": "Storyteller-led walks through Panjim's Latin Quarter, the way several Reddit locals say Fontainhas is best seen.",
     "tips": [
@@ -2515,7 +2519,7 @@
   },
   {
     "id": "soul-travelling",
-    "name": "Soul Travelling (Festa de Natal trail)",
+    "name": "Soul Travelling",
     "category": "culture",
     "tags": [
       "christmas",
@@ -2527,11 +2531,11 @@
     "lat": 15.49947,
     "lng": 73.82873,
     "tier": 2,
-    "why": "Small-group trails by a local firm; at Christmas its Festa de Natal walk takes in Fontainhas' lights, carols and sweets.",
+    "why": "Local firm running small-group heritage, food and village trails around Goa; each December it adds a run of dated Christmas trails.",
     "tips": [
-      "In 2026 Festa de Natal runs on 20 and 24 December, starting at Petisco opposite the Municipal Garden.",
-      "It starts at 3 pm and lasts about three hours; book on the site or by WhatsApp.",
-      "It also runs a Panjim Christmas food trail on 23 December and a South Goa crib-hopping evening on 27 December."
+      "Trails run on set dates, mostly in the afternoon: pick one on its site, then book there or on WhatsApp and name the trail.",
+      "Christmas 2026: Festa de Natal in Panjim on 20 and 24 December at 3 pm, a Panjim food trail on 23 December, South Goa crib hopping on 27 December at 5 pm.",
+      "Festa de Natal starts at Petisco, opposite Panjim's Municipal Garden, and lasts about three hours."
     ],
     "slots": [
       "day",
@@ -2539,15 +2543,15 @@
     ],
     "durationMin": 180,
     "hours": null,
-    "price": 4,
-    "priceNote": "Festa de Natal Rs 2,899 per person plus 18% GST; its other Christmas trails start at Rs 999 plus GST.",
+    "price": 3,
+    "priceNote": "Its Christmas trails are priced from Rs 999 to Rs 2,899, plus 18% GST; Festa de Natal is Rs 2,899.",
     "bookAhead": true,
-    "bookAheadNote": "Christmas trails run on set dates and are booked through the site or on WhatsApp.",
+    "bookAheadNote": "Trails run on set dates and are booked through its site or on WhatsApp.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Petisco%20Kitchen%20%26%20Bar%2C%20Panjim%2C%20Goa",
       "phone": "+919699766250",
       "whatsapp": "919699766250",
-      "booking": "https://www.soultravelling.in/service-page/festa-de-natal-christmas-celebrations-in-goa",
+      "booking": "https://www.soultravelling.in/12-days-of-christmas",
       "website": "https://www.soultravelling.in/",
       "instagram": "https://www.instagram.com/soul.travelling/"
     },
@@ -2585,7 +2589,7 @@
       "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/petisco-goa-panaji",
-        "price": "https://www.soultravelling.in/service-page/festa-de-natal-christmas-celebrations-in-goa",
+        "price": "https://www.soultravelling.in/12-days-of-christmas",
         "contact": "https://www.soultravelling.in/",
         "dates": "https://www.soultravelling.in/12-days-of-christmas"
       },
@@ -3051,6 +3055,7 @@
     "area": "benaulim",
     "lat": 15.26014,
     "lng": 73.92757,
+    "approx": true,
     "tier": 2,
     "why": "In Christmas week South Goa villages build big, sometimes mechanised nativity cribs, and families tour them at night.",
     "tips": [
@@ -3095,7 +3100,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/724238671",
         "dates": "https://www.soultravelling.in/12-days-of-christmas"
@@ -3191,6 +3196,7 @@
       "quiet"
     ],
     "area": "palolem",
+    "locality": "Usgalimal, Sanguem",
     "lat": 15.1219,
     "lng": 74.1306,
     "tier": 2,
@@ -3231,7 +3237,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://en.wikipedia.org/wiki/Usgalimal_rock_engravings"
       },
@@ -3253,6 +3259,7 @@
       "nature"
     ],
     "area": "patnem",
+    "locality": "Shristhal, Canacona",
     "lat": 15.0221286,
     "lng": 74.0768208,
     "tier": 2,
@@ -3287,7 +3294,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Goa"
       },
@@ -3508,6 +3515,7 @@
       "quiet"
     ],
     "area": "galgibaga",
+    "locality": "Partagali, Canacona",
     "lat": 14.993,
     "lng": 74.10737,
     "tier": 2,
@@ -3585,7 +3593,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/169709738",
         "hours": "https://www.bhaktibharat.com/en/mandir/shri-saunsthan-gokarn-partagali-jeevottam-math"
@@ -4076,6 +4084,7 @@
       "heritage"
     ],
     "area": "loutolim",
+    "locality": "Shiroda",
     "lat": 15.32086,
     "lng": 74.0348,
     "tier": 2,
@@ -4305,6 +4314,7 @@
       "quiet"
     ],
     "area": "loutolim",
+    "locality": "Rachol",
     "lat": 15.30907,
     "lng": 74.00525,
     "tier": 2,
@@ -4340,7 +4350,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1425373389",
         "price": "https://www.holidify.com/collections/forts-in-goa"
@@ -4458,6 +4468,7 @@
       "heritage"
     ],
     "area": "divar",
+    "locality": "Narve",
     "lat": 15.5542,
     "lng": 73.93717,
     "tier": 2,

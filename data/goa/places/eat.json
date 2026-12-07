@@ -206,7 +206,8 @@
     },
     "price": 3,
     "priceNote": "About Rs 2,300 for two, per its District listing.",
-    "bookAhead": false,
+    "bookAhead": true,
+    "bookAheadNote": "Two guides, Pearl and Evendo, advise reserving in peak season (November to February); Pearl says the day before is enough. Book by phone.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bomras%2C%20Mazal%20Waddo%2C%20Anjuna%2C%20Goa",
       "phone": "+919503298712"
@@ -242,7 +243,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.district.in/dining/goa/bomras-anjuna",
         "hours": "https://www.district.in/dining/goa/bomras-anjuna",
@@ -6998,6 +6999,7 @@
       "couples"
     ],
     "area": "mapusa",
+    "locality": "Moira",
     "lat": 15.59887,
     "lng": 73.83849,
     "tier": 2,
@@ -9643,8 +9645,10 @@
       "hidden-gem"
     ],
     "area": "patnem",
+    "locality": "Shristhal, Canacona",
     "lat": 15.02351,
     "lng": 74.07742,
+    "approx": true,
     "tier": 2,
     "why": "Home-style thali kitchen in Shristhal village, inland from Palolem; the fish thali is called simple, unfussy and really tasty.",
     "tips": [
@@ -9677,7 +9681,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/13669512263"
       },
@@ -10555,6 +10559,7 @@
     "area": "patnem",
     "lat": 14.99859,
     "lng": 74.03627,
+    "approx": true,
     "tier": 2,
     "why": "Home-style fish curry rice lunch in Patnem: fresh fish, light spicing and no hype, at very low prices.",
     "tips": [
@@ -10588,7 +10593,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/5472192472",
         "price": "https://www.wheregoesrose.com/restaurants-palolem-patnem-goa/"
@@ -11361,6 +11366,7 @@
     "area": "bogmalo",
     "lat": 15.39189,
     "lng": 73.83447,
+    "approx": true,
     "tier": 2,
     "why": "Affordable pan-Asian kitchen in Chicalim, about 500 m from Dabolim airport: handy either side of a flight.",
     "tips": [
@@ -11394,7 +11400,7 @@
       ]
     },
     "verified": {
-      "on": "2026-11-30",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4269446305"
       },
@@ -14005,8 +14011,10 @@
       "cafe"
     ],
     "area": "chorao",
+    "locality": "Aldona",
     "lat": 15.60127,
     "lng": 73.87385,
+    "approx": true,
     "tier": 3,
     "why": "A plant-based, all-day kitchen in an old family home in inland Aldona, with seasonal bowls, soups and full-moon dinners.",
     "tips": [
@@ -14098,7 +14106,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-07",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10728060836",
         "hours": "https://www.timeout.com/india/restaurants/best-new-restaurants-goa-2026",
