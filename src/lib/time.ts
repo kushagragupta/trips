@@ -182,6 +182,7 @@ export const openOn = (p: { openDays?: number[] }, day: string) => !p.openDays |
 
 /** Whether confirmed hours have the place open at any moment in [from, to), epoch ms. */
 export function openBetween(hours: Hours, from: number, to: number): boolean {
+  if (!(from < to)) return false // also an unreadable date, which would never reach the loop's end
   // From the day before, whose last range may run past midnight into the stretch.
   for (let day = addDays(goaClock(new Date(from)).date, -1); ; day = addDays(day, 1)) {
     const midnight = goaInstant(day, '00:00').getTime()

@@ -151,6 +151,8 @@ describe('time', () => {
     expect(between(at('01:00', '2026-12-27'), at('03:00', '2026-12-27'))).toBe(false)
     expect(between(at('07:00', '2026-12-27'), at('03:00', '2026-12-28'))).toBe(false) // Sunday has no hours
     expect(between(at('22:30', '2026-12-25'), at('03:00'))).toBe(false) // Friday night ends before Saturday opens
+    expect(between(at('14:00'), at('14:00'))).toBe(false) // no stretch at all
+    expect(openBetween(hours, NaN, NaN)).toBe(false) // an unreadable day is not a reason to hang
   })
   it('runs a party or a festival with no end to the 03:00 that closes its trip day', () => {
     const endOf = (type: 'party' | 'festival', start: string) => eventSpan({ type, start: `${start}:00+05:30` }).end
