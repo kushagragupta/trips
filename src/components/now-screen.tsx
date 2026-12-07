@@ -1,4 +1,5 @@
 'use client'
+import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useRef, useState, type ReactNode, type Ref } from 'react'
 import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
@@ -17,6 +18,8 @@ import { BookedPrompt, handOver, refocus } from './status-controls'
 import { SunArc, type ArcPin } from './sun-arc'
 
 const DISPLAY = 'font-display text-[1.875rem] leading-none font-extrabold'
+// A link in the header's lines. Its tap area reaches up over the title, not down into the line below: 44 pixels in all.
+const HEAD_LINK = 'relative font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-top-[1.375rem] after:-bottom-1'
 const AHEAD = 6 // book-ahead rows shown before the trip until Show more is tapped
 
 function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) {
@@ -146,7 +149,17 @@ function Now() {
     return (
       <>
         {notices}
-        <Header line={fmtDay(clock.date)} />
+        <Header
+          line={
+            <>
+              {fmtDay(clock.date)}
+              {/* Planning ahead is what the days before the trip are for: the first day is one tap away. */}
+              <Link href={`/goa/day/${META.window.start}/`} className={`${HEAD_LINK} mt-1.5 block w-fit`}>
+                Plan by day
+              </Link>
+            </>
+          }
+        />
         <p className={`${DISPLAY} px-5 pt-5`}>
           Trip starts in <span className="text-go">{days === 1 ? '1 day' : `${days} days`}</span>
         </p>
@@ -213,7 +226,11 @@ function Now() {
       <Header
         line={
           <>
-            {[fmtDay(day), area?.name].filter(Boolean).join(', ')}
+            {/* Today's date leads to today's page: its plan, its events and what is good. */}
+            <Link href={`/goa/day/${day}/`} className={HEAD_LINK}>
+              {fmtDay(day)}
+            </Link>
+            {area ? `, ${area.name}` : null}
             {/* One line for every ride and time to leave below, booked rows included (spec 9). */}
             <span ref={distances} tabIndex={-1} className="block">
               Distances from {WHERE_LABEL[where.source]}

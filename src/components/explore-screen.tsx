@@ -6,6 +6,7 @@ import { MagnifyingGlassIcon, XIcon } from '@phosphor-icons/react'
 import { byRank, matches } from '@/lib/browse'
 import { EVENTS, LISTS, META, PLACES, eventsOn, getArea, listProgress, placesIn } from '@/lib/data'
 import { CATEGORY_LABEL } from '@/lib/labels'
+import { dayCounts } from '@/lib/plan'
 import { addDays, fmtDay, goaInstant, tripDay } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
@@ -70,6 +71,7 @@ export function ExploreScreen() {
   const places = query ? PLACES.filter(p => matches(query, p.name, getArea(p.area)?.name, p.tags.join(' '))).sort(byRank) : []
   const events = query ? EVENTS.filter(e => matches(query, e.title, getArea(e.area)?.name, e.venueName, e.type, e.lineup.join(' '))) : []
   const onDay = day ? eventsOn(day) : []
+  const planned = Object.values(dayCounts(state.items)).reduce((sum, n) => sum + n, 0)
 
   return (
     <>
@@ -170,6 +172,17 @@ export function ExploreScreen() {
                 )
               })}
             </ul>
+          </Section>
+
+          <Section title="Your trip">
+            {/* The way in to the day pages: today's during the trip, the first day's before and after it. */}
+            <FigureLine
+              figure={planned}
+              unit="planned"
+              href={`/goa/day/${DAYS.find(d => d === today) ?? DAYS[0]}/`}
+              title="Plan by day"
+              line={`${fmtDay(DAYS[0])} to ${fmtDay(DAYS[DAYS.length - 1])}: what is on and what is good each day`}
+            />
           </Section>
 
           <Section title="Lists">
