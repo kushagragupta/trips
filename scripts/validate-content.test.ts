@@ -1,10 +1,17 @@
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import {
   EventSchema, GuideSchema, ListSchema, MentionSchema, MetaSchema, PlaceSchema, VerifiedSchema, type Content,
 } from '../src/lib/schema'
+import { eventSpan } from '../src/lib/time'
 import { loadContent } from './load-content'
 import { validateContent } from './validate-content'
+
+// eventSpan runs as written, behind a spy, so one test can show the validator asks it how long an event lasts.
+vi.mock('../src/lib/time', async original => {
+  const time = await original<typeof import('../src/lib/time')>()
+  return { ...time, eventSpan: vi.fn(time.eventSpan) }
+})
 
 const sample = (): Content => {
   const { content, errors } = loadContent(path.resolve(process.cwd(), 'scripts/fixtures/goa'))
@@ -22,6 +29,7 @@ const SUNSET = 'sample-sunset-point-vagator' // tier 1, three mentions, no hours
 const DINNER = 'sample-dinner-assagao' // hours, price with a note, phone and whatsapp
 const GIG = 'sample-gig-anjuna-dec-26' // confirmed
 const MARKET_NIGHT = 'sample-market-night-dec-27' // rumoured, no end
+const WATERFALL = 'sample-waterfall-day-trip' // no hours
 
 describe('schema', () => {
   const place = () => sample().places[0]
@@ -215,6 +223,42 @@ describe('validateContent', () => {
   })
   it('requires one sun row per trip day', () => {
     expect(errorsAfter(c => { c.meta.sun.pop() })).toMatch(/sun table/)
+  })
+
+  it('takes an event\'s stretch from eventSpan, the one place that says how long an open-ended event lasts', () => {
+    const before = Date.parse('2026-12-19T10:00:00+05:30')
+    vi.mocked(eventSpan).mockReturnValueOnce({ start: before, end: before + 3_600_000 })
+    expect(errorsAfter(c => { c.events = [c.events[0]] })).toBe(`event ${GIG}: falls outside the trip window`)
+    expect(errorsAfter(c => { c.events = [c.events[0]] })).toBe('') // its own dates are inside
+  })
+  it('wants one rank for each item of a ranked list', () => {
+    const ranked = (ranks: number[]) => errorsAfter(c => { c.lists[0].ranks = ranks })
+    expect(ranked([28, 49])).toBe('')
+    expect(ranked([28])).toBe('list sample-award-list: ranks must be one per item, 1 given for 2')
+    expect(ranked([1, 2, 3])).toBe('list sample-award-list: ranks must be one per item, 3 given for 2')
+    expect(ranked([])).toBe('list sample-award-list: ranks must be one per item, 0 given for 2')
+    expect(errorsAfter(c => { delete c.lists[0].ranks })).toBe('') // most lists are not ranked
+  })
+  it('wants a guide to relate only to places that exist', () => {
+    const related = (...ids: string[]) => errorsAfter(c => { c.guides[0].related = ids })
+    expect(related(SUNSET, DINNER)).toBe('')
+    expect(related(SUNSET, 'missing')).toBe('guide getting-around: unknown place "missing"')
+    expect(related(GIG)).toBe(`guide getting-around: unknown place "${GIG}"`) // an event is reached through its day
+  })
+  it('wants a guide\'s related days inside the trip window', () => {
+    const days = (...list: string[]) => errorsAfter(c => { c.guides[0].relatedDays = list })
+    expect(days('2026-12-20', '2027-01-03')).toBe('')
+    expect(days('2026-12-19')).toBe('guide getting-around: related day 2026-12-19 is outside the trip window')
+    expect(days('2026-12-31', '2027-01-04')).toBe('guide getting-around: related day 2027-01-04 is outside the trip window')
+  })
+  it('wants openDays to be weekdays 0 to 6, each once', () => {
+    const open = (...days: number[]) => errorsAfter(c => { placeById(c, WATERFALL).openDays = days })
+    const wrong = `place ${WATERFALL}: openDays must be weekdays 0 to 6, each once`
+    expect(open(3)).toBe('')
+    expect(open(0, 1, 2, 3, 4, 5, 6)).toBe('')
+    expect(open(7)).toBe(wrong)
+    expect(open(-1, 3)).toBe(wrong)
+    expect(open(3, 3)).toBe(wrong)
   })
 })
 

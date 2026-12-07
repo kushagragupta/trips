@@ -1,12 +1,7 @@
 import { inGoa } from '../src/lib/geo'
 import type { Content } from '../src/lib/schema'
+import { addDays, eventSpan } from '../src/lib/time'
 import { canonicalUrl } from './url'
-
-const addDays = (date: string, n: number) => {
-  const d = new Date(`${date}T00:00:00Z`)
-  d.setUTCDate(d.getUTCDate() + n)
-  return d.toISOString().slice(0, 10)
-}
 
 /** Cross-file rules. Returns one message per problem; an empty list means the content is sound. */
 export function validateContent(c: Content): string[] {
@@ -28,6 +23,9 @@ export function validateContent(c: Content): string[] {
     unique(p.id, 'place')
     if (!areaIds.has(p.area)) errors.push(`place ${p.id}: unknown area "${p.area}"`)
     if (!p.outsideGoa && !inGoa(p)) errors.push(`place ${p.id}: coordinates outside Goa`)
+    if (p.openDays && (p.openDays.some(d => d < 0 || d > 6) || new Set(p.openDays).size < p.openDays.length)) {
+      errors.push(`place ${p.id}: openDays must be weekdays 0 to 6, each once`)
+    }
     if (p.tier === 1) {
       if (!p.verified.sources.location) errors.push(`place ${p.id}: tier 1 needs a confirmed location source`)
       if (new Set(p.signal.mentions.map(m => canonicalUrl(m.url))).size < 3) errors.push(`place ${p.id}: tier 1 needs 3 independent mentions`)
@@ -59,8 +57,7 @@ export function validateContent(c: Content): string[] {
     if (!areaIds.has(e.area)) errors.push(`event ${e.id}: unknown area "${e.area}"`)
     if (!inGoa(e)) errors.push(`event ${e.id}: coordinates outside Goa`)
     if (e.placeId && !placeIds.has(e.placeId)) errors.push(`event ${e.id}: unknown place "${e.placeId}"`)
-    const begins = Date.parse(e.start)
-    const finishes = e.end ? Date.parse(e.end) : begins + 3 * 3_600_000 // an event with no end lasts 3 hours
+    const { start: begins, end: finishes } = eventSpan(e) // how long an event with no end lasts is decided there, once
     if (windowOk && (begins >= closes || finishes <= opens)) errors.push(`event ${e.id}: falls outside the trip window`)
     if (e.end && e.end <= e.start) errors.push(`event ${e.id}: ends before it starts`)
 
@@ -75,12 +72,17 @@ export function validateContent(c: Content): string[] {
     if (listIds.has(l.id)) errors.push(`list ${l.id}: duplicate id`)
     listIds.add(l.id)
     for (const id of l.items) if (!placeIds.has(id)) errors.push(`list ${l.id}: unknown place "${id}"`)
+    if (l.ranks && l.ranks.length !== l.items.length) errors.push(`list ${l.id}: ranks must be one per item, ${l.ranks.length} given for ${l.items.length}`)
   }
 
   const guideIds = new Set<string>()
   for (const g of c.guides) {
     if (guideIds.has(g.id)) errors.push(`guide ${g.id}: duplicate id`)
     guideIds.add(g.id)
+    for (const id of g.related ?? []) if (!placeIds.has(id)) errors.push(`guide ${g.id}: unknown place "${id}"`)
+    for (const day of g.relatedDays ?? []) {
+      if (windowOk && (day < start || day > end)) errors.push(`guide ${g.id}: related day ${day} is outside the trip window`)
+    }
   }
 
   for (const w of c.watchlist) {
