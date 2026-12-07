@@ -402,6 +402,76 @@ describe('rankNow leaves out what cannot be done now (W10)', () => {
   })
 })
 
+describe('rankNow mixes the first three (W11)', () => {
+  const km = (n: number) => pos.lat - n / 111.19
+  const gig = (over: Partial<GoaEvent>) => event({ id: 'gig', start: '2026-12-26T14:00:00+05:30', ...over })
+  // Three places of three kinds, each outscoring any tier 3 event
+  const trio = [place({ id: 'eat', tier: 1 }), place({ id: 'drink', category: 'drink', tier: 1 }), place({ id: 'beach', category: 'beach', tier: 1 })]
+
+  it('holds at most two of one category in the first three', () => {
+    const places = [
+      place({ id: 'eat-1', tier: 1 }), place({ id: 'eat-2', tier: 1 }), place({ id: 'eat-3', tier: 1 }), place({ id: 'eat-4', tier: 2 }),
+      place({ id: 'beach', category: 'beach' }), place({ id: 'shop', category: 'shop' }),
+    ]
+    for (const mode of ['now', 'near', 'tonight', 'tomorrow'] as const) {
+      expect(ids({ now: at('12:00'), mode, places }), mode).toEqual(['eat-1', 'eat-2', 'beach', 'eat-3', 'eat-4', 'shop'])
+    }
+  })
+  it('keeps the order by score when everything is of one category', () => {
+    const places = [place({ id: 'c', tier: 3 }), place({ id: 'a', tier: 1 }), place({ id: 'b', tier: 2 }), place({ id: 'd', tier: 3 })]
+    expect(ids({ now: at('12:00'), places })).toEqual(['a', 'b', 'c', 'd'])
+  })
+  it('counts events as one kind, so three parties do not fill the first three', () => {
+    const events = ['a', 'b', 'c'].map(id => event({ id, type: 'party', tier: 1, start: '2026-12-26T20:00:00+05:30' }))
+    const places = [place({ id: 'dinner', slots: ['dinner'] })]
+    expect(ids({ now: at('19:30'), mode: 'tonight', places, events })).toEqual(['a', 'b', 'dinner', 'c'])
+  })
+  it('counts a pinned booking among the first three', () => {
+    const places = [place({ id: 'booked' }), place({ id: 'eat-1', tier: 1 }), place({ id: 'eat-2', tier: 1 }), place({ id: 'beach', category: 'beach' })]
+    const state = setBooking(EMPTY, 'booked', { at: '2026-12-26T13:00:00+05:30' })
+    expect(ids({ now: at('12:00'), places, state })).toEqual(['booked', 'eat-1', 'beach', 'eat-2'])
+  })
+  it('puts an event in the first three when one within 15 km starts inside the window', () => {
+    for (const mode of ['now', 'near'] as const) {
+      expect(ids({ now: at('12:00'), mode, places: trio, events: [gig({ lat: km(5) })] }), mode).toEqual(['beach', 'drink', 'gig', 'eat'])
+    }
+    const dinners = trio.map(p => ({ ...p, slots: ['dinner' as const] }))
+    expect(ids({ now: at('12:00'), mode: 'tonight', places: dinners, events: [gig({ lat: km(5), start: '2026-12-26T22:30:00+05:30' })] })).toEqual(['beach', 'drink', 'gig', 'eat'])
+    expect(ids({ now: at('12:00'), mode: 'tomorrow', places: trio, events: [gig({ lat: km(5), start: '2026-12-27T22:30:00+05:30' })] })).toEqual(['beach', 'drink', 'gig', 'eat'])
+  })
+  it('puts an event that is on now in the first three', () => {
+    const events = [gig({ lat: km(5), start: '2026-12-26T10:00:00+05:30', end: '2026-12-26T15:00:00+05:30' })]
+    expect(ids({ now: at('12:00'), places: trio, events })).toEqual(['beach', 'drink', 'gig', 'eat'])
+  })
+  it('puts the best such event there, and only one', () => {
+    const events = [gig({ id: 'gig-b', lat: km(5) }), gig({ id: 'gig-a', lat: km(2) }), gig({ id: 'gig-c', lat: km(9) })]
+    expect(ids({ now: at('12:00'), places: trio, events })).toEqual(['beach', 'drink', 'gig-a', 'eat', 'gig-b', 'gig-c'])
+  })
+  it('leaves the order alone when the event is over 15 km away, or starts after the window', () => {
+    expect(ids({ now: at('12:00'), places: trio, events: [gig({ lat: km(16) })] })).toEqual(['beach', 'drink', 'eat', 'gig'])
+    expect(ids({ now: at('12:00'), places: trio, events: [gig({ lat: km(5), start: '2026-12-26T15:01:00+05:30' })] })).toEqual(['beach', 'drink', 'eat', 'gig'])
+    expect(ids({ now: at('12:00'), places: trio, events: [gig({ lat: km(5), start: '2026-12-26T15:00:00+05:30' })] })).toEqual(['beach', 'drink', 'eat', 'gig']) // the window ends at three hours
+    expect(ids({ now: at('12:00'), places: trio, events: [gig({ lat: km(5), start: '2026-12-26T14:59:00+05:30' })] })).toEqual(['beach', 'drink', 'gig', 'eat'])
+  })
+  it('does not lift an event whose time is not announced: when it is on is not known', () => {
+    const events = [gig({ lat: km(5), timeTba: true, start: '2026-12-26T18:00:00+05:30' })]
+    expect(ids({ now: at('19:30'), places: trio.map(p => ({ ...p, slots: ['dinner' as const] })), events })).toEqual(['beach', 'drink', 'eat', 'gig'])
+  })
+  it('leaves the first three alone when an event is already among them', () => {
+    const events = [gig({ id: 'top', tier: 1, lat: km(20) }), gig({ id: 'near', lat: km(5) })]
+    expect(ids({ now: at('12:00'), places: trio, events, state: toggleSaved(EMPTY, 'top') })).toEqual(['top', 'beach', 'drink', 'eat', 'near'])
+  })
+  it('never moves a planned row out of the first three', () => {
+    let state = EMPTY
+    for (const p of trio) state = setDay(state, p.id, '2026-12-26')
+    expect(ids({ now: at('12:00'), places: trio, events: [gig({ lat: km(5) })], state })).toEqual(['beach', 'drink', 'eat', 'gig'])
+    const eats = [place({ id: 'eat-1' }), place({ id: 'eat-2' }), place({ id: 'eat-3' }), place({ id: 'beach', category: 'beach', tier: 1 })]
+    let all = EMPTY
+    for (const p of eats.slice(0, 3)) all = setDay(all, p.id, '2026-12-26')
+    expect(ids({ now: at('12:00'), places: eats, state: all })).toEqual(['eat-1', 'eat-2', 'eat-3', 'beach'])
+  })
+})
+
 describe('rankNow with a plan', () => {
   it('lets a tier 2 place planned for today outrank an unplanned tier 1 place in the same slot', () => {
     const places = [place({ id: 'must', tier: 1 }), place({ id: 'planned', tier: 2 })]

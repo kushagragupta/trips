@@ -83,13 +83,13 @@ export function rankNow(input: {
   const live = mode === 'now' || mode === 'near'
   const t = now.getTime()
   const day = mode === 'tomorrow' ? addDays(tripDay(now), 1) : tripDay(now) // the day the mode is about
-  const pinned: Ranked[] = []
-  const scored: (Ranked & { signal: number })[] = []
+  const pinned: Scored[] = []
+  const scored: Scored[] = []
 
   const consider = (
     id: string, kind: Ranked['kind'], where: LatLng,
-    // `hidden`: not for this list, unless it is on the plan. `over`: not for any list.
-    fact: { fits: boolean; tier: Tier; open: number; signal: number; hidden: boolean; over?: boolean; start?: string },
+    // `hidden`: not for this list, unless it is on the plan. `over`: not for any list. `draw`: an event on in the mode's window.
+    fact: { fits: boolean; tier: Tier; open: number; signal: number; cat: string; hidden: boolean; over?: boolean; start?: string; draw?: boolean },
   ) => {
     const mine = state.items[id] ?? {}
     if (mine.done) return
@@ -98,7 +98,7 @@ export function rankNow(input: {
     const bookedAt = mine.booking ? Date.parse(mine.booking.at) : NaN
     if (bookedAt >= pin.from && bookedAt < pin.to) {
       const leaveBy = new Date(bookedAt - (mins + 10) * MIN).toISOString()
-      pinned.push({ id, kind, pinned: true, score: 0, km, travelMin: mins, at: mine.booking!.at, leaveBy })
+      pinned.push({ id, kind, pinned: true, score: 0, km, travelMin: mins, at: mine.booking!.at, leaveBy, signal: 0, cat: fact.cat })
       return
     }
     // The plan is the visitor's own choice, not a suggestion: what is planned for this day is listed whether or not it
@@ -108,20 +108,25 @@ export function rankNow(input: {
     const score =
       (fact.fits ? weight.slot : 0) + (mine.saved ? 30 : 0) + (fact.tier === 1 ? 20 : fact.tier === 2 ? 10 : 0) +
       fact.open - Math.min(km, 30) * weight.km + (on ? PLANNED : 0)
-    scored.push({ id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, signal: fact.signal, ...(on && { planned: true as const }) })
+    scored.push({
+      id, kind, pinned: false, score, km, travelMin: mins, at: fact.start, ...(on && { planned: true as const }),
+      signal: fact.signal, cat: fact.cat, draw: fact.draw && km <= 15,
+    })
   }
 
   for (const p of input.places) {
     consider(p.id, 'place', p, {
-      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, hidden: !placeShows(p, mode, now, meta),
+      fits: placeFits(p, mode, now, meta), tier: p.tier, signal: p.signal.score, cat: p.category, hidden: !placeShows(p, mode, now, meta),
       open: live ? OPEN_BONUS[openState(p.hours, now)] : 0,
     })
   }
   for (const e of input.events) {
     if (e.status === 'cancelled') continue // never pinned or ranked, even when booked
     const fits = eventFits(e, mode, now, meta)
+    const span = eventSpan(e)
     consider(e.id, 'event', e, {
-      fits, tier: e.tier, signal: 0, start: e.timeTba ? undefined : e.start, over: eventSpan(e).end <= t,
+      fits, tier: e.tier, signal: 0, cat: 'event', start: e.timeTba ? undefined : e.start, over: span.end <= t,
+      draw: fits && !e.timeTba && span.start < pin.to, // on now, or starting before the mode's window ends
       hidden: !fits || e.status === 'sold-out', // a booked sold-out event is still pinned: they hold a ticket
       open: live && !e.timeTba && Date.parse(e.start) - t <= 45 * MIN ? 15 : 0,
     })
@@ -129,7 +134,34 @@ export function rankNow(input: {
 
   pinned.sort((a, b) => a.at!.localeCompare(b.at!))
   scored.sort((a, b) => b.score - a.score || b.signal - a.signal || a.id.localeCompare(b.id))
-  return [...pinned, ...scored.map(({ signal: _signal, ...r }) => r)]
+  return [...pinned, ...mixed(pinned, scored)].map(({ signal: _signal, cat: _cat, draw: _draw, ...r }) => r)
+}
+
+type Scored = Ranked & { signal: number; cat: string; draw?: boolean }
+
+/**
+ * The scored rows with the first three of the whole list mixed: at most two of one category (events are one), and at
+ * least one event when one within 15 km is on in the mode's window. Pinned rows count toward the three and stay put,
+ * and a planned row never gives way.
+ */
+function mixed(pinned: Scored[], scored: Scored[]): Scored[] {
+  const top = pinned.slice(0, 3)
+  const room = 3 - top.length
+  const head: Scored[] = []
+  const tail: Scored[] = []
+  const held = (cat: string) => [...top, ...head].filter(r => r.cat === cat).length
+  for (const r of scored) (head.length < room && (r.planned || held(r.cat) < 2) ? head : tail).push(r)
+
+  /** Brings a row into the first three, in place of the lowest row there that may give way. */
+  const bring = (r: Scored | undefined) => {
+    const out = head.findLastIndex(x => !x.planned)
+    if (!r || head.includes(r) || (head.length >= room && out < 0)) return
+    tail.splice(tail.indexOf(r), 1)
+    if (head.length < room) head.push(r)
+    else tail.unshift(...head.splice(out, 1, r))
+  }
+  if (![...top, ...head].some(r => r.kind === 'event')) bring(scored.find(r => r.draw))
+  return [...head, ...tail]
 }
 
 /**
