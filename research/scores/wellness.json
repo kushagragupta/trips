@@ -738,7 +738,7 @@
       "Bhakti Kutir"
     ],
     "score": 6,
-    "independent": 4,
+    "independent": 5,
     "negatives": 0,
     "mentions": [
       {
@@ -783,6 +783,16 @@
         "date": "2026-09-03",
         "sentiment": "pos",
         "note": "Blogger's pick for a secluded stay in the trees behind Palolem; daily classes at three levels open to non-guests, drop-ins in the Nov-March season. Based on an old stay, updated 2026."
+      },
+      {
+        "candidate": "Bhakti Kutir",
+        "key": "bhakti-kutir",
+        "category": "wellness",
+        "area": "palolem",
+        "source": "web",
+        "url": "https://southgoalife.in/events/",
+        "sentiment": "pos",
+        "note": "Its Treetop Shala hosts a weekly Tuesday evening singing circle of mantras and songs open to beginners."
       }
     ],
     "tier": 2
@@ -1025,6 +1035,53 @@
     "tier": 2
   },
   {
+    "key": "divine-retreats-arambol",
+    "category": "wellness",
+    "names": [
+      "Divine Retreats Mud Bath",
+      "Divine Retreats"
+    ],
+    "score": 5,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Divine Retreats Mud Bath",
+        "key": "divine-retreats-arambol",
+        "category": "wellness",
+        "area": "arambol",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1jdz566/any_reputed_ayurvedic_massage_in_north_goa/",
+        "date": "2025-06-18",
+        "sentiment": "mixed",
+        "note": "The centre's own account plugs its mud bath therapies in Arambol; an advert, not an independent opinion."
+      },
+      {
+        "candidate": "Divine Retreats",
+        "key": "divine-retreats-arambol",
+        "category": "wellness",
+        "area": "arambol",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/best-of-goa/wellness/retreat-into-serene-goa-and-emerge-rejuvenated",
+        "date": "2025-02-28",
+        "sentiment": "pos",
+        "note": "Local paper ran a feature inviting readers to try the mud bath pool at this Arambol retreat. Seen as a headline and caption only."
+      },
+      {
+        "candidate": "Divine Retreats",
+        "key": "divine-retreats-arambol",
+        "category": "wellness",
+        "area": "arambol",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/best-of-goa/wellness/dive-into-a-mud-bath-in-goas-arambol-and-be-rejuvenated",
+        "date": "2025-02-28",
+        "sentiment": "pos",
+        "note": "Arambol wellness centre offering a private mud-bath pool using a house blend of filtered clays, salts and herbs said to exfoliate and leave skin smooth; pitched as a holistic session."
+      }
+    ],
+    "tier": 2
+  },
+  {
     "key": "gaia-fit-lab-morjim",
     "category": "wellness",
     "names": [
@@ -1243,42 +1300,6 @@
         "url": "https://balancegurus.com/blog/top-15-drop-in-yoga-classes-in-goa",
         "sentiment": "pos",
         "note": "In a drop-in roundup: small shala teaching led and Mysore-style Ashtanga at Rs 400 a day or Rs 2,100 for six claimed."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "divine-retreats-arambol",
-    "category": "wellness",
-    "names": [
-      "Divine Retreats Mud Bath",
-      "Divine Retreats"
-    ],
-    "score": 4,
-    "independent": 2,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Divine Retreats Mud Bath",
-        "key": "divine-retreats-arambol",
-        "category": "wellness",
-        "area": "arambol",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1jdz566/any_reputed_ayurvedic_massage_in_north_goa/",
-        "date": "2025-06-18",
-        "sentiment": "mixed",
-        "note": "The centre's own account plugs its mud bath therapies in Arambol; an advert, not an independent opinion."
-      },
-      {
-        "candidate": "Divine Retreats",
-        "key": "divine-retreats-arambol",
-        "category": "wellness",
-        "area": "arambol",
-        "source": "web",
-        "url": "https://www.gomantaktimes.com/best-of-goa/wellness/retreat-into-serene-goa-and-emerge-rejuvenated",
-        "date": "2025-02-28",
-        "sentiment": "pos",
-        "note": "Local paper ran a feature inviting readers to try the mud bath pool at this Arambol retreat. Seen as a headline and caption only."
       }
     ],
     "tier": 2
@@ -2297,6 +2318,31 @@
     "tier": 3
   },
   {
+    "key": "cabo-serai",
+    "category": "wellness",
+    "names": [
+      "Cabo Serai"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Cabo Serai",
+        "key": "cabo-serai",
+        "category": "wellness",
+        "area": "canacona",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's December picks list a five-day Ashtanga yoga retreat at this Canacona resort, 3-7 Dec.",
+        "handle": "caboserai"
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "dhanwantari-wellness-parra",
     "category": "wellness",
     "names": [
@@ -2369,6 +2415,30 @@
     "tier": 3
   },
   {
+    "key": "kapadia-studio-colva",
+    "category": "wellness",
+    "names": [
+      "Kapadia Studio"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Kapadia Studio",
+        "key": "kapadia-studio-colva",
+        "category": "wellness",
+        "area": "colva",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/best-of-goa/wellness/lose-weight-get-fit-the-fun-way-at-kapadia-studio-in-goa",
+        "date": "2025-02-06",
+        "sentiment": "pos",
+        "note": "Colva fitness studio run by personal coach Vinita Kapadia, who varies workouts to keep clients motivated; a local option for a training session rather than a spa."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "kranti-yoga-patnem",
     "category": "wellness",
     "names": [
@@ -2427,6 +2497,30 @@
     "tier": 3
   },
   {
+    "key": "mandrem-beach-kirtan",
+    "category": "wellness",
+    "names": [
+      "Mandrem beach kirtan"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Mandrem beach kirtan",
+        "key": "mandrem-beach-kirtan",
+        "category": "wellness",
+        "area": "mandrem",
+        "source": "web",
+        "url": "https://t.me/afishagoa/25045",
+        "date": "2026-12-06",
+        "sentiment": "pos",
+        "note": "Free Sunday kirtan on the sand 5-7.30pm, past the footbridges between the Lazy Dog and Dunes shacks, per an events channel."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "morjim-yoga-house",
     "category": "wellness",
     "names": [
@@ -2446,6 +2540,30 @@
         "date": "2026-11-19",
         "sentiment": "pos",
         "note": "Listed in a 2026 yoga guide as the Morjim option among long-running places with classes."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "natures-nest-goa",
+    "category": "wellness",
+    "names": [
+      "Sacred Wilderness Yoga Retreat at Nature's Nest"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Sacred Wilderness Yoga Retreat at Nature's Nest",
+        "key": "natures-nest-goa",
+        "category": "wellness",
+        "area": "south goa",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/best-of-goa/wellness/find-inner-peace-amid-goas-natural-beauty-at-this-yoga-retreat",
+        "date": "2025-04-15",
+        "sentiment": "pos",
+        "note": "Four-day retreat hosted by a lawyer-turned-yoga teacher at Nature's Nest in South Goa's forest belt, mixing yoga with offbeat nature outings (2025 edition)."
       }
     ],
     "tier": 3
@@ -2552,6 +2670,30 @@
         "url": "https://lbb.in/goa/drop-in-yoga-classes-in-goa",
         "sentiment": "pos",
         "note": "Aerial yoga in hammocks with a dancer-aerialist; billed as a fun, light option, drop-in Rs 500 daily at 10am claimed."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "sunbird-shala-aldona",
+    "category": "wellness",
+    "names": [
+      "Sunbird Shala"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Sunbird Shala",
+        "key": "sunbird-shala-aldona",
+        "category": "wellness",
+        "area": "aldona",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Field-and-lake-view yoga shala under trees in Aldona: gentle, community-rooted, unshowy; RSVP and bring your own mat."
       }
     ],
     "tier": 3
@@ -3213,6 +3355,30 @@
         "date": "2026-02-14",
         "sentiment": "neg",
         "note": "Several listed spas redirect callers here: Rs 2,000 upfront, Rs 1,000 'safety kit', then pressure for extras. A commenter lost Rs 5k the same way, with bouncers at the door."
+      }
+    ],
+    "tier": null
+  },
+  {
+    "key": "moksha-wellness-arambol",
+    "category": "wellness",
+    "names": [
+      "Moksha Wellness"
+    ],
+    "score": -2,
+    "independent": 0,
+    "negatives": 1,
+    "mentions": [
+      {
+        "candidate": "Moksha Wellness",
+        "key": "moksha-wellness-arambol",
+        "category": "wellness",
+        "area": "arambol",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1yb03ih/has_anyone_tried_the_mud_bath_experience_in/",
+        "date": "2026-12-02",
+        "sentiment": "neg",
+        "note": "A reply to a question about mud baths says not to use this one."
       }
     ],
     "tier": null

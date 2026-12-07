@@ -1,0 +1,2773 @@
+[
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Condé Nast Traveller India",
+  "url": "https://www.cntraveller.in/",
+  "handle": null,
+  "about": "National travel magazine; runs yearly Goa new-openings roundups, North/South Goa restaurant guides, sundowner and insider lists.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party",
+   "beach",
+   "culture",
+   "shop",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach web read (Jina) returns full article text",
+  "harvested": true,
+  "foundAt": "https://sips.sommelierindia.com/article/8-goas-new-restaurants-replace-generic-beach-glamour-with-character-and-place",
+  "note": "Not read at all by the first run. Goa story index reachable via in-article links."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: New restaurants in Goa in 2026",
+  "url": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "handle": null,
+  "about": "Running list of 2026 openings across Goa with a paragraph each; updated through the year.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-07-21",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://sips.sommelierindia.com/article/8-goas-new-restaurants-replace-generic-beach-glamour-with-character-and-place",
+  "note": "12 places; worth re-reading at refresh since it is updated in place."
+ },
+ {
+  "platform": "web",
+  "kind": "newsletter",
+  "name": "Sommelier India Sips",
+  "url": "https://sips.sommelierindia.com/article/8-goas-new-restaurants-replace-generic-beach-glamour-with-character-and-place",
+  "handle": null,
+  "about": "Wine magazine's digest; this item summarises CNT's 2026 Goa openings list and links to it.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-07-25",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "WebSearch: Condé Nast Traveller India Goa best new restaurants bars 2026",
+  "note": "Pointer only; no first-hand content."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best sundowner spots in Goa in 2025",
+  "url": "https://www.cntraveller.in/story/the-best-sundowner-spots-in-goa/",
+  "handle": null,
+  "about": "Editor-curated list of 28 sunset bars and restaurants across North Goa, Panjim and South Goa, said to be updated regularly.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "party",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2025-12-07",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "note": "28 lines."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: 8 Goa insiders tell us how to do Goa right",
+  "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+  "handle": null,
+  "about": "Named Goans (chefs, writers, a food historian, a guide) give their own routines: breakfasts, bakeries, tavernas, walks, music.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "culture",
+   "shop",
+   "adventure",
+   "beach",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2025-12-21",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "note": "68 lines; the best single local-opinion page found. Mentions Braz Gonsalves weekly gigs at Take Five, Candolim."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: New restaurants in Goa in 2025",
+  "url": "https://www.cntraveller.in/story/2025-new-restaurants-in-goa/",
+  "handle": null,
+  "about": "Running list of 2025 openings with a paragraph each.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2025-09-27",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/story/the-best-sundowner-spots-in-goa/",
+  "note": "18 lines."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "CNT x District Top Restaurant Awards 2025: Goa winners",
+  "url": "https://www.cntraveller.in/story/the-best-restaurants-in-goa-2025-top-restaurant-awards/",
+  "handle": null,
+  "about": "The eight Goa restaurants in the 2025 national top 50, with ranks and a paragraph each.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2025-09-30",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/destinations/goa/",
+  "note": "8 lines, source=list."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: 16 places to visit in Goa that are not tourist traps",
+  "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+  "handle": null,
+  "about": "A Goa resident's list: surf schools, community markets, salt pans, CIPA, Chandor houses, mangroves, sanctuaries, turtle beaches.",
+  "goodFor": [
+   "culture",
+   "adventure",
+   "daytrip",
+   "shop",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2025-04-10",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+  "note": "32 lines with claimed hours and prices."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: Where to find the best chouris in Goa, as per its locals",
+  "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+  "handle": null,
+  "about": "Four Goans name where they buy Goan sausage: Mapusa market, Agasaim, Varca, Goa Velha roadside.",
+  "goodFor": [
+   "shop",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-01-20",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://www.cntraveller.in/destinations/goa/",
+  "note": "6 lines."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: Goa travel guide (destination hub)",
+  "url": "https://www.cntraveller.in/destinations/goa/",
+  "handle": null,
+  "about": "Hub page linking CNT's Goa stories: restaurants by area, museums, homestays, feni, monsoon, romantic restaurants.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "culture",
+   "beach",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/",
+  "note": "Use as the index at refresh."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best restaurants in North Goa",
+  "url": "https://www.cntraveller.in/story/the-best-restaurants-in-north-goa/",
+  "handle": null,
+  "about": "Long area guide to North Goa restaurants with Instagram links for each.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2024-02-17",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "note": "Dated 2024, outside the 2025-26 rule; not harvested."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best restaurants in South Goa",
+  "url": "https://www.cntraveller.in/story/the-best-restaurants-in-south-goa/",
+  "handle": null,
+  "about": "Area guide to about 20 South Goa restaurants from thali joints to fine dining.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2024-02-20",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "note": "Dated 2024; not harvested."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best restaurants in Panjim, Goa",
+  "url": "https://www.cntraveller.in/story/the-best-restaurants-in-panjim-goa/",
+  "handle": null,
+  "about": "Area guide to Panjim restaurants.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2024-02-19",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/destinations/goa/",
+  "note": "Dated 2024; not harvested."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: 28 romantic restaurants in Goa",
+  "url": "https://www.cntraveller.in/story/22-romantic-restaurants-in-goa-we-love-vagator-anjuna-panjim-assagao/",
+  "handle": null,
+  "about": "List of 28 date-night restaurants; first published 2022, modified February 2025.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2025-02-12",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/destinations/goa/",
+  "note": "Updated 2025 but mostly older text; left for a refresh."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best feni from Goa to bring back home",
+  "url": "https://www.cntraveller.in/story/the-best-feni-from-goa-to-bring-back-home/",
+  "handle": null,
+  "about": "Bottle-by-bottle guide to feni brands worth buying; modified September 2026.",
+  "goodFor": [
+   "shop",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-09-12",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+  "note": "Brands rather than places; good for a shopping guide."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: The best alcohol to bring back from Goa",
+  "url": "https://www.cntraveller.in/story/10-alcohol-brands-goa-gin-rum-feni/",
+  "handle": null,
+  "about": "Goa-made gins, rums, feni and liqueurs to buy; modified September 2026.",
+  "goodFor": [
+   "shop",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-09-19",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/destinations/goa/",
+  "note": "Brands rather than places."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: Lovefools by the Sea review",
+  "url": "https://www.cntraveller.in/story/a-new-spot-in-goa-turns-the-ros-omelette-into-a-japanese-egg-custard/",
+  "handle": null,
+  "about": "Single-venue review of the Utorda beach restaurant, October 2026.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-10-12",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/the-best-sundowner-spots-in-goa/",
+  "note": "Queued."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: Sabores review",
+  "url": "https://www.cntraveller.in/story/sabores-restaurant-goa/",
+  "handle": null,
+  "about": "Single-venue review of the Goan-Portuguese restaurant in Bambolim, December 2025.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-12-23",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+  "note": "Queued."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India: 11 magical monsoon experiences in Goa",
+  "url": "https://www.cntraveller.in/story/14-things-to-do-in-goa-in-the-monsoon/",
+  "handle": null,
+  "about": "Monsoon-season activities; modified July 2026.",
+  "goodFor": [
+   "adventure",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2026-07-19",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+  "note": "Wrong season for a December trip; skipped."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Gomantak Times (GT Digital) - My Goa",
+  "url": "https://www.gomantaktimes.com/my-goa",
+  "handle": null,
+  "about": "Goa English daily's lifestyle hub: Places to Eat, My Weekend, Things to Do, Shopping, Travel & Adventure, Art & Culture, Best of Goa.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "shop",
+   "adventure",
+   "culture",
+   "wellness",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2025-07-15",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "WebSearch: Goa newsletter Substack what's happening in Goa this week restaurants events",
+  "note": "Section listings stop in mid-July 2025; nothing newer shown on 2026-12-07. 2025 local reviews are single-venue and by Goan writers."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - Places to Eat",
+  "url": "https://www.gomantaktimes.com/my-goa/places-to-eat",
+  "handle": null,
+  "about": "Local-reporter restaurant reviews and small roundups (Siolim, Panjim, Margao, Old Goa, Pernem).",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2025-07-15",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "14 articles read, 24 lines. Covers villages national magazines skip."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - My Weekend / What's on in Goa",
+  "url": "https://www.gomantaktimes.com/my-goa/my-weekend",
+  "handle": null,
+  "about": "Weekend picks and a 'What's on in Goa this Sunday' listing of workshops, walks and pop-ups with times and phone numbers.",
+  "goodFor": [
+   "events",
+   "culture",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-07-09",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "Series appears dormant since July 2025; no December 2026 listings."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - Shopping in Goa",
+  "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa",
+  "handle": null,
+  "about": "Boutique and gallery profiles (Escape, Whalesong, Mario Miranda gallery), festive market roundups.",
+  "goodFor": [
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2025-05-16",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "2 new lines; Christmas pop-up market piece was already in the first harvest."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - Travel & Adventure",
+  "url": "https://www.gomantaktimes.com/my-goa/travel-adventure",
+  "handle": null,
+  "about": "Profiles of nature and adventure outfits: Canopy by the Coast, Mrugaya Xpeditions, Mhadei rafting.",
+  "goodFor": [
+   "adventure",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2025-07-13",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "Mostly monsoon activities; two operator lines taken."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - Art & Culture",
+  "url": "https://www.gomantaktimes.com/my-goa/art-culture",
+  "handle": null,
+  "about": "Tiatr reviews, temple and gallery features.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2025-07-12",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "Christmas week schedule and Pilerne market pieces from here were in the first harvest."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gomantak Times - Best of Goa: Wellness",
+  "url": "https://www.gomantaktimes.com/best-of-goa/wellness",
+  "handle": null,
+  "about": "Yoga retreat, mud bath and fitness studio features.",
+  "goodFor": [
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": "2025-04-14",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.gomantaktimes.com/my-goa/things-to-do",
+  "note": "Three unread 2025 pieces now harvested (Divine Retreats mud bath, a retreat at Nature's Nest, Kapadia Studio); two others were in the first harvest."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "ItsGoa",
+  "url": "https://itsgoa.com/",
+  "handle": null,
+  "about": "Goa-run site and magazine publisher with a 1,150-place directory, area guides, and a daily-updated What's On calendar.",
+  "goodFor": [
+   "events",
+   "eat",
+   "drink",
+   "party",
+   "beach",
+   "culture",
+   "shop",
+   "wellness",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch (server-rendered); agent-reach web read also works",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "First run used only 4 of its pages. Its events desk checks organiser, ticket and parish pages and dates every update."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - What's On in Goa (events index)",
+  "url": "https://itsgoa.com/whats-on",
+  "handle": null,
+  "about": "Filterable list of every upcoming event (242 on 7 Dec): parties, feasts, markets, gigs, kids, sport, workshops, each with its own page.",
+  "goodFor": [
+   "events",
+   "party",
+   "culture",
+   "wellness"
+  ],
+  "size": "242 events listed",
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "The single best events source found. Re-read just before the trip: new events are added daily and midnight Mass times were still to be announced."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - New Year's Eve in Goa 2026: 20 Parties, Cruises and Dinners",
+  "url": "https://itsgoa.com/festivals/new-years-eve-in-goa-2026-parties",
+  "handle": null,
+  "about": "NYE guide sorted by kind of night, with times, lowest confirmed prices, age limits and ticket links; traffic and ID advice.",
+  "goodFor": [
+   "events",
+   "party",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "23 event lines. Says it updates prices as ticket phases change."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Christmas Parties in Goa 2026",
+  "url": "https://itsgoa.com/festivals/christmas-parties-in-goa-2026",
+  "handle": null,
+  "about": "Christmas Eve and Christmas night dances, beach parties, hotel dinners and brunches with times, prices and ticket links.",
+  "goodFor": [
+   "events",
+   "party",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "26 event lines."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Christmas Markets in Goa 2026",
+  "url": "https://itsgoa.com/festivals/christmas-markets-in-goa-2026",
+  "handle": null,
+  "about": "Christmas fairs, carol evenings and children's parties in date order, plus the weekly markets for Christmas-sweet ingredients.",
+  "goodFor": [
+   "events",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "Most markets fall before 20 Dec; The Souq (18-30 Dec) and weekly markets are in the window. New markets are announced a week or two ahead."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Christmas Eve Midnight Mass in Goa 2026",
+  "url": "https://itsgoa.com/festivals/christmas-eve-midnight-mass-goa-2026",
+  "handle": null,
+  "about": "The six big churches' Christmas Eve services with past-year times; 2026 times to be added as parishes announce them.",
+  "goodFor": [
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "No 2026 times published by 6 Dec. Must be re-read around 18-22 Dec."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - What's On in Goa This Week: 16-22 December 2026",
+  "url": "https://itsgoa.com/festivals/whats-on-in-goa-this-week-16-22-december-2026",
+  "handle": null,
+  "about": "Day-by-day guide covering Serendipity's last days, MOG talk, FC Goa home game.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals",
+  "note": "10 event lines for 20-22 Dec."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - What's On in Goa This Week: 23-29 December 2026",
+  "url": "https://itsgoa.com/festivals/whats-on-in-goa-this-week-23-29-december-2026",
+  "handle": null,
+  "about": "Day-by-day guide for Christmas week: Datta Jayanti, masses, dances, brunches, Vagator headliners, weekly all-nighters.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals",
+  "note": "11 further event lines."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - What's On in Goa This Week: 30 December - 5 January 2027",
+  "url": "https://itsgoa.com/festivals/whats-on-in-goa-this-week-30-december-5-january-2027",
+  "handle": null,
+  "about": "Day-by-day guide for New Year week: HOME Festival day 2, NYE, Zamna, St. Regis dinners.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals",
+  "note": "Monday 4 Jan still empty. Also has one page per day (whats-on-in-goa-on-<weekday>-<date>-2026)."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Festivals & Events index",
+  "url": "https://itsgoa.com/festivals",
+  "handle": null,
+  "about": "Index of feast, Carnival, Shigmo and Christmas guides, weekly and daily what's-on posts and a festivals calendar.",
+  "goodFor": [
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://itsgoa.com/",
+  "note": "Daily pages exist for every day 16-31 Dec."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Best Beach Shacks in North Goa: 2026-27 Season",
+  "url": "https://itsgoa.com/food/best-beach-shacks-in-north-goa",
+  "handle": null,
+  "about": "Seven shacks Arambol to Candolim, each marked confirmed open or not for this season, plus the season's licence dates and rules.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-28",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "7 lines. Says shacks may trade until 10 June 2027 and must keep fire extinguishers from November 2026. Marked 'Updated December 2026'."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Best Beach Shacks in South Goa: 2026-27 Season",
+  "url": "https://itsgoa.com/food/best-beach-shacks-in-south-goa",
+  "handle": null,
+  "about": "Nine shacks Bogmalo to Palolem with per-shack season status; notes last season's early closures at Colva and Benaulim.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-28",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/food/best-beach-shacks-in-north-goa",
+  "note": "10 lines."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Impatiently Curious (Divyanshu Dembi) - Stories from the sea",
+  "url": "https://divyanshu99.substack.com/p/stories-from-the-sea",
+  "handle": null,
+  "about": "A week-long May 2026 Goa trip with blunt lists: places to eat, bars, culture, and what to avoid.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party",
+   "culture",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-05-28",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: substack newsletter Goa where to eat drink 2026 living in Goa",
+  "note": "19 lines incl. three 'avoid' opinions. Also advises photographing rental-car damage (he used Vailankanni cabs) and staying near where you eat."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Not So Curated Eats - #23: A big fat friend trip",
+  "url": "https://notsocuratedeats.substack.com/p/23-a-big-fat-friend-trip",
+  "handle": null,
+  "about": "US food newsletter's India trip over Christmas 2024 with a Goa section: thali, bazaar, speakeasy, beach club.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "shop",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2025-02-10",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "4 lines."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Disorient Express (Charlie Kitcat) - Lights Go Down, Sun Goes Up",
+  "url": "https://disorientexpress.substack.com/p/lights-go-down-sun-goes-up",
+  "handle": null,
+  "about": "British backpacker's account of New Year's Eve 2024 in Siolim, Mandrem and Anjuna, with prices paid.",
+  "goodFor": [
+   "party",
+   "eat",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2025-01-06",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "2 lines. Useful NYE reality check: taxis were near-impossible to find on the night."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Ajay Kamalakaran's Newsletter - Saligao Summer series",
+  "url": "https://ajaykamalakaran.substack.com/p/saligao-summer-a-trip-south-to-panjim",
+  "handle": null,
+  "about": "A writer house-sitting in Saligao in April 2025 describes days out to Panjim and Margao.",
+  "goodFor": [
+   "eat",
+   "shop",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2025-04-26",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "3 lines; other posts in the 'Saligao Summer' series not read."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Might as well try (Lav) - A few food days in Goa",
+  "url": "https://lavaurora.substack.com/p/a-few-food-days-in-goa",
+  "handle": null,
+  "about": "Short food memories from stays in Agonda and Panjim, posted August 2025.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-08-09",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "2 lines; the visits themselves were 2022-23."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "kets99's Substack - Goa Diaries 3.0",
+  "url": "https://kets99.substack.com/p/goa-diaries-30",
+  "handle": null,
+  "about": "Diary of a monsoon 2025 day around Vagator: a poi cafe, the market, a vegan cafe.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2025-06-16",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "2 lines; parts 1 and 2 of the diary not read."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Protima's Newsletter - Familiar Places, New Thoughts",
+  "url": "https://protimatiwary.substack.com/p/familiar-places-new-thoughts",
+  "handle": null,
+  "about": "Reflective essay on slowing down during a Panjim stay, February 2026; names no venues.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-02-13",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: substack newsletter Goa where to eat drink 2026 living in Goa",
+  "note": "Read; nothing to extract."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Map Scroller Diaries - Mog Asun, Goa",
+  "url": "https://mapscrollerdiaries.substack.com/p/mog-asun-goa",
+  "handle": null,
+  "about": "Motorcycle trip from Bangalore to Goa and into the ghats, May 2025.",
+  "goodFor": [
+   "adventure",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2025-05-20",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "Only the opening read (calls Baga too crowded and rides inland)."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Mint newsletter - What I learnt crisscrossing Goa in an i20 with a notepad",
+  "url": "https://mintnl.substack.com/p/what-i-learnt-crisscrossing-goa-in",
+  "handle": null,
+  "about": "Mint reporter's notes behind a long read on whether Goa is losing Indian tourists to Bali and Thailand.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2025-11-01",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: site:substack.com Goa restaurants bars guide 2025",
+  "note": "Context on prices and taxis rather than places."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "GERARD's Gazette",
+  "url": "https://gerardsgazette.substack.com",
+  "handle": "gerardsgazette",
+  "about": "Goan journalist Gerard de Souza's weekly round-up and analysis of Goa news.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-05-10",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "WebSearch: Goa newsletter Substack what's happening in Goa this week restaurants events",
+  "note": "News context (taxis, beach rules), not venue recommendations."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Praça de Goa by Kaustubh Naik",
+  "url": "https://kaustubhnaik.substack.com/",
+  "handle": "kaustubhnaik",
+  "about": "Goan writer's Substack on Goa's culture, theatre and politics.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: substack newsletter Goa where to eat drink 2026 living in Goa",
+  "note": "Seen in search results only."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "The Global Jigsaw (Pallavi Aiyar) - The ultimate guide to Goa",
+  "url": "https://pallaviaiyar.substack.com/p/the-ultimate-guide-to-goa",
+  "handle": null,
+  "about": "A 2023 personal guide to Goa.",
+  "goodFor": [
+   "eat",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2023-01-26",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "WebSearch: Goa newsletter Substack what's happening in Goa this week restaurants events",
+  "note": "Dated 2023; outside the date rule."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Sattva (Nandita Iyer) - A post from Goa",
+  "url": "https://nandita.substack.com/p/goa-home-restaurants-shopping",
+  "handle": null,
+  "about": "A 2023 post on a Goa home stay with restaurant and shopping notes.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2023-08-01",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "WebSearch: Goa newsletter Substack what's happening in Goa this week restaurants events",
+  "note": "Dated 2023; outside the date rule."
+ },
+ {
+  "platform": "substack",
+  "kind": "newsletter",
+  "name": "Yesterday's Curry - I'm back from Goa!",
+  "url": "https://yesterdayscurry.substack.com/p/im-back-from-goa",
+  "handle": null,
+  "about": "Goan-cooking newsletter; this 2023 post recounts a trip home.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2023-03-05",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "WebSearch: Goa newsletter Substack what's happening in Goa this week restaurants events",
+  "note": "Dated 2023; outside the date rule."
+ },
+ {
+  "platform": "linkedin",
+  "kind": "page",
+  "name": "India With Insia - 2026 Goa Guide announcement",
+  "url": "https://www.linkedin.com/posts/insia_india-with-insia-2026-goa-guide-activity-7419247805266952193-_nfC",
+  "handle": null,
+  "about": "Post announcing Insia Lacewalla's annual Goa guide for 2026 after months of eating and drinking around the state.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-01-20",
+  "access": "not opened (LinkedIn); the guide itself not located",
+  "harvested": false,
+  "foundAt": "agent-reach web search: substack newsletter Goa where to eat drink 2026 living in Goa",
+  "note": "Lead: find where the guide is published."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "Brown Paper Bag - bpb Goa (Season 4)",
+  "url": "https://brownpaperbag.in/goa",
+  "handle": null,
+  "about": "Mumbai city-guide brand's curated Goa list: stays, about 60 restaurants, bars and bakeries, and offbeat experiences, with addresses and tips.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party",
+   "culture",
+   "adventure",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2025-11-28",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: substack newsletter Goa where to eat drink 2026 living in Goa",
+  "note": "65 lines. The page states it is a fee-related (paid) property, so treat praise as partly sponsored. A PDF edition (Season 4, uploaded 2025-11-28) exists at brownpaperbag.in/cms/storage/uploads/2025/11/28/. Stay section not harvested."
+ },
+ {
+  "platform": "quora",
+  "kind": "site",
+  "name": "Quora (Goa questions)",
+  "url": "https://www.quora.com/",
+  "handle": null,
+  "about": "Q&A site; Goa questions mostly carry answers 3-9 years old with a few generic 2026 additions.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: direct fetch returns a Cloudflare 'Just a moment...' check (HTTP 403); the reader gets 'Quora is only available to signed-in members on your current network. Sign in or sign up to keep reading.'",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": "Stopped at the wall. Two question pages had been served from the search index's stored copy before the wall was hit; their 2026 answers named no places."
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: Is a trip to Goa in December worth it?",
+  "url": "https://www.quora.com/Is-a-trip-to-Goa-in-December-worth-it",
+  "handle": null,
+  "about": "Answers say December is the best but priciest and most crowded month; book ahead.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-09-02",
+  "access": "search-index stored copy only; live page blocked (login wall)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora Goa trip December 2025 which area to stay North or South Goa answers",
+  "note": "Two 2026 answers (2 Sep, 12 Jun) are generic: pleasant weather, peak prices, book early. No named places, so no evidence lines."
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: What is the best place to eat in Goa?",
+  "url": "https://www.quora.com/What-is-the-best-place-to-eat-in-Goa",
+  "handle": null,
+  "about": "Listicle-style answers naming Calamari, Mum's Kitchen, Venite and others.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "search-index stored copy only; live page blocked (login wall)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": "Visible answers are 5 years old; outside the date rule."
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: What are some good restaurants in North Goa?",
+  "url": "https://www.quora.com/What-are-some-good-restaurants-in-North-Goa",
+  "handle": null,
+  "about": "Question page on North Goa restaurants.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: 'Quora is only available to signed-in members on your current network. Sign in or sign up to keep reading.'",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: Which is the best Goan food restaurant in Goa?",
+  "url": "https://www.quora.com/Which-is-the-best-Goan-food-restaurant-in-Goa",
+  "handle": null,
+  "about": "Question page on Goan-cuisine restaurants.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: login wall (same message)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: Which are the best restaurants in Panaji, Goa?",
+  "url": "https://www.quora.com/Which-are-the-best-restaurants-in-Panaji-Goa",
+  "handle": null,
+  "about": "Question page on Panjim restaurants.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: not attempted after the login wall",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: Where should I stay in order to enjoy the nightlife in Goa?",
+  "url": "https://www.quora.com/Where-should-I-stay-in-order-to-enjoy-the-nightlife-in-Goa",
+  "handle": null,
+  "about": "Question page on where to base for nightlife.",
+  "goodFor": [
+   "party",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: login wall (same message)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora Goa trip December 2025 which area to stay North or South Goa answers",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: Which is better, North Goa or South Goa?",
+  "url": "https://www.quora.com/Which-is-better-North-Goa-or-South-Goa-2",
+  "handle": null,
+  "about": "Question page comparing the two halves of the state.",
+  "goodFor": [
+   "logistics",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: login wall (same message)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora Goa trip December 2025 which area to stay North or South Goa answers",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "thread",
+  "name": "Quora: I have heard Goa is very expensive during December...",
+  "url": "https://www.quora.com/I-have-heard-goa-is-very-expensive-during-December-Will-I-be-able-to-have-a-good-time-for-a-week-with-30-to-35k-during-December",
+  "handle": null,
+  "about": "Budget question for a December week on Rs 30-35k.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: not attempted after the login wall",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora Goa trip December 2025 which area to stay North or South Goa answers",
+  "note": ""
+ },
+ {
+  "platform": "quora",
+  "kind": "account",
+  "name": "Travel India with Jay (Quora space)",
+  "url": "https://jaysenjx.quora.com/For-a-Family-Trip-South-Goa-is-Better-or-North-Goa",
+  "handle": "jaysenjx",
+  "about": "A Quora space post comparing North and South Goa for families.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: not attempted after the login wall",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora Goa trip December 2025 which area to stay North or South Goa answers",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "PartyHunt tickets - Events in Goa",
+  "url": "https://tickets.partyhunt.com/events/city/goa",
+  "handle": null,
+  "about": "Ticket shop for Goa's psytrance, techno and village-dance circuit; 71 Goa events listed with date, time, venue address and floor price.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "71 Goa events",
+  "lastActive": "2026-12-07",
+  "access": "plain fetch; single event pages also via agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals/new-years-eve-in-goa-2026-parties",
+  "note": "28 events in the window parsed; 26 written as confirmed. Organiser names shown per event."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Madvibes tickets",
+  "url": "https://tickets.madvibes.in/",
+  "handle": null,
+  "about": "Ticket shop used by Hilltop, House of Chapora, Ocean Pirates, Dpedro and Orion; home page lists every open event with price range.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals/new-years-eve-in-goa-2026-parties",
+  "note": "15 confirmed lines. New finds: GMS Retro Set (20 Dec, Hilltop), Orion Beach Festival (27-28 Dec), Genesis Goa (2-3 Jan)."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Ravist - Electronic music events in Goa",
+  "url": "https://ravist.in/goa/events",
+  "handle": null,
+  "about": "Electronic-music calendar for Goa with line-ups, genres, entry prices and staff picks, plus scene news.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "67 upcoming events",
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://ravist.in/goa",
+  "note": "18 rumoured lines. Only source that showed RROV Anjuna's run (Joris Voorn 28 Dec, Goom Gum 29 Dec, Innellea NYE). News page noted DGTL moving from Mumbai to Goa."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "BookMyShow - Events in Goa",
+  "url": "https://in.bookmyshow.com/explore/events-goa",
+  "handle": null,
+  "about": "National ticketing site's Goa page: NYE parties, music festivals, comedy, cruises, kids.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read (index cards only; dates not on cards)",
+  "harvested": true,
+  "foundAt": "own knowledge of the site; page fetched",
+  "note": "Showed six cards; Goonjh Festival at Genesea by Thalassa was new."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "AllEvents - Goa",
+  "url": "https://allevents.in/goa",
+  "handle": null,
+  "about": "Global event-listing site with Goa categories (parties, concerts, wellness, yoga, kids) and ticketing for some NYE parties.",
+  "goodFor": [
+   "events",
+   "party",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "category lists are client-rendered ('Loading...'); individual event pages readable through agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/festivals/new-years-eve-in-goa-2026-parties",
+  "note": "GOX New Year Boat Party page confirmed. Lists themselves could not be read."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "District (events)",
+  "url": "https://www.district.in/events/",
+  "handle": null,
+  "about": "Zomato's ticketing arm: tickets for Gate No. 3 headliners, Anjunadeep, HOME Festival, cruises and hotel brunches.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "city index https://www.district.in/events/goa returned HTTP 404 ('Sorry, we couldn't find what you're looking for'); single event URLs known from ItsGoa not re-opened",
+  "harvested": false,
+  "foundAt": "https://itsgoa.com/festivals/new-years-eve-in-goa-2026-parties",
+  "note": "First run already read several District event pages."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Resident Advisor - Goa events",
+  "url": "https://ra.co/events/in/goa",
+  "handle": null,
+  "about": "International club listings; Goa page.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: HTTP 403 with 'Please enable JS and disable any ad blocker' (bot check)",
+  "harvested": false,
+  "foundAt": "first harvest evidence (ra.co link)",
+  "note": "Stopped at the check."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Skillbox - events",
+  "url": "https://www.skillboxes.com/events/goa",
+  "handle": null,
+  "about": "Gig ticketing platform; the Goa URL served the national events page.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach web read; no Goa filter visible in the fetched page",
+  "harvested": false,
+  "foundAt": "app's existing events (skillboxes.com link)",
+  "note": ""
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "Afisha Goa 2026",
+  "url": "https://t.me/s/afishagoa",
+  "handle": "afishagoa",
+  "about": "Russian-language daily listing of Goa parties, gigs, kirtans and open mics, one post per event with venue, time and entry price.",
+  "goodFor": [
+   "events",
+   "party",
+   "wellness"
+  ],
+  "size": "8.21K subscribers",
+  "lastActive": "2026-12-07",
+  "access": "public preview page t.me/s/afishagoa (plain fetch, newest 20 posts)",
+  "harvested": true,
+  "foundAt": "agent-reach web search: t.me telegram channel Goa parties events psytrance line-up",
+  "note": "8 lines. Posts are day-of ('today, 6 December'), so read it each morning of the trip rather than in advance. Also carries currency-exchange adverts."
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "Афиша Тусовщиков Гоа (Afisha Tusovschiki Goa)",
+  "url": "https://t.me/s/afishatusovschiki",
+  "handle": "afishatusovschiki",
+  "about": "Russian-language channel on Goa parties, concerts, festivals and markets; carries MIR Arambol and MIRnest Morjim daily line-ups.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "879 subscribers",
+  "lastActive": "2026-12-07",
+  "access": "public preview page t.me/s/afishatusovschiki",
+  "harvested": true,
+  "foundAt": "agent-reach web search: t.me telegram channel Goa parties events psytrance line-up",
+  "note": "2 lines."
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "EndlessParty.Goa",
+  "url": "https://t.me/s/PartyInGoa",
+  "handle": "PartyInGoa",
+  "about": "Bilingual party line-up cards (venue, genre, DJs, time, entry) for Chapora, Anjuna, Vagator and Morjim.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "3.52K subscribers",
+  "lastActive": "2026-06-22",
+  "access": "public preview page t.me/s/PartyInGoa",
+  "harvested": false,
+  "foundAt": "agent-reach web search: t.me telegram channel Goa parties events psytrance line-up",
+  "note": "Newest post on the preview was 22 June 2026; may resume in season."
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "Гоа афиша (goa_afishaa)",
+  "url": "https://t.me/s/goa_afishaa",
+  "handle": "goa_afishaa",
+  "about": "Small Russian-speaking community board: quizzes, yoga, board games, therapy meet-ups in North Goa.",
+  "goodFor": [
+   "events",
+   "wellness"
+  ],
+  "size": "191 subscribers",
+  "lastActive": "2026-11-11",
+  "access": "public preview page t.me/s/goa_afishaa",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": "Low volume."
+ },
+ {
+  "platform": "telegram",
+  "kind": "group",
+  "name": "South Goa - parties [Гоа People]",
+  "url": "https://t.me/south_goa_parties",
+  "handle": "south_goa_parties",
+  "about": "Group about parties, events and restaurants in South Goa (Russian and English).",
+  "goodFor": [
+   "events",
+   "party",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: it is a group, so t.me/s/ redirects to the join page with no message preview",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": "Would need a Telegram account; not attempted."
+ },
+ {
+  "platform": "telegram",
+  "kind": "group",
+  "name": "Мероприятия на юге Гоа (eventsnaugegoa)",
+  "url": "https://t.me/eventsnaugegoa",
+  "handle": "eventsnaugegoa",
+  "about": "Announcements of South Goa meet-ups, concerts, film nights, workshops, yoga and language classes.",
+  "goodFor": [
+   "events",
+   "wellness",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: no public message preview (redirects to the join page)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": ""
+ },
+ {
+  "platform": "telegram",
+  "kind": "group",
+  "name": "GOA | GoaPeople Forum",
+  "url": "https://t.me/goapeopleforum",
+  "handle": "goapeopleforum",
+  "about": "Russian-language Goa forum with topic sections for questions about living and travelling in Goa.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: no public message preview (redirects to the join page)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": ""
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "GOA PARTY CIRCLE",
+  "url": "https://telegram.im/goapartycircle",
+  "handle": "goapartycircle",
+  "about": "Goa party channel listed by a Telegram directory.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: t.me/s/goapartycircle timed out with no response",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": "Not retried."
+ },
+ {
+  "platform": "telegram",
+  "kind": "channel",
+  "name": "MIR - Music Is Religion",
+  "url": "https://tg.me/mircommun",
+  "handle": "mircommun",
+  "about": "Channel of the MIR venues in Arambol and Morjim.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: t.me telegram channel Goa parties events psytrance line-up",
+  "note": "Its line-ups are reposted on afishatusovschiki."
+ },
+ {
+  "platform": "telegram",
+  "kind": "group",
+  "name": "Goa party maker (chat)",
+  "url": "https://tg.me/goapartymaker",
+  "handle": "goapartymaker",
+  "about": "Chat group attached to the Afisha Goa channel.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run; chat group",
+  "harvested": false,
+  "foundAt": "agent-reach web search: t.me telegram channel Goa parties events psytrance line-up",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "PartyHunt - community channels",
+  "url": "https://partyhunt.com/join-community-channels/",
+  "handle": null,
+  "about": "PartyHunt's page of links to its WhatsApp and Telegram community channels.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: telegram channel Goa events what's happening t.me/s",
+  "note": "Lead for more channel names."
+ },
+ {
+  "platform": "facebook",
+  "kind": "group",
+  "name": "Taste of Goa (Facebook group)",
+  "url": "https://www.facebook.com/groups/TasteOfGoa/",
+  "handle": null,
+  "about": "Public food group where members ask for and trade Goa restaurant recommendations.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-04-22",
+  "access": "reader shows a post and its top 3 comments without login; the rest sits behind 'See more on Facebook' and a log-in form",
+  "harvested": true,
+  "foundAt": "agent-reach web search: facebook.com public group Goa food lovers restaurant reviews recommendations",
+  "note": "1 post read (lobster, 32 comments, 3 visible): 3 lines. Useful warning that crayfish is commonly sold as lobster."
+ },
+ {
+  "platform": "facebook",
+  "kind": "group",
+  "name": "Goa Foodie (Facebook group)",
+  "url": "https://www.facebook.com/groups/GoaFoodie/",
+  "handle": null,
+  "about": "Long-running Goan food group; threads asking for fish thali, shack and South Goa restaurant suggestions.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-10-01",
+  "access": "blocked: post page returned 'This page isn't available right now. This may be because of a technical error' with a log-in form",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com public group Goa food lovers restaurant reviews recommendations",
+  "note": "Thread 'Recommendations for restaurants in South Goa' (1 Oct 2025) could not be read."
+ },
+ {
+  "platform": "facebook",
+  "kind": "group",
+  "name": "GOA (mygoa) Facebook group",
+  "url": "https://www.facebook.com/groups/mygoa/",
+  "handle": null,
+  "about": "General Goa lovers' group with food and travel questions.",
+  "goodFor": [
+   "eat",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2025-03-19",
+  "access": "blocked: post page showed only 'Log In ... See more on Facebook'",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com public group Goa food lovers restaurant reviews recommendations",
+  "note": ""
+ },
+ {
+  "platform": "facebook",
+  "kind": "page",
+  "name": "La dolce vita - Goa (Facebook page)",
+  "url": "https://www.facebook.com/italianigoa/",
+  "handle": "italianigoa",
+  "about": "Page of an Italian restaurant on Agonda beach; shows hours, price range and recommendation rate.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "616 followers",
+  "lastActive": "2026-11-27",
+  "access": "reader shows the page header and newest post without login",
+  "harvested": false,
+  "foundAt": "https://www.cntraveller.in/story/the-best-restaurants-in-south-goa/",
+  "note": "Proof that venue pages are readable logged out; useful for checking a venue is alive this season."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Lokaso - 5 Facebook Groups Every Goan Must Be A Part Of",
+  "url": "https://www.golokaso.com/blogs/goa-facebook-groups/",
+  "handle": null,
+  "about": "2017 blog post naming the main Goa Facebook groups.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2017-06-03",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com public group Goa food lovers restaurant reviews recommendations",
+  "note": "Lead for more group names."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "South Goa Life - Event Calendar",
+  "url": "https://southgoalife.in/events/",
+  "handle": null,
+  "about": "Community calendar for Palolem, Patnem and Agonda: weekly jams, quizzes, singing circles, bazaars and workshops posted by venues.",
+  "goodFor": [
+   "events",
+   "wellness",
+   "eat",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read (first page of the list; a 'Load More' button hides the rest)",
+  "harvested": true,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": "8 recurring events and 6 venue lines. The only South Goa-specific calendar found."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Goa Tonight",
+  "url": "https://goatonight.com/",
+  "handle": null,
+  "about": "Daily-updated day/night guide to Goa events: parties, live music, comedy, markets, yoga, runs, food; also 'Hidden Gems' and creators.",
+  "goodFor": [
+   "events",
+   "party",
+   "wellness",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read (61K-character page)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": "Opened; shows today and this week only, so read it during the trip. Has per-event pages (goatonight.com/events/<slug>)."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "goa2go - Things to Do in Goa Today",
+  "url": "https://goa2go.in/",
+  "handle": null,
+  "about": "Hour-by-hour list of what starts today in Goa (34 on 7 Dec, 67 more running): yoga drop-ins, bazaars, cruises, gigs, with prices.",
+  "goodFor": [
+   "events",
+   "wellness",
+   "adventure"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": "Today/tomorrow/weekend/week views; shows runs such as Joy Goa lunch cruises 'until 30 Dec'. First run used one of its pages."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "GoaFlix - Events",
+  "url": "https://goaflix.com/events",
+  "handle": null,
+  "about": "Discovery site with a 'next seven days' strip of generic recurring events (sunset sessions, Saturday Night Market).",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": "Thin; generic entries without dates or organisers."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Cats Can Dance - Goa parties",
+  "url": "https://catscandance.com/parties/goa/live",
+  "handle": null,
+  "about": "Curated party listings by sound (underground, techno, house, psy, live) that only list nights with a credible artist or promoter.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": "41 underground, 13 house, 10 techno, 8 psy nights listed on 7 Dec. First run used one page."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Gigs Calendar",
+  "url": "https://gigscalendar.com/",
+  "handle": null,
+  "about": "Calendar of electronic and underground events across India.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: facebook.com page Goa events live music gigs this week",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "thread",
+  "name": "Team-BHP: Bangalore to Goa road trip - food, friends, drives and sunset yacht",
+  "url": "https://www.team-bhp.com/news/bangalore-goa-road-trip-food-friends-drives-sunset-yacht-fun",
+  "handle": null,
+  "about": "A 14-person December 2025 road trip built around eating out in North Goa, with frank notes on each venue.",
+  "goodFor": [
+   "eat",
+   "party",
+   "adventure"
+  ],
+  "size": null,
+  "lastActive": "2025-12-31",
+  "access": "agent-reach web read (stored copy)",
+  "harvested": true,
+  "foundAt": "agent-reach web search: team-bhp.com travelogue Goa road trip 2026 restaurants we ate at South Goa",
+  "note": "7 lines incl. a fire-safety warning about Purple Martini written just after the December 2025 club fire."
+ },
+ {
+  "platform": "web",
+  "kind": "thread",
+  "name": "Team-BHP: Goa & Belgaum road trip - dishes we savoured",
+  "url": "https://www.team-bhp.com/news/goa-belgaum-road-trip-various-dishes-we-savoured-along-way",
+  "handle": null,
+  "about": "Monsoon 2025 drive with meals at Fort Tiracol and Verandah in Mandrem.",
+  "goodFor": [
+   "eat",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2025-09-03",
+  "access": "agent-reach web read (stored copy)",
+  "harvested": true,
+  "foundAt": "agent-reach web search: team-bhp.com travelogue Goa road trip 2026 restaurants we ate at South Goa",
+  "note": "2 lines."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Team-BHP - Travelogues forum",
+  "url": "https://www.team-bhp.com/forum/travelogues/",
+  "handle": null,
+  "about": "Indian motoring forum's travelogue board; road-trip reports to Goa with route conditions, stays and meals.",
+  "goodFor": [
+   "eat",
+   "logistics",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "task brief; page fetched",
+  "note": "Other 2025-26 Goa items seen but unread: Scorpio-N Chennai-Goa trip (thread 303742), Pune-South Goa route reports (May and Sept 2026)."
+ },
+ {
+  "platform": "web",
+  "kind": "thread",
+  "name": "Team-BHP: Mahindra Scorpio-N road trip Chennai - Goa - Coastal Karnataka",
+  "url": "https://www.team-bhp.com/forum/travelogues/303742-mahindra-scorpio-n-road-trip-chennai-goa-coastal-karnataka-chennai-2.html",
+  "handle": null,
+  "about": "Multi-page travelogue of a family drive that includes Goa.",
+  "goodFor": [
+   "logistics",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-12-31",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: team-bhp.com travelogue Goa road trip 2026 restaurants we ate at South Goa",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "IndiaMike - Goa forum",
+  "url": "https://www.indiamike.com/india/goa-f23/",
+  "handle": null,
+  "about": "Old-school India travel forum; Goa board with long-running threads on Palolem, Agonda and Arambol.",
+  "goodFor": [
+   "beach",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-05-19",
+  "access": "agent-reach web read (thread index readable)",
+  "harvested": false,
+  "foundAt": "task brief; page fetched",
+  "note": "Nearly dormant: the newest post shown was 19 May 2026 and most threads are years old. Nothing dated 2025-26 worth harvesting was found."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Tripadvisor - Goa travel forum",
+  "url": "https://www.tripadvisor.in/ShowForum-g297604-i6045-Goa.html",
+  "handle": null,
+  "about": "Tripadvisor's Goa forum, used heavily by returning British and European winter visitors.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: HTTP 403 with 'Please enable JS and disable any ad blocker' (bot check)",
+  "harvested": false,
+  "foundAt": "task brief; fetch attempted",
+  "note": "Stopped at the check."
+ },
+ {
+  "platform": "web",
+  "kind": "thread",
+  "name": "Tripadvisor Goa forum: Trip report 25/26",
+  "url": "https://www.tripadvisor.com/ShowTopic-g297604-i6045-k15476116-Trip_report_25_26-Goa.html",
+  "handle": null,
+  "about": "A 2025-26 season trip report thread on the Goa forum.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2025-12-31",
+  "access": "blocked: Tripadvisor bot check (not attempted after the forum index was refused)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: indiamike.com Goa forum 2026 season report Palolem Agonda Arambol",
+  "note": "Most promising forum thread found; needs a route that Tripadvisor allows."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "The Nod - North Goa's 50 best food and drink list",
+  "url": "https://thenodmag.com/content/top-50-north-goa-restaurant-bars-food-tourists",
+  "handle": null,
+  "about": "Editor's 'local-approved' top 50 for the 2025-26 season, Panjim to Olaulim, with NEW flags and a paragraph each.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2025-12-26",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "50 lines, source=list. A 2026 edition is likely around Christmas 2026: check before the trip."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Robb Report India - Siddharth Dhanvant Shanghvi's favourite haunts in North Goa",
+  "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+  "handle": null,
+  "about": "A Goa-resident author's short list of cafes, shops, produce suppliers and one yoga shala, with addresses.",
+  "goodFor": [
+   "eat",
+   "shop",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": "2025-12-19",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "15 lines; strong on shops and produce the first run lacked."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India - 'The taverna doesn't need you, you need the taverna'",
+  "url": "https://www.cntraveller.in/story/the-best-tavernas-in-goa/",
+  "handle": null,
+  "about": "Goan chefs, a feni maker and a guide name their tavernas and explain the etiquette for visitors.",
+  "goodFor": [
+   "drink",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-04-06",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "16 lines. Etiquette: drink what is served, eat what is fresh, read the room, you are not the centre."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "CNT India - Ask a local: Siddharth Kerkar's guide to North Goa",
+  "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+  "handle": null,
+  "about": "An Assagao artist-restaurateur's day in North Goa: dawn walks, museums, craft and sari shops, restaurants, bars, live music, local rules.",
+  "goodFor": [
+   "culture",
+   "shop",
+   "eat",
+   "drink",
+   "party",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-02-28",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "17 lines. Tips: do not phone locals 1-4pm, do not trust map apps on diversions, base in Assagao, Arpora or Saligao."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "CNT x District Top Restaurant Awards 2026: Goa winners",
+  "url": "https://www.cntraveller.in/story/the-best-restaurants-in-goa-revealed/",
+  "handle": null,
+  "about": "The 13 Goa restaurants in the 2026 national top 50 with ranks, a paragraph and an insider tip each.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-10-05",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": "13 lines, source=list."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Condé Nast Traveler (US) - Where to Go in Goa, According to a Local Artist and Restaurateur",
+  "url": "https://www.cntraveler.com/story/where-to-go-in-goa-india-according-to-a-local-artist-and-restaurateur",
+  "handle": null,
+  "about": "US edition's version of Siddharth Kerkar's Goa picks.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "culture",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-04-27",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "Probably overlaps the CNT India 'Ask a local' piece."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Eastside - A local's guide to Goa's liveliest taverns",
+  "url": "https://www.eastside.asia/articles/a-local-s-guide-to-goa-s-liveliest-taverns",
+  "handle": null,
+  "about": "A South Goa resident's tavern picks: Joseph Bar, Cajy Bar in Arpora, Meenali Bar on Chorao, Bobby's Bar in Agonda, Pablo's.",
+  "goodFor": [
+   "drink",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "Opened, but the page shows no publication date, so it was not harvested under the 2025-26 rule. Worth harvesting once a date is established."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "Brown Paper Bag - bpb Goa, Season 3",
+  "url": "https://brownpaperbag.in/goa-season-3",
+  "handle": null,
+  "about": "Previous season's edition of the bpb Goa guide.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: Goa guide 2026 best places to eat drink shop by a local insider magazine",
+  "note": "Superseded by Season 4."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Paperboard - New Restaurants in Goa 2026: 10 Tables to Book Before You Book the Flight",
+  "url": "https://www.paperboard.co.in/post/new-restaurants-goa-2026",
+  "handle": null,
+  "about": "Ten current North Goa tables and bars with a what-to-order line, a one-line verdict and opening hours for late bars and breakfast spots.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-11-20",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": "11 lines. Notes Boilermaker is No. 8 on Asia's 50 Best Bars 2026."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Gorilla Concierge - Goa Nightlife 2026: Where to Go and What to Know",
+  "url": "https://gorillaconcierge.com/goa-nightlife-sundowners-safety-guide/",
+  "handle": null,
+  "about": "Villa concierge's area-by-area nightlife guide framed around the crackdown after the December 2025 club fire, with venue-safety checks.",
+  "goodFor": [
+   "party",
+   "drink",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-15",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "agent-reach web search: Goa nightlife 2026 best clubs and party places guide Vagator Anjuna",
+  "note": "16 lines incl. two warnings. Compiled from other guides (cites The Goan, Slurrp, EazyDiner), so second-hand; commercial site."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Vogue India - 29 new restaurants in India you need to eat at this November (2026)",
+  "url": "https://www.vogue.in/content/new-restaurants-in-india-you-need-to-eat-at-this-november-2026",
+  "handle": null,
+  "about": "Monthly national openings round-up that includes Goa entries.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-11-07",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": "Queued; Vogue India runs this monthly."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Restaurant India - Vivanta Miramar launches rooftop glasshouse Verre",
+  "url": "https://www.restaurantindia.in/news/vivanta-miramar-launches-rooftop-glasshouse-verre-in-goa.n17815",
+  "handle": null,
+  "about": "Trade news on Verre, the new rooftop bar-restaurant at Vivanta Goa, Miramar.",
+  "goodFor": [
+   "drink",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-02",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": "Verre hosts the DJ Suketu sundowner on 27 Dec."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "The Style Wire - What's New: F&B launches across India (winter 2026)",
+  "url": "https://thestylewire.in/new-fnb-launches-restaurants-cafes-india-winter-2026/",
+  "handle": null,
+  "about": "Round-up of winter 2026 restaurant and cafe launches nationally.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-12-02",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Karma Group - Karma Beach lands in Goa",
+  "url": "https://karmacommunity.karmagroup.com/experience-karma/karma-beach-lands-in-goa/",
+  "handle": null,
+  "about": "Operator's announcement of a Karma Beach club opening in Goa.",
+  "goodFor": [
+   "party",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-12-01",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": "New beach club this season; worth a check."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "goa2go - HOF (House of Fiturr) grand opening",
+  "url": "https://goa2go.in/event/hof-house-of-fiturr-grand-opening-20261204-dc88dc",
+  "handle": null,
+  "about": "Listing for the opening run of a new House of Fiturr venue, until 5 December 2026.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: new restaurants and bars in Goa December 2026 openings this season",
+  "note": "New venue lead."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Goa Diaries - Goa Nightlife Guide 2026",
+  "url": "https://goadiaries.in/goa-nightlife-guide-2026/",
+  "handle": null,
+  "about": "Blog guide to clubs, prices and beach parties.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-07-25",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: Goa nightlife 2026 best clubs and party places guide Vagator Anjuna",
+  "note": "SEO-style guide; low priority."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Coco's Nest - 10 clubs and nightlife spots in Goa worth a night out",
+  "url": "https://cocosnest.com/goa/guides/best-clubs-in-goa",
+  "handle": null,
+  "about": "Villa company's nightlife picks.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-09-17",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: Goa nightlife 2026 best clubs and party places guide Vagator Anjuna",
+  "note": "Low priority."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "TruGoa Journal - The Best Restaurants in Goa",
+  "url": "https://www.trugoa.in/journal/best-restaurants-goa",
+  "handle": null,
+  "about": "Goa stay brand's restaurant guide.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-08-30",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": "Queued."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Telegraph Travel - The best restaurants in Goa",
+  "url": "https://www.telegraph.co.uk/travel/destinations/asia/india/goa/goa-best-restaurants/",
+  "handle": null,
+  "about": "British newspaper's expert-picked Goa restaurants.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-08-13",
+  "access": "not opened in this run (site is usually paywalled)",
+  "harvested": false,
+  "foundAt": "agent-reach web search: quora.com What are the best restaurants in Goa 2026 answer",
+  "note": "Queued."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Department of Tourism, Government of Goa",
+  "url": "https://goatourism.gov.in/",
+  "handle": null,
+  "about": "Official department site: getting-around pages, wellness tourism, helpline 1364, events calendar, event archive, notices.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-11-20",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "first harvest evidence (goatourism.gov.in link); page fetched",
+  "note": "Events Calendar page checked for December entries (see note in report). Links out to goa-tourism.com (GTDC) and letsgoa.co.in."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Goa Tourism - Events Calendar",
+  "url": "https://goatourism.gov.in/events-calendar/",
+  "handle": null,
+  "about": "Department's calendar page of state-backed festivals.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-20",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://goatourism.gov.in/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Goa Tourism Development Corporation (goa-tourism.com)",
+  "url": "https://www.goa-tourism.com/",
+  "handle": null,
+  "about": "GTDC's booking site for state-run tours, cruises and residencies.",
+  "goodFor": [
+   "adventure",
+   "daytrip",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: plain fetch returned HTTP 400 with an empty body",
+  "harvested": false,
+  "foundAt": "https://goatourism.gov.in/",
+  "note": "Not retried."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Lets Goa (letsgoa.co.in)",
+  "url": "https://letsgoa.co.in/activity/things-to-do-in-goa",
+  "handle": null,
+  "about": "Activities portal linked from the tourism department's site.",
+  "goodFor": [
+   "adventure",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "https://goatourism.gov.in/events-calendar/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Incredible Goa (magazine)",
+  "url": "https://www.incrediblegoa.org/",
+  "handle": null,
+  "about": "Goa society and business magazine with food, lifestyle, travel and event sections.",
+  "goodFor": [
+   "eat",
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-09-24",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "own probe of Goa outlets; page fetched",
+  "note": "2026 food features read ('A Local's Guide to Eating Fish Thali', 28 Jul 2026) are generic essays that name no restaurants; older listicles are 2017. Event section is trade and college events."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "O Heraldo - Cafe section",
+  "url": "https://www.heraldgoa.in/cafe/",
+  "handle": null,
+  "about": "Goa's oldest daily's culture and lifestyle section: concerts, exhibitions, festivals, craft, food features, updated daily.",
+  "goodFor": [
+   "culture",
+   "events",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "agent-reach web read",
+  "harvested": false,
+  "foundAt": "https://www.heraldgoa.in/",
+  "note": "Read two December pieces (Stop-Gaps choir concerts 5-6 Dec; Festa do Povo 5-6 Dec at Patto Plaza): both fall before the trip. Check again mid-December for Christmas concert and crib coverage."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "The Goan - Life & Sunday",
+  "url": "https://www.thegoan.net/life-sunday",
+  "handle": null,
+  "about": "Sunday features of The Goan daily: local food entrepreneurs, columns, culture.",
+  "goodFor": [
+   "eat",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "agent-reach web read",
+  "harvested": true,
+  "foundAt": "https://www.thegoan.net/",
+  "note": "1 line (Aavois! in Colva). First run used The Goan for news items only."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "The Navhind Times",
+  "url": "https://www.navhindtimes.in/",
+  "handle": null,
+  "about": "Goa English daily with Buzz and Zest lifestyle pages.",
+  "goodFor": [
+   "culture",
+   "events",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: site returned HTTP 500 'Database Error' on 2026-12-07",
+  "harvested": false,
+  "foundAt": "first harvest evidence (navhindtimes.in link); fetch attempted",
+  "note": "Server fault, not a refusal; try again at refresh."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Planet Goa",
+  "url": "https://planetgoaonline.com/",
+  "handle": null,
+  "about": "Goa travel and lifestyle magazine site.",
+  "goodFor": [
+   "eat",
+   "culture",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: HTTP 522 'Connection timed out' from its CDN, which reported the origin host as tshirtsmatters.com",
+  "harvested": false,
+  "foundAt": "own knowledge of the title; fetch attempted",
+  "note": "Domain may have lapsed or been repointed."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "Zomato Collections - Goa",
+  "url": "https://www.zomato.com/goa/collections",
+  "handle": null,
+  "about": "Zomato's handpicked restaurant collections for Goa.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "page shell loads but the collections are client-rendered, so no list is readable",
+  "harvested": false,
+  "foundAt": "task brief; page fetched",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "Swiggy Dineout - Best Restaurants in Goa",
+  "url": "https://www.swiggy.com/dineout/goa",
+  "handle": null,
+  "about": "Table-booking list of about 1,000 Goa restaurants with ratings, cost for two and offers.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": "1000 restaurants",
+  "lastActive": null,
+  "access": "agent-reach web read (first screen; 'Show more' hides the rest)",
+  "harvested": false,
+  "foundAt": "task brief; page fetched",
+  "note": "A ranking with discounts, not opinions; Kokum Curry (4.4) led the list. Useful for cost-for-two checks."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "EazyDiner - Best Restaurants in Goa",
+  "url": "https://www.eazydiner.com/goa/restaurants",
+  "handle": null,
+  "about": "Discount-led restaurant list, heavy on Calangute-Baga, with cuisines and cost for two.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "task brief; page fetched",
+  "note": "Ordered by offers and includes ads; not treated as evidence."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Goa Tourism - State Festivals calendar 2026-2027 (PDF)",
+  "url": "https://goatourism.gov.in/wp-content/uploads/2018/12/State-Festival.pdf",
+  "handle": null,
+  "about": "One-page official list of state festivals with tentative months and venues.",
+  "goodFor": [
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach web read (reader extracts the PDF text)",
+  "harvested": false,
+  "foundAt": "https://goatourism.gov.in/events-calendar/",
+  "note": "Two undated December 2026 leads: a Sea Food Festival (venue to be decided) and Ramponkaranche Fest at Arambol. No dates given, so not written as events. January 2027: Food and Cultural Festival, Margao."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Soul Travelling - 12 Days of Christmas (2026)",
+  "url": "https://www.soultravelling.in/12-days-of-christmas",
+  "handle": null,
+  "about": "Goan-run tour outfit's Christmas programme, 13-27 December 2026: sweet-making at home, food trails, crib hopping, village walk, family feast.",
+  "goodFor": [
+   "events",
+   "culture",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+  "note": "8 confirmed dated experiences inside the trip window, each with time, length and price. None were in the app's events."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Soul Travelling - 15 Things To Do In North Goa: A Local's Guide",
+  "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+  "handle": null,
+  "about": "Locals' list beyond beaches: dawn at Chapora fort, chapel trail, bookshop, markets, thalis, quiet concept stores, Reis Magos sunset.",
+  "goodFor": [
+   "culture",
+   "eat",
+   "shop",
+   "beach",
+   "adventure"
+  ],
+  "size": null,
+  "lastActive": "2025-07-14",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": "19 lines."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Soul Travelling",
+  "url": "https://www.soultravelling.in/",
+  "handle": null,
+  "about": "Goa-based experience company run by Goans: heritage walks, food trails, island and village tours, 'Goa Socials' meet-ups, plus a blog.",
+  "goodFor": [
+   "culture",
+   "daytrip",
+   "eat",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "first harvest evidence (soultravelling.in links)",
+  "note": "Blog has more local guides not read here."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "House of Nivak Journal - Things to Do in Siolim / Places to Visit in North Goa",
+  "url": "https://houseofnivak.com/journal/things-to-do-in-siolim",
+  "handle": null,
+  "about": "Villa brand's journal with area guides to Siolim and North Goa (September 2026).",
+  "goodFor": [
+   "eat",
+   "drink",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-09-30",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": "Queued; commercial."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "The Blue Kite - Best Cafes in Assagao & Siolim",
+  "url": "https://www.thebluekite.com/blogs/best-cafes-in-assagao-and-siolim",
+  "handle": null,
+  "about": "Villa-rental blog's cafe guide for Assagao and Siolim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-05-25",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": "Queued; commercial."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "goa.me - Where to Live in Goa: 7 Best Villages and Towns for Newcomers",
+  "url": "https://www.goa.me/post/where-to-live-in-goa",
+  "handle": null,
+  "about": "Resident-oriented guide comparing villages and towns.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-15",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": "goa.me also posts venue pieces (first run used two)."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "TravellerNaman - North of the Noise",
+  "url": "https://travellernaman.com/stories/north-goa",
+  "handle": null,
+  "about": "Personal travel story about the quieter north of Goa.",
+  "goodFor": [
+   "beach",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2025-05-20",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "Vianaar - A Design-Led Itinerary: Spaces, Cafes and Quiet Corners",
+  "url": "https://www.vianaar.com/blogs/cafes-in-goa.php",
+  "handle": null,
+  "about": "Developer's blog itinerary of design-forward cafes.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-04-17",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "agent-reach web search: blog by someone who lives in Goa: my favourite local places this season 2026 Siolim Assagao Aldona resident",
+  "note": "Commercial."
+ },
+ {
+  "platform": "web",
+  "kind": "search",
+  "name": "agent-reach web search (Exa)",
+  "url": "https://exa.ai/",
+  "handle": null,
+  "about": "The fallback semantic search used for Substack, Telegram, Facebook, forum and guide discovery in this run.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked from the 13th query: 'Exa: You've hit Exa's free MCP rate limit. Create a free Exa account to get your own usage allowance and rate limits.'",
+  "harvested": false,
+  "foundAt": "research/ACCESS.md",
+  "note": "12 queries succeeded before the limit. The error text also told the reader to create an API key and change the MCP URL; ignored."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "The St. Regis Goa Resort - Holiday Events",
+  "url": "https://www.marriott.com/en-us/hotels/goixr-the-st-regis-goa-resort/experiences/holidays",
+  "handle": null,
+  "about": "The Cavelossim resort's own festive programme, 20 December to 6 January, with dates, times and outlets.",
+  "goodFor": [
+   "events",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "WebSearch: Goa December 2026 Christmas New Year guide where to eat what to do",
+  "note": "10 confirmed events in the window, two not on any aggregator (tree lighting and beachside brunch on 20 Dec). No prices shown."
+ },
+ {
+  "platform": "podcast",
+  "kind": "podcast",
+  "name": "Susegad Stories From Goa (Clyde D'Souza)",
+  "url": "https://susegadstoriesfromgoa.buzzsprout.com/",
+  "handle": null,
+  "about": "Interview podcast with people shaping Goa (chefs, musicians, makers); 35 episodes since 2022.",
+  "goodFor": [
+   "culture",
+   "eat"
+  ],
+  "size": "35 episodes",
+  "lastActive": "2023-05-04",
+  "access": "plain fetch; episode pages carry transcripts",
+  "harvested": false,
+  "foundAt": "WebSearch: podcast Goa episode 2026 chef restaurateur Goa food scene show notes",
+  "note": "Latest episode shown is May 2023 (Sonia Shirsat); the Avinash Martins episode is December 2022. Outside the date rule."
+ },
+ {
+  "platform": "podcast",
+  "kind": "podcast",
+  "name": "In My Kitchen with Paula - Exploring Goan Food and Culture with Lara Victoria",
+  "url": "https://www.buzzsprout.com/2152669/episodes/16743784",
+  "handle": null,
+  "about": "Canadian culinary-travel podcast episode on Goan dishes and Portuguese influence, with full transcript.",
+  "goodFor": [
+   "eat",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2025-03-13",
+  "access": "plain fetch (transcript on the page)",
+  "harvested": false,
+  "foundAt": "WebSearch: podcast Goa episode 2026 chef restaurateur Goa food scene show notes",
+  "note": "Transcript scanned: dishes (xacuti, chorizo pao, croquettes) and Old Goa basilicas are mentioned but no venues are named."
+ },
+ {
+  "platform": "podcast",
+  "kind": "podcast",
+  "name": "Food From Here and There - Ralph Prazeres (Padaria Prazeres)",
+  "url": "https://omny.fm/shows/food-from-here-and-there/ralph-prazeres-padaria-prazeres",
+  "handle": null,
+  "about": "Episode with the Padaria Prazeres chef on pastel de nata and opening a bakery in Goa.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "plain fetch (description only, undated)",
+  "harvested": false,
+  "foundAt": "WebSearch: podcast Goa episode 2026 chef restaurateur Goa food scene show notes",
+  "note": "Background on one venue; no date on the page."
+ },
+ {
+  "platform": "podcast",
+  "kind": "podcast",
+  "name": "Goa - a podcast by Goa.me",
+  "url": "https://anchor.fm/goapodcast",
+  "handle": null,
+  "about": "Conversations about Goa's people and places by the Goa.me community.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2020-12-23",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "WebSearch: podcast Goa episode 2026 chef restaurateur Goa food scene show notes",
+  "note": "Newest episode shown is December 2020."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Eat & Stay Goa magazine (November 2026 issue)",
+  "url": "https://itsgoa.com/magazine/issues/eat-and-stay-goa-november-issue-2026",
+  "handle": null,
+  "about": "ItsGoa's food and hospitality magazine; the 2025 edition is also on Issuu.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-11-16",
+  "access": "not opened in this run",
+  "harvested": false,
+  "foundAt": "https://itsgoa.com/",
+  "note": "Queued: likely restaurant features for this season. Other titles: Being Goan, Health & Wellness Goa."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Places directory",
+  "url": "https://itsgoa.com/places",
+  "handle": null,
+  "about": "Directory of 1,151 Goa places by area and type: 454 restaurants, 76 bars, 73 cafes, 107 shops, 58 attractions, 27 beaches.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "shop",
+   "beach",
+   "culture",
+   "wellness"
+  ],
+  "size": "1,151 places",
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://itsgoa.com/",
+  "note": "Descriptions are short write-ups, some from older seasons; good for checking a name exists and where."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - area guides (Assagao, Fontainhas, Palolem, Anjuna, Candolim)",
+  "url": "https://itsgoa.com/explore",
+  "handle": null,
+  "about": "Area guides covering beach, market and food for individual villages.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "culture",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "plain fetch",
+  "harvested": false,
+  "foundAt": "https://itsgoa.com/",
+  "note": "Queued."
+ },
+ {
+  "platform": "web",
+  "kind": "page",
+  "name": "ItsGoa - Palolem, Goa: Area Guide to Beaches, Food and Stays",
+  "url": "https://itsgoa.com/explore/palolem-goa-area-guide",
+  "handle": null,
+  "about": "Full area guide to Palolem and Canacona: the bay, boat trips, neighbouring beaches, sanctuary, temple, shopping, silent disco, food, stays.",
+  "goodFor": [
+   "beach",
+   "eat",
+   "adventure",
+   "daytrip",
+   "shop",
+   "party",
+   "culture",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-01",
+  "access": "plain fetch",
+  "harvested": true,
+  "foundAt": "https://itsgoa.com/",
+  "note": "14 lines. Marked 'Updated December 2026'. Sister guides for Anjuna, Mapusa, Assagao, Fontainhas and Candolim not read."
+ }
+]

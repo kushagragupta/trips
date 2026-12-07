@@ -1,0 +1,1553 @@
+[
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "That Cheesy Goan",
+  "url": "https://www.instagram.com/thatcheesygoan/",
+  "handle": "thatcheesygoan",
+  "about": "Goan food creator: new openings and family-run thali kitchens, with address, hours and prices in each caption.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "293K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Best food source read: 11 places from one grid, mostly South Goa and Panjim. Some posts are launch promos (Madras Pesu, NORO, Roy's Wonderland)."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Insider",
+  "url": "https://www.instagram.com/goainsider_/",
+  "handle": "goainsider_",
+  "about": "North Goa promo page that sells paid shoots: drone scenery, venue adverts, shared operator reels.",
+  "goodFor": [
+   "party",
+   "eat",
+   "adventure"
+  ],
+  "size": "163K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Both listed reels (21 and 22 Nov) were film-festival drone shots with no place named. Three ad lines only."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Things2do Goa",
+  "url": "https://www.instagram.com/things2doingoa_/",
+  "handle": "things2doingoa_",
+  "about": "Lifestyle brand's Goa page: memes, polls and carousels with place names inside the images.",
+  "goodFor": [
+   "party",
+   "shop",
+   "eat"
+  ],
+  "size": "142K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Three posts opened, none names a place in its caption; needs image reading, which this run cannot do."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Story",
+  "url": "https://www.instagram.com/goa_story/",
+  "handle": "goa_story",
+  "about": "Large paid-promotion page: advert reels for clubs, sundowner bars, yachts and resorts in North Goa.",
+  "goodFor": [
+   "party",
+   "drink"
+  ],
+  "size": "556K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Bio says DM for paid promotion. Ten ad lines; one New Year's Eve lead (Tiktii). Praise carries no weight."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Whats Hot Goa",
+  "url": "https://www.instagram.com/whatshot_goa/",
+  "handle": "whatshot_goa",
+  "about": "Times Internet city page: reposted visitor reels and text memes; place names mostly sit in the images.",
+  "goodFor": [
+   "beach",
+   "daytrip",
+   "eat"
+  ],
+  "size": "54K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Three posts opened; only The Cape Goa and Cabo de Rama were named in captions."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Darling",
+  "url": "https://www.instagram.com/goa_darling/",
+  "handle": "goa_darling",
+  "about": "Paid nightlife and travel promo page; also sells New Year hotel-and-concert packages.",
+  "goodFor": [
+   "party",
+   "events",
+   "drink"
+  ],
+  "size": "358K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Pinned post gave HOME Music Festival headliners for 29 and 30 Dec and a 31 Dec hotel gala. Promotional throughout."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Unfiltered Goa",
+  "url": "https://www.instagram.com/unfiltered_goa/",
+  "handle": "unfiltered_goa",
+  "about": "Creator duo posting daily promo-style reels for sundowner bars, clubs and restaurants in North Goa.",
+  "goodFor": [
+   "party",
+   "drink",
+   "eat"
+  ],
+  "size": "231K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Grid alone gave 11 ad lines (Kiki, Noah, Sarabi, Masaya, Baaree, Brisa, Commune, Tomatoes). No prices, no criticism."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "GoanStory",
+  "url": "https://www.instagram.com/goanstory/",
+  "handle": "goanstory",
+  "about": "Local food bloggers reviewing everyday restaurants and bars inland and in Candolim, dishes named.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "48.8K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Five places with real detail (Wave Deck, Patrao's, Star Bar Ponda, SOL Pizzerias, Hotel Jay Ganesh). Good for the inland gap."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Rakshanda Sawant",
+  "url": "https://www.instagram.com/rakshandasrecipes/",
+  "handle": "rakshandasrecipes",
+  "about": "Food creator mixing recipes with restaurant reels: thalis, veg places, snack counters, with prices.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": "51.7K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Five places incl. Blue Heaven's 16-item thali (Colva Beach Rd, Mungul; closed Wednesdays per caption) and Bombay Gourmet, Assagao."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Guru",
+  "url": "https://www.instagram.com/goa_guru1/",
+  "handle": "goa_guru1",
+  "about": "Promo travel page for clubs, sundowner venues and stays around Vagator and Morjim.",
+  "goodFor": [
+   "party",
+   "drink",
+   "events"
+  ],
+  "size": "137K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Gave the Casa Bacardi 19-20 Dec dates at W Goa and placed Tikitii in Morjim. Often withholds locations unless you comment."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Alusha V Fernandes",
+  "url": "https://www.instagram.com/lushalonia/",
+  "handle": "lushalonia",
+  "about": "Goa creator and Airbnb host: festive and lifestyle reels with some restaurant features.",
+  "goodFor": [
+   "eat",
+   "culture"
+  ],
+  "size": "16.5K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Listed 21 Nov reel is a teaser; the molten-cookie place is revealed only in the video. One usable line (The Village Bistro)."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Shara (Foodie on a Roll)",
+  "url": "https://www.instagram.com/foodie_on.a_roll/",
+  "handle": "foodie_on.a_roll",
+  "about": "Food creator covering street stalls, cafes and hotel dining from Vasco to Bicholim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "25.8K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Five lines. Marks brand work with #Ad; other takes are short but her own."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Hoggilicious",
+  "url": "https://www.instagram.com/hoggilicious_/",
+  "handle": "hoggilicious_",
+  "about": "Panjim-centred food reviewer; recent captions tease the place and leave its name to the video.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "25.3K followers",
+  "lastActive": "2026-12-03",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Two posts opened, neither names the venue in text (Cafe Tato's new outlet only via hashtag). No evidence lines written."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Trip Diaries",
+  "url": "https://www.instagram.com/diaries.trip/",
+  "handle": "diaries.trip",
+  "about": "Small Goa travel page making list reels: monthly to-do lists, beach shacks, casinos, toddler outings.",
+  "goodFor": [
+   "beach",
+   "daytrip",
+   "culture",
+   "party",
+   "logistics"
+  ],
+  "size": "18.2K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "18 lines from four list captions. Lists are generic; some keep one name back for people who comment."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Crispy Curry (Vaishnavi)",
+  "url": "https://www.instagram.com/crispycurryy/",
+  "handle": "crispycurryy",
+  "about": "Goa food blogger with detailed, opinionated captions on thali joints, breakfast spots and openings.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "44.6K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Seven lines, the most informative captions read (Surya Nerul, Gayatri Tambdi Surla, Aaie's Kitchen). Sells map guides via her site."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "freegoaguide",
+  "url": "https://www.instagram.com/freegoaguide/",
+  "handle": "freegoaguide",
+  "about": "Handle given by the discovery map; Instagram showed its page-not-available notice.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: page not available (missing handle), 2026-12-07",
+  "harvested": false,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Missing. The real handle needs finding on the web, not by Instagram search."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "MuchFoodGoa",
+  "url": "https://www.instagram.com/muchfoodgoa/",
+  "handle": "muchfoodgoa",
+  "about": "Large Goan recipe page; roughly one post in twelve is a restaurant review with address and prices.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "283K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "One place on the current grid (Ankita's Kitchen, Panjim). Highlights name hotel and restaurant visits not read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Pranali Prakash Kande",
+  "url": "https://www.instagram.com/foodgallary__foodieme/",
+  "handle": "foodgallary__foodieme",
+  "about": "Margao food creator: recipes and brand tie-ins, a few South Goa restaurant features.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": "53K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Two lines (Patrao's Margao; her family's new Aamchi Cafe). Mostly recipes."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Captain Goa",
+  "url": "https://www.instagram.com/captain_goa/",
+  "handle": "captain_goa",
+  "about": "Travel agent's page selling stays and New Year packages; grid is hotel promos and reseller posts.",
+  "goodFor": [
+   "logistics",
+   "events"
+  ],
+  "size": "136K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Useful only for the package posts that name 29 and 30 Dec concert headliners. Otherwise hotel adverts."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goan Foodoholic",
+  "url": "https://www.instagram.com/goan_foodoholic/",
+  "handle": "goan_foodoholic",
+  "about": "Food blogger page for local bars and restaurants across Goa; posts rarely now.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": "39.3K followers",
+  "lastActive": "2026-09-27",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Three lines from 2025-26 (Shithh Kaddy, Saish Bar Corjuem, Cellar 1612). Older grid posts are from 2024 and were skipped."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Ruben Rodrigues (Mr Kurkurit)",
+  "url": "https://www.instagram.com/mr.kurkurit/",
+  "handle": "mr.kurkurit",
+  "about": "Margao creator and media agency founder: paid announcements for local events, shops and schemes.",
+  "goodFor": [
+   "events",
+   "eat"
+  ],
+  "size": "77.5K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Local event adverts fall outside the window (deadlift 19 Dec, a concert on 5 Dec). Two restaurant lines."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Hey Goa",
+  "url": "https://www.instagram.com/hey_goa14/",
+  "handle": "hey_goa14",
+  "about": "Paid-promotion feature page run with Goa Darling: season hype reels and venue adverts.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "108K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Gave one dated lead: Jasmine Sandlas at Las Olas, Baga on New Year's Eve."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Hinterland",
+  "url": "https://www.instagram.com/goahinterland/",
+  "handle": "goahinterland",
+  "about": "Drone creator on inland Goa: temples, village festivals with dates, hill drives.",
+  "goodFor": [
+   "culture",
+   "daytrip"
+  ],
+  "size": "21.9K followers",
+  "lastActive": "2026-12-01",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Four temple lines. Its dated festivals (Chikal Kalo, Sangod, Narkasur, the 3 Dec feast) all fall outside the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Gypsy Gigs",
+  "url": "https://www.instagram.com/gypsygigs/",
+  "handle": "gypsygigs",
+  "about": "Tiny indie-gig organiser running intimate shows at Suwaddo and Beno; posts recaps.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "961 followers",
+  "lastActive": "2026-12-01",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "No gig announced for 20 Dec-3 Jan yet; re-read nearer the dates. Bio links a WhatsApp group for announcements."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Arambol Events",
+  "url": "https://www.instagram.com/goaarambolevents/",
+  "handle": "goaarambolevents",
+  "about": "Arambol listing page for gigs, yoga and courses; dormant since 2018.",
+  "goodFor": [
+   "events",
+   "wellness"
+  ],
+  "size": "1,404 followers",
+  "lastActive": "2018-03-28",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": false,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Dormant: newest post March 2018. Nothing to harvest."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "G.R.C. (Goa Rave Community)",
+  "url": "https://www.instagram.com/goa_rave_community/",
+  "handle": "goa_rave_community",
+  "about": "Rave news page for artists, clubs and day parties; dormant since early 2023.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "8,873 followers",
+  "lastActive": "2023-03-02",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": false,
+  "foundAt": "research/sources/instagram-discovery.json",
+  "note": "Dormant: newest post March 2023. Bio points to agent_rave_goa."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "House of Chapora",
+  "url": "https://www.instagram.com/houseofchapora/",
+  "handle": "houseofchapora",
+  "about": "Psytrance venue at Chapora Jetty; posts each night with full line-up, date and start time.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "task list (posts DgeYx4-slQs, DghTrzHsMIB, DgISh6DID5_, DgFneRCIplt)",
+  "note": "Four own posts gave six confirmed nights: 24, 28, 29, 31 Dec and 1, 2 Jan, with line-ups."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Vagalumme",
+  "url": "https://www.instagram.com/vagalummegoa_/",
+  "handle": "vagalummegoa_",
+  "about": "Nightclub on the Arpora-Baga road; posts its own event nights.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-25",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "task list (post DgKJA_mNzci)",
+  "note": "New Year's Eve with DJ Esha from 9pm confirmed from its own post."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "St. Sebastian Youth Majorda",
+  "url": "https://www.instagram.com/stsebastianyouth/",
+  "handle": "stsebastianyouth",
+  "about": "Parish youth group in Majorda that runs a traditional Christmas-night dance.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-01",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "task list (post DgZJnp7jgCa)",
+  "note": "Christmas Dance on 25 Dec, 7pm, Royal Orchid Beach Resort, two bands and a DJ: confirmed from the organiser's post."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SeptOM Gathering",
+  "url": "https://www.instagram.com/septomgathering/",
+  "handle": "septomgathering",
+  "about": "Organiser of the SeptOM psytrance festival at Hilltop, Vagator.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-19",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "task list (post Df7g4jaztci)",
+  "note": "Post repeats 27-29 Dec at Hilltop; no 2026 line-up in this caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Tikitii (Tiktii) Goa",
+  "url": "https://www.instagram.com/tikitii.goa/",
+  "handle": "tikitii.goa",
+  "about": "Morjim venue for sundowner and Afro house nights; its December promo ran on four curator pages.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Own reel promises a Christmas party and a New Year's Eve night without dates or acts. Read its profile for the December calendar."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "dishalive__",
+  "url": "https://www.instagram.com/dishalive__/",
+  "handle": "dishalive__",
+  "about": "Reseller account pushing Goa Darling's New Year package with concert dates.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/captain_goa/",
+  "note": "Its reel repeats 29 Dec and 30 Dec headliners and the 31 Dec hotel gala."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "The Third Chair",
+  "url": "https://www.instagram.com/weare_thethirdchair/",
+  "handle": "weare_thethirdchair",
+  "about": "Small Candolim space that runs community evenings such as a beginners' drum circle.",
+  "goodFor": [
+   "culture",
+   "events",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh post: its post opened as a public page; profile not read this run",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Drum social on 13 Dec (before the trip). Worth a profile read for late-December evenings."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Swaad Restaurant",
+  "url": "https://www.instagram.com/swaad_restaurantgoa/",
+  "handle": "swaad_restaurantgoa",
+  "about": "Porvorim restaurant advertising traditional Goan food.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-11-26",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goainsider_/",
+  "note": "Seen as a shared reel on Goa Insider's grid; advert."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Aamchi Cafe by Kande",
+  "url": "https://www.instagram.com/aamchicafe/",
+  "handle": "aamchicafe",
+  "about": "New cafe near Damodar College, Comba, Margao, opened mid-November 2026.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-11-18",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/foodgallary__foodieme/",
+  "note": "Run by the family of the creator on whose grid it appears."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Beno",
+  "url": "https://www.instagram.com/beno.goa/",
+  "handle": "beno.goa",
+  "about": "Bar and restaurant that hosts touring indie bands and a named Sunday music brunch.",
+  "goodFor": [
+   "drink",
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-26",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/gypsygigs/",
+  "note": "Check for late-December gigs."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Suwaddo by P2's",
+  "url": "https://www.instagram.com/suwaddo/",
+  "handle": "suwaddo",
+  "about": "Owner-run restaurant and bar hosting small indie and jazz gigs, often on Sundays.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-27",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/gypsygigs/",
+  "note": "Main Gypsy Gigs venue; its own grid should carry upcoming dates. Area not given in the captions read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Sharda Classic",
+  "url": "https://www.instagram.com/sharda.classic/",
+  "handle": "sharda.classic",
+  "about": "Goan restaurant with branches in Panjim and Margao (Aquem, Fatorda).",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-11-14",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/crispycurryy/",
+  "note": "Own reel made with a food creator; advert."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "La Cabana Resort",
+  "url": "https://www.instagram.com/lacabanaresort/",
+  "handle": "lacabanaresort",
+  "about": "Morjim resort posting seasonal events such as cake mixing.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/captain_goa/",
+  "note": "Stay; only relevant if it posts a New Year's Eve gala."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Las Olas Bollywood Beach Club",
+  "url": "https://www.instagram.com/lasolasbagabeach/",
+  "handle": "lasolasbagabeach",
+  "about": "Baga beach club; a promo page says Jasmine Sandlas plays its New Year's Eve.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/hey_goa14/",
+  "note": "Read its own page to confirm the 31 Dec night, time and price."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Sonic 1857",
+  "url": "https://www.instagram.com/sonic_1857/",
+  "handle": "sonic_1857",
+  "about": "New nightlife venue teased by two paid pages on 4 Dec 2026.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "No address in either caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Clara",
+  "url": "https://www.instagram.com/claragoaofficial/",
+  "handle": "claragoaofficial",
+  "about": "Vagator sundowner and nightlife venue pushed by several promo pages.",
+  "goodFor": [
+   "party",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": "Tip seen: arrive by 5.30pm for a sunset table."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Masaya",
+  "url": "https://www.instagram.com/masayagoa.official/",
+  "handle": "masayagoa.official",
+  "about": "Rooftop above the Vagator coast: sunset cocktails, then a club night that can run to sunrise.",
+  "goodFor": [
+   "party",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Cafe CO2",
+  "url": "https://www.instagram.com/cafeco2goa/",
+  "handle": "cafeco2goa",
+  "about": "Party venue on Ozran Cliff, Vagator.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Pinned advert on two promo pages."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Brisa by the Beach",
+  "url": "https://www.instagram.com/brisabythebeach/",
+  "handle": "brisabythebeach",
+  "about": "Beachside sundowner and dinner venue; caption claims noon till late.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/unfiltered_goa/",
+  "note": "Area not given in the caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Baaree",
+  "url": "https://www.instagram.com/baaree.goa/",
+  "handle": "baaree.goa",
+  "about": "Anjuna sundowner spot with live acts at golden hour.",
+  "goodFor": [
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/unfiltered_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Tomatoes Morjim",
+  "url": "https://www.instagram.com/tomatoesmorjim/",
+  "handle": "tomatoesmorjim",
+  "about": "Beach shack in Morjim.",
+  "goodFor": [
+   "eat",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/unfiltered_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Local Goa Kayaking",
+  "url": "https://www.instagram.com/local_goa_kayaking/",
+  "handle": "local_goa_kayaking",
+  "about": "Kayak operator shown running sunset paddles.",
+  "goodFor": [
+   "adventure"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goainsider_/",
+  "note": "Launch point and price not in the caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "That Goan Backpacker",
+  "url": "https://www.instagram.com/that_goan_backpacker/",
+  "handle": "that_goan_backpacker",
+  "about": "Offbeat Goa page: waterfalls, wild swimming, forest trails.",
+  "goodFor": [
+   "adventure",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2026-11-25",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goainsider_/",
+  "note": "Looks like a guide or trip seller; could fill adventure and daytrip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "_pixelflo_",
+  "url": "https://www.instagram.com/_pixelflo_/",
+  "handle": "_pixelflo_",
+  "about": "Creator posting Old Goa and North Goa nature finds (a cave, birding).",
+  "goodFor": [
+   "culture",
+   "adventure"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Seen on two promo grids."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Ankita Nagvekar (Veg Food Trails)",
+  "url": "https://www.instagram.com/vegfoodtrails/",
+  "handle": "vegfoodtrails",
+  "about": "Goa vegetarian food and travel blogger.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Would fill the vegetarian gap."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Party Guru",
+  "url": "https://www.instagram.com/goapartyguru/",
+  "handle": "goapartyguru",
+  "about": "Sister page of Goa Guru for party spots.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": "Named in Goa Guru's captions."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Darling Commercials",
+  "url": "https://www.instagram.com/goadarlingcommercials/",
+  "handle": "goadarlingcommercials",
+  "about": "Goa Darling's sales page for trips and packages.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Adverts only."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Casa Bacardi India",
+  "url": "https://www.instagram.com/casabacardiin/",
+  "handle": "casabacardiin",
+  "about": "Brand account behind the two-day Casa Bacardi event at W Goa, 19-20 Dec.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": "Organiser page: the place to confirm day 2 (20 Dec) and its line-up."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "wmsonline",
+  "url": "https://www.instagram.com/wmsonline/",
+  "handle": "wmsonline",
+  "about": "Event company tagged on the Casa Bacardi Goa poster.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Thumpn",
+  "url": "https://www.instagram.com/get.thumpn/",
+  "handle": "get.thumpn",
+  "about": "Ticketing app named as the only seller for Casa Bacardi Goa.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_guru1/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "HOME Festival",
+  "url": "https://www.instagram.com/homefestival.in/",
+  "handle": "homefestival.in",
+  "about": "Music festival on 29-30 Dec tagged on Goa Darling's package post.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": "Already read by the venue run today; listed here because the package post adds headliners per day."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Anjuna Drum Circle",
+  "url": "https://www.instagram.com/anjunadrumcircle/",
+  "handle": "anjunadrumcircle",
+  "about": "Drum circle account tagged on a Candolim drum social poster.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_darling/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Boom",
+  "url": "https://www.instagram.com/boom_bistro/",
+  "handle": "boom_bistro",
+  "about": "Stuffed-poie shop from South Goa with a new Anjuna-Vagator outlet.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thatcheesygoan/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "NORO by Palooda",
+  "url": "https://www.instagram.com/norobypalooda/",
+  "handle": "norobypalooda",
+  "about": "Dessert shop near Don Bosco College, Panjim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thatcheesygoan/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Spicy Restaurant",
+  "url": "https://www.instagram.com/spicyrestaurant/",
+  "handle": "spicyrestaurant",
+  "about": "Margao restaurant near Hari Mandir running a dinner-only Chinese thali.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thatcheesygoan/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Madras Pesu",
+  "url": "https://www.instagram.com/madraspesu/",
+  "handle": "madraspesu",
+  "about": "South Indian restaurant on Baga Road, Calangute, opened 21 Nov 2026.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thatcheesygoan/",
+  "note": "Launch pushed by three creators at once."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Bayt Al Laban Margao",
+  "url": "https://www.instagram.com/baytallaban.margao/",
+  "handle": "baytallaban.margao",
+  "about": "Egyptian dessert shop opened in Margao on 22 Nov 2026.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thatcheesygoan/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Wave Deck",
+  "url": "https://www.instagram.com/wavedeck_goa/",
+  "handle": "wavedeck_goa",
+  "about": "Candolim restaurant known for seafood boil buckets.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goanstory/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Blue Heaven Family Restaurant",
+  "url": "https://www.instagram.com/blueheavengoa/",
+  "handle": "blueheavengoa",
+  "about": "Thali restaurant on Colva Beach Road, Mungul, near Margao.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/rakshandasrecipes/",
+  "note": "Caption claims it is closed on Wednesdays."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Sol & Spice",
+  "url": "https://www.instagram.com/solandspicegoa/",
+  "handle": "solandspicegoa",
+  "about": "Porvorim restaurant with a weekend mutton thali.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/rakshandasrecipes/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Capital Pure Veg",
+  "url": "https://www.instagram.com/capitalpureveg/",
+  "handle": "capitalpureveg",
+  "about": "New vegetarian restaurant at St Inez, Panjim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/rakshandasrecipes/",
+  "note": "Covered by two creators in one week."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Bombari",
+  "url": "https://www.instagram.com/bombari_goa/",
+  "handle": "bombari_goa",
+  "about": "Mumbai-style snack counter near Caculo Mall, Panjim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/rakshandasrecipes/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "The Village Bistro",
+  "url": "https://www.instagram.com/thevillagebistrogoa/",
+  "handle": "thevillagebistrogoa",
+  "about": "Restaurant serving an East Indian thali.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/lushalonia/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Aaie's Kitchen",
+  "url": "https://www.instagram.com/aaies_kitchen_goa/",
+  "handle": "aaies_kitchen_goa",
+  "about": "Owner-cooked seafood restaurant in Assagao.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/crispycurryy/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Surya Bar",
+  "url": "https://www.instagram.com/suryabargoa/",
+  "handle": "suryabargoa",
+  "about": "Seafood bar on the Candolim-Nerul side: pick the fish and the cooking style.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/crispycurryy/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Ankita's Kitchen",
+  "url": "https://www.instagram.com/ankitaskitchengoa/",
+  "handle": "ankitaskitchengoa",
+  "about": "New Goan-run fish thali restaurant in Panjim.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/muchfoodgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Cellar 1612",
+  "url": "https://www.instagram.com/cellar1612/",
+  "handle": "cellar1612",
+  "about": "Restaurant at Fort Aguada, opened 2025.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goan_foodoholic/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Balcao Restaurant",
+  "url": "https://www.instagram.com/balcao_restaurant/",
+  "handle": "balcao_restaurant",
+  "about": "Restaurant a travel agent uses for a fish thali stop.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/captain_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Beach Queen",
+  "url": "https://www.instagram.com/beachqueengoa/",
+  "handle": "beachqueengoa",
+  "about": "Venue offering private dinners on the sand.",
+  "goodFor": [
+   "eat",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/captain_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Taj Fort Aguada",
+  "url": "https://www.instagram.com/tajfortaguada/",
+  "handle": "tajfortaguada",
+  "about": "Sinquerim hotel whose Morisco restaurant hosts guest-chef menus.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/foodie_on.a_roll/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "mehfil.goa",
+  "url": "https://www.instagram.com/mehfil.goa/",
+  "handle": "mehfil.goa",
+  "about": "Account named in Crispy Curry's bio as her own project.",
+  "goodFor": [
+   "eat",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/crispycurryy/",
+  "note": "Nature not clear from the bio; check before use."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "agent_rave_goa",
+  "url": "https://www.instagram.com/agent_rave_goa/",
+  "handle": "agent_rave_goa",
+  "about": "Account the dormant rave page points to in its bio.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa_rave_community/",
+  "note": "May be the live successor; unverified."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Sofar Sounds Goa",
+  "url": "https://www.instagram.com/sofarsounds_goa/",
+  "handle": "sofarsounds_goa",
+  "about": "Secret-gig series tagged on an indie gig poster.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/gypsygigs/",
+  "note": "Live-music lead."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Hammerhead Goa",
+  "url": "https://www.instagram.com/hammerhead.goa/",
+  "handle": "hammerhead.goa",
+  "about": "Venue tagged on a June 2026 jazz gig post.",
+  "goodFor": [
+   "events",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/gypsygigs/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ItsGoa",
+  "url": "https://www.instagram.com/itsgoa_/",
+  "handle": "itsgoa_",
+  "about": "Goa media page that features local creators.",
+  "goodFor": [
+   "events",
+   "eat",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/lushalonia/",
+  "note": "Its website is already a web-lane source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "The Goan",
+  "url": "https://www.instagram.com/thegoanonline/",
+  "handle": "thegoanonline",
+  "about": "Goa newspaper's page; profiles local food creators.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run (outside the call list); scripts/ig.sh should reach it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/lushalonia/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Crispy Curry blog and map guides",
+  "url": "https://crispycurry.com/BlogDetails?slug=philosophers_stove_the_best_kept_weekend_secret_on_divar_island",
+  "handle": null,
+  "about": "The blogger's own site: posts on single places (this one a weekend spot on Divar Island) and paid map guides.",
+  "goodFor": [
+   "eat",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened this run; plain web page",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/crispycurryy/",
+  "note": "Link as shown in her bio. The Divar post is a new lead for the web lane."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Insider Goa",
+  "url": "https://insidergoa.com",
+  "handle": null,
+  "about": "Website named in Goa Insider's bio.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not opened this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goainsider_/",
+  "note": "Bio showed the bare domain only."
+ },
+ {
+  "platform": "youtube",
+  "kind": "channel",
+  "name": "GoanStory",
+  "url": "https://youtube.com/@goanstory",
+  "handle": "goanstory",
+  "about": "YouTube channel of the GoanStory food bloggers.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach youtube (not tried this run)",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goanstory/",
+  "note": "Longer restaurant videos likely; a lead for the YouTube lane."
+ },
+ {
+  "platform": "youtube",
+  "kind": "channel",
+  "name": "Foodie Shara",
+  "url": "https://youtube.com/@foodieshara1141",
+  "handle": "foodieshara1141",
+  "about": "YouTube channel of the Foodie on a Roll creator.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach youtube (not tried this run)",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/foodie_on.a_roll/",
+  "note": ""
+ },
+ {
+  "platform": "youtube",
+  "kind": "channel",
+  "name": "Pranali Kande",
+  "url": "https://youtube.com/@PranaliKande0120",
+  "handle": "PranaliKande0120",
+  "about": "YouTube channel of the Margao food creator.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach youtube (not tried this run)",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/foodgallary__foodieme/",
+  "note": "Mostly recipes on Instagram; channel may be the same."
+ },
+ {
+  "platform": "whatsapp",
+  "kind": "group",
+  "name": "Gypsy Gigs WhatsApp group",
+  "url": "https://chat.whatsapp.com/GpqPhdRpz7oE8HX3SRBKSd",
+  "handle": null,
+  "about": "Announcement group for the organiser's intimate indie gigs.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: joining a group is outside what this run may do",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/gypsygigs/",
+  "note": "Invite link as shown in the bio; not opened."
+ }
+]

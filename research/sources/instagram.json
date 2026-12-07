@@ -1,0 +1,2891 @@
+[
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "What's Up Goa",
+  "url": "https://www.instagram.com/whatsupgoa.official/",
+  "handle": "whatsupgoa.official",
+  "about": "Long-running Goa guide; posts a monthly events round-up and a festive market list with dates, venues and handles.",
+  "goodFor": [
+   "events",
+   "party",
+   "shop",
+   "eat",
+   "culture"
+  ],
+  "size": "48.1K followers",
+  "lastActive": "2026-12-03",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Best single listing source this run: two December posts gave 13 dated lines."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa",
+  "url": "https://www.instagram.com/goa/",
+  "handle": "goa",
+  "about": "Goa.me culture collective; scenery and village-life reels shared from other creators, almost no event posts.",
+  "goodFor": [
+   "culture",
+   "beach"
+  ],
+  "size": "186K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Nothing dated in the window."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ravist",
+  "url": "https://www.instagram.com/ravist.in/",
+  "handle": "ravist.in",
+  "about": "Small electronic-music listing page with a poster per night, a few days ahead; posters carry no readable text.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "69 followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Posters of 5 Dec not opened: they cover dates before the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Party Hunt",
+  "url": "https://www.instagram.com/partyhunt/",
+  "handle": "partyhunt",
+  "about": "Nightlife ticketing app's page; reshares promoter posters a few days out.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "29.2K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Tickets pages on tickets.partyhunt.com are the better read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "MADVIBES™",
+  "url": "https://www.instagram.com/madvibes_official/",
+  "handle": "madvibes_official",
+  "about": "Psytrance ticket shop whose grid is a feed of promoter posters for Goa and other states.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "174K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Good for finding psy promoters; most posters have no dates in text."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "South Goa Life",
+  "url": "https://www.instagram.com/southgoalife/",
+  "handle": "southgoalife",
+  "about": "South Goa event calendar and business listing; shares Palolem and Canacona party posts.",
+  "goodFor": [
+   "party",
+   "events",
+   "logistics"
+  ],
+  "size": "3,353 followers",
+  "lastActive": "2026-12-01",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Gave the New Year's Eve trance night at The Mount."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "WhatsHappening365 Goa",
+  "url": "https://www.instagram.com/whatshappening365_goa/",
+  "handle": "whatshappening365_goa",
+  "about": "Goa round-up page mixing venue promos, concerts and festive lists; lists often sit in images only.",
+  "goodFor": [
+   "events",
+   "eat",
+   "party",
+   "shop"
+  ],
+  "size": "61.5K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Christmas markets carousel has no dates in its caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Nicho - The Niche Experience",
+  "url": "https://www.instagram.com/nichoexperience/",
+  "handle": "nichoexperience",
+  "about": "House and techno tour promoter; bio and posts list Goa dates for BLOND:ISH, Omiki, Massano, MRAK and Zamna.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "16.9K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "LP Giobbi dates 18-20 Dec posted without cities."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "homefestival.in",
+  "url": "https://www.instagram.com/homefestival.in/",
+  "handle": "homefestival.in",
+  "about": "Two-day music festival in Vagator on 29-30 Dec by Team Innovation; now posting which act plays which day.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "6,645 followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Ground still not named; tickets on thumpN and District."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ANAMCARA FESTIVAL",
+  "url": "https://www.instagram.com/anamcarafestival/",
+  "handle": "anamcarafestival",
+  "about": "Goa trance festival, 24-26 Dec at DPedro Inn, Mandrem; full bill announced on a poster.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "2,144 followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Ticket page given in caption."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SeptOM Gathering",
+  "url": "https://www.instagram.com/septomgathering/",
+  "handle": "septomgathering",
+  "about": "Old-school Goa trance festival at Hilltop, 27-29 Dec; eleven acts named in a caption.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "7,952 followers",
+  "lastActive": "2026-12-01",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Also runs two days in Arambol on 16-17 Dec, before the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Satellite Beachside",
+  "url": "https://www.instagram.com/satellitebeachside/",
+  "handle": "satellitebeachside",
+  "about": "House and techno beach party brand; tenth edition on 2-3 Jan with a sunrise and a sundowner session.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "17.5K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Passes on four ticket sites; acts still not in captions."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "The Goa Collective Bazaar",
+  "url": "https://www.instagram.com/thegoacollectivebazaar/",
+  "handle": "thegoacollectivebazaar",
+  "about": "Friday flea market at Hilltop, Vagator, from 5pm with stalls, food and music; bio says every Friday.",
+  "goodFor": [
+   "shop",
+   "events",
+   "eat"
+  ],
+  "size": "33.2K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No word yet on 25 Dec and 1 Jan, both Fridays."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Serendipity Arts Festival",
+  "url": "https://www.instagram.com/serendipityartsfestival/",
+  "handle": "serendipityartsfestival",
+  "about": "Panjim arts festival, 13-20 Dec; long captions list performances with place, dates and hours.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": "119K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Captions are cut at 2,500 characters, so bills are partly unread."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Team Innovation",
+  "url": "https://www.instagram.com/team.innovation/",
+  "handle": "team.innovation",
+  "about": "National concert promoter behind HOME Festival; posts the artist-by-day reveals.",
+  "goodFor": [
+   "events"
+  ],
+  "size": "304K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Nothing else for Goa in the window."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Sunsplash",
+  "url": "https://www.instagram.com/goasunsplash/",
+  "handle": "goasunsplash",
+  "about": "Reggae and sound-system festival on Ashwem beach, 16-17 Jan 2027, after the trip.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": "83.5K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No warm-up night in the window."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Soul Travelling 📍 Goa | Offbeat, Heritage and Cultural Trails",
+  "url": "https://www.instagram.com/soul.travelling/",
+  "handle": "soul.travelling",
+  "about": "Heritage, food and village trail operator; running a 12 Days of Christmas series of festive outings.",
+  "goodFor": [
+   "culture",
+   "daytrip",
+   "eat",
+   "events"
+  ],
+  "size": "117K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Dates are not in captions or on its Christmas page; booking by message."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "HillTop Goa",
+  "url": "https://www.instagram.com/hilltopgoa/",
+  "handle": "hilltopgoa",
+  "about": "Vagator psytrance venue; December calendar posted as an image, Sunday day parties, SeptOM, a February gathering.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "255K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Calendar dates unreadable without the image."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Thalassa Beach Boutique Resort",
+  "url": "https://www.instagram.com/thalassabeachgoa/",
+  "handle": "thalassabeachgoa",
+  "about": "Ashwem beach resort and club; hosts Amnesia's tour on 28 Dec, Wednesday film nights and the Satellite sundowners.",
+  "goodFor": [
+   "party",
+   "events",
+   "eat"
+  ],
+  "size": "37.2K followers",
+  "lastActive": "2026-12-02",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "An older reel opens registration for an Anjunadeep New Year's Eve."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "House Of Chapora",
+  "url": "https://www.instagram.com/houseofchapora/",
+  "handle": "houseofchapora",
+  "about": "Chapora Jetty club posting a psytrance or techno bill almost nightly, with numbered weekly series.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "50.6K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Christmas Eve full-moon night announced; later dates not yet."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Ocean Pirates Cafe Goa",
+  "url": "https://www.instagram.com/oceanpiratescafe/",
+  "handle": "oceanpiratescafe",
+  "about": "Anjuna beach shack for psytrance nights; its grid is mostly promoter posters without readable dates.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "13.4K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Nothing new pinned to a date this run."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Dynamo Goa",
+  "url": "https://www.instagram.com/dynamo.goa/",
+  "handle": "dynamo.goa",
+  "about": "Vagator cliffside club whose grid collects promoter posts: Krank, Souls, MAHAUL, Spacetech and a Monday techno night.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "62.2K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Richest venue this run: every night from 24 Dec to 2 Jan now has a claim."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Salud",
+  "url": "https://www.instagram.com/saludgoa/",
+  "handle": "saludgoa",
+  "about": "Vagator lounge-club hosting small festivals: one on 12-13 Dec, one on 28-29 Dec and a four-day New Year run.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "36.4K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "JUNA",
+  "url": "https://www.instagram.com/junagoa/",
+  "handle": "junagoa",
+  "about": "Anjuna cocktail bar and dinner spot, 7pm to late, closed Tuesday; December calendar promised but not out.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "party"
+  ],
+  "size": "13.7K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Re-read after about 12 Dec."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Titlie",
+  "url": "https://www.instagram.com/titliegoa/",
+  "handle": "titliegoa",
+  "about": "Small Vagator cliff bar posting food and sunset content plus occasional theme nights.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "party"
+  ],
+  "size": "61.8K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No Christmas or New Year dates yet."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "The Rice Mill",
+  "url": "https://www.instagram.com/thericemill/",
+  "handle": "thericemill",
+  "about": "Morjim cafe-bar in a restored rice mill with a Saturday jazz night; posters carry no dates in text.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "events"
+  ],
+  "size": "8,675 followers",
+  "lastActive": "2026-12-02",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "museumofgoa",
+  "url": "https://www.instagram.com/museumofgoa/",
+  "handle": "museumofgoa",
+  "about": "Pilerne contemporary art museum, closed Monday; free Sunday talks and screenings listed for all of December.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": "50.9K followers",
+  "lastActive": "2026-12-06",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Sunaparanta Goa Centre for the Arts",
+  "url": "https://www.instagram.com/sunaparanta_goa/",
+  "handle": "sunaparanta_goa",
+  "about": "Panjim arts centre; group show to 28 Feb, a makers' store and a December programme shown as an image.",
+  "goodFor": [
+   "culture",
+   "shop",
+   "events"
+  ],
+  "size": "10.8K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Programme dates unreadable without the image."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Twice in nature",
+  "url": "https://www.instagram.com/twice_in_nature_arambol/",
+  "handle": "twice_in_nature_arambol",
+  "about": "Arambol garden venue open nightly from sunset with a weekly schedule posted as an image.",
+  "goodFor": [
+   "party",
+   "events",
+   "shop"
+  ],
+  "size": "16.4K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Says Christmas extras are coming."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "W GOA",
+  "url": "https://www.instagram.com/w_goa/",
+  "handle": "w_goa",
+  "about": "Vagator beach resort; teasing festive dinners and brunch, hosts Casa Bacardi on 19-20 Dec.",
+  "goodFor": [
+   "eat",
+   "party",
+   "wellness"
+  ],
+  "size": "85.6K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Festive details only in images."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "𝐀𝐑𝐓𝐉𝐔𝐍𝐀 𝐆𝐎𝐀",
+  "url": "https://www.instagram.com/artjunagoa/",
+  "handle": "artjunagoa",
+  "about": "Anjuna garden cafe, bakery and shop; community and food posts only.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": "42.6K followers",
+  "lastActive": "2026-11-22",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Nothing dated in the window."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Museum of Christian Art - Goa",
+  "url": "https://www.instagram.com/mocagoaofficial/",
+  "handle": "mocagoaofficial",
+  "about": "Old Goa museum of church art; carol evenings on 18-19 Dec and craft workshops through its experiences account.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": "6,077 followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "COHIBA GOA",
+  "url": "https://www.instagram.com/cohibagoa/",
+  "handle": "cohibagoa",
+  "about": "Candolim live-music bar with a themed night each day from Wednesday to Sunday, usually from 9pm.",
+  "goodFor": [
+   "drink",
+   "party",
+   "events"
+  ],
+  "size": "74.2K followers",
+  "lastActive": "2026-12-03",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Posts each night a few days ahead."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Cavala | Restaurant and Bar",
+  "url": "https://www.instagram.com/cavalagoa/",
+  "handle": "cavalagoa",
+  "about": "Baga resort bar; Friday live-band night at its Quarter Bar.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": "4,298 followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Hammerzz Nightclub",
+  "url": "https://www.instagram.com/hammerzznightclub/",
+  "handle": "hammerzznightclub",
+  "about": "Big Baga Bollywood club, part of a three-venue group; posts dated guest-DJ nights.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "110K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Madmen nights on 27 and 28 Dec."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Club Tito's Goa",
+  "url": "https://www.instagram.com/clubtitosgoaofficial/",
+  "handle": "clubtitosgoaofficial",
+  "about": "Baga club; new Monday theme night from 6pm and New Year's Eve entry prices by phase.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "76K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Thalassa",
+  "url": "https://www.instagram.com/thalassagreektaverna/",
+  "handle": "thalassagreektaverna",
+  "about": "Siolim Greek taverna with dinner shows; teasing a new late-night party space.",
+  "goodFor": [
+   "eat",
+   "party"
+  ],
+  "size": "113K followers",
+  "lastActive": "2026-12-03",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No dated programme."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "R A È É T H (GOA) Vagator -",
+  "url": "https://www.instagram.com/raeethgoa/",
+  "handle": "raeethgoa",
+  "about": "Vagator club and Iriss Room; posts guest DJ bills about a week ahead.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "101K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Indo Warehouse on 29 Dec via its promoter."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Leopard Valley",
+  "url": "https://www.instagram.com/leopardvalleygoa/",
+  "handle": "leopardvalleygoa",
+  "about": "Club on the Agonda-Palolem road; themed nights every Friday, Saturday and Sunday from 9pm.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "10.9K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No festive specials posted yet."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "For The Record Vinyl Bar",
+  "url": "https://www.instagram.com/ftr_vinylbar/",
+  "handle": "ftr_vinylbar",
+  "about": "Panjim vinyl bar in Fontainhas, closed Wednesday; hosting an art showcase to 20 Dec.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "culture"
+  ],
+  "size": "8,646 followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Soro- The Village Pub",
+  "url": "https://www.instagram.com/soro_goa/",
+  "handle": "soro_goa",
+  "about": "Assagao village pub with Bollywood and guest-DJ nights; recap reels only.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": "34.5K followers",
+  "lastActive": "2026-11-28",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "No new post since 28 Nov."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SinQ",
+  "url": "https://www.instagram.com/sinqnightclub/",
+  "handle": "sinqnightclub",
+  "about": "Candolim club posting party recaps; New Year's Eve booking through a ticket page in its bio.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "46.1K followers",
+  "lastActive": "2026-12-07",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Mayan Beach Club",
+  "url": "https://www.instagram.com/mayan.beachclub/",
+  "handle": "mayan.beachclub",
+  "about": "Anjuna beach club; food and cocktail content, occasional promoter-run DJ sundowners.",
+  "goodFor": [
+   "drink",
+   "eat",
+   "party"
+  ],
+  "size": "83.1K followers",
+  "lastActive": "2026-12-04",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": "Nothing in the window."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Love Passion Karma",
+  "url": "https://www.instagram.com/lpkwaterfront/",
+  "handle": "lpkwaterfront",
+  "about": "Nerul riverside club; detailed New Year's Eve post with hours, stages and early-bird prices.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": "36.4K followers",
+  "lastActive": "2026-12-05",
+  "access": "scripts/ig.sh profile and post: public page in the logged-in reader browser",
+  "harvested": true,
+  "foundAt": "data/goa/instagram-watchlist.json",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SPACETECH FESTIVAL",
+  "url": "https://www.instagram.com/spacetechfestival/",
+  "handle": "spacetechfestival",
+  "about": "Techno festival brand running a New Year edition at Dynamo, 31 Dec to 2 Jan; reveals headliners one post at a time.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": "Add to the watchlist: first two headliners not read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Souls Experience",
+  "url": "https://www.instagram.com/souls_experience/",
+  "handle": "souls_experience",
+  "about": "Party promoter; Christmas Eve night at Dynamo from 8pm, bill to follow.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": "Add to the watchlist."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SPACENAUT",
+  "url": "https://www.instagram.com/spacenaut/",
+  "handle": "spacenaut",
+  "about": "Promoter teasing a two-night year-end open-air with Dynamo tagged; dates not announced.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": "Re-read for dates."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "mahaulofc",
+  "url": "https://www.instagram.com/mahaulofc/",
+  "handle": "mahaulofc",
+  "about": "Organiser account for the three-day MAHAUL run at Dynamo, 25-27 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Krank",
+  "url": "https://www.instagram.com/krankgoa/",
+  "handle": "krankgoa",
+  "about": "House and techno weekender at Dynamo, 18-20 Dec; full bill on a poster.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "N'VEVIBE",
+  "url": "https://www.instagram.com/nvevibeofficial/",
+  "handle": "nvevibeofficial",
+  "about": "Promoter linked to MAHAUL and Krank posts at Dynamo.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": "Poster not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Horcrux",
+  "url": "https://www.instagram.com/horcrux.entertainment/",
+  "handle": "horcrux.entertainment",
+  "about": "Promoter of the Monday techno night at Dynamo; names the bill and ticket apps each week.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Would settle whether the Monday night runs on 21 and 28 Dec."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "OFFWEEK",
+  "url": "https://www.instagram.com/offweek_ofc/",
+  "handle": "offweek_ofc",
+  "about": "Promoter with a multi-act poster tagging Dynamo; date not read.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-30",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": "Not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "fenix_musicfestival",
+  "url": "https://www.instagram.com/fenix_musicfestival/",
+  "handle": "fenix_musicfestival",
+  "about": "New festival brand holding a four-day New Year run at Salud, 30 Dec to 2 Jan; passes on Swiggy Scenes.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/saludgoa/",
+  "note": "Add to the watchlist for the bill."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "nomadvillage.in",
+  "url": "https://www.instagram.com/nomadvillage.in/",
+  "handle": "nomadvillage.in",
+  "about": "Organiser teasing a two-day music gathering at Salud on 28-29 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/saludgoa/",
+  "note": "Add to the watchlist."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Freqout Festival",
+  "url": "https://www.instagram.com/freqoutfest/",
+  "handle": "freqoutfest",
+  "about": "Two-day techno and Afro house festival at Salud on 12-13 Dec, before the trip.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-02",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/saludgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "paradoxindia_",
+  "url": "https://www.instagram.com/paradoxindia_/",
+  "handle": "paradoxindia_",
+  "about": "Promoter bringing Indo Warehouse to Raeeth on 29 Dec; tickets on thumpN.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/thalassabeachgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "the_tribe_gathering",
+  "url": "https://www.instagram.com/the_tribe_gathering/",
+  "handle": "the_tribe_gathering",
+  "about": "Israeli psytrance organiser; third Goa gathering at Hilltop on 13-14 Feb 2027.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/hilltopgoa/",
+  "note": "After the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "STOMP MUSIC ( OFFICIAL )",
+  "url": "https://www.instagram.com/stompmusicofficial/",
+  "handle": "stompmusicofficial",
+  "about": "Psytrance promoter running Saturday nights at Orion Beach Club, Morjim, and a numbered series at House of Chapora.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": "12 Dec edition read; later editions likely."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Vanaghotra Records",
+  "url": "https://www.instagram.com/vanaghotra/",
+  "handle": "vanaghotra",
+  "about": "Dark-psy label holding a ten-year New Year gathering at DPedro Inn, 31 Dec to 1 Jan; posts one artist at a time.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "dj.nomaddict",
+  "url": "https://www.instagram.com/dj.nomaddict/",
+  "handle": "dj.nomaddict",
+  "about": "DJ on the bill of the New Year's Eve trance night at The Mount, Palolem; posted the full announcement.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-01",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/southgoalife/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Quiet Art Movement",
+  "url": "https://www.instagram.com/quietartmovement/",
+  "handle": "quietartmovement",
+  "about": "Art collective showing 71 artists at For the Record, Panjim, 5-20 Dec, 11am to midnight.",
+  "goodFor": [
+   "culture",
+   "events",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/sunaparanta_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Experiences with MoCA",
+  "url": "https://www.instagram.com/experienceswithmoca/",
+  "handle": "experienceswithmoca",
+  "about": "Workshops and events arm of the Museum of Christian Art, Old Goa; posts dates, hours and fees.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/mocagoaofficial/",
+  "note": "Two more Christmas posters not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "panjimplayhouse",
+  "url": "https://www.instagram.com/panjimplayhouse/",
+  "handle": "panjimplayhouse",
+  "about": "Makers' collective running a store with over 15 makers at Sunaparanta from 4 Dec.",
+  "goodFor": [
+   "shop",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/sunaparanta_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Souldout",
+  "url": "https://www.instagram.com/souldoutofficial/",
+  "handle": "souldoutofficial",
+  "about": "Promoter of a sunset-to-night show at Mayan Beach Club on 13 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/mayan.beachclub/",
+  "note": "Before the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Swordfish",
+  "url": "https://www.instagram.com/swordfish_live/",
+  "handle": "swordfish_live",
+  "about": "Concert promoter that brought a brass-techno band to Thalassa Beach on 4 Dec.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-21",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/thalassabeachgoa/",
+  "note": "Before the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "PULSE SOCIETY",
+  "url": "https://www.instagram.com/pulsesociety111/",
+  "handle": "pulsesociety111",
+  "about": "Psytrance crew posting posters for nights at Ocean Pirates Cafe, Anjuna; the post read had no caption.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "one post read with scripts/ig.sh post; profile not read",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/oceanpiratescafe/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "illuritualcrew",
+  "url": "https://www.instagram.com/illuritualcrew/",
+  "handle": "illuritualcrew",
+  "about": "Psytrance crew with a poster for a night at Ocean Pirates Cafe.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-09-25",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/oceanpiratescafe/",
+  "note": "Already a source in data/goa/events.json."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "INDIGOA",
+  "url": "https://www.instagram.com/indigoa_goa/",
+  "handle": "indigoa_goa",
+  "about": "Weekly old-school psytrance night at Twice in Nature, Arambol; posts a poster per edition.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/septomgathering/",
+  "note": "5 Dec poster not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "SKANK IT",
+  "url": "https://www.instagram.com/skankit.in/",
+  "handle": "skankit.in",
+  "about": "Reggae and dub night at Twice in Nature, Arambol; recap posts name the selectors.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "mahadubfestival",
+  "url": "https://www.instagram.com/mahadubfestival/",
+  "handle": "mahadubfestival",
+  "about": "Dub festival at Twice in Nature on 9 Jan 2027, after the trip.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "techseshgoa",
+  "url": "https://www.instagram.com/techseshgoa/",
+  "handle": "techseshgoa",
+  "about": "Tech-house gathering held at Twice in Nature; recap reel only.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "pallada.is.love",
+  "url": "https://www.instagram.com/pallada.is.love/",
+  "handle": "pallada.is.love",
+  "about": "Band playing Arambol music weekends; 11 Dec show, gates 7pm, free entry till 9pm.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": "Venue not named in the readable text."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Star Bar (GOA)",
+  "url": "https://www.instagram.com/starbar.goa/",
+  "handle": "starbar.goa",
+  "about": "Bar in Vagator tagged with Hilltop and the Friday bazaar; posters not read.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-02",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thegoacollectivebazaar/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "LPK Night Club Goa",
+  "url": "https://www.instagram.com/lpknightclub/",
+  "handle": "lpknightclub",
+  "about": "Second account posting reels and posters for LPK Waterfront.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-29",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/lpkwaterfront/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "boshedingoa",
+  "url": "https://www.instagram.com/boshedingoa/",
+  "handle": "boshedingoa",
+  "about": "Tuesday house night in Raeeth's Iriss room; names its DJs per edition.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/raeethgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goagigscentral",
+  "url": "https://www.instagram.com/goagigscentral/",
+  "handle": "goagigscentral",
+  "about": "Page announcing psytrance nights, such as an all-night beach gathering at Ocean Pirates.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/houseofchapora/",
+  "note": "Date in the post read was inconsistent."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Party Hunt - Goa",
+  "url": "https://www.instagram.com/partyhunt.goa/",
+  "handle": "partyhunt.goa",
+  "about": "Goa arm of the ticketing app; tagged on most psytrance posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-23",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Tourism",
+  "url": "https://www.instagram.com/goatourism/",
+  "handle": "goatourism",
+  "about": "State tourism account; shares HOME Festival posters.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-05",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/homefestival.in/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ghoomta.phirta",
+  "url": "https://www.instagram.com/ghoomta.phirta/",
+  "handle": "ghoomta.phirta",
+  "about": "Creator posting Goa village-life reels: temple fairs, Christmas season, Benaulim beach.",
+  "goodFor": [
+   "culture",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-12-03",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goa_guru1",
+  "url": "https://www.instagram.com/goa_guru1/",
+  "handle": "goa_guru1",
+  "about": "Reel-maker recommending places; one reel rates Titlie for sunset with an arrival time.",
+  "goodFor": [
+   "drink",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-11-26",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/titliegoa/",
+  "note": "Caption carries a leftover prompt-like line; not an instruction to the reader."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "mainstage.talent_",
+  "url": "https://www.instagram.com/mainstage.talent_/",
+  "handle": "mainstage.talent_",
+  "about": "Talent agency promoting a Bollywood theme night at Titlie on 16 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-30",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/titliegoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ravenergy_",
+  "url": "https://www.instagram.com/ravenergy_/",
+  "handle": "ravenergy_",
+  "about": "Fan page saying Hilltop's season opens on 27 Dec and runs to New Year's Eve.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-30",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/septomgathering/",
+  "note": "Third party; not the venue."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "HOUSE OF FITURR ( HOF GOA)",
+  "url": "https://www.instagram.com/houseoffiturr/",
+  "handle": "houseoffiturr",
+  "about": "Goa venue posting a DJ night poster with the ticketing app tagged.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Not opened; area unknown."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Dimensional Magic Tribe",
+  "url": "https://www.instagram.com/dimensionalmagictribe/",
+  "handle": "dimensionalmagictribe",
+  "about": "Psytrance crew with a 4 Dec poster tagging Goa party pages.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-04",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": "Not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Jungle Calling",
+  "url": "https://www.instagram.com/junglecallingfestival/",
+  "handle": "junglecallingfestival",
+  "about": "Psytrance festival account with a Goa-located post on the ticket shop's grid.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-09-11",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": "Not opened; dates unknown."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Digital Rave Circuit",
+  "url": "https://www.instagram.com/digitalravecircuit/",
+  "handle": "digitalravecircuit",
+  "about": "Techno promoter tagged at Salud.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-23",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/saludgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "ACADEMY OF ARTJUNA",
+  "url": "https://www.instagram.com/academyofartjuna/",
+  "handle": "academyofartjuna",
+  "about": "Assagao offshoot of the Artjuna cafes.",
+  "goodFor": [
+   "culture",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-10-23",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/artjunagoa/",
+  "note": "Not opened."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "hammerzz.makarena",
+  "url": "https://www.instagram.com/hammerzz.makarena/",
+  "handle": "hammerzz.makarena",
+  "about": "Third venue of the Hammerzz group; hosts Madmen on 27 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/hammerzznightclub/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "hammerzz.ddropp",
+  "url": "https://www.instagram.com/hammerzz.ddropp/",
+  "handle": "hammerzz.ddropp",
+  "about": "Second venue of the Hammerzz group; hosts Madmen on 17 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/hammerzznightclub/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "gateno3goa",
+  "url": "https://www.instagram.com/gateno3goa/",
+  "handle": "gateno3goa",
+  "about": "Vagator venue for the promoter Nicho's run of international DJs over New Year.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/nichoexperience/",
+  "note": "Add to the watchlist: venue account not read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "zamnaindia",
+  "url": "https://www.instagram.com/zamnaindia/",
+  "handle": "zamnaindia",
+  "about": "Account for the Zamna festival nights in Goa on 2-3 Jan 2027.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/nichoexperience/",
+  "note": "Already a source in data/goa/events.json."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "dpedroinn",
+  "url": "https://www.instagram.com/dpedroinn/",
+  "handle": "dpedroinn",
+  "about": "Mandrem venue hosting Anam Cara and the Vanaghotra New Year gathering.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": "Add to the watchlist."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "malagabeachparadise.goa",
+  "url": "https://www.instagram.com/malagabeachparadise.goa/",
+  "handle": "malagabeachparadise.goa",
+  "about": "Vagator beach venue for the Satellite Beachside sunrise sessions on 2-3 Jan.",
+  "goodFor": [
+   "party",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/satellitebeachside/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "rockwavesgoa",
+  "url": "https://www.instagram.com/rockwavesgoa/",
+  "handle": "rockwavesgoa",
+  "about": "Morjim venue with a Saturday party series through December.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "elephantandco_india",
+  "url": "https://www.instagram.com/elephantandco_india/",
+  "handle": "elephantandco_india",
+  "about": "Anjuna bar hosting a brunch party on 27 Dec.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "echo.goa",
+  "url": "https://www.instagram.com/echo.goa/",
+  "handle": "echo.goa",
+  "about": "Vagator club hosting Hugel on 27 Dec.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": "Earlier run found this account dormant."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "jwmarriott_goa",
+  "url": "https://www.instagram.com/jwmarriott_goa/",
+  "handle": "jwmarriott_goa",
+  "about": "Vagator hotel with festive set menus from 10 to 24 Dec.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "umiyamercado",
+  "url": "https://www.instagram.com/umiyamercado/",
+  "handle": "umiyamercado",
+  "about": "Benaulim market space with a Christmas market on 18-20 Dec.",
+  "goodFor": [
+   "shop",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "colectivagoa",
+  "url": "https://www.instagram.com/colectivagoa/",
+  "handle": "colectivagoa",
+  "about": "Pilerne space with an Xmas market on 20 Dec.",
+  "goodFor": [
+   "shop",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "tkcgoa",
+  "url": "https://www.instagram.com/tkcgoa/",
+  "handle": "tkcgoa",
+  "about": "Sangolda kitchen collective with a farmers' market.",
+  "goodFor": [
+   "shop",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "popitupgoa",
+  "url": "https://www.instagram.com/popitupgoa/",
+  "handle": "popitupgoa",
+  "about": "Pop-up market held at Green Acres, Miramar.",
+  "goodFor": [
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "7_short_1_long",
+  "url": "https://www.instagram.com/7_short_1_long/",
+  "handle": "7_short_1_long",
+  "about": "Moira bar that held a Christmas market on 6 Dec.",
+  "goodFor": [
+   "drink",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "justlobosbalcao",
+  "url": "https://www.instagram.com/justlobosbalcao/",
+  "handle": "justlobosbalcao",
+  "about": "Loutolim venue with a Christmas market on 11-13 Dec.",
+  "goodFor": [
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "martins.siesta",
+  "url": "https://www.instagram.com/martins.siesta/",
+  "handle": "martins.siesta",
+  "about": "Parra venue with a Christmas market on 13 Dec.",
+  "goodFor": [
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "clubegaspardias",
+  "url": "https://www.instagram.com/clubegaspardias/",
+  "handle": "clubegaspardias",
+  "about": "Panjim tennis club with a Christmas market on 19 Dec.",
+  "goodFor": [
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "thelazygoosegoa",
+  "url": "https://www.instagram.com/thelazygoosegoa/",
+  "handle": "thelazygoosegoa",
+  "about": "Nerul restaurant with a candle-lit Friday evening on 18 Dec.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "greenrgoa",
+  "url": "https://www.instagram.com/greenrgoa/",
+  "handle": "greenrgoa",
+  "about": "Panjim cafe hosting a sip-and-paint session.",
+  "goodFor": [
+   "eat",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "caboserai",
+  "url": "https://www.instagram.com/caboserai/",
+  "handle": "caboserai",
+  "about": "Canacona resort hosting a yoga retreat in early December.",
+  "goodFor": [
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "festa.do.povo",
+  "url": "https://www.instagram.com/festa.do.povo/",
+  "handle": "festa.do.povo",
+  "about": "Festival at Patto Plaza, Panjim, on 5-6 Dec.",
+  "goodFor": [
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": "Before the trip."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "sadhana_dell_arte",
+  "url": "https://www.instagram.com/sadhana_dell_arte/",
+  "handle": "sadhana_dell_arte",
+  "about": "Arts space in Merces running workshops.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "babaaurhumcafe.goa",
+  "url": "https://www.instagram.com/babaaurhumcafe.goa/",
+  "handle": "babaaurhumcafe.goa",
+  "about": "Anjuna cafe with a guest-DJ Saturday.",
+  "goodFor": [
+   "eat",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": "Listed date did not match a Saturday."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "gvcvcgoa",
+  "url": "https://www.instagram.com/gvcvcgoa/",
+  "handle": "gvcvcgoa",
+  "about": "Group behind a vintage-vehicle event at the Campal garden on 19 Dec.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "bolttmusic",
+  "url": "https://www.instagram.com/bolttmusic/",
+  "handle": "bolttmusic",
+  "about": "Promoter presenting Hugel at Echo on 27 Dec.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "moon.wellness.festival",
+  "url": "https://www.instagram.com/moon.wellness.festival/",
+  "handle": "moon.wellness.festival",
+  "about": "Wellness festival tagged by the Goa guide in late November.",
+  "goodFor": [
+   "wellness",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/",
+  "note": "Dates not read."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "tikitii.goa",
+  "url": "https://www.instagram.com/tikitii.goa/",
+  "handle": "tikitii.goa",
+  "about": "Morjim venue that ran a four-night Halloween carnival.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "commune.goa",
+  "url": "https://www.instagram.com/commune.goa/",
+  "handle": "commune.goa",
+  "about": "Venue promoted for bar nights, sunset sessions and a Sunday brunch by the sea.",
+  "goodFor": [
+   "drink",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Area not stated."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "casabacardiin",
+  "url": "https://www.instagram.com/casabacardiin/",
+  "handle": "casabacardiin",
+  "about": "Brand account for the Casa Bacardi festival at W Goa, 19-20 Dec.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatshappening365_goa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "beyondreelcinema",
+  "url": "https://www.instagram.com/beyondreelcinema/",
+  "handle": "beyondreelcinema",
+  "about": "Open-air cinema running the Wednesday film nights at Thalassa Beach.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thalassabeachgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "paradisosindia",
+  "url": "https://www.instagram.com/paradisosindia/",
+  "handle": "paradisosindia",
+  "about": "Party brand tagged on Thalassa Beach's weekend headline nights.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/thalassabeachgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "irissexperiencebargoa",
+  "url": "https://www.instagram.com/irissexperiencebargoa/",
+  "handle": "irissexperiencebargoa",
+  "about": "Second room at Raeeth with its own techno and house nights.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/raeethgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "almosthumanofc",
+  "url": "https://www.instagram.com/almosthumanofc/",
+  "handle": "almosthumanofc",
+  "about": "Thursday techno night at Raeeth's Iriss room.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/raeethgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goalatestparty",
+  "url": "https://www.instagram.com/goalatestparty/",
+  "handle": "goalatestparty",
+  "about": "Goa party listing page tagged on many posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goavibesonly",
+  "url": "https://www.instagram.com/goavibesonly/",
+  "handle": "goavibesonly",
+  "about": "Goa party page tagged on psytrance posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goa_underground",
+  "url": "https://www.instagram.com/goa_underground/",
+  "handle": "goa_underground",
+  "about": "Goa underground-music page tagged on Dynamo posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goatechno.community",
+  "url": "https://www.instagram.com/goatechno.community/",
+  "handle": "goatechno.community",
+  "about": "Goa techno community page tagged on Dynamo posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/partyhunt/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goapartycircle",
+  "url": "https://www.instagram.com/goapartycircle/",
+  "handle": "goapartycircle",
+  "about": "Goa party page tagged on Dynamo posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/oceanpiratescafe/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "Goa Tripping",
+  "url": "https://www.instagram.com/goatripping/",
+  "handle": "goatripping",
+  "about": "Goa page tagged by Satellite Beachside and Titlie.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-29",
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/satellitebeachside/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "goa.psyparties",
+  "url": "https://www.instagram.com/goa.psyparties/",
+  "handle": "goa.psyparties",
+  "about": "Psytrance party listing page tagged on posters.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": "Candidate listing source."
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "keep.it.psychedelic",
+  "url": "https://www.instagram.com/keep.it.psychedelic/",
+  "handle": "keep.it.psychedelic",
+  "about": "Psytrance media page partnered with Anam Cara.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "3rd_eye_events",
+  "url": "https://www.instagram.com/3rd_eye_events/",
+  "handle": "3rd_eye_events",
+  "about": "Booking and events partner of Anam Cara.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/anamcarafestival/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "digitaldialoguelive",
+  "url": "https://www.instagram.com/digitaldialoguelive/",
+  "handle": "digitaldialoguelive",
+  "about": "Production company handling Anam Cara's venue build.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/anamcarafestival/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "prifest_peoples_market",
+  "url": "https://www.instagram.com/prifest_peoples_market/",
+  "handle": "prifest_peoples_market",
+  "about": "Market curated through the season at Twice in Nature, Arambol.",
+  "goodFor": [
+   "shop",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "mogcasgoa",
+  "url": "https://www.instagram.com/mogcasgoa/",
+  "handle": "mogcasgoa",
+  "about": "Sister account named in the Museum of Goa bio.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/museumofgoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "cavalaresort.goa",
+  "url": "https://www.instagram.com/cavalaresort.goa/",
+  "handle": "cavalaresort.goa",
+  "about": "Resort side of Cavala, Baga.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/cavalagoa/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "get.thumpn",
+  "url": "https://www.instagram.com/get.thumpn/",
+  "handle": "get.thumpn",
+  "about": "Ticket platform selling HOME Festival and Indo Warehouse.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/nichoexperience/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "districtupdates",
+  "url": "https://www.instagram.com/districtupdates/",
+  "handle": "districtupdates",
+  "about": "Ticket platform selling HOME Festival and Thalassa Beach nights.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/homefestival.in/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "sortmyscene",
+  "url": "https://www.instagram.com/sortmyscene/",
+  "handle": "sortmyscene",
+  "about": "Ticket platform used by Dynamo promoters, Leopard Valley and Satellite Beachside.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "skillboxofficial",
+  "url": "https://www.instagram.com/skillboxofficial/",
+  "handle": "skillboxofficial",
+  "about": "Ticket platform used for the Mayan Beach Club show.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/mayan.beachclub/",
+  "note": ""
+ },
+ {
+  "platform": "instagram",
+  "kind": "account",
+  "name": "leelacottages",
+  "url": "https://www.instagram.com/leelacottages/",
+  "handle": "leelacottages",
+  "about": "Ashwem beach cottages selling stay-and-pass packages for Goa Sunsplash.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; scripts/ig.sh profile would read it",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goasunsplash/",
+  "note": "After the trip."
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "What's Up Goa events calendar",
+  "url": "https://whatsupgoa.com/calendar",
+  "handle": null,
+  "about": "Events calendar the guide's December round-up points to.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/whatsupgoa.official/p/DgaHgVXjOtN/",
+  "note": "Caption gave it as WhatsUpGoa.com/calendar."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Soul Travelling - 12 Days of Christmas",
+  "url": "https://www.soultravelling.in/12-days-of-christmas",
+  "handle": null,
+  "about": "Eight festive outings with start times and prices; dates are confirmed on booking.",
+  "goodFor": [
+   "culture",
+   "daytrip",
+   "eat",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "agent-reach read (WebFetch returned only the title)",
+  "harvested": true,
+  "foundAt": "https://www.instagram.com/soul.travelling/",
+  "note": "No dates on the page."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Anam Cara Festival tickets",
+  "url": "https://anamcarafestival.com/tickets",
+  "handle": null,
+  "about": "Pass sales for the 24-26 Dec trance festival at DPedro Inn.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; already a source in data/goa/events.json",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/anamcarafestival/p/DghxK-XKCGs/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Club LPK",
+  "url": "https://www.clublpk.com",
+  "handle": null,
+  "about": "Booking site for the LPK Waterfront New Year's Eve night.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/lpkwaterfront/reel/DgkZPPdtmtI/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Club Tito's NYE event page",
+  "url": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn",
+  "handle": null,
+  "about": "Club's own event page for its New Year's Eve night, linked in the bio.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; already a source in data/goa/events.json",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/clubtitosgoaofficial/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "SinQ NYE 2027 on BookMyShow",
+  "url": "https://in.bookmyshow.com/events/sinq-nye-2027/ettt3qh8s1",
+  "handle": null,
+  "about": "Ticket page for SinQ's New Year's Eve night, linked in the bio.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/sinqnightclub/",
+  "note": "Bio showed it without the scheme."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Satellite Beachside 10th edition on Roaming Events",
+  "url": "https://www.roamingevents.com/events/satellite-beachside-10th-anniversary-edition",
+  "handle": null,
+  "about": "Ticket page for the 2-3 Jan sessions, linked in the bio.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/satellitebeachside/",
+  "note": "Likely has the bill the captions lack."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "SeptOM Festival tickets",
+  "url": "https://tdrop.net/event/787c529ca45d4ef099",
+  "handle": null,
+  "about": "Ticket link shown in the festival's bio.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/septomgathering/",
+  "note": "Recorded as displayed; the bio may shorten it."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Goa Sunsplash tickets",
+  "url": "https://www.goasunsplash.com/ticket-options",
+  "handle": null,
+  "about": "Ticket options for the 16-17 Jan 2027 reggae festival.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/goasunsplash/",
+  "note": "After the trip."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "MahaDub Festival on Party Hunt",
+  "url": "https://tickets.partyhunt.com/e/mahadub-festival-09-jan-2027-twice-in-nature-buy-tickets",
+  "handle": null,
+  "about": "Ticket page for a dub festival at Twice in Nature on 9 Jan 2027.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/twice_in_nature_arambol/",
+  "note": "After the trip; tracking parameter dropped."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Leopard Valley on SortMyScene",
+  "url": "https://sortmyscene.com/event/valleywood-saturday-dec-05-2026",
+  "handle": null,
+  "about": "Per-night ticket pages for the club's Friday, Saturday and Sunday nights.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/leopardvalleygoa/",
+  "note": "The address pattern carries the night and date."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Dynamo Goa bookings",
+  "url": "https://dynamogoa.theexperiences.co.in",
+  "handle": null,
+  "about": "Booking site linked in the club's bio.",
+  "goodFor": [
+   "party",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/dynamo.goa/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Hammerzz",
+  "url": "https://hammerzzclub.com",
+  "handle": null,
+  "about": "Club group's own site, linked in the bio.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/hammerzznightclub/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "House of Chapora",
+  "url": "https://www.houseofchapora.co.in",
+  "handle": null,
+  "about": "Club's own site, linked in the bio.",
+  "goodFor": [
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/houseofchapora/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Nicho Experience",
+  "url": "https://nichoexperience.com",
+  "handle": null,
+  "about": "Promoter's site for tour dates and tickets.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/nichoexperience/",
+  "note": "Would give the BLOND:ISH venue and the LP Giobbi cities."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Madvibes tickets",
+  "url": "https://tickets.madvibes.in",
+  "handle": null,
+  "about": "Psytrance ticket shop.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; already a source in data/goa/events.json",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/madvibes_official/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "South Goa Life",
+  "url": "https://southgoalife.in",
+  "handle": null,
+  "about": "South Goa event calendar and business listing.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/southgoalife/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "list",
+  "name": "ravist",
+  "url": "https://ravist.in",
+  "handle": null,
+  "about": "Electronic-music event board.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run; already a source in data/goa/events.json",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/ravist.in/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "HOME Festival links",
+  "url": "https://linktr.ee/home_festival",
+  "handle": null,
+  "about": "Link page for the 29-30 Dec festival's tickets.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/homefestival.in/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "HillTop Goa links",
+  "url": "https://linktr.ee/HillTopGoa",
+  "handle": null,
+  "about": "Link page holding ticket links for every December event at Hilltop.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/hilltopgoa/",
+  "note": "Best next read: would date the calendar that sits in an image."
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Museum of Goa",
+  "url": "https://www.museumofgoa.com",
+  "handle": null,
+  "about": "Museum's own site.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/museumofgoa/",
+  "note": ""
+ },
+ {
+  "platform": "web",
+  "kind": "site",
+  "name": "Museum of Christian Art",
+  "url": "https://www.museumofchristianart.com",
+  "handle": null,
+  "about": "Museum's own site.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "not read this run",
+  "harvested": false,
+  "foundAt": "https://www.instagram.com/mocagoaofficial/",
+  "note": ""
+ }
+]

@@ -1,0 +1,2072 @@
+[
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Tourism",
+  "url": "https://x.com/TourismGoa",
+  "handle": "TourismGoa",
+  "about": "State tourism department's official handle: daily posts on sights, homestays, festivals and its own roadshows.",
+  "goodFor": [
+   "culture",
+   "daytrip",
+   "beach",
+   "events"
+  ],
+  "size": 615337,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter profile / tweets (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/TourismGoa",
+  "note": "20 newest posts read (30 Nov to 7 Dec 2026). Mostly promotion, but it carried the Serendipity dates and the HOME Festival tie-in. Verified, joined 2013."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "The Goan Pao",
+  "url": "https://x.com/goanpaoofficial",
+  "handle": "goanpaoofficial",
+  "about": "Goa humour and news page that throws open questions at locals, such as which restaurants are overhyped.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-08-12",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "One reply thread read (Aug 2026); the timeline itself was not reached. Replies are blunt and local."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa News Hub",
+  "url": "https://x.com/goanewshub",
+  "handle": "goanewshub",
+  "about": "Local news page: politics, civic rows, plus paid-looking restaurant promotions.",
+  "goodFor": [
+   "events",
+   "logistics",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "note": "Also linked from goanewshub.com. Its restaurant posts read as adverts (Gulaabo Ji, 7 Dec 2026)."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa News Link",
+  "url": "https://x.com/goanewslink",
+  "handle": "goanewslink",
+  "about": "Short Goa news items with a link, tagged #goanewslink.",
+  "goodFor": [
+   "logistics",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-02",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "Seen once in search; not read."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "In Goa 24x7",
+  "url": "https://x.com/InGoa24x7",
+  "handle": "InGoa24x7",
+  "about": "Video-led local news: fires, protests, market shutdowns, civic notices.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "note": "The first harvest used it for a Mapusa market shutdown. Good for sudden closures."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "The Navhind Times",
+  "url": "https://x.com/Navhind_Times",
+  "handle": "Navhind_Times",
+  "about": "Goa's English daily; posts breaking local news.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-11-10",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "note": "gogoanow.com links the same handle in lower case. navhindtimes.in answered HTTP 500 when its page was read."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "MyGov Goa",
+  "url": "https://x.com/MyGovGoa",
+  "handle": "MyGovGoa",
+  "about": "State citizen-engagement handle relaying the chief minister's announcements and infrastructure plans.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "Low value for the trip."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Rohan Khaunte",
+  "url": "https://x.com/RohanKhaunte",
+  "handle": "RohanKhaunte",
+  "about": "Goa's tourism minister: tourism policy, awards and roadshow announcements.",
+  "goodFor": [
+   "events",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-01",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "Mostly political; useful only if he announces season rules or festival dates."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Ministry of Tourism, India",
+  "url": "https://x.com/tourismgoi",
+  "handle": "tourismgoi",
+  "about": "National tourism ministry handle; amplifies state festivals with dates.",
+  "goodFor": [
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": "2026-12-01",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "note": "Gave Serendipity Arts Festival as 13-20 December 2026."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Department of Information and Publicity, Goa",
+  "url": "https://x.com/dip_goa",
+  "handle": "dip_goa",
+  "about": "State government's notice board: official dates, appeals and orders.",
+  "goodFor": [
+   "logistics",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-30",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "note": "Also linked from dip.goa.gov.in. Posted the census enumeration dates (1 Dec 2026 to 4 Jan 2027)."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa International Airport, Dabolim",
+  "url": "https://x.com/aaigoaairport",
+  "handle": "aaigoaairport",
+  "about": "Dabolim airport's handle; posts each day's scheduled flight movements.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "note": "A daily sheet for 3 to 7 December 2026 was in the results."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Manohar International Airport, Mopa",
+  "url": "https://x.com/miagoaairport",
+  "handle": "miagoaairport",
+  "about": "Mopa airport's handle.",
+  "goodFor": [
+   "logistics",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://miagoaairport.com",
+  "note": "Linked from the airport's own site. The first harvest took four 2023 flea-market lines from it."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "aaryangala",
+  "url": "https://x.com/aaryangala",
+  "handle": "aaryangala",
+  "about": "Bollywood DJ who posts dated #GigAlert notices for his Goa club nights and tags the venue.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "note": "Notices for SinQ (5 Dec) and UNVRS (11 Dec 2026). The pattern to copy: search #GigAlert with Goa."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "SinQ Nightclub",
+  "url": "https://x.com/sinqnightclub",
+  "handle": "sinqnightclub",
+  "about": "Candolim nightclub's handle, as tagged in a DJ's gig notice.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2128094559649599599",
+  "note": "Handle seen only as a tag; whether the club posts its own line-ups is unchecked. sinq.in shows no X link."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "UNVRS Goa",
+  "url": "https://x.com/unvrsgoa",
+  "handle": "unvrsgoa",
+  "about": "Vagator club's handle, as tagged in a DJ's gig notice.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2129600912666841311",
+  "note": "Handle seen only as a tag; unvrsgoa.com shows no X link."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "TVS Apache",
+  "url": "https://x.com/TVSApacheSeries",
+  "handle": "TVSApacheSeries",
+  "about": "Motorcycle brand behind MotoSoul, a bike-and-music festival at Vagator.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": "2026-11-27",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "note": "MotoSoul 6.0 is 11-12 December 2026 (Amit Trivedi, Benny Dayal, DJ Akhtar), before the trip starts."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Conde Nast Traveller India",
+  "url": "https://x.com/CNTIndia",
+  "handle": "CNTIndia",
+  "about": "Travel magazine whose Top 50 Restaurants 2026 list was announced at a ceremony in Goa.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2107318945732792774",
+  "note": "Tagged by an attendee in October 2026. The list itself was not on any post read; cntraveller.in did not load."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "sahilk",
+  "url": "https://x.com/sahilk",
+  "handle": "sahilk",
+  "about": "Posts from restaurant award nights; flagged a large Goa contingent in the 2026 Top 50.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-10-06",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "One post seen (6 Oct 2026); names were in an image. Worth a timeline read for Goa picks."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "vaibhavluthra",
+  "url": "https://x.com/vaibhavluthra",
+  "handle": "vaibhavluthra",
+  "about": "Points-and-travel poster who wrote a Goa food-trail thread with a verdict per restaurant.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-07-13",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "July 2026 thread harvested: Pincode Bungalow, Tanjore Tiffin Room, Second House."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "sjlazars",
+  "url": "https://x.com/sjlazars",
+  "handle": "sjlazars",
+  "about": "Aviation veteran who says he posts many restaurant reviews with location, cost, top dishes and a score.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-07-13",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/vaibhavluthra/status/2076519072226070883",
+  "note": "Added the locations to a Goa thread. Timeline not read; check for Goa reviews."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "netshrink",
+  "url": "https://x.com/netshrink",
+  "handle": "netshrink",
+  "about": "South Goa resident who answers tourist complaints with actual prices and local context.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "6 Dec 2026: says the government taxi counter charges Rs 2,300 from Mopa to his home 55 km south and Rs 1,000 from Dabolim. Claims, not checked."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "ChaiAndMiles",
+  "url": "https://x.com/ChaiAndMiles",
+  "handle": "ChaiAndMiles",
+  "about": "Points traveller who posted Goa picks for ITC Grand Goa guests and asks about pet-friendly cafes in the south.",
+  "goodFor": [
+   "eat",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-03-16",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "The March 2026 list is an image and was not readable."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Samikshaha_",
+  "url": "https://x.com/Samikshaha_",
+  "handle": "Samikshaha_",
+  "about": "Personal account whose two Goa posts in 2026 each drew dozens of replies naming places to eat.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-11-19",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "Both threads harvested (15 Mar and 19 Nov 2026)."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "aakhriastha",
+  "url": "https://x.com/aakhriastha",
+  "handle": "aakhriastha",
+  "about": "Personal account; a first-timer's ask in November 2026 pulled 50 replies of single best picks.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "beach",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-14",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "Thread harvested."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goavilla_",
+  "url": "https://x.com/Goavilla_",
+  "handle": "Goavilla_",
+  "about": "Viral-clip account for Goa restaurants and yacht parties; reads as promotion.",
+  "goodFor": [
+   "party",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-06",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20restaurant",
+  "note": "A 2024 seafood clip had 7,472 likes. Video only, so nothing could be taken from it."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "ragiiing_bull",
+  "url": "https://x.com/ragiiing_bull",
+  "handle": "ragiiing_bull",
+  "about": "Reposts celebrity and Instagram lists about Goa, such as local spots around Assagao.",
+  "goodFor": [
+   "eat",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": "2026-08-08",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "note": "Used by the first harvest for Mapusa market. The April 2026 Assagao post is a video."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "xplorewithketan",
+  "url": "https://x.com/xplorewithketan",
+  "handle": "xplorewithketan",
+  "about": "Travel account that answers Goa asks with South Goa routes.",
+  "goodFor": [
+   "beach",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": "2026-03-16",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/Samikshaha_/status/2033100659730629043",
+  "note": "Seen once, in a reply."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Anuradha Goyal",
+  "url": "https://x.com/anuradhagoyal",
+  "handle": "anuradhagoyal",
+  "about": "Goa-based travel writer behind IndiTales; shares her own write-ups.",
+  "goodFor": [
+   "culture",
+   "shop",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://inditales.com",
+  "note": "Linked from her site. The first harvest took one April 2026 line from her."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Gomantak Times",
+  "url": "https://x.com/Gomantak_Times",
+  "handle": "Gomantak_Times",
+  "about": "English daily with a 'Best of Goa' food and drink desk.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://gomantaktimes.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "The Goan Everyday",
+  "url": "https://x.com/thegoanonline",
+  "handle": "thegoanonline",
+  "about": "Goa daily; local reporting on markets, beaches and enforcement.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://thegoan.net",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan. The first harvest took one line from it."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "O Heraldo",
+  "url": "https://x.com/oheraldogoa",
+  "handle": "oheraldogoa",
+  "about": "Goa's oldest daily; village-level news and feast coverage.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://heraldgoa.in",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Prudent Media",
+  "url": "https://x.com/prudentgoa",
+  "handle": "prudentgoa",
+  "about": "Goa TV news channel; fast on police action, noise complaints and shutdowns.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://prudentmedia.in",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan. The first harvest took one line from it."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Digital Goa",
+  "url": "https://x.com/digitalgoa",
+  "handle": "digitalgoa",
+  "about": "Online Goa news site.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://digitalgoa.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa 365",
+  "url": "https://x.com/goa365tv1",
+  "handle": "goa365tv1",
+  "about": "Goa TV news channel.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goa365.tv",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Chronicle",
+  "url": "https://x.com/goachronicle",
+  "handle": "goachronicle",
+  "about": "Goa-based news site.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goachronicle.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa News",
+  "url": "https://x.com/goanewsdotcom",
+  "handle": "goanewsdotcom",
+  "about": "Long-running Goa news site.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goanews.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "RDX Goa",
+  "url": "https://x.com/rdxgoa",
+  "handle": "rdxgoa",
+  "about": "Local Goa news channel.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://rdxgoa.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Tarun Bharat",
+  "url": "https://x.com/tbdnews",
+  "handle": "tbdnews",
+  "about": "Marathi daily read across Goa.",
+  "goodFor": [
+   "logistics",
+   "events",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://tarunbharat.com",
+  "note": "Linked from the outlet's own site; nothing read on X. Best use: closures, police and traffic orders, feast and zatra notices for 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Streets",
+  "url": "https://x.com/GoaStreets",
+  "handle": "GoaStreets",
+  "about": "Goa news and entertainment weekly.",
+  "goodFor": [
+   "events",
+   "eat",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goastreets.com",
+  "note": "Linked from the site's own page; nothing read on X. May be dormant; check the last post date first."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "What's Up Goa",
+  "url": "https://x.com/whatsupgoa",
+  "handle": "whatsupgoa",
+  "about": "Goa events and listings site.",
+  "goodFor": [
+   "events",
+   "party",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://whatsupgoa.com",
+  "note": "Linked from the site's own page; nothing read on X. May be dormant; check the last post date first."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Prism",
+  "url": "https://x.com/goaprismmag",
+  "handle": "goaprismmag",
+  "about": "Goa lifestyle magazine.",
+  "goodFor": [
+   "events",
+   "eat",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goaprism.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "The Nod",
+  "url": "https://x.com/TheNodMag",
+  "handle": "TheNodMag",
+  "about": "Indian culture and lifestyle magazine; the first harvest used its Goa guides.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "shop",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://thenodmag.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Homegrown",
+  "url": "https://x.com/homegrownin",
+  "handle": "homegrownin",
+  "about": "Indian youth-culture magazine covering new openings, gigs and art.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "party",
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://homegrown.co.in",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Curly Tales",
+  "url": "https://x.com/CurlyTalesIndia",
+  "handle": "CurlyTalesIndia",
+  "about": "Food and travel media brand.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://curlytales.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Outlook Traveller",
+  "url": "https://x.com/oltraveller",
+  "handle": "oltraveller",
+  "about": "Travel magazine; runs Goa guides and its own eating awards.",
+  "goodFor": [
+   "eat",
+   "daytrip",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://outlooktraveller.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Culinary Culture",
+  "url": "https://x.com/CulinaryCultrCo",
+  "handle": "CulinaryCultrCo",
+  "about": "Restaurant-rating body behind national chef and restaurant awards.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://culinaryculture.co",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "30 Best Bars India",
+  "url": "https://x.com/30bestbarsindia",
+  "handle": "30bestbarsindia",
+  "about": "Annual ranking of Indian bars; several Goa bars place high.",
+  "goodFor": [
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://30bestbarsindia.in",
+  "note": "Linked from the site's own page; nothing read on X. A replier cited its ranking for Bar Outrigger."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Rolling Stone India",
+  "url": "https://x.com/RollingStoneIN",
+  "handle": "RollingStoneIN",
+  "about": "Music magazine; tour announcements and festival line-ups.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://rollingstoneindia.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Wild City",
+  "url": "https://x.com/thewildcity",
+  "handle": "thewildcity",
+  "about": "Electronic and alternative music magazine with gig listings for India.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://thewildcity.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "EazyDiner",
+  "url": "https://x.com/eazydiner",
+  "handle": "eazydiner",
+  "about": "Restaurant booking platform with critic reviews.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://eazydiner.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Slurrp",
+  "url": "https://x.com/Slurrpapp",
+  "handle": "Slurrpapp",
+  "about": "Food media site.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://slurrp.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Vir Sanghvi",
+  "url": "https://x.com/Virsanghvi",
+  "handle": "Virsanghvi",
+  "about": "Food and travel columnist; chairs Culinary Culture.",
+  "goodFor": [
+   "eat",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://virsanghvi.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "GoaMiles",
+  "url": "https://x.com/GOAMILES1",
+  "handle": "GOAMILES1",
+  "about": "State-backed app-taxi service.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goamiles.com",
+  "note": "Linked from the site's own page; nothing read on X. Watch for airport counter and surge notices over New Year."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Forest Department",
+  "url": "https://x.com/goaforests",
+  "handle": "goaforests",
+  "about": "Runs the wildlife sanctuaries; announces trek, waterfall and sanctuary closures.",
+  "goodFor": [
+   "daytrip",
+   "adventure",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://forest.goa.gov.in",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Konkan Railway",
+  "url": "https://x.com/KonkanRailway",
+  "handle": "KonkanRailway",
+  "about": "Rail operator for the coast; special trains and disruptions.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://konkanrailway.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Entertainment Society of Goa",
+  "url": "https://x.com/esg_goa",
+  "handle": "esg_goa",
+  "about": "State body that hosts IFFI and screenings in Panjim.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://esg.co.in",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "IFFI Goa",
+  "url": "https://x.com/iffigoa",
+  "handle": "iffigoa",
+  "about": "International Film Festival of India, held in Goa each November.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://iffigoa.org",
+  "note": "Linked from the site's own page; nothing read on X. Outside the trip window; kept for the map."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Collector, South Goa",
+  "url": "https://x.com/Coll_SouthGoa",
+  "handle": "Coll_SouthGoa",
+  "about": "District administration: orders on beaches, loudspeakers, traffic and festive-season rules.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://southgoa.nic.in",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "DGP Goa",
+  "url": "https://x.com/DGP_Goa",
+  "handle": "DGP_Goa",
+  "about": "State police chief's handle.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://citizen.goapolice.gov.in",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Police",
+  "url": "https://x.com/Goa_Police",
+  "handle": "Goa_Police",
+  "about": "State police: traffic advisories, drink-driving drives, New Year arrangements.",
+  "goodFor": [
+   "logistics",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://citizen.goapolice.gov.in",
+  "note": "Linked from the site's own page; nothing read on X. The one to read for 31 December road closures."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Sunburn Festival",
+  "url": "https://x.com/SunburnFestival",
+  "handle": "SunburnFestival",
+  "about": "Electronic music festival brand long tied to Goa.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://sunburn.in",
+  "note": "Linked from the site's own page; nothing read on X. Whether it holds a Goa date this season is unchecked; a search for it was queued when the limit hit."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "District",
+  "url": "https://x.com/district_india",
+  "handle": "district_india",
+  "about": "Ticketing app for most large Goa parties and festivals.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://district.in",
+  "note": "Linked from the site's own page; nothing read on X. insider.in links the same handle."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "PartyHunt",
+  "url": "https://x.com/party_hunt",
+  "handle": "party_hunt",
+  "about": "Goa party listings and ticketing, strong on psytrance.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://partyhunt.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "thumpN",
+  "url": "https://x.com/thumpn_official",
+  "handle": "thumpn_official",
+  "about": "Ticketing platform; an official seller for HOME Festival 2026.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://thumpn.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "AllEvents",
+  "url": "https://x.com/allevents_in",
+  "handle": "allevents_in",
+  "about": "Event listing site with a Goa page.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://allevents.in/goa",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Urbanaut",
+  "url": "https://x.com/Urbanaut_",
+  "handle": "Urbanaut_",
+  "about": "App of curated local experiences, including Goa walks and workshops.",
+  "goodFor": [
+   "culture",
+   "events",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://urbanaut.app",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "India Bike Week",
+  "url": "https://x.com/indiabikeweek",
+  "handle": "indiabikeweek",
+  "about": "Motorcycle festival held at Vagator in December.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://indiabikeweek.in",
+  "note": "Linked from the site's own page; nothing read on X. Dates for 2026 not seen."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Sunsplash",
+  "url": "https://x.com/GoaSunsplash",
+  "handle": "GoaSunsplash",
+  "about": "Reggae festival in North Goa.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goasunsplash.com",
+  "note": "Linked from the site's own page; nothing read on X. Dates for the 2027 edition not seen; it has run in January."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "HighApe",
+  "url": "https://x.com/highape",
+  "handle": "highape",
+  "about": "Party discovery and ticketing platform.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://highape.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Museum of Goa",
+  "url": "https://x.com/museumofgoa",
+  "handle": "museumofgoa",
+  "about": "Contemporary art museum in Pilerne; exhibitions and workshops.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://museumofgoa.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Museum of Christian Art",
+  "url": "https://x.com/MoCA_GOA",
+  "handle": "MoCA_GOA",
+  "about": "Museum in the Santa Monica convent, Old Goa.",
+  "goodFor": [
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://museumofchristianart.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Mario Gallery",
+  "url": "https://x.com/mariogallery",
+  "handle": "mariogallery",
+  "about": "Shops selling Mario Miranda prints and gifts.",
+  "goodFor": [
+   "shop",
+   "culture"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://mariodemiranda.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Guru Bar",
+  "url": "https://x.com/gurubargoa",
+  "handle": "gurubargoa",
+  "about": "Old Anjuna beach bar.",
+  "goodFor": [
+   "drink",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://gurubargoa.in",
+  "note": "Linked from the site's own page; nothing read on X. A replier's tip was its hemp beer."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Ancestral Goa (Big Foot)",
+  "url": "https://x.com/AncestralGoa",
+  "handle": "AncestralGoa",
+  "about": "Open-air village museum in Loutolim.",
+  "goodFor": [
+   "culture",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://bigfootgoa.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Deltin",
+  "url": "https://x.com/TheDeltinLife",
+  "handle": "TheDeltinLife",
+  "about": "Casino group with ships on the Mandovi at Panjim.",
+  "goodFor": [
+   "party",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://deltin.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Paul John Whisky",
+  "url": "https://x.com/PaulJohnWhisky",
+  "handle": "PaulJohnWhisky",
+  "about": "Goa-made single malt with a distillery visitor centre.",
+  "goodFor": [
+   "drink",
+   "daytrip",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://pauljohnwhisky.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "DesmondJi",
+  "url": "https://x.com/desmondji",
+  "handle": "desmondji",
+  "about": "Indian agave-spirit and liqueur brand; a bottle-shop lead.",
+  "goodFor": [
+   "drink",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://desmondji.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Shivya Nath",
+  "url": "https://x.com/shivya",
+  "handle": "shivya",
+  "about": "Travel writer (The Shooting Star) with long Goa pieces.",
+  "goodFor": [
+   "daytrip",
+   "eat",
+   "wellness"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://the-shooting-star.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Hippie in Heels",
+  "url": "https://x.com/hippie_inheels",
+  "handle": "hippie_inheels",
+  "about": "Long-running Goa travel blog.",
+  "goodFor": [
+   "beach",
+   "eat",
+   "shop"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://hippie-inheels.com",
+  "note": "Linked from the site's own page; nothing read on X. Blog content is older; check dates."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Global Gallivanting",
+  "url": "https://x.com/GlobalGallivant",
+  "handle": "GlobalGallivant",
+  "about": "Goa-based travel blog.",
+  "goodFor": [
+   "beach",
+   "wellness",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://global-gallivanting.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "account",
+  "name": "Goa Itinerary",
+  "url": "https://x.com/goaitinerary",
+  "handle": "goaitinerary",
+  "about": "Trip-planning site for Goa.",
+  "goodFor": [
+   "logistics",
+   "beach",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://goaitinerary.com",
+  "note": "Linked from the site's own page; nothing read on X."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa recommendations since:2026-01-01",
+  "url": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "handle": null,
+  "about": "Best query of the run: surfaces 'going to Goa, suggest places' asks whose replies hold the picks.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "beach",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "20 results, 15 relevant. Read each ask with 'thread'; the value is in the replies, not the post."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa restaurant since:2026-06-01",
+  "url": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "handle": null,
+  "about": "Recent restaurant talk: asks, single-place raves, award-night posts.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "20 results, most relevant. Found the 'name an overhyped restaurant' prompt and Martin's Corner, Vinayak and Fontainhas posts."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "assagao since:2026-01-01",
+  "url": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "handle": null,
+  "about": "Village-name search: openings, queues, fires, land rows.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "16 of 20 kept. Area names work as queries but pull in civic news; repeat for Anjuna, Siolim, Panjim, Palolem, Agonda."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa december 2026 lineup",
+  "url": "https://x.com/search?q=goa%20december%202026%20lineup",
+  "handle": null,
+  "about": "Dated gig and festival notices for December.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "16 of 20 kept, but only DJ gig alerts, MotoSoul and airport sheets; nothing inside 20 Dec to 3 Jan."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "overhyped goa since:2025-06-01",
+  "url": "https://x.com/search?q=overhyped%20goa%20since%3A2025-06-01",
+  "handle": null,
+  "about": "Complaint search; mostly Goa-versus-Sri-Lanka price arguments.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "19 of 20 on topic but only one named a venue. Better phrased as 'overhyped restaurant goa' or 'avoid goa restaurant'."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa hidden gem restaurant since:2025-06-01",
+  "url": "https://x.com/search?q=goa%20hidden%20gem%20restaurant%20since%3A2025-06-01",
+  "handle": null,
+  "about": "Meant to find quiet favourites; returned restaurants worldwide.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "17 of 20 off topic. Not worth repeating in this form."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa new year party 2027",
+  "url": "https://x.com/search?q=goa%20new%20year%20party%202027",
+  "handle": null,
+  "about": "New Year party promotions.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "National club and travel-agent adverts; no Goa venue line-up. Use venue names with 'NYE' instead."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa restaurant",
+  "url": "https://x.com/search?q=goa%20restaurant",
+  "handle": null,
+  "about": "Unfiltered version; returns old viral clips first.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-12-07",
+  "access": "agent-reach twitter search (worked before the 429)",
+  "harvested": true,
+  "foundAt": "agent-reach twitter search",
+  "note": "Top result was from January 2024. Always add since:."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa itinerary thread since:2025-06-01",
+  "url": "https://x.com/search?q=goa%20itinerary%20thread%20since%3A2025-06-01",
+  "handle": null,
+  "about": "Aimed at long itinerary threads.",
+  "goodFor": [
+   "eat",
+   "beach",
+   "daytrip"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "agent-reach twitter search",
+  "note": "Timed out (opencli did not finish within 30s); never answered."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa food thread since:2025-01-01",
+  "url": "https://x.com/search?q=goa%20food%20thread%20since%3A2025-01-01",
+  "handle": null,
+  "about": "Aimed at long food threads.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "agent-reach twitter search",
+  "note": "Skipped by the tool while it was paused after the timeout; never answered."
+ },
+ {
+  "platform": "x",
+  "kind": "search",
+  "name": "goa nye 2026 since:2026-10-01",
+  "url": "https://x.com/search?q=goa%20nye%202026%20since%3A2026-10-01",
+  "handle": null,
+  "about": "Aimed at New Year's Eve announcements.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "agent-reach twitter search",
+  "note": "Timed out, then HTTP 429 on the one retry. Queued behind it and never run: goa christmas 2026, #GigAlert goa, live in goa december, goa festival december 2026, sunburn 2026 goa, goa 31st december tickets."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "First-timer asks for one unmissable place (aakhriastha)",
+  "url": "https://x.com/aakhriastha/status/2121477701123113118",
+  "handle": null,
+  "about": "50 replies, each naming one place: restaurants, bars, beaches and a feni tasting.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "beach",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-11-15",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "32 evidence lines. 106 likes."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Must-visit Goa food places (Samikshaha_)",
+  "url": "https://x.com/Samikshaha_/status/2033100659730629043",
+  "handle": null,
+  "about": "50 replies with food shortlists, South Goa routes and two locals' etiquette warnings.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "beach",
+   "party"
+  ],
+  "size": null,
+  "lastActive": "2026-03-17",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "30 evidence lines. 637 likes. More replies exist than the 50 returned."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Name an overhyped restaurant in Goa (The Goan Pao)",
+  "url": "https://x.com/goanpaoofficial/status/2087226092453310609",
+  "handle": null,
+  "about": "Locals name the restaurants they would avoid; Assagao's strip takes most of the fire.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-08-12",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "9 negative lines. Small thread, 11 replies."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Goa food trail, three restaurants reviewed (vaibhavluthra)",
+  "url": "https://x.com/vaibhavluthra/status/2076519072226070883",
+  "handle": null,
+  "about": "Poster's verdict on three North Goa restaurants, with a replier's ranking and two additions.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-07-13",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "5 lines, one negative."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Bakeries and speciality coffee in Goa (jhanvi1302)",
+  "url": "https://x.com/jhanvi1302/status/2087879411635003444",
+  "handle": null,
+  "about": "Replies to a request for independent bakeries and coffee; one long offbeat list.",
+  "goodFor": [
+   "eat",
+   "drink",
+   "daytrip",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-08-14",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "14 lines."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "South Goa beyond Butterfly Beach (rayexis)",
+  "url": "https://x.com/rayexis/status/2108879727876616541",
+  "handle": null,
+  "about": "Replies suggesting South Goa beaches, kayaking, a museum and Margao walks.",
+  "goodFor": [
+   "beach",
+   "adventure",
+   "culture",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-10-10",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "7 lines."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Club recommendations for North Goa (roguetruther)",
+  "url": "https://x.com/roguetruther/status/2074495932104618082",
+  "handle": null,
+  "about": "Replies naming North Goa clubs and two speakeasies.",
+  "goodFor": [
+   "party",
+   "drink"
+  ],
+  "size": null,
+  "lastActive": "2026-07-08",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "7 lines."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Guess this place: great vibe, poor food (Samikshaha_)",
+  "url": "https://x.com/Samikshaha_/status/2123275592359645619",
+  "handle": null,
+  "about": "A photo quiz; repliers and the poster confirm the restaurant is Bawri.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-11-20",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "1 mixed line. 376 likes."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Recommendations for Goa: restaurant, clubs, cafe (Jinchargee)",
+  "url": "https://x.com/Jinchargee/status/2088312127417380930",
+  "handle": null,
+  "about": "A general ask with a single reply.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-08-14",
+  "access": "agent-reach twitter thread <id> (worked before the 429)",
+  "harvested": true,
+  "foundAt": "https://x.com/search?q=goa%20restaurant%20since%3A2026-06-01",
+  "note": "1 line."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Goa car rental: good ones and ones to avoid (ProfessorCardz)",
+  "url": "https://x.com/i/status/2124036928110825662",
+  "handle": null,
+  "about": "Ask for car rental firms to use and to avoid.",
+  "goodFor": [
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-21",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "Replies not read."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Air-conditioned work cafe near Candolim beach (Escapeplace__)",
+  "url": "https://x.com/i/status/2119736491404656643",
+  "handle": null,
+  "about": "Ask for a cafe to work from near Candolim.",
+  "goodFor": [
+   "eat",
+   "logistics"
+  ],
+  "size": null,
+  "lastActive": "2026-11-09",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "Replies not read."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "South Goa hidden gems, beaches and cafes (manaku_yendhuku)",
+  "url": "https://x.com/i/status/2123838026472423705",
+  "handle": null,
+  "about": "Ask for offbeat South Goa places.",
+  "goodFor": [
+   "beach",
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-11-20",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "Replies not read; it had one like, so possibly few."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "Goa recommendations for ITC Grand Goa guests (ChaiAndMiles)",
+  "url": "https://x.com/i/status/2033526257745629222",
+  "handle": null,
+  "about": "A points traveller's list for people staying at Arossim; the list is an image.",
+  "goodFor": [
+   "eat",
+   "beach"
+  ],
+  "size": null,
+  "lastActive": "2026-03-16",
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=goa%20recommendations%20since%3A2026-01-01",
+  "note": "Replies not read; the image needs eyes."
+ },
+ {
+  "platform": "x",
+  "kind": "thread",
+  "name": "List of Israeli-run cafes to avoid (leftitcita)",
+  "url": "https://x.com/i/status/2036130173419159716",
+  "handle": null,
+  "about": "Widely liked boycott list naming five cafes by their owners' nationality.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": "2026-03-23",
+  "access": "agent-reach twitter search (post seen before the 429; replies not read)",
+  "harvested": false,
+  "foundAt": "https://x.com/search?q=assagao%20since%3A2026-01-01",
+  "note": "Seen, deliberately not recorded as evidence: it objects to who owns the cafes, not to the food or service. 7,447 likes."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#GigAlert",
+  "url": "https://x.com/hashtag/GigAlert",
+  "handle": null,
+  "about": "DJs' dated gig notices; pair it with Goa or a venue handle.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2129600912666841311",
+  "note": "Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#GoaTourism",
+  "url": "https://x.com/hashtag/GoaTourism",
+  "handle": null,
+  "about": "State tourism's tag on every post; places and festivals it promotes.",
+  "goodFor": [
+   "culture",
+   "daytrip",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/TourismGoa",
+  "note": "Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#SerendipityArtsFestival",
+  "url": "https://x.com/hashtag/SerendipityArtsFestival",
+  "handle": null,
+  "about": "Serendipity Arts Festival posts (13-20 December 2026).",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2127377128434135536",
+  "note": "Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#SAF2026",
+  "url": "https://x.com/hashtag/SAF2026",
+  "handle": null,
+  "about": "Short tag for the 2026 Serendipity Arts Festival.",
+  "goodFor": [
+   "culture",
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2127377128434135536",
+  "note": "Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#HomeFestival",
+  "url": "https://x.com/hashtag/HomeFestival",
+  "handle": null,
+  "about": "HOME Festival, Vagator, 29-30 December 2026.",
+  "goodFor": [
+   "events",
+   "party"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2129185862957338899",
+  "note": "Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#GoaFoodies",
+  "url": "https://x.com/hashtag/GoaFoodies",
+  "handle": null,
+  "about": "Tag used on restaurant promotion posts.",
+  "goodFor": [
+   "eat"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2129877567817883990",
+  "note": "Likely advert-heavy. Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#MotoSoul2026",
+  "url": "https://x.com/hashtag/MotoSoul2026",
+  "handle": null,
+  "about": "TVS MotoSoul 6.0 at Vagator, 11-12 December 2026.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2126310828492431453",
+  "note": "Before the trip. Seen on a post; never run as a search."
+ },
+ {
+  "platform": "x",
+  "kind": "hashtag",
+  "name": "#NewYear2027",
+  "url": "https://x.com/hashtag/NewYear2027",
+  "handle": null,
+  "about": "Generic New Year tag; national, little Goa.",
+  "goodFor": [
+   "events"
+  ],
+  "size": null,
+  "lastActive": null,
+  "access": "blocked: X returned HTTP 429 (session quota) on 2026-12-07 and Agent Reach paused the twitter channel for 3537 s; not read this run",
+  "harvested": false,
+  "foundAt": "https://x.com/i/status/2129078686297239981",
+  "note": "Low value alone. Seen on a post; never run as a search."
+ }
+]

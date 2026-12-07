@@ -154,8 +154,8 @@
       "Flea market in Anjuna",
       "Anjuna and its flea markets"
     ],
-    "score": 13,
-    "independent": 17,
+    "score": 14.5,
+    "independent": 19,
     "negatives": 7,
     "mentions": [
       {
@@ -418,6 +418,28 @@
         "url": "https://www.roughguides.com/india/goa/",
         "sentiment": "mixed",
         "note": "MARKET. Guidebook: Wednesdays in a palm grove behind the south end of the beach, for party wear and souvenirs. Coach and taxi traffic clogs the access roads all day."
+      },
+      {
+        "candidate": "Anjuna flea market",
+        "key": "anjuna-flea-market",
+        "category": "shop",
+        "area": "anjuna",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1rv113b/hangout_clubsspots/",
+        "date": "2026-03-16",
+        "sentiment": "pos",
+        "note": "Mentioned to a lonely newcomer as a weekly fixture worth going to."
+      },
+      {
+        "candidate": "Anjuna Wednesday Market",
+        "key": "anjuna-flea-market",
+        "category": "shop",
+        "area": "anjuna",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=7IbBDwoaAzo",
+        "date": "2026-10-01",
+        "sentiment": "pos",
+        "note": "Hindi vlogger Tushaar Sharma bills it as the liveliest market in Goa in a 1 Oct 2026 walk-through, so the flea market was already running at season start. Title only."
       }
     ],
     "tier": 1
@@ -433,10 +455,12 @@
       "Mapusa market",
       "Mapusa Market",
       "Friday Market, Mapusa",
-      "Friday market, Mapusa"
+      "Friday market, Mapusa",
+      "Mapusa Market sausage sellers",
+      "Mapusa Fish Market"
     ],
-    "score": 13,
-    "independent": 17,
+    "score": 14.5,
+    "independent": 26,
     "negatives": 1,
     "mentions": [
       {
@@ -631,6 +655,105 @@
         "url": "https://lbb.in/goa/bring-back-slice-goa-7-local-goan-masalas-deserve-spot-kitchen",
         "sentiment": "pos",
         "note": "MARKET. Where local women sell their own home-ground versions of the Goan masalas each Friday; preferred over supermarket jars."
+      },
+      {
+        "candidate": "Mapusa market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1yb0p7r/north_goa_recommendations/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Advice: go in the afternoon to shop, then stay for the street food, which the commenter loves."
+      },
+      {
+        "candidate": "Mapusa market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y5xvgy/seeking_places_to_disappear_without_filing_a/",
+        "date": "2026-11-26",
+        "sentiment": "pos",
+        "note": "Suggested for a Sunday visit by a commenter sure the asker will love it."
+      },
+      {
+        "candidate": "Mapusa market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Suggested for Christmas sweets and ingredients in one stop."
+      },
+      {
+        "candidate": "Mapusa Friday Market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Called essential for local vegetables, Goan sausages and seasonal sweets; arrive 9.30-10am when stalls open and it is cooler."
+      },
+      {
+        "candidate": "Mapusa Friday market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Friday turns it into a statewide villagers' market: produce, plants, earthenware, clothes; good for food souvenirs and a lesson in seasonality."
+      },
+      {
+        "candidate": "Mapusa Market sausage sellers",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "The line of women selling sausages is called well known and good, though one guide rates village producers higher."
+      },
+      {
+        "candidate": "Mapusa Market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
+        "sentiment": "pos",
+        "note": "Morning market run even if not cooking; best buys are fresh kokum, homemade pickles, toddy vinegar and flowers."
+      },
+      {
+        "candidate": "Mapusa Fish Market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://curlytales.com/india/videos/exclusive-from-temples-to-local-drinks-sameera-reddy-shares-things-she-learnt-after-moving-to-goa/",
+        "date": "2026-07-21",
+        "sentiment": "pos",
+        "note": "In Curly Tales' Goa episode write-up, resident actor Sameera Reddy takes the crew to the fish section as the 'real Goa': wide choice of fresh local catch, small pomfret, crab, and vendors who know their fish."
+      },
+      {
+        "candidate": "Mapusa Market",
+        "key": "mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=U5Gv5pjo69Q",
+        "date": "2026-04-14",
+        "sentiment": "pos",
+        "note": "Food and travel vlogger Gavin J Dsilva walks the market in 4K and points out where he thinks the shopping is best; about 37K views. Title only; the stalls named were not read."
       }
     ],
     "tier": 1
@@ -644,8 +767,8 @@
       "Literati Cafe",
       "Literati bookshop and cafe"
     ],
-    "score": 12,
-    "independent": 6,
+    "score": 13,
+    "independent": 7,
     "negatives": 0,
     "mentions": [
       {
@@ -712,6 +835,100 @@
         "url": "https://www.frommers.com/destinations/goa/shopping",
         "sentiment": "pos",
         "note": "BOOKSHOP. Guidebook calls it the best in the state: new and second-hand books, a cafe and events, at Gaura Vaddo, Calangute."
+      },
+      {
+        "candidate": "Literati",
+        "key": "literati-bookshop",
+        "category": "shop",
+        "area": "candolim",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
+        "sentiment": "pos",
+        "note": "Indo-Portuguese house turned bookshop with new and old titles and Goa non-fiction; coffee in the garden for a slow afternoon."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "dogears-bookshop-margao",
+    "category": "shop",
+    "names": [
+      "The Dogears Bookshop",
+      "Dogears Bookshop",
+      "Dogears",
+      "Dogears, Madgao"
+    ],
+    "score": 10,
+    "independent": 6,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "The Dogears Bookshop",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://www.thegoan.net/life-sunday/no-algorithm-just-aisles-goa’s-indie-bookstore-magic/147015.html",
+        "date": "2026-04-22",
+        "sentiment": "pos",
+        "note": "BOOKSHOP in Margao tied to a small publishing house: big Goa section, experimental titles, and more than 50 events in a year. Runs as a community space."
+      },
+      {
+        "candidate": "The Dogears Bookshop",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://outlooktraveller.com/explore/shopping/quaint-bookstores-in-goa-every-bibliophile-should-make-their-way-to",
+        "date": "2022-11-11",
+        "sentiment": "pos",
+        "note": "BOOKSHOP. Second-hand shop with hard-to-find fiction and non-fiction, many left by travellers; workshops and slam poetry nights.",
+        "handle": "the_dogears_bookshop"
+      },
+      {
+        "candidate": "Dogears Bookshop",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1dlsm5f/",
+        "date": "2024-06-22",
+        "sentiment": "pos",
+        "note": "BOOKSHOP. Named by three locals, one emphatically, for Goan history, art and culture books."
+      },
+      {
+        "candidate": "Dogears",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1d2c3dv/",
+        "date": "2024-05-28",
+        "sentiment": "pos",
+        "note": "BOOKSHOP. Small family-run shop on Bernardo da Costa Road near Lighthouse bookstore; the only wish is that it had coffee and seating."
+      },
+      {
+        "candidate": "Dogears, Madgao",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Indianbooks/comments/1c7amno/",
+        "date": "2024-04-19",
+        "sentiment": "pos",
+        "note": "BOOKSHOP. Named without comment in a thread on good Goa bookstores."
+      },
+      {
+        "candidate": "Dogears Bookshop",
+        "key": "dogears-bookshop-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://ajaykamalakaran.substack.com/p/saligao-summer-a-trip-south-to-panjim",
+        "date": "2025-04-26",
+        "sentiment": "pos",
+        "note": "Small independent bookshop run by Leonard Fernandes with an excellent Goa section (fiction and non-fiction) and a second-hand shelf; worth the trip south."
       }
     ],
     "tier": 1
@@ -912,73 +1129,83 @@
     "tier": 1
   },
   {
-    "key": "dogears-bookshop-margao",
+    "key": "simonias-bakery",
     "category": "shop",
     "names": [
-      "The Dogears Bookshop",
-      "Dogears Bookshop",
-      "Dogears",
-      "Dogears, Madgao"
+      "Simonia's bakery",
+      "Simonia's",
+      "Simonia",
+      "Simonia, Mapusa",
+      "Simonias"
     ],
     "score": 9,
-    "independent": 5,
+    "independent": 6,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "The Dogears Bookshop",
-        "key": "dogears-bookshop-margao",
+        "candidate": "Simonia's bakery",
+        "key": "simonias-bakery",
         "category": "shop",
-        "area": "margao",
+        "area": "porvorim",
         "source": "web",
-        "url": "https://www.thegoan.net/life-sunday/no-algorithm-just-aisles-goa’s-indie-bookstore-magic/147015.html",
-        "date": "2026-04-22",
+        "url": "https://www.incredibleindia.gov.in/en/goa/goa/12-food-souvenirs-to-bring-back-from-panaji-goa",
         "sentiment": "pos",
-        "note": "BOOKSHOP in Margao tied to a small publishing house: big Goa section, experimental titles, and more than 50 events in a year. Runs as a community space."
+        "note": "National tourism site's pick for bebinca, at roughly Rs 150 a block."
       },
       {
-        "candidate": "The Dogears Bookshop",
-        "key": "dogears-bookshop-margao",
+        "candidate": "Simonia's",
+        "key": "simonias-bakery",
         "category": "shop",
-        "area": "margao",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+        "date": "2025-11-05",
+        "sentiment": "pos",
+        "note": "Most-seconded answer when a local asked for quality bebinca in November 2025; shops in Mapusa and Panjim, called trustworthy and fairly priced. Eat it fresh."
+      },
+      {
+        "candidate": "Simonia",
+        "key": "simonias-bakery",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+        "date": "2025-01-08",
+        "sentiment": "mixed",
+        "note": "Poster loves the dodol but finds the bebinca heavy on vanaspati; another reply still recommends the Saipem branch."
+      },
+      {
+        "candidate": "Simonia, Mapusa",
+        "key": "simonias-bakery",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1ex0vmz/",
+        "date": "2024-08-21",
+        "sentiment": "pos",
+        "note": "Suggested for bebinca, dodol, baath and other Goan sweets when they will be eaten soon; fresher than the long-life packaged kind."
+      },
+      {
+        "candidate": "Simonias",
+        "key": "simonias-bakery",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "First of the known bakeries a local lists for traditional Christmas sweets, already baking by mid-November."
+      },
+      {
+        "candidate": "Simonia's",
+        "key": "simonias-bakery",
+        "category": "shop",
+        "area": "mapusa",
         "source": "web",
-        "url": "https://outlooktraveller.com/explore/shopping/quaint-bookstores-in-goa-every-bibliophile-should-make-their-way-to",
-        "date": "2022-11-11",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
         "sentiment": "pos",
-        "note": "BOOKSHOP. Second-hand shop with hard-to-find fiction and non-fiction, many left by travellers; workshops and slam poetry nights.",
-        "handle": "the_dogears_bookshop"
-      },
-      {
-        "candidate": "Dogears Bookshop",
-        "key": "dogears-bookshop-margao",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1dlsm5f/",
-        "date": "2024-06-22",
-        "sentiment": "pos",
-        "note": "BOOKSHOP. Named by three locals, one emphatically, for Goan history, art and culture books."
-      },
-      {
-        "candidate": "Dogears",
-        "key": "dogears-bookshop-margao",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1d2c3dv/",
-        "date": "2024-05-28",
-        "sentiment": "pos",
-        "note": "BOOKSHOP. Small family-run shop on Bernardo da Costa Road near Lighthouse bookstore; the only wish is that it had coffee and seating."
-      },
-      {
-        "candidate": "Dogears, Madgao",
-        "key": "dogears-bookshop-margao",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Indianbooks/comments/1c7amno/",
-        "date": "2024-04-19",
-        "sentiment": "pos",
-        "note": "BOOKSHOP. Named without comment in a thread on good Goa bookstores."
+        "note": "Mapusa and Porvorim branches recommended for classic Goan sweets."
       }
     ],
     "tier": 1
@@ -1082,6 +1309,78 @@
         "date": "2026-06-12",
         "sentiment": "pos",
         "note": "Business contact who met the owner in Panjim says the family firm is four generations old and still leads Goa's cashew sellers."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "palolem-market",
+    "category": "shop",
+    "names": [
+      "marketplace at Palolem",
+      "local market at Palolem beach",
+      "Palolem Beach Market",
+      "Palolem flea market",
+      "Palolem Market"
+    ],
+    "score": 8.5,
+    "independent": 5,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "marketplace at Palolem",
+        "key": "palolem-market",
+        "category": "shop",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1q2ikhf/",
+        "date": "2026-01-03",
+        "sentiment": "mixed",
+        "note": "MARKET. No flea market near Agonda; the shopping strip at Palolem is the substitute. Prices start high because of foreign visitors, so bargain hard."
+      },
+      {
+        "candidate": "local market at Palolem beach",
+        "key": "palolem-market",
+        "category": "shop",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1tqbd6h/",
+        "date": "2026-05-28",
+        "sentiment": "pos",
+        "note": "MARKET. Called a good local market, just outside the beach entrance, for women's clothes shopping."
+      },
+      {
+        "candidate": "Palolem Beach Market",
+        "key": "palolem-market",
+        "category": "shop",
+        "area": "palolem",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+        "date": "2025-01-22",
+        "sentiment": "pos",
+        "note": "MARKET. Easy-going hippie-style strip: trinkets, caps, jewellery, magnets, embroidered clothes, terracotta. Haggling expected."
+      },
+      {
+        "candidate": "Palolem flea market",
+        "key": "palolem-market",
+        "category": "shop",
+        "area": "palolem",
+        "source": "instagram",
+        "url": "https://www.instagram.com/diaries.trip/reel/DgDEMH5BkhR/",
+        "date": "2026-11-22",
+        "sentiment": "pos",
+        "note": "On a list of nine South Goa outings that work with babies and toddlers; named as the shopping stop."
+      },
+      {
+        "candidate": "Palolem Market",
+        "key": "palolem-market",
+        "category": "shop",
+        "area": "palolem",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZGianCCWT38",
+        "date": "2026-11-16",
+        "sentiment": "pos",
+        "note": "Hindi guide channel Step To Travel Goa walks the market behind Palolem beach and rates it the best shopping in Goa. Title only; the video was not read."
       }
     ],
     "tier": 1
@@ -1212,167 +1511,6 @@
     "tier": 1
   },
   {
-    "key": "mr-baker-1922-panjim",
-    "category": "shop",
-    "names": [
-      "Mr. Baker",
-      "Mr Baker",
-      "Mr Bakers"
-    ],
-    "score": 8,
-    "independent": 4,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Mr. Baker",
-        "key": "mr-baker-1922-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
-        "date": "2023-05-08",
-        "sentiment": "pos",
-        "note": "Old bakery on Dada Vaidya Road named as the place to buy bebinca and dodol to carry home."
-      },
-      {
-        "candidate": "Mr Baker",
-        "key": "mr-baker-1922-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
-        "date": "2025-11-05",
-        "sentiment": "pos",
-        "note": "A local's first choice in Panjim; sells two kinds of bebinca, one baked over coals."
-      },
-      {
-        "candidate": "Mr Bakers",
-        "key": "mr-baker-1922-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1ky3t73/",
-        "date": "2025-06-01",
-        "sentiment": "pos",
-        "note": "Suggested to a visitor in Panjim wanting good bebinca to carry home."
-      },
-      {
-        "candidate": "Mr. Baker",
-        "key": "mr-baker-1922-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
-        "date": "2025-01-08",
-        "sentiment": "pos",
-        "note": "Four separate replies name it for bebinca in a North Goa thread."
-      }
-    ],
-    "tier": 1
-  },
-  {
-    "key": "simonias-bakery",
-    "category": "shop",
-    "names": [
-      "Simonia's bakery",
-      "Simonia's",
-      "Simonia",
-      "Simonia, Mapusa"
-    ],
-    "score": 8,
-    "independent": 4,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Simonia's bakery",
-        "key": "simonias-bakery",
-        "category": "shop",
-        "area": "porvorim",
-        "source": "web",
-        "url": "https://www.incredibleindia.gov.in/en/goa/goa/12-food-souvenirs-to-bring-back-from-panaji-goa",
-        "sentiment": "pos",
-        "note": "National tourism site's pick for bebinca, at roughly Rs 150 a block."
-      },
-      {
-        "candidate": "Simonia's",
-        "key": "simonias-bakery",
-        "category": "shop",
-        "area": "mapusa",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
-        "date": "2025-11-05",
-        "sentiment": "pos",
-        "note": "Most-seconded answer when a local asked for quality bebinca in November 2025; shops in Mapusa and Panjim, called trustworthy and fairly priced. Eat it fresh."
-      },
-      {
-        "candidate": "Simonia",
-        "key": "simonias-bakery",
-        "category": "shop",
-        "area": "mapusa",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
-        "date": "2025-01-08",
-        "sentiment": "mixed",
-        "note": "Poster loves the dodol but finds the bebinca heavy on vanaspati; another reply still recommends the Saipem branch."
-      },
-      {
-        "candidate": "Simonia, Mapusa",
-        "key": "simonias-bakery",
-        "category": "shop",
-        "area": "mapusa",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1ex0vmz/",
-        "date": "2024-08-21",
-        "sentiment": "pos",
-        "note": "Suggested for bebinca, dodol, baath and other Goan sweets when they will be eaten soon; fresher than the long-life packaged kind."
-      }
-    ],
-    "tier": 1
-  },
-  {
-    "key": "cabo-coconut-liqueur",
-    "category": "shop",
-    "names": [
-      "Cabo"
-    ],
-    "score": 7,
-    "independent": 3,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Cabo",
-        "key": "cabo-coconut-liqueur",
-        "category": "shop",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1s7if87/",
-        "date": "2026-03-31",
-        "sentiment": "pos",
-        "note": "Named in a souvenir thread as the bottle to take home."
-      },
-      {
-        "candidate": "Cabo",
-        "key": "cabo-coconut-liqueur",
-        "category": "shop",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1u2pil1/",
-        "date": "2026-06-11",
-        "sentiment": "pos",
-        "note": "Several replies tease the poster for a Goa bottle haul that leaves this out."
-      },
-      {
-        "candidate": "Cabo",
-        "key": "cabo-coconut-liqueur",
-        "category": "shop",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1rsmogl/",
-        "date": "2026-03-13",
-        "sentiment": "pos",
-        "note": "Recommended twice as an easy-drinking Goan bottle, neat or with pineapple juice, sold in any decent shop in Anjuna."
-      }
-    ],
-    "tier": 1
-  },
-  {
     "key": "goa-collective-bazaar",
     "category": "shop",
     "names": [
@@ -1384,10 +1522,12 @@
       "The Goa Collective Bazaar",
       "Hilltop Market, Vagator",
       "Goa Collective Bazaar",
-      "Friday night market at Hilltop, Vagator"
+      "Friday night market at Hilltop, Vagator",
+      "Goa Collective flea market at Hilltop",
+      "Hilltop Collective Bazaar"
     ],
-    "score": 7,
-    "independent": 9,
+    "score": 8,
+    "independent": 13,
     "negatives": 2,
     "mentions": [
       {
@@ -1509,6 +1649,386 @@
         "date": "2025-12-27",
         "sentiment": "pos",
         "note": "MARKET. Called a must and family friendly in a reply dated 27 December 2025, so it was running over the Christmas week last year."
+      },
+      {
+        "candidate": "The Goa Collective Bazaar",
+        "key": "goa-collective-bazaar",
+        "category": "shop",
+        "area": "vagator",
+        "source": "instagram",
+        "url": "https://www.instagram.com/thegoacollectivebazaar/p/DghGcKoArzs/",
+        "date": "2026-12-04",
+        "sentiment": "pos",
+        "note": "Friday flea market at Hilltop from 5pm with stalls, food and music; its 4 Dec post says the previous Friday ran and it was back that night. Bio says every Friday.",
+        "handle": "thegoacollectivebazaar"
+      },
+      {
+        "candidate": "Goa Collective flea market at Hilltop",
+        "key": "goa-collective-bazaar",
+        "category": "shop",
+        "area": "vagator",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1o1yehb/goa_exhibitions_small_stall_recommendations_needed/",
+        "date": "2025-10-09",
+        "sentiment": "pos",
+        "note": "Locals point a craft seller to this large Friday flea market at the Vagator hill venue as the place for handmade stalls."
+      },
+      {
+        "candidate": "The Goa Collective Bazaar",
+        "key": "goa-collective-bazaar",
+        "category": "shop",
+        "area": "vagator",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Weekly Friday market at Hilltop with food, drinks, live acts and workshops; claimed 4pm-midnight, Rs200 entry."
+      },
+      {
+        "candidate": "Hilltop Collective Bazaar",
+        "key": "goa-collective-bazaar",
+        "category": "shop",
+        "area": "vagator",
+        "source": "web",
+        "url": "https://notsocuratedeats.substack.com/p/23-a-big-fat-friend-trip",
+        "date": "2025-02-10",
+        "sentiment": "pos",
+        "note": "Browsed local arts and crafts while eating very good peri peri popcorn from a stall (late Dec 2024)."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "margao-municipal-market",
+    "category": "shop",
+    "names": [
+      "Madgaon market",
+      "Margao Municipal Market",
+      "MMC market, Margao",
+      "Margao old market",
+      "Margao market"
+    ],
+    "score": 8,
+    "independent": 6,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Madgaon market",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1t59ghh/",
+        "date": "2026-05-06",
+        "sentiment": "pos",
+        "note": "MARKET. Suggested for a family as the place to buy all sorts of goods; said to be open every day, unlike Anjuna."
+      },
+      {
+        "candidate": "Margao Municipal Market",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+        "date": "2025-01-22",
+        "sentiment": "pos",
+        "note": "MARKET. Unhurried, traditional local market for kitchen condiments and ground spices; furniture makers and antique dealers trade here too."
+      },
+      {
+        "candidate": "MMC market, Margao",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/woyxl7/",
+        "date": "2022-08-15",
+        "sentiment": "pos",
+        "note": "MARKET. Many stalls sell kokum, mostly in season though some keep it year round, along with sweetened kokum concentrate. A reply notes kokum comes from Sawantwadi, not Goa."
+      },
+      {
+        "candidate": "Margao old market",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Called the hallowed ground for hand-made home sweets at Christmas: just walk the old market."
+      },
+      {
+        "candidate": "Margao market",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1y0svzq/decorative_items_at_mapusa_market/",
+        "date": "2026-11-20",
+        "sentiment": "pos",
+        "note": "Rated better than Mapusa for hand-made Christmas decorations; most shops elsewhere sell imported ones."
+      },
+      {
+        "candidate": "Margao Municipal Market",
+        "key": "margao-municipal-market",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/femaletravels/comments/1nii2ef/solo_travel_in_goa/",
+        "date": "2025-09-16",
+        "sentiment": "pos",
+        "note": "Suggested after the church for chai, spices and souvenirs."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "mr-baker-1922-panjim",
+    "category": "shop",
+    "names": [
+      "Mr. Baker",
+      "Mr Baker",
+      "Mr Bakers"
+    ],
+    "score": 8,
+    "independent": 4,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Mr. Baker",
+        "key": "mr-baker-1922-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+        "date": "2023-05-08",
+        "sentiment": "pos",
+        "note": "Old bakery on Dada Vaidya Road named as the place to buy bebinca and dodol to carry home."
+      },
+      {
+        "candidate": "Mr Baker",
+        "key": "mr-baker-1922-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+        "date": "2025-11-05",
+        "sentiment": "pos",
+        "note": "A local's first choice in Panjim; sells two kinds of bebinca, one baked over coals."
+      },
+      {
+        "candidate": "Mr Bakers",
+        "key": "mr-baker-1922-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1ky3t73/",
+        "date": "2025-06-01",
+        "sentiment": "pos",
+        "note": "Suggested to a visitor in Panjim wanting good bebinca to carry home."
+      },
+      {
+        "candidate": "Mr. Baker",
+        "key": "mr-baker-1922-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+        "date": "2025-01-08",
+        "sentiment": "pos",
+        "note": "Four separate replies name it for bebinca in a North Goa thread."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "panjim-municipal-market",
+    "category": "shop",
+    "names": [
+      "Panjim Market",
+      "Panaji market",
+      "Panjim market",
+      "Panjim municipal market"
+    ],
+    "score": 8,
+    "independent": 7,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Panjim Market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.outlooktraveller.com/experiences/shopping/your-guide-to-goas-coolest-flea-markets-and-what-to-buy-there",
+        "date": "2024-02-17",
+        "sentiment": "pos",
+        "note": "MARKET. Daily in central Panjim by the fish market, claimed 7:30am to 8pm. Clothes, household goods, books, bakery items, sweets and street food."
+      },
+      {
+        "candidate": "Panjim Market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
+        "sentiment": "pos",
+        "note": "MARKET. Daily, claimed 7:30am to 8pm. Local fruit and vegetables, cashews, accessories, small furniture and souvenirs. Paid parking."
+      },
+      {
+        "candidate": "Panaji market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://inditales.com/top-goa-souvenirs-shopping-in-goa/",
+        "date": "2018-02-05",
+        "sentiment": "pos",
+        "note": "MARKET. A Goa-based travel writer's pick for cashews: big cashew shops with wide choice at comparatively low prices. Mario Miranda merchandise is sold around it too."
+      },
+      {
+        "candidate": "Panjim market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+        "date": "2023-05-08",
+        "sentiment": "pos",
+        "note": "MARKET. With Mapusa's Friday market, the suggested place for Goan spice mixes: vindaloo, cafreal and recheado masalas."
+      },
+      {
+        "candidate": "Panjim municipal market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1grdwng/",
+        "date": "2024-11-15",
+        "sentiment": "pos",
+        "note": "MARKET. For Christmas decor on a budget go to the main market and the lane beside it; nearly everything is there."
+      },
+      {
+        "candidate": "Panjim Market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y7efij/where_can_i_get_the_original_authentic_coconut/",
+        "date": "2026-11-28",
+        "sentiment": "pos",
+        "note": "Suggested for authentic coconut oil, with several grades at different prices."
+      },
+      {
+        "candidate": "Panjim Market",
+        "key": "panjim-municipal-market",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Restaurateur Pranav Dhuri starts mornings here; liveliest about 7-8.30am when fisherwomen arrive with the day's catch."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "280-siolim-savio-jon",
+    "category": "shop",
+    "names": [
+      "280 Siolim by Savio Jon",
+      "Savio Jon"
+    ],
+    "score": 7,
+    "independent": 4,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "280 Siolim by Savio Jon",
+        "key": "280-siolim-savio-jon",
+        "category": "shop",
+        "area": "siolim",
+        "source": "list",
+        "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
+        "date": "2026-07-15",
+        "sentiment": "pos",
+        "note": "Designer Savio Jon's home doubling as archive and boutique: his coastal clothing plus antiques, crockery, jewellery and textiles. Visits by appointment only."
+      },
+      {
+        "candidate": "280 Siolim by Savio Jon",
+        "key": "280-siolim-savio-jon",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://lbb.in/goa/local-shopping-spots-goa",
+        "sentiment": "pos",
+        "note": "Studio of a veteran Goan designer; quirky resort-wear staples meant to last. By appointment.",
+        "handle": "saviojon"
+      },
+      {
+        "candidate": "280 Siolim by Savio Jon",
+        "key": "280-siolim-savio-jon",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
+        "sentiment": "pos",
+        "note": "The designer's home and studio: his clothes plus crockery, books, memorabilia and antique jewellery. Appointment needed; claimed Mon to Sat 10am to 5:30pm.",
+        "handle": "saviojon"
+      },
+      {
+        "candidate": "Savio Jon",
+        "key": "280-siolim-savio-jon",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Designer's river-facing home turned atelier in Siolim: intimate, archival, with an exceptional eye for objects."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "cabo-coconut-liqueur",
+    "category": "shop",
+    "names": [
+      "Cabo"
+    ],
+    "score": 7,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Cabo",
+        "key": "cabo-coconut-liqueur",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1s7if87/",
+        "date": "2026-03-31",
+        "sentiment": "pos",
+        "note": "Named in a souvenir thread as the bottle to take home."
+      },
+      {
+        "candidate": "Cabo",
+        "key": "cabo-coconut-liqueur",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1u2pil1/",
+        "date": "2026-06-11",
+        "sentiment": "pos",
+        "note": "Several replies tease the poster for a Goa bottle haul that leaves this out."
+      },
+      {
+        "candidate": "Cabo",
+        "key": "cabo-coconut-liqueur",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1rsmogl/",
+        "date": "2026-03-13",
+        "sentiment": "pos",
+        "note": "Recommended twice as an easy-drinking Goan bottle, neat or with pineapple juice, sold in any decent shop in Anjuna."
       }
     ],
     "tier": 1
@@ -1621,13 +2141,60 @@
     "tier": 1
   },
   {
+    "key": "pascoal-mapusa",
+    "category": "shop",
+    "names": [
+      "Pascoal",
+      "Pascoal's bakery"
+    ],
+    "score": 7,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Pascoal",
+        "key": "pascoal-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+        "date": "2025-11-05",
+        "sentiment": "pos",
+        "note": "Mapusa sweet shop named among the reliable places for bebinca and dodol."
+      },
+      {
+        "candidate": "Pascoal",
+        "key": "pascoal-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+        "date": "2025-01-08",
+        "sentiment": "pos",
+        "note": "Named three times in a thread on the best bebinca and dodol in North Goa."
+      },
+      {
+        "candidate": "Pascoal's bakery",
+        "key": "pascoal-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Two locals point here, inside Mapusa market, for a good spread of Goan Christmas sweets."
+      }
+    ],
+    "tier": 1
+  },
+  {
     "key": "rangeela-assagao",
     "category": "shop",
     "names": [
       "Rangeela"
     ],
     "score": 7,
-    "independent": 6,
+    "independent": 9,
     "negatives": 0,
     "mentions": [
       {
@@ -1694,6 +2261,39 @@
         "date": "2021-10-21",
         "sentiment": "pos",
         "note": "Concept store in a renovated ancestral house with a garden and koi ponds: clothing, accessories, decor, furniture, handmade eco-friendly goods."
+      },
+      {
+        "candidate": "Rangeela",
+        "key": "rangeela-assagao",
+        "category": "shop",
+        "area": "assagao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/new-restaurants-in-goa-in-2026/",
+        "date": "2026-07-21",
+        "sentiment": "pos",
+        "note": "Mentioned as the popular concept store sharing a century-old Assagao bungalow with the new Brooklyn Bardez deli."
+      },
+      {
+        "candidate": "Rangeela",
+        "key": "rangeela-assagao",
+        "category": "shop",
+        "area": "assagao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "Old Portuguese house in Assagao spotlighting crafts and clothes inspired by coastal life."
+      },
+      {
+        "candidate": "Rangeela",
+        "key": "rangeela-assagao",
+        "category": "shop",
+        "area": "assagao",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
+        "sentiment": "pos",
+        "note": "Named among favourite quiet concept stores."
       }
     ],
     "tier": 1
@@ -1705,7 +2305,7 @@
       "The Flame Store"
     ],
     "score": 7,
-    "independent": 6,
+    "independent": 8,
     "negatives": 0,
     "mentions": [
       {
@@ -1775,52 +2375,86 @@
         "sentiment": "mixed",
         "note": "Candolim branch has separate floors for decor and clothes; cotton, silk and linen dresses and big jewellery. On the expensive side, dresses from about Rs 3,000.",
         "handle": "theflamestore"
+      },
+      {
+        "candidate": "The Flame Store",
+        "key": "the-flame-store",
+        "category": "shop",
+        "area": "assagao",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Resort wear and home objects in pretty old villas opposite Gunpowder; browsing turns into bags; founder praised as a singular talent."
+      },
+      {
+        "candidate": "The Flame Store",
+        "key": "the-flame-store",
+        "category": "shop",
+        "area": "candolim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "Named for breezy sustainable resort wear, home decor and accessories (this guide places it in Candolim)."
       }
     ],
     "tier": 1
   },
   {
-    "key": "280-siolim-savio-jon",
+    "key": "whalesong-parra",
     "category": "shop",
     "names": [
-      "280 Siolim by Savio Jon"
+      "Whalesong",
+      "Whalesong Gallery Goa"
     ],
-    "score": 6,
-    "independent": 3,
+    "score": 7,
+    "independent": 4,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "280 Siolim by Savio Jon",
-        "key": "280-siolim-savio-jon",
+        "candidate": "Whalesong",
+        "key": "whalesong-parra",
         "category": "shop",
-        "area": "siolim",
+        "area": "parra",
         "source": "list",
         "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
         "date": "2026-07-15",
         "sentiment": "pos",
-        "note": "Designer Savio Jon's home doubling as archive and boutique: his coastal clothing plus antiques, crockery, jewellery and textiles. Visits by appointment only."
+        "note": "Cottage that is half gallery, half boutique in Parra (Verla): original art, prints, photography, furniture, wearable art. For slow browsing. Claimed Tue to Sun 11am to 6pm, shut Mondays."
       },
       {
-        "candidate": "280 Siolim by Savio Jon",
-        "key": "280-siolim-savio-jon",
+        "candidate": "Whalesong Gallery Goa",
+        "key": "whalesong-parra",
         "category": "shop",
-        "area": "siolim",
+        "area": "parra",
         "source": "web",
         "url": "https://lbb.in/goa/local-shopping-spots-goa",
         "sentiment": "pos",
-        "note": "Studio of a veteran Goan designer; quirky resort-wear staples meant to last. By appointment.",
-        "handle": "saviojon"
+        "note": "Gallery in Verla selling art, prints, furniture and decor, noted for its custom frames. Claimed 11am to 6pm.",
+        "handle": "whalesong.gallery"
       },
       {
-        "candidate": "280 Siolim by Savio Jon",
-        "key": "280-siolim-savio-jon",
+        "candidate": "Whalesong",
+        "key": "whalesong-parra",
         "category": "shop",
-        "area": "siolim",
+        "area": "parra",
         "source": "web",
         "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
         "sentiment": "pos",
-        "note": "The designer's home and studio: his clothes plus crockery, books, memorabilia and antique jewellery. Appointment needed; claimed Mon to Sat 10am to 5:30pm.",
-        "handle": "saviojon"
+        "note": "Portuguese-style house with themed collections made with local artists: decor, graphic tees, musical instruments. Claimed Mon to Fri 11am to 5pm, which conflicts with other guides.",
+        "handle": "whalesong.goa"
+      },
+      {
+        "candidate": "Whalesong",
+        "key": "whalesong-parra",
+        "category": "shop",
+        "area": "parra",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/immerse-yourself-in-a-fusion-of-goas-spirit-art-and-design",
+        "date": "2025-01-24",
+        "sentiment": "pos",
+        "note": "Gallery-store in Parra blending art, furniture and lifestyle pieces for the home; described as feeling like a house rather than a gallery."
       }
     ],
     "tier": 1
@@ -1866,6 +2500,53 @@
       }
     ],
     "tier": 1
+  },
+  {
+    "key": "galeria-azulejos",
+    "category": "shop",
+    "names": [
+      "Azulejos de Goa",
+      "Galeria Azulejos de Goa"
+    ],
+    "score": 6,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Azulejos de Goa",
+        "key": "galeria-azulejos",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
+        "date": "2023-05-08",
+        "sentiment": "pos",
+        "note": "Hand-painted blue-and-white azulejo tiles, from a shop opposite the Captain of Ports jetty in Panjim."
+      },
+      {
+        "candidate": "Galeria Azulejos de Goa",
+        "key": "galeria-azulejos",
+        "category": "shop",
+        "area": "panjim",
+        "source": "list",
+        "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
+        "date": "2024-11-30",
+        "sentiment": "pos",
+        "note": "Heritage house in Panaji showing and selling hand-painted Portuguese-style tiles."
+      },
+      {
+        "candidate": "Azulejos de Goa",
+        "key": "galeria-azulejos",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Hand-painted blue tile workshop tied to CIPA; pieces said to start around Rs275."
+      }
+    ],
+    "tier": 2
   },
   {
     "key": "mackies-night-bazaar",
@@ -1925,54 +2606,6 @@
     "tier": 2
   },
   {
-    "key": "margao-municipal-market",
-    "category": "shop",
-    "names": [
-      "Madgaon market",
-      "Margao Municipal Market",
-      "MMC market, Margao"
-    ],
-    "score": 6,
-    "independent": 3,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Madgaon market",
-        "key": "margao-municipal-market",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1t59ghh/",
-        "date": "2026-05-06",
-        "sentiment": "pos",
-        "note": "MARKET. Suggested for a family as the place to buy all sorts of goods; said to be open every day, unlike Anjuna."
-      },
-      {
-        "candidate": "Margao Municipal Market",
-        "key": "margao-municipal-market",
-        "category": "shop",
-        "area": "margao",
-        "source": "web",
-        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
-        "date": "2025-01-22",
-        "sentiment": "pos",
-        "note": "MARKET. Unhurried, traditional local market for kitchen condiments and ground spices; furniture makers and antique dealers trade here too."
-      },
-      {
-        "candidate": "MMC market, Margao",
-        "key": "margao-municipal-market",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/woyxl7/",
-        "date": "2022-08-15",
-        "sentiment": "pos",
-        "note": "MARKET. Many stalls sell kokum, mostly in season though some keep it year round, along with sweetened kokum concentrate. A reply notes kokum comes from Sawantwadi, not Goa."
-      }
-    ],
-    "tier": 2
-  },
-  {
     "key": "mario-gallery-calangute",
     "category": "shop",
     "names": [
@@ -2026,54 +2659,6 @@
         "date": "2017-02-08",
         "sentiment": "pos",
         "note": "Gallery at Gauro Vaddo, Calangute, run by the architecture practice behind Houses of Goa, with a second one in Panaji."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "palolem-market",
-    "category": "shop",
-    "names": [
-      "marketplace at Palolem",
-      "local market at Palolem beach",
-      "Palolem Beach Market"
-    ],
-    "score": 6,
-    "independent": 3,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "marketplace at Palolem",
-        "key": "palolem-market",
-        "category": "shop",
-        "area": "palolem",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1q2ikhf/",
-        "date": "2026-01-03",
-        "sentiment": "mixed",
-        "note": "MARKET. No flea market near Agonda; the shopping strip at Palolem is the substitute. Prices start high because of foreign visitors, so bargain hard."
-      },
-      {
-        "candidate": "local market at Palolem beach",
-        "key": "palolem-market",
-        "category": "shop",
-        "area": "palolem",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1tqbd6h/",
-        "date": "2026-05-28",
-        "sentiment": "pos",
-        "note": "MARKET. Called a good local market, just outside the beach entrance, for women's clothes shopping."
-      },
-      {
-        "candidate": "Palolem Beach Market",
-        "key": "palolem-market",
-        "category": "shop",
-        "area": "palolem",
-        "source": "web",
-        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
-        "date": "2025-01-22",
-        "sentiment": "pos",
-        "note": "MARKET. Easy-going hippie-style strip: trinkets, caps, jewellery, magnets, embroidered clothes, terracotta. Haggling expected."
       }
     ],
     "tier": 2
@@ -2271,53 +2856,6 @@
         "url": "https://www.frommers.com/destinations/goa/shopping",
         "sentiment": "pos",
         "note": "Guidebook pick for a real souvenir: hand-painted Portuguese-style tiles and ceramics in Fontainhas, packed carefully for travel."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "whalesong-parra",
-    "category": "shop",
-    "names": [
-      "Whalesong",
-      "Whalesong Gallery Goa"
-    ],
-    "score": 6,
-    "independent": 3,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Whalesong",
-        "key": "whalesong-parra",
-        "category": "shop",
-        "area": "parra",
-        "source": "list",
-        "url": "https://thenodmag.com/content/goa-fashion-local-stores-shopping-guide",
-        "date": "2026-07-15",
-        "sentiment": "pos",
-        "note": "Cottage that is half gallery, half boutique in Parra (Verla): original art, prints, photography, furniture, wearable art. For slow browsing. Claimed Tue to Sun 11am to 6pm, shut Mondays."
-      },
-      {
-        "candidate": "Whalesong Gallery Goa",
-        "key": "whalesong-parra",
-        "category": "shop",
-        "area": "parra",
-        "source": "web",
-        "url": "https://lbb.in/goa/local-shopping-spots-goa",
-        "sentiment": "pos",
-        "note": "Gallery in Verla selling art, prints, furniture and decor, noted for its custom frames. Claimed 11am to 6pm.",
-        "handle": "whalesong.gallery"
-      },
-      {
-        "candidate": "Whalesong",
-        "key": "whalesong-parra",
-        "category": "shop",
-        "area": "parra",
-        "source": "web",
-        "url": "https://lbb.in/delhi/goa-check-sunshine-states-indie-boutique-scene",
-        "sentiment": "pos",
-        "note": "Portuguese-style house with themed collections made with local artists: decor, graphic tees, musical instruments. Claimed Mon to Fri 11am to 5pm, which conflicts with other guides.",
-        "handle": "whalesong.goa"
       }
     ],
     "tier": 2
@@ -2588,106 +3126,109 @@
     "tier": 2
   },
   {
-    "key": "panjim-municipal-market",
+    "key": "panjim-christmas-stalls",
     "category": "shop",
     "names": [
-      "Panjim Market",
-      "Panaji market",
-      "Panjim market",
-      "Panjim municipal market"
-    ],
-    "score": 5,
-    "independent": 5,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Panjim Market",
-        "key": "panjim-municipal-market",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://www.outlooktraveller.com/experiences/shopping/your-guide-to-goas-coolest-flea-markets-and-what-to-buy-there",
-        "date": "2024-02-17",
-        "sentiment": "pos",
-        "note": "MARKET. Daily in central Panjim by the fish market, claimed 7:30am to 8pm. Clothes, household goods, books, bakery items, sweets and street food."
-      },
-      {
-        "candidate": "Panjim Market",
-        "key": "panjim-municipal-market",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://lbb.in/goa/flea-markets-in-goa-25b8c8",
-        "sentiment": "pos",
-        "note": "MARKET. Daily, claimed 7:30am to 8pm. Local fruit and vegetables, cashews, accessories, small furniture and souvenirs. Paid parking."
-      },
-      {
-        "candidate": "Panaji market",
-        "key": "panjim-municipal-market",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://inditales.com/top-goa-souvenirs-shopping-in-goa/",
-        "date": "2018-02-05",
-        "sentiment": "pos",
-        "note": "MARKET. A Goa-based travel writer's pick for cashews: big cashew shops with wide choice at comparatively low prices. Mario Miranda merchandise is sold around it too."
-      },
-      {
-        "candidate": "Panjim market",
-        "key": "panjim-municipal-market",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
-        "date": "2023-05-08",
-        "sentiment": "pos",
-        "note": "MARKET. With Mapusa's Friday market, the suggested place for Goan spice mixes: vindaloo, cafreal and recheado masalas."
-      },
-      {
-        "candidate": "Panjim municipal market",
-        "key": "panjim-municipal-market",
-        "category": "shop",
-        "area": "panjim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1grdwng/",
-        "date": "2024-11-15",
-        "sentiment": "pos",
-        "note": "MARKET. For Christmas decor on a budget go to the main market and the lane beside it; nearly everything is there."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "pascoal-mapusa",
-    "category": "shop",
-    "names": [
-      "Pascoal"
+      "Christmas decor stalls by Inox, Panjim",
+      "Christmas pop-up shops near Hotel Fidalgo"
     ],
     "score": 5,
     "independent": 2,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Pascoal",
-        "key": "pascoal-mapusa",
+        "candidate": "Christmas decor stalls by Inox, Panjim",
+        "key": "panjim-christmas-stalls",
         "category": "shop",
-        "area": "mapusa",
+        "area": "panjim",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
-        "date": "2025-11-05",
+        "url": "https://www.reddit.com/r/Goa/comments/1grdwng/",
+        "date": "2024-11-15",
         "sentiment": "pos",
-        "note": "Mapusa sweet shop named among the reliable places for bebinca and dodol."
+        "note": "MARKET, seasonal. Stalls selling trees and decorations line the road beside Inox towards the market from late November or early December."
       },
       {
-        "candidate": "Pascoal",
-        "key": "pascoal-mapusa",
+        "candidate": "Christmas pop-up shops near Hotel Fidalgo",
+        "key": "panjim-christmas-stalls",
+        "category": "shop",
+        "area": "panjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1y0svzq/decorative_items_at_mapusa_market/",
+        "date": "2026-11-20",
+        "sentiment": "pos",
+        "note": "A local says many Christmas shops pop up in this part of Panjim each year; two named stores carry assorted imported decorations."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "rose-maries-loutolim",
+    "category": "shop",
+    "names": [
+      "Rose Marie's, Loutolim",
+      "Rose Marie's"
+    ],
+    "score": 5,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Rose Marie's, Loutolim",
+        "key": "rose-maries-loutolim",
+        "category": "shop",
+        "area": "loutolim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/GoaEats/comments/1vcm5ju/",
+        "date": "2026-08-01",
+        "sentiment": "pos",
+        "note": "Top answer for the best bebinca in Goa; must be ordered in advance."
+      },
+      {
+        "candidate": "Rose Marie's",
+        "key": "rose-maries-loutolim",
+        "category": "shop",
+        "area": "loutolim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/GoaEats/comments/1vcm5ju/where_have_you_had_the_best_bebinca_in_goa/",
+        "date": "2026-08-01",
+        "sentiment": "pos",
+        "note": "Top answer for the best bebinca; has to be ordered in advance."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "st-xaviers-bakery-mapusa",
+    "category": "shop",
+    "names": [
+      "St Xaviers Bakery",
+      "xavier bakery"
+    ],
+    "score": 5,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "St Xaviers Bakery",
+        "key": "st-xaviers-bakery-mapusa",
         "category": "shop",
         "area": "mapusa",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
-        "date": "2025-01-08",
+        "url": "https://www.reddit.com/r/Goa/comments/1y00d2x/best_dessert_place_you_have_been_to/",
+        "date": "2026-11-19",
         "sentiment": "pos",
-        "note": "Named three times in a thread on the best bebinca and dodol in North Goa."
+        "note": "Named for plum cakes."
+      },
+      {
+        "candidate": "xavier bakery",
+        "key": "st-xaviers-bakery-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Named among bakeries that start Christmas sweets early."
       }
     ],
     "tier": 2
@@ -2821,6 +3362,52 @@
     "tier": 2
   },
   {
+    "key": "chim-patnem",
+    "category": "shop",
+    "names": [
+      "Chim"
+    ],
+    "score": 4,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Chim",
+        "key": "chim-patnem",
+        "category": "shop",
+        "area": "patnem",
+        "source": "web",
+        "url": "https://blog.lohono.com/south-goas-best-boutique-stores/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "Patnem-Palolem store with an international mix of clothing, jewellery, books and decor that feels gathered over time, not mass-bought."
+      },
+      {
+        "candidate": "Chim",
+        "key": "chim-patnem",
+        "category": "shop",
+        "area": "patnem",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
+        "date": "2025-01-22",
+        "sentiment": "pos",
+        "note": "Eco-minded store sourcing handcrafted goods from local and overseas makers."
+      },
+      {
+        "candidate": "Chim",
+        "key": "chim-patnem",
+        "category": "shop",
+        "area": "patnem",
+        "source": "web",
+        "url": "https://itsgoa.com/explore/palolem-goa-area-guide",
+        "date": "2026-11-01",
+        "sentiment": "pos",
+        "note": "Canacona's first boutique, founded 2003 by designer Shefali Mahadik: Indian-made clothing, jewellery and homeware; a more considered buy than the beach-road stalls."
+      }
+    ],
+    "tier": 2
+  },
+  {
     "key": "farmers-market-navelim",
     "category": "shop",
     "names": [
@@ -2857,42 +3444,6 @@
     "tier": 2
   },
   {
-    "key": "galeria-azulejos",
-    "category": "shop",
-    "names": [
-      "Azulejos de Goa",
-      "Galeria Azulejos de Goa"
-    ],
-    "score": 4,
-    "independent": 2,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Azulejos de Goa",
-        "key": "galeria-azulejos",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://www.outlooktraveller.com/experiences/shopping/5-things-to-buy-in-panjim-that-reflects-goa-heritage",
-        "date": "2023-05-08",
-        "sentiment": "pos",
-        "note": "Hand-painted blue-and-white azulejo tiles, from a shop opposite the Captain of Ports jetty in Panjim."
-      },
-      {
-        "candidate": "Galeria Azulejos de Goa",
-        "key": "galeria-azulejos",
-        "category": "shop",
-        "area": "panjim",
-        "source": "list",
-        "url": "https://www.nationalgeographic.com/travel/article/guide-to-panaji-goa-india",
-        "date": "2024-11-30",
-        "sentiment": "pos",
-        "note": "Heritage house in Panaji showing and selling hand-painted Portuguese-style tiles."
-      }
-    ],
-    "tier": 2
-  },
-  {
     "key": "gandhi-market-margao",
     "category": "shop",
     "names": [
@@ -2924,6 +3475,121 @@
         "date": "2025-01-22",
         "sentiment": "pos",
         "note": "MARKET. Described as the oldest in South Goa, with colonial-era shop names: clothes, household goods, baskets, jewellery, made-to-order shoes, bags."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "global-to-local-panjim",
+    "category": "shop",
+    "names": [
+      "Global To Local",
+      "Global to Local"
+    ],
+    "score": 4,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Global To Local",
+        "key": "global-to-local-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://lbb.in/goa/best-stores-in-north-goa",
+        "sentiment": "pos",
+        "note": "Altinho shop for taking Goan cooking home: masalas, dried fish and prawns, pickles, cold-pressed oils. Claimed daily 10am to 9pm."
+      },
+      {
+        "candidate": "Global to Local",
+        "key": "global-to-local-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/goan-food-at-these-outlets-is-as-authentic-as-it-gets",
+        "date": "2024-07-09",
+        "sentiment": "pos",
+        "note": "Shop at Tarcar Mansion, Fontainhas, with 300-plus products made by local women, masalas included; also sells online. An older guide lists it in Altinho, so check the address."
+      },
+      {
+        "candidate": "Global to Local",
+        "key": "global-to-local-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "Recommended with Parikrama for handwoven Kunbi saris in Panjim."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "goan-kitchen-margao",
+    "category": "shop",
+    "names": [
+      "The Goan Kitchen"
+    ],
+    "score": 4,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "The Goan Kitchen",
+        "key": "goan-kitchen-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
+        "date": "2025-11-05",
+        "sentiment": "pos",
+        "note": "Margao kitchen said to make really good bebinca and dodol; Victoria's Patisserie is given as another option."
+      },
+      {
+        "candidate": "The Goan Kitchen",
+        "key": "goan-kitchen-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Margao stop for traditional festive sweets made to older recipes."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "joseph-bakery-mapusa",
+    "category": "shop",
+    "names": [
+      "Joseph Bakery"
+    ],
+    "score": 4,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Joseph Bakery",
+        "key": "joseph-bakery-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
+        "date": "2025-01-08",
+        "sentiment": "pos",
+        "note": "Mapusa bakery two locals list among the good ones for bebinca."
+      },
+      {
+        "candidate": "Joseph Bakery",
+        "key": "joseph-bakery-mapusa",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://brownpaperbag.in/goa",
+        "sentiment": "pos",
+        "note": "Old-school Goan bakery in Khorlim to hit on a Mapusa market run for the best batica (coconut-semolina cake)."
       }
     ],
     "tier": 2
@@ -2998,13 +3664,93 @@
     "tier": 2
   },
   {
+    "key": "paper-boat-collective",
+    "category": "shop",
+    "names": [
+      "Paper Boat Collective"
+    ],
+    "score": 4,
+    "independent": 6,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/four-iconic-concept-stores-to-visit-in-goa",
+        "date": "2021-12-07",
+        "sentiment": "pos",
+        "note": "Chogm Road, Sangolda: curated handmade goods from Indian designers, covering clothes, cosmetics, decor, children's things and gifts. Claimed daily 10:30am to 7:30pm.",
+        "handle": "paperboatcollective"
+      },
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://lbb.in/goa/local-shopping-spots-goa",
+        "sentiment": "pos",
+        "note": "Shop and cafe in a restored century-old villa in Sangolda: clothing, jewellery, ceramics, skincare and organic food from Indian makers. Claimed 10:30am to 7:30pm.",
+        "handle": "paperboatcollective"
+      },
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://lbb.in/goa/best-stores-in-north-goa",
+        "sentiment": "pos",
+        "note": "Design store whose founder picks from India-based designers and small studios: textiles, jewellery, furniture, ceramics, children's clothes and toys, art. Quality over quantity."
+      },
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://www.designpataki.com/your-definitive-guide-to-shopping-for-decor-and-furniture-in-goa/",
+        "date": "2021-10-21",
+        "sentiment": "pos",
+        "note": "Curated concept store of sustainable handcrafted work from across India: clothing, beauty, accessories, home goods."
+      },
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Slow-living concept store in a 100-year-old villa with artisan finds and good ethics."
+      },
+      {
+        "candidate": "Paper Boat Collective",
+        "key": "paper-boat-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
+        "sentiment": "pos",
+        "note": "Named among quiet concept stores for handmade and local goods."
+      }
+    ],
+    "tier": 2
+  },
+  {
     "key": "pilerne-thursday-heritage-market",
     "category": "shop",
     "names": [
-      "Pilerne Thursday Heritage Market"
+      "Pilerne Thursday Heritage Market",
+      "Pilerne Heritage Market"
     ],
     "score": 4,
-    "independent": 3,
+    "independent": 4,
     "negatives": 0,
     "mentions": [
       {
@@ -3039,6 +3785,17 @@
         "date": "2022-11-17",
         "sentiment": "pos",
         "note": "MARKET. Weekly on Thursdays, 4pm to 8pm, begun November 2022 by a village festival organiser: homemade food, crochet, plants and pottery, all from Pilerne residents."
+      },
+      {
+        "candidate": "Pilerne Heritage Market",
+        "key": "pilerne-thursday-heritage-market",
+        "category": "shop",
+        "area": "pilerne",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Thursday evening community market, often themed; claimed 6pm-9pm."
       }
     ],
     "tier": 2
@@ -3121,6 +3878,43 @@
         "sentiment": "pos",
         "note": "Designer boutique of two decades showing Indian designers: gowns, resort and beach wear, sarongs, menswear, jewellery. Claimed Mon to Sat 10am to 7pm.",
         "handle": "sosasgoa"
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "umiya-mercado",
+    "category": "shop",
+    "names": [
+      "Umiya Mercado",
+      "mercado benaulim"
+    ],
+    "score": 4,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Umiya Mercado",
+        "key": "umiya-mercado",
+        "category": "shop",
+        "area": "benaulim",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list gives a three-day Christmas market here, 18-20 Dec.",
+        "handle": "umiyamercado"
+      },
+      {
+        "candidate": "mercado benaulim",
+        "key": "umiya-mercado",
+        "category": "shop",
+        "area": "benaulim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1o1yehb/goa_exhibitions_small_stall_recommendations_needed/",
+        "date": "2025-10-09",
+        "sentiment": "pos",
+        "note": "Said to host open markets on weekends where small makers can take a stall."
       }
     ],
     "tier": 2
@@ -3554,41 +4348,6 @@
     "tier": 3
   },
   {
-    "key": "chim-patnem",
-    "category": "shop",
-    "names": [
-      "Chim"
-    ],
-    "score": 3,
-    "independent": 2,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Chim",
-        "key": "chim-patnem",
-        "category": "shop",
-        "area": "patnem",
-        "source": "web",
-        "url": "https://blog.lohono.com/south-goas-best-boutique-stores/",
-        "date": "2026-01-20",
-        "sentiment": "pos",
-        "note": "Patnem-Palolem store with an international mix of clothing, jewellery, books and decor that feels gathered over time, not mass-bought."
-      },
-      {
-        "candidate": "Chim",
-        "key": "chim-patnem",
-        "category": "shop",
-        "area": "patnem",
-        "source": "web",
-        "url": "https://www.soultravelling.in/post/best-places-for-shopping-in-south-goa",
-        "date": "2025-01-22",
-        "sentiment": "pos",
-        "note": "Eco-minded store sourcing handcrafted goods from local and overseas makers."
-      }
-    ],
-    "tier": 3
-  },
-  {
     "key": "coco-leni-sunglasses",
     "category": "shop",
     "names": [
@@ -3683,6 +4442,42 @@
     "tier": 3
   },
   {
+    "key": "dominics-choris-varca",
+    "category": "shop",
+    "names": [
+      "Dominic's Choris",
+      "Dominic's, Varca"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Dominic's Choris",
+        "key": "dominics-choris-varca",
+        "category": "shop",
+        "area": "varca",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Avinash Martins's favourite Goan sausage seller, run by the late founder's family opposite Varca church."
+      },
+      {
+        "candidate": "Dominic's, Varca",
+        "key": "dominics-choris-varca",
+        "category": "shop",
+        "area": "varca",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "Chef Avinash Martins's favourite chouris, sold by the late maker's wife and son opposite Varca church."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "dona-paula-souvenir-stalls",
     "category": "shop",
     "names": [
@@ -3725,6 +4520,29 @@
         "url": "https://www.frommers.com/destinations/goa/shopping",
         "sentiment": "pos",
         "note": "Undated guidebook entry: Alto Porvorim shop for organic, recycled and low-impact goods and local crafts. May be out of date."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "felicidade-bakery",
+    "category": "shop",
+    "names": [
+      "felicidade"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "felicidade",
+        "key": "felicidade-bakery",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xw7yaq/looking_for_traditional_goan_christmas_sweets/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Named among bakeries known for Christmas sweets."
       }
     ],
     "tier": 3
@@ -3795,30 +4613,6 @@
         "date": "2023-08-17",
         "sentiment": "mixed",
         "note": "Unnamed in the thread but matches Gai Kajus: vacuum-packed nuts called the best, pricey, with a claim that half goes to cow welfare. A reply doubts the claim and says the outlet smells of cattle."
-      }
-    ],
-    "tier": 3
-  },
-  {
-    "key": "goan-kitchen-margao",
-    "category": "shop",
-    "names": [
-      "The Goan Kitchen"
-    ],
-    "score": 3,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "The Goan Kitchen",
-        "key": "goan-kitchen-margao",
-        "category": "shop",
-        "area": "margao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1oov2mg/",
-        "date": "2025-11-05",
-        "sentiment": "pos",
-        "note": "Margao kitchen said to make really good bebinca and dodol; Victoria's Patisserie is given as another option."
       }
     ],
     "tier": 3
@@ -4000,30 +4794,6 @@
     "tier": 3
   },
   {
-    "key": "joseph-bakery-mapusa",
-    "category": "shop",
-    "names": [
-      "Joseph Bakery"
-    ],
-    "score": 3,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Joseph Bakery",
-        "key": "joseph-bakery-mapusa",
-        "category": "shop",
-        "area": "mapusa",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1hwhtk3/",
-        "date": "2025-01-08",
-        "sentiment": "pos",
-        "note": "Mapusa bakery two locals list among the good ones for bebinca."
-      }
-    ],
-    "tier": 3
-  },
-  {
     "key": "kokum-and-fruit-saatha",
     "category": "shop",
     "names": [
@@ -4093,6 +4863,42 @@
     "tier": 3
   },
   {
+    "key": "made-in-saligao-market",
+    "category": "shop",
+    "names": [
+      "Made in Saligao Community Market",
+      "Made in Saligao"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Made in Saligao Community Market",
+        "key": "made-in-saligao-market",
+        "category": "shop",
+        "area": "saligao",
+        "source": "web",
+        "url": "https://www.thegoan.net/life-sunday/made-in-saligao-where-community-creativity-goan-spirit-come-alive/138714.html",
+        "date": "2025-11-08",
+        "sentiment": "pos",
+        "note": "MARKET. Tuesdays 4:30pm to 8pm, late October to April, busiest November to January. Handmade or homemade only: produce, plants, crafts, Goan sweets, pickles, sausages. About 30 mostly local vendors."
+      },
+      {
+        "candidate": "Made in Saligao",
+        "key": "made-in-saligao-market",
+        "category": "shop",
+        "area": "saligao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Tuesday community market for local entrepreneurs and food; claimed 4.30pm-8pm."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "magsons-panjim",
     "category": "shop",
     "names": [
@@ -4146,6 +4952,30 @@
         "date": "2026-05-28",
         "sentiment": "pos",
         "note": "For malls and brand showrooms, go to this Porvorim mall; the main showrooms cluster in the same stretch, with Panjim as the fallback."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "mandrem-sunday-market",
+    "category": "shop",
+    "names": [
+      "Mandrem Sunday market"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Mandrem Sunday market",
+        "key": "mandrem-sunday-market",
+        "category": "shop",
+        "area": "mandrem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y57vf1/shifted_to_mandrem/",
+        "date": "2026-11-25",
+        "sentiment": "pos",
+        "note": "New resident says a big vegetable market sets up every Sunday with fair prices."
       }
     ],
     "tier": 3
@@ -4216,6 +5046,30 @@
         "date": "2026-01-11",
         "sentiment": "pos",
         "note": "MARKET. Third shopping pick in the top-voted reply of a January 2026 thread; no detail on days or stock."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "navelim-church-christmas-sale",
+    "category": "shop",
+    "names": [
+      "Navelim church Christmas sale"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Navelim church Christmas sale",
+        "key": "navelim-church-christmas-sale",
+        "category": "shop",
+        "area": "navelim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1y0svzq/decorative_items_at_mapusa_market/",
+        "date": "2026-11-20",
+        "sentiment": "pos",
+        "note": "A big fund-raising sale of handmade decorations held just before Christmas, recommended over imported goods."
       }
     ],
     "tier": 3
@@ -4326,63 +5180,6 @@
     "tier": 3
   },
   {
-    "key": "paper-boat-collective",
-    "category": "shop",
-    "names": [
-      "Paper Boat Collective"
-    ],
-    "score": 3,
-    "independent": 4,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Paper Boat Collective",
-        "key": "paper-boat-collective",
-        "category": "shop",
-        "area": "sangolda",
-        "source": "web",
-        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/four-iconic-concept-stores-to-visit-in-goa",
-        "date": "2021-12-07",
-        "sentiment": "pos",
-        "note": "Chogm Road, Sangolda: curated handmade goods from Indian designers, covering clothes, cosmetics, decor, children's things and gifts. Claimed daily 10:30am to 7:30pm.",
-        "handle": "paperboatcollective"
-      },
-      {
-        "candidate": "Paper Boat Collective",
-        "key": "paper-boat-collective",
-        "category": "shop",
-        "area": "sangolda",
-        "source": "web",
-        "url": "https://lbb.in/goa/local-shopping-spots-goa",
-        "sentiment": "pos",
-        "note": "Shop and cafe in a restored century-old villa in Sangolda: clothing, jewellery, ceramics, skincare and organic food from Indian makers. Claimed 10:30am to 7:30pm.",
-        "handle": "paperboatcollective"
-      },
-      {
-        "candidate": "Paper Boat Collective",
-        "key": "paper-boat-collective",
-        "category": "shop",
-        "area": "sangolda",
-        "source": "web",
-        "url": "https://lbb.in/goa/best-stores-in-north-goa",
-        "sentiment": "pos",
-        "note": "Design store whose founder picks from India-based designers and small studios: textiles, jewellery, furniture, ceramics, children's clothes and toys, art. Quality over quantity."
-      },
-      {
-        "candidate": "Paper Boat Collective",
-        "key": "paper-boat-collective",
-        "category": "shop",
-        "area": "sangolda",
-        "source": "web",
-        "url": "https://www.designpataki.com/your-definitive-guide-to-shopping-for-decor-and-furniture-in-goa/",
-        "date": "2021-10-21",
-        "sentiment": "pos",
-        "note": "Curated concept store of sustainable handcrafted work from across India: clothing, beauty, accessories, home goods."
-      }
-    ],
-    "tier": 3
-  },
-  {
     "key": "pernem-thursday-market",
     "category": "shop",
     "names": [
@@ -4448,30 +5245,6 @@
         "url": "https://www.frommers.com/destinations/goa/shopping",
         "sentiment": "pos",
         "note": "Music shop on 18th June Road with a good stock of local Goan bands. Entry is undated."
-      }
-    ],
-    "tier": 3
-  },
-  {
-    "key": "rose-maries-loutolim",
-    "category": "shop",
-    "names": [
-      "Rose Marie's, Loutolim"
-    ],
-    "score": 3,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Rose Marie's, Loutolim",
-        "key": "rose-maries-loutolim",
-        "category": "shop",
-        "area": "loutolim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/GoaEats/comments/1vcm5ju/",
-        "date": "2026-08-01",
-        "sentiment": "pos",
-        "note": "Top answer for the best bebinca in Goa; must be ordered in advance."
       }
     ],
     "tier": 3
@@ -4576,6 +5349,41 @@
         "url": "https://www.frommers.com/destinations/goa/shopping",
         "sentiment": "pos",
         "note": "Undated guidebook entry: eco-material furniture, lamp shades and wall pieces at Anna Vaddo, Candolim. May be out of date."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "thomas-the-potter-panjim",
+    "category": "shop",
+    "names": [
+      "Thomas the Potter"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Thomas the Potter",
+        "key": "thomas-the-potter-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://lbb.in/goa/local-shopping-spots-goa",
+        "sentiment": "pos",
+        "note": "Fontainhas gallery, workshop and shop for hand-painted pottery and ceramics; often runs classes. Claimed 11am to 6pm, shut Mondays.",
+        "handle": "thomasthepottergoa"
+      },
+      {
+        "candidate": "Thomas the Potter",
+        "key": "thomas-the-potter-panjim",
+        "category": "shop",
+        "area": "panjim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "Fontainhas studio where ceramicist Thomas Louis makes and shows sculptural serveware and decor inspired by marine life."
       }
     ],
     "tier": 3
@@ -4688,6 +5496,54 @@
     "tier": 3
   },
   {
+    "key": "agonda-beach-market",
+    "category": "shop",
+    "names": [
+      "Agonda Beach Market"
+    ],
+    "score": 2.5,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Agonda Beach Market",
+        "key": "agonda-beach-market",
+        "category": "shop",
+        "area": "agonda",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=vLAwgU1-nQE",
+        "date": "2026-11-19",
+        "sentiment": "mixed",
+        "note": "Hindi guide channel Step To Travel Goa asks whether the Agonda beach-road market is the best shopping in South Goa. Title only; the verdict was not read."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "agasaim-choris",
+    "category": "shop",
+    "names": [
+      "Agasaim village choris"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Agasaim village choris",
+        "key": "agasaim-choris",
+        "category": "shop",
+        "area": "agasaim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "A local guide calls Agasaim the original home of Goan sausage, with deeper flavour than the well-known Mapusa sellers."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "bargain-book-hut",
     "category": "shop",
     "names": [
@@ -4730,6 +5586,54 @@
         "date": "2023-11-01",
         "sentiment": "pos",
         "note": "Top reply for a visitor in Sernabatim: several souvenir shops along this road have decent stock. The asker had heard beachfront shops cost more."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "bombay-gourmet-assagao",
+    "category": "shop",
+    "names": [
+      "Bombay Gourmet"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Bombay Gourmet",
+        "key": "bombay-gourmet-assagao",
+        "category": "shop",
+        "area": "assagao",
+        "source": "instagram",
+        "url": "https://www.instagram.com/rakshandasrecipes/reel/DgeRb2LNJ8Y/",
+        "date": "2026-12-03",
+        "sentiment": "pos",
+        "note": "Food shop in Assagao with a large Korean range: instant noodles, rice cakes, cooking basics, imported snacks and chocolates, drinks and Korean ice creams. Called a must for fans of Korean food."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "braganza-choris-mapusa-market",
+    "category": "shop",
+    "names": [
+      "Braganza, Mapusa Market"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Braganza, Mapusa Market",
+        "key": "braganza-choris-mapusa-market",
+        "category": "shop",
+        "area": "mapusa",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "A culinary researcher's pick for Goan sausage: smoked and unsmoked versions, both soft rather than chewy."
       }
     ],
     "tier": 3
@@ -4794,6 +5698,56 @@
     "tier": 3
   },
   {
+    "key": "clube-tennis-de-gaspar-dias",
+    "category": "shop",
+    "names": [
+      "Clube Tennis de Gaspar Dias"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Clube Tennis de Gaspar Dias",
+        "key": "clube-tennis-de-gaspar-dias",
+        "category": "shop",
+        "area": "panjim",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list has the second edition of a Christmas market at this Panjim club on 19 Dec.",
+        "handle": "clubegaspardias"
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "colectiva",
+    "category": "shop",
+    "names": [
+      "Colectiva"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Colectiva",
+        "key": "colectiva",
+        "category": "shop",
+        "area": "pilerne",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list gives a one-day Xmas market here on 20 Dec.",
+        "handle": "colectivagoa"
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "colva-beach-market",
     "category": "shop",
     "names": [
@@ -4842,6 +5796,29 @@
     "tier": 3
   },
   {
+    "key": "crasto-choris",
+    "category": "shop",
+    "names": [
+      "Crasto"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Crasto",
+        "key": "crasto-choris",
+        "category": "shop",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
+        "sentiment": "pos",
+        "note": "Named as a sausage producer doing consistently good work, now with a few outlets in the north."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "daves-shop-patnem",
     "category": "shop",
     "names": [
@@ -4861,6 +5838,30 @@
         "date": "2026-01-20",
         "sentiment": "pos",
         "note": "Small Patnem shop of chosen gifts and curiosities, a cut above the beach stalls next to it."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "earth-mama",
+    "category": "shop",
+    "names": [
+      "Earth Mama"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Earth Mama",
+        "key": "earth-mama",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
+        "sentiment": "pos",
+        "note": "Named among favourite quiet concept stores, in Siolim."
       }
     ],
     "tier": 3
@@ -4900,6 +5901,77 @@
     "tier": 3
   },
   {
+    "key": "escape-goa",
+    "category": "shop",
+    "names": [
+      "Escape Goa"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Escape Goa",
+        "key": "escape-goa",
+        "category": "shop",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/a-design-driven-boutique-offering-the-perfect-escape-in-goa",
+        "date": "2025-05-16",
+        "sentiment": "pos",
+        "note": "Design-driven boutique opened December 2024 by Ritu Beri: curated, artisan-made one-off pieces across art, design and fashion, pitched as conscious shopping."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "ethico-siolim",
+    "category": "shop",
+    "names": [
+      "Ethico"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Ethico",
+        "key": "ethico-siolim",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Plastic-free home store and cafe for pantry staples and basics; organic muesli and carrot cake singled out."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "francis-luis-gomes-garden",
+    "category": "shop",
+    "names": [
+      "Francis Luis Gomes Garden"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Francis Luis Gomes Garden",
+        "key": "francis-luis-gomes-garden",
+        "category": "shop",
+        "area": "panjim",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list puts two events in this Campal garden: a farm fair on 13 Dec and a Christmas pop-up on 18 Dec."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "gawt-charity-shop",
     "category": "shop",
     "names": [
@@ -4923,36 +5995,25 @@
     "tier": 3
   },
   {
-    "key": "global-to-local-panjim",
+    "key": "goa-velha-choris-vendors",
     "category": "shop",
     "names": [
-      "Global To Local",
-      "Global to Local"
+      "Goa Velha roadside choris vendors"
     ],
     "score": 2,
-    "independent": 2,
+    "independent": 1,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Global To Local",
-        "key": "global-to-local-panjim",
+        "candidate": "Goa Velha roadside choris vendors",
+        "key": "goa-velha-choris-vendors",
         "category": "shop",
-        "area": "panjim",
+        "area": "goa velha",
         "source": "web",
-        "url": "https://lbb.in/goa/best-stores-in-north-goa",
+        "url": "https://www.cntraveller.in/story/best-chorizo-in-goa-as-picked-by-the-states-top-foodies/",
+        "date": "2026-01-20",
         "sentiment": "pos",
-        "note": "Altinho shop for taking Goan cooking home: masalas, dried fish and prawns, pickles, cold-pressed oils. Claimed daily 10am to 9pm."
-      },
-      {
-        "candidate": "Global to Local",
-        "key": "global-to-local-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://www.gomantaktimes.com/my-goa/shopping-in-goa/goan-food-at-these-outlets-is-as-authentic-as-it-gets",
-        "date": "2024-07-09",
-        "sentiment": "pos",
-        "note": "Shop at Tarcar Mansion, Fontainhas, with 300-plus products made by local women, masalas included; also sells online. An older guide lists it in Altinho, so check the address."
+        "note": "A Panjim restaurateur buys sausages from the roadside vendors around Goa Velha on the Panjim-Margao road."
       }
     ],
     "tier": 3
@@ -5006,6 +6067,30 @@
     "tier": 3
   },
   {
+    "key": "green-chokarees-siolim",
+    "category": "shop",
+    "names": [
+      "Green Chokarees"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Green Chokarees",
+        "key": "green-chokarees-siolim",
+        "category": "shop",
+        "area": "siolim",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Women-owned zero-waste real-food hub with a sustainable pantry and chemical-free produce."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "jd-fernandes-panjim",
     "category": "shop",
     "names": [
@@ -5025,6 +6110,56 @@
         "date": "2024-11-15",
         "sentiment": "pos",
         "note": "Shop near the Panjim municipal garden named for Christmas decorations."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "just-lobos-balcao",
+    "category": "shop",
+    "names": [
+      "Just Lobo's Balcão"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Just Lobo's Balcão",
+        "key": "just-lobos-balcao",
+        "category": "shop",
+        "area": "loutolim",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list has a three-day Christmas market here, 11-13 Dec.",
+        "handle": "justlobosbalcao"
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "kitchen-collective",
+    "category": "shop",
+    "names": [
+      "The Kitchen Collective (TKC)"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "The Kitchen Collective (TKC)",
+        "key": "kitchen-collective",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list has a farmers' market here on 5 Dec.",
+        "handle": "tkcgoa"
       }
     ],
     "tier": 3
@@ -5060,30 +6195,6 @@
         "sentiment": "pos",
         "note": "Cosy Panjim shop for printed kurtas, kaftans, loose tops, dresses and stoles in comfortable fabrics. Claimed daily 10:30am to 8pm.",
         "handle": "labelzuka"
-      }
-    ],
-    "tier": 3
-  },
-  {
-    "key": "made-in-saligao-market",
-    "category": "shop",
-    "names": [
-      "Made in Saligao Community Market"
-    ],
-    "score": 2,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Made in Saligao Community Market",
-        "key": "made-in-saligao-market",
-        "category": "shop",
-        "area": "saligao",
-        "source": "web",
-        "url": "https://www.thegoan.net/life-sunday/made-in-saligao-where-community-creativity-goan-spirit-come-alive/138714.html",
-        "date": "2025-11-08",
-        "sentiment": "pos",
-        "note": "MARKET. Tuesdays 4:30pm to 8pm, late October to April, busiest November to January. Handmade or homemade only: produce, plants, crafts, Goan sweets, pickles, sausages. About 30 mostly local vendors."
       }
     ],
     "tier": 3
@@ -5137,6 +6248,31 @@
     "tier": 3
   },
   {
+    "key": "martins-siesta",
+    "category": "shop",
+    "names": [
+      "Martin's Siesta"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Martin's Siesta",
+        "key": "martins-siesta",
+        "category": "shop",
+        "area": "parra",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list has a Christmas market here on 13 Dec.",
+        "handle": "martins.siesta"
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "mermaid-boutique-anjuna",
     "category": "shop",
     "names": [
@@ -5174,25 +6310,49 @@
     "tier": 3
   },
   {
-    "key": "panjim-christmas-stalls",
+    "key": "oorja-margao",
     "category": "shop",
     "names": [
-      "Christmas decor stalls by Inox, Panjim"
+      "Oorja"
     ],
     "score": 2,
     "independent": 1,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Christmas decor stalls by Inox, Panjim",
-        "key": "panjim-christmas-stalls",
+        "candidate": "Oorja",
+        "key": "oorja-margao",
+        "category": "shop",
+        "area": "margao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "Recommended for handwoven Kunbi saris in checks and earthy tones."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "parikrama-panjim",
+    "category": "shop",
+    "names": [
+      "Parikrama"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Parikrama",
+        "key": "parikrama-panjim",
         "category": "shop",
         "area": "panjim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1grdwng/",
-        "date": "2024-11-15",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
         "sentiment": "pos",
-        "note": "MARKET, seasonal. Stalls selling trees and decorations line the road beside Inox towards the market from late November or early December."
+        "note": "Recommended with Global to Local for handwoven Kunbi saris in Panjim."
       }
     ],
     "tier": 3
@@ -5246,6 +6406,55 @@
     "tier": 3
   },
   {
+    "key": "pop-it-up",
+    "category": "shop",
+    "names": [
+      "Pop It Up at Green Acres"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Pop It Up at Green Acres",
+        "key": "pop-it-up",
+        "category": "shop",
+        "area": "miramar",
+        "source": "instagram",
+        "url": "https://www.instagram.com/whatsupgoa.official/p/Dgb20L0DOD8/",
+        "date": "2026-12-02",
+        "sentiment": "pos",
+        "note": "Local guide's festive list has a two-day pop-up market at Green Acres, Miramar, on 5-6 Dec.",
+        "handle": "popitupgoa"
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "pushpavati-rice-mill-marcel",
+    "category": "shop",
+    "names": [
+      "Pushpavati Rice Mill (Jayesh Naik's Gavthi Fovachi Giran)"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Pushpavati Rice Mill (Jayesh Naik's Gavthi Fovachi Giran)",
+        "key": "pushpavati-rice-mill-marcel",
+        "category": "shop",
+        "area": "marcel",
+        "source": "instagram",
+        "url": "https://www.instagram.com/thatcheesygoan/reel/DfUmcGlPhNk/",
+        "date": "2026-11-04",
+        "sentiment": "pos",
+        "note": "Village mill at Tivrem near the Mahalaxmi temple where one family has made fire-roasted beaten rice (gavti fov) for over 30 years; people come from across Goa to buy it, mostly around Diwali."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "raaves-panjim",
     "category": "shop",
     "names": [
@@ -5289,6 +6498,30 @@
         "date": "2024-05-28",
         "sentiment": "pos",
         "note": "BOOKSHOP opposite the Mapusa police station, mainly children's books and toys."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "roys-wonderland",
+    "category": "shop",
+    "names": [
+      "Roy's Wonderland"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Roy's Wonderland",
+        "key": "roys-wonderland",
+        "category": "shop",
+        "source": "instagram",
+        "url": "https://www.instagram.com/thatcheesygoan/reel/DgP2fxqPr0u/",
+        "date": "2026-11-27",
+        "sentiment": "pos",
+        "note": "ad: Christmas decor store with trees, ornaments and lights in one place; the post lists 20% off trees and up to 50% off selected items. Address not in the part of the caption read.",
+        "handle": "royswonderland"
       }
     ],
     "tier": 3
@@ -5435,6 +6668,30 @@
     "tier": 3
   },
   {
+    "key": "the-first-house-produce-saligao",
+    "category": "shop",
+    "names": [
+      "The First House Produce"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "The First House Produce",
+        "key": "the-first-house-produce-saligao",
+        "category": "shop",
+        "area": "saligao",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Hydroponic, pesticide-free greens grown on a restored-villa estate; he says you can taste the difference."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "tropical-spice-plantation",
     "category": "shop",
     "names": [
@@ -5502,6 +6759,30 @@
         "date": "2024-01-23",
         "sentiment": "pos",
         "note": "A local opens a thread on trustworthy cashew sellers by naming this Mapusa shop first."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "vnya-sangolda",
+    "category": "shop",
+    "names": [
+      "Vnya"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Vnya",
+        "key": "vnya-sangolda",
+        "category": "shop",
+        "area": "sangolda",
+        "source": "web",
+        "url": "https://www.robbreportindia.com/travel/india/siddharth-dhanvant-shanghvi-north-goa-best-spots-cafes-restaurants-shopping-suppliers",
+        "date": "2025-12-19",
+        "sentiment": "pos",
+        "note": "Organic staples and refined pantry goods, also via an Aldona store; founder noted for passion for organic produce."
       }
     ],
     "tier": 3
@@ -5849,6 +7130,29 @@
         "date": "2021-10-21",
         "sentiment": "pos",
         "note": "Large Porvorim showroom of a furniture studio and workshop, including made-to-order pieces in sustainable materials."
+      }
+    ],
+    "tier": null
+  },
+  {
+    "key": "kala-bahia",
+    "category": "shop",
+    "names": [
+      "Kala Bahia"
+    ],
+    "score": 1,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Kala Bahia",
+        "key": "kala-bahia",
+        "category": "shop",
+        "area": "patnem",
+        "source": "web",
+        "url": "https://southgoalife.in/events/",
+        "sentiment": "pos",
+        "note": "Hosts a weekly Sunday 4-8pm bazaar by the sea for local artists, makers, farmers and food producers."
       }
     ],
     "tier": null
@@ -6258,6 +7562,62 @@
     "tier": null
   },
   {
+    "key": "supermarket-vacuum-bebinca",
+    "category": "shop",
+    "names": [
+      "Vacuum-sealed supermarket bebinca",
+      "Costa's packaged bebinca",
+      "Costa's bebinca and dodol",
+      "bebinca"
+    ],
+    "score": 1,
+    "independent": 2,
+    "negatives": 2,
+    "mentions": [
+      {
+        "candidate": "Vacuum-sealed supermarket bebinca",
+        "key": "supermarket-vacuum-bebinca",
+        "category": "shop",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/what-to-shop-at-mapusa-market-a-tourists-guide",
+        "date": "2025-07-14",
+        "sentiment": "neg",
+        "note": "NOT WORTH BUYING. A Goan walking-tour firm says to skip sealed supermarket bebinca and buy it from a bakery counter instead."
+      },
+      {
+        "candidate": "Costa's packaged bebinca",
+        "key": "supermarket-vacuum-bebinca",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1ky3t73/",
+        "date": "2025-05-29",
+        "sentiment": "neg",
+        "note": "NOT WORTH BUYING. One reply says just pick up this supermarket brand; it is downvoted and two others say it does the sweet no justice. Mr Baker is suggested instead."
+      },
+      {
+        "candidate": "Costa's bebinca and dodol",
+        "key": "supermarket-vacuum-bebinca",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1ex0vmz/",
+        "date": "2024-08-21",
+        "sentiment": "mixed",
+        "note": "A local notes this packaged brand uses preservatives and so keeps longer than bakery bebinca; useful only if the gift must travel for days."
+      },
+      {
+        "candidate": "bebinca",
+        "key": "supermarket-vacuum-bebinca",
+        "category": "shop",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1xmpxdy/snacks_suggestions/",
+        "date": "2026-11-03",
+        "sentiment": "pos",
+        "note": "The consensus edible gift to carry home, pre-packed; also dodol, bolinhas, perad, cafreal and recheado masala packets, choris and feni."
+      }
+    ],
+    "tier": null
+  },
+  {
     "key": "susegad-home-margao",
     "category": "shop",
     "names": [
@@ -6300,30 +7660,6 @@
         "date": "2021-10-21",
         "sentiment": "pos",
         "note": "Small ceramics studio in Fontainhas making dinnerware, mugs, tea sets and platters with motifs from Goan village life."
-      }
-    ],
-    "tier": null
-  },
-  {
-    "key": "thomas-the-potter-panjim",
-    "category": "shop",
-    "names": [
-      "Thomas the Potter"
-    ],
-    "score": 1,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Thomas the Potter",
-        "key": "thomas-the-potter-panjim",
-        "category": "shop",
-        "area": "panjim",
-        "source": "web",
-        "url": "https://lbb.in/goa/local-shopping-spots-goa",
-        "sentiment": "pos",
-        "note": "Fontainhas gallery, workshop and shop for hand-painted pottery and ceramics; often runs classes. Claimed 11am to 6pm, shut Mondays.",
-        "handle": "thomasthepottergoa"
       }
     ],
     "tier": null
@@ -6530,46 +7866,25 @@
     "tier": null
   },
   {
-    "key": "supermarket-vacuum-bebinca",
+    "key": "vn-tattoo-baga",
     "category": "shop",
     "names": [
-      "Vacuum-sealed supermarket bebinca",
-      "Costa's packaged bebinca",
-      "Costa's bebinca and dodol"
+      "VN Tattoo, Baga road"
     ],
     "score": -2,
-    "independent": 1,
-    "negatives": 2,
+    "independent": 0,
+    "negatives": 1,
     "mentions": [
       {
-        "candidate": "Vacuum-sealed supermarket bebinca",
-        "key": "supermarket-vacuum-bebinca",
+        "candidate": "VN Tattoo, Baga road",
+        "key": "vn-tattoo-baga",
         "category": "shop",
-        "source": "web",
-        "url": "https://www.soultravelling.in/post/what-to-shop-at-mapusa-market-a-tourists-guide",
-        "date": "2025-07-14",
-        "sentiment": "neg",
-        "note": "NOT WORTH BUYING. A Goan walking-tour firm says to skip sealed supermarket bebinca and buy it from a bakery counter instead."
-      },
-      {
-        "candidate": "Costa's packaged bebinca",
-        "key": "supermarket-vacuum-bebinca",
-        "category": "shop",
+        "area": "baga",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1ky3t73/",
-        "date": "2025-05-29",
+        "url": "https://www.reddit.com/r/goatravel/comments/1ya1wnr/scam_alert_goa_baga_beach/",
+        "date": "2026-12-01",
         "sentiment": "neg",
-        "note": "NOT WORTH BUYING. One reply says just pick up this supermarket brand; it is downvoted and two others say it does the sweet no justice. Mr Baker is suggested instead."
-      },
-      {
-        "candidate": "Costa's bebinca and dodol",
-        "key": "supermarket-vacuum-bebinca",
-        "category": "shop",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1ex0vmz/",
-        "date": "2024-08-21",
-        "sentiment": "mixed",
-        "note": "A local notes this packaged brand uses preservatives and so keeps longer than bakery bebinca; useful only if the gift must travel for days."
+        "note": "Two friends were pushed into small temporary tattoos with no price stated, then billed Rs 3,000 each with four or five men crowding them. A Goan adds hygiene doubts."
       }
     ],
     "tier": null

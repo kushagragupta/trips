@@ -9,10 +9,13 @@
       "Palolem open-water kayaking",
       "Palolem kayaking",
       "Palolem sea kayaking",
-      "Palolem kayaking and paddleboarding"
+      "Palolem kayaking and paddleboarding",
+      "Palolem beach",
+      "Palolem/Agonda sea kayaking",
+      "Kayaking in Palolem"
     ],
-    "score": 10,
-    "independent": 7,
+    "score": 11.5,
+    "independent": 10,
     "negatives": 0,
     "mentions": [
       {
@@ -91,6 +94,39 @@
         "date": "2022-03-16",
         "sentiment": "pos",
         "note": "Lonely Planet's best beaches in India list singles out Palolem's calm bay as ideal for kayaking, swimming and stand-up paddleboarding."
+      },
+      {
+        "candidate": "Palolem beach",
+        "key": "palolem-sea-kayaking",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/SoloTravel_India/comments/1rksnfr/solo_travelling_to_goa_suggestion_please/",
+        "date": "2026-03-04",
+        "sentiment": "pos",
+        "note": "Kayaking here and at Cola are called very different experiences, both worth doing."
+      },
+      {
+        "candidate": "Palolem/Agonda sea kayaking",
+        "key": "palolem-sea-kayaking",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1wjvoqs/south_goa_itinerary_help/",
+        "date": "2026-09-18",
+        "sentiment": "pos",
+        "note": "The choice if you specifically want sea kayaking; go out early morning from here or Agonda for dolphins."
+      },
+      {
+        "candidate": "Kayaking in Palolem",
+        "key": "palolem-sea-kayaking",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=EcZZQvUWsHs",
+        "date": "2026-11-07",
+        "sentiment": "mixed",
+        "note": "Food and travel vlogger Gavin J Dsilva shows a Palolem kayaking outing in a three-minute clip from early November 2026, so kayaks were running by then. Title only; the verdict was not read."
       }
     ],
     "tier": 1
@@ -103,10 +139,13 @@
       "Palolem to Butterfly beach dolphin boat",
       "Palolem boat trip with dolphin spotting",
       "Butterfly beach boat ride, Palolem",
-      "Boat to Butterfly Island from Patnem"
+      "Boat to Butterfly Island from Patnem",
+      "Butterfly Island boat trip",
+      "Butterfly Beach boat trip",
+      "Butterfly Beach"
     ],
-    "score": 8,
-    "independent": 5,
+    "score": 10.5,
+    "independent": 8,
     "negatives": 0,
     "mentions": [
       {
@@ -163,6 +202,166 @@
         "date": "2020-12-15",
         "sentiment": "pos",
         "note": "Trip report: a boatman at Patnem took a couple and child for Rs 2,000; dolphins met on the way and the beach reached in about 40 minutes, found clean and untouched."
+      },
+      {
+        "candidate": "Butterfly Island boat trip",
+        "key": "butterfly-beach-boat-trip",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/SoloTravel_India/comments/1y501vj/did_a_4day_solo_trip_to_goa/",
+        "date": "2026-11-25",
+        "sentiment": "pos",
+        "note": "A solo traveller's favourite experience of four days in the south: clear water and a rocky, quiet coast."
+      },
+      {
+        "candidate": "Butterfly Beach boat trip",
+        "key": "butterfly-beach-boat-trip",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "web",
+        "url": "https://itsgoa.com/explore/palolem-goa-area-guide",
+        "date": "2026-11-01",
+        "sentiment": "pos",
+        "note": "Fishermen run morning boats to look for dolphins and to the secluded cove between Palolem and Agonda; agree price and route first and check for life jackets."
+      },
+      {
+        "candidate": "Butterfly Beach",
+        "key": "butterfly-beach-boat-trip",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=4Vw54G-R1gU",
+        "date": "2026-11-18",
+        "sentiment": "mixed",
+        "note": "Hindi guide channel Step To Travel Goa posts a 2026 guide to reaching Butterfly Beach with boat charges and the route. Title only; the prices quoted were not read, so check them in the video."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "surf-wala",
+    "category": "adventure",
+    "names": [
+      "Surf Wala",
+      "Wala Surf",
+      "Surfwala"
+    ],
+    "score": 9,
+    "independent": 5,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Surf Wala",
+        "key": "surf-wala",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "web",
+        "url": "https://lbb.in/goa/surfing-classes-in-goa",
+        "sentiment": "pos",
+        "note": "LBB roundup: Arambol school, beginner lesson from about Rs 3,000, groups capped at four per instructor, private lessons for non-swimmers, 3- and 5-day courses."
+      },
+      {
+        "candidate": "Wala Surf",
+        "key": "surf-wala",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "web",
+        "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
+        "date": "2026-02-18",
+        "sentiment": "pos",
+        "note": "Surf Atlas guide recommends it for lessons as one of the region's original, highly rated schools."
+      },
+      {
+        "candidate": "Surfwala",
+        "key": "surf-wala",
+        "category": "adventure",
+        "area": "mandrem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Solotravelindia/comments/1q94j59/which_beach_for_surfing_in_goa/",
+        "date": "2026-01-12",
+        "sentiment": "pos",
+        "note": "Highly recommended by a commenter for learning the basics; they place it at Mandrem. Others say Mandrem and Arambol both have good instructors."
+      },
+      {
+        "candidate": "Surf Wala",
+        "key": "surf-wala",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "list",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+        "date": "2025-08-21",
+        "sentiment": "pos",
+        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon. Also has a cafe and rooms."
+      },
+      {
+        "candidate": "Surfwala",
+        "key": "surf-wala",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Listed with Vaayu as a surf school offering more than lessons (SUP, board hire); lessons from roughly Rs1500 in the early morning."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "octopus-surf-school",
+    "category": "adventure",
+    "names": [
+      "Octopus surf school",
+      "Octopus Surf School",
+      "Octopus Surf"
+    ],
+    "score": 8,
+    "independent": 4,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Octopus surf school",
+        "key": "octopus-surf-school",
+        "category": "adventure",
+        "area": "morjim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1su9wl1/how_does_one_learn_surfing_in_goa/",
+        "date": "2026-04-24",
+        "sentiment": "pos",
+        "note": "Three commenters call it the best place to learn: at S2 shack on Morjim beach, ask for Eddie, team described as professional and courteous. Said to be closed on Mondays."
+      },
+      {
+        "candidate": "Octopus Surf School",
+        "key": "octopus-surf-school",
+        "category": "adventure",
+        "area": "morjim",
+        "source": "web",
+        "url": "https://lbb.in/goa/surfing-classes-in-goa",
+        "sentiment": "pos",
+        "note": "LBB roundup: cheapest listed at about Rs 1,500; first lesson is 30 minutes on land then an hour in waist-deep water; part of fees goes to animal welfare."
+      },
+      {
+        "candidate": "Octopus Surf School",
+        "key": "octopus-surf-school",
+        "category": "adventure",
+        "area": "morjim",
+        "source": "list",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+        "date": "2025-08-21",
+        "sentiment": "pos",
+        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon."
+      },
+      {
+        "candidate": "Octopus Surf",
+        "key": "octopus-surf-school",
+        "category": "adventure",
+        "area": "morjim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Named among surf schools to look out for on the northern beaches."
       }
     ],
     "tier": 1
@@ -226,59 +425,49 @@
     "tier": 1
   },
   {
-    "key": "surf-wala",
+    "key": "dudhsagar-jeep-safari",
     "category": "adventure",
     "names": [
-      "Surf Wala",
-      "Wala Surf",
-      "Surfwala"
+      "Dudhsagar jeep ride from Kulem",
+      "Dudhsagar Falls",
+      "Dudhsagar jeep safari"
     ],
-    "score": 8,
-    "independent": 4,
+    "score": 7.5,
+    "independent": 3,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Surf Wala",
-        "key": "surf-wala",
+        "candidate": "Dudhsagar jeep ride from Kulem",
+        "key": "dudhsagar-jeep-safari",
         "category": "adventure",
-        "area": "arambol",
-        "source": "web",
-        "url": "https://lbb.in/goa/surfing-classes-in-goa",
-        "sentiment": "pos",
-        "note": "LBB roundup: Arambol school, beginner lesson from about Rs 3,000, groups capped at four per instructor, private lessons for non-swimmers, 3- and 5-day courses."
-      },
-      {
-        "candidate": "Wala Surf",
-        "key": "surf-wala",
-        "category": "adventure",
-        "area": "arambol",
-        "source": "web",
-        "url": "https://thesurfatlas.com/surfing-in-india/goa-surfing/",
-        "date": "2026-02-18",
-        "sentiment": "pos",
-        "note": "Surf Atlas guide recommends it for lessons as one of the region's original, highly rated schools."
-      },
-      {
-        "candidate": "Surfwala",
-        "key": "surf-wala",
-        "category": "adventure",
-        "area": "mandrem",
+        "area": "kulem",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/Solotravelindia/comments/1q94j59/which_beach_for_surfing_in_goa/",
-        "date": "2026-01-12",
+        "url": "https://www.reddit.com/r/goatravel/comments/1jcqegj/tour_recommendations_dudhsagar_falls_spice/",
+        "date": "2025-08-26",
         "sentiment": "pos",
-        "note": "Highly recommended by a commenter for learning the basics; they place it at Mandrem. Others say Mandrem and Arambol both have good instructors."
+        "note": "Local operator explains: Oct-May the falls are reached by jeep from Kulem (about 3 hours, arrive early); the 7-hour guided trek is only June to early October, guide compulsory from the Kulem desk."
       },
       {
-        "candidate": "Surf Wala",
-        "key": "surf-wala",
+        "candidate": "Dudhsagar Falls",
+        "key": "dudhsagar-jeep-safari",
         "category": "adventure",
-        "area": "arambol",
+        "area": "mollem",
         "source": "list",
-        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
-        "date": "2025-08-21",
+        "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+        "date": "2026-02-19",
         "sentiment": "pos",
-        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon. Also has a cafe and rooms."
+        "note": "Nat Geo Traveller pick, with the advice to start early to beat crowds; access rules change by season and authorised 4WD vehicles may be required."
+      },
+      {
+        "candidate": "Dudhsagar jeep safari",
+        "key": "dudhsagar-jeep-safari",
+        "category": "adventure",
+        "area": "mollem",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=rtPB3z_-4LU",
+        "date": "2026-10-12",
+        "sentiment": "mixed",
+        "note": "Hindi guide channel Step To Travel Goa lists three things to know before going to Dudhsagar by jeep safari (October 2026), framed as mistakes to avoid. Title only; the three points were not read."
       }
     ],
     "tier": 1
@@ -378,47 +567,157 @@
     "tier": 1
   },
   {
-    "key": "octopus-surf-school",
+    "key": "cabo-de-rama-kayaking",
     "category": "adventure",
     "names": [
-      "Octopus surf school",
-      "Octopus Surf School"
+      "Cabo de Rama kayaking",
+      "Cabo de Rama backwaters",
+      "Kayaking at Cabo De Rama",
+      "kayaking at cabo de rama"
+    ],
+    "score": 7,
+    "independent": 4,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Cabo de Rama kayaking",
+        "key": "cabo-de-rama-kayaking",
+        "category": "adventure",
+        "area": "cabo de rama",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
+        "date": "2025-09-30",
+        "sentiment": "pos",
+        "note": "Recommended over Cola as pretty, serene and far less crowded for kayaking."
+      },
+      {
+        "candidate": "Cabo de Rama backwaters",
+        "key": "cabo-de-rama-kayaking",
+        "category": "adventure",
+        "area": "cabo de rama",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+        "date": "2026-01-19",
+        "sentiment": "pos",
+        "note": "One of two answers a local gives for the best kayaking in South Goa."
+      },
+      {
+        "candidate": "Kayaking at Cabo De Rama",
+        "key": "cabo-de-rama-kayaking",
+        "category": "adventure",
+        "area": "cabo de rama",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/india_tourism/comments/1wldj1z/experienced_goa_travellers_your_best_underrated/",
+        "date": "2026-09-20",
+        "sentiment": "pos",
+        "note": "On a three-item list of underrated things for repeat visitors."
+      },
+      {
+        "candidate": "kayaking at cabo de rama",
+        "key": "cabo-de-rama-kayaking",
+        "category": "adventure",
+        "area": "cabo de rama",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1plt8nd/pre_hello_goa_touch_down_at_0700hrs_dabolim_tips/",
+        "date": "2025-12-13",
+        "sentiment": "pos",
+        "note": "Advice to a mid-December arrival: go early to beat the crowd."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "devas-kayak-palolem",
+    "category": "adventure",
+    "names": [
+      "Devas Kayak",
+      "Deva Pagi kayaking",
+      "Deva Pagi kayaks"
     ],
     "score": 7,
     "independent": 3,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Octopus surf school",
-        "key": "octopus-surf-school",
+        "candidate": "Devas Kayak",
+        "key": "devas-kayak-palolem",
         "category": "adventure",
-        "area": "morjim",
+        "area": "palolem",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/Goa/comments/1su9wl1/how_does_one_learn_surfing_in_goa/",
-        "date": "2026-04-24",
+        "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
+        "date": "2025-11-26",
         "sentiment": "pos",
-        "note": "Three commenters call it the best place to learn: at S2 shack on Morjim beach, ask for Eddie, team described as professional and courteous. Said to be closed on Mondays."
+        "note": "Commenter names this Palolem kayak vendor, toward the chapel end of the beach, as one they have used and trust."
       },
       {
-        "candidate": "Octopus Surf School",
-        "key": "octopus-surf-school",
+        "candidate": "Deva Pagi kayaking",
+        "key": "devas-kayak-palolem",
         "category": "adventure",
-        "area": "morjim",
-        "source": "web",
-        "url": "https://lbb.in/goa/surfing-classes-in-goa",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y7vaif/day_2_in_south_goa_kayaking_cabo_de_rama_the_best/",
+        "date": "2026-11-28",
         "sentiment": "pos",
-        "note": "LBB roundup: cheapest listed at about Rs 1,500; first lesson is 30 minutes on land then an hour in waist-deep water; part of fees goes to animal welfare."
+        "note": "A nervous first-timer went out with this instructor from the right end of Palolem and called it the best part of the morning."
       },
       {
-        "candidate": "Octopus Surf School",
-        "key": "octopus-surf-school",
+        "candidate": "Deva Pagi kayaks",
+        "key": "devas-kayak-palolem",
         "category": "adventure",
-        "area": "morjim",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y9fb1q/day_4_in_goa_chasing_the_sunrise_in_the_middle_of/",
+        "date": "2026-11-30",
+        "sentiment": "pos",
+        "note": "Five hostel friends hired three singles and a double at 6am and paddled out to watch sunrise from the water."
+      }
+    ],
+    "tier": 1
+  },
+  {
+    "key": "salim-ali-bird-sanctuary",
+    "category": "adventure",
+    "names": [
+      "Mangroves of Salim Ali Bird Sanctuary",
+      "Chorao bird sanctuary",
+      "Dr Salim Ali Bird Sanctuary"
+    ],
+    "score": 7,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Mangroves of Salim Ali Bird Sanctuary",
+        "key": "salim-ali-bird-sanctuary",
+        "category": "adventure",
+        "area": "chorao",
         "source": "list",
-        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
-        "date": "2025-08-21",
+        "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
+        "date": "2026-02-19",
         "sentiment": "pos",
-        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon."
+        "note": "Nat Geo Traveller pick: canoe or kayak the mangrove creeks on Chorao with a community boatman; permit from the forest counter. Boardwalk may be shut for renovation, so check locally."
+      },
+      {
+        "candidate": "Chorao bird sanctuary",
+        "key": "salim-ali-bird-sanctuary",
+        "category": "adventure",
+        "area": "chorao",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/chorao_and_divar_traveling_on_islands/",
+        "date": "2026-07-10",
+        "sentiment": "pos",
+        "note": "Local advice: take the Ribandar ferry to Chorao for the bird sanctuary and quiet lanes, then the separate ferry to Divar; you need wheels on both islands."
+      },
+      {
+        "candidate": "Dr Salim Ali Bird Sanctuary",
+        "key": "salim-ali-bird-sanctuary",
+        "category": "adventure",
+        "area": "chorao",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Boat ride through the mangroves quoted at Rs100."
       }
     ],
     "tier": 1
@@ -432,7 +731,7 @@
       "Terra Conscious dolphin trip"
     ],
     "score": 7,
-    "independent": 4,
+    "independent": 5,
     "negatives": 0,
     "mentions": [
       {
@@ -477,9 +776,19 @@
         "url": "https://lbb.in/goa/now-can-watch-beautiful-dolphins-without-harming-goa/",
         "sentiment": "pos",
         "note": "LBB: meet 8am in Assagao for a roughly four-hour trip on a 16-seat boat; about Rs 2,500 adult, Rs 1,000 child plus tax. Book through its website; does not run in the monsoon."
+      },
+      {
+        "candidate": "Terra Conscious",
+        "key": "terra-conscious",
+        "category": "adventure",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Recommended by a Goan writer as a responsible outfit for guided outdoor experiences."
       }
     ],
-    "tier": 1
+    "tier": 2
   },
   {
     "key": "vaayu-kula",
@@ -487,10 +796,11 @@
     "names": [
       "Vaayu Kula",
       "Vaayu Kula surf school",
-      "Vaayu"
+      "Vaayu",
+      "Vaayu Surf and SUP"
     ],
     "score": 7,
-    "independent": 4,
+    "independent": 5,
     "negatives": 0,
     "mentions": [
       {
@@ -534,42 +844,113 @@
         "date": "2025-08-21",
         "sentiment": "pos",
         "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon. Also has a cafe and rooms."
+      },
+      {
+        "candidate": "Vaayu Surf and SUP",
+        "key": "vaayu-kula",
+        "category": "adventure",
+        "area": "mandrem",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Goa resident's guide names it among surf schools on the Morjim-Arambol stretch that add SUP, rentals, food and stays; classes from about Rs1500, early mornings."
       }
     ],
-    "tier": 1
+    "tier": 2
   },
   {
-    "key": "dudhsagar-jeep-safari",
+    "key": "savari-waterfall-netravali",
     "category": "adventure",
     "names": [
-      "Dudhsagar jeep ride from Kulem",
-      "Dudhsagar Falls"
+      "Netravali waterfall trek",
+      "Savari waterfall",
+      "Savari Waterfall trek"
     ],
-    "score": 6,
-    "independent": 2,
+    "score": 6.5,
+    "independent": 3,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Dudhsagar jeep ride from Kulem",
-        "key": "dudhsagar-jeep-safari",
+        "candidate": "Netravali waterfall trek",
+        "key": "savari-waterfall-netravali",
         "category": "adventure",
-        "area": "kulem",
+        "area": "netravali",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1jcqegj/tour_recommendations_dudhsagar_falls_spice/",
-        "date": "2025-08-26",
+        "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
+        "date": "2025-10-29",
         "sentiment": "pos",
-        "note": "Local operator explains: Oct-May the falls are reached by jeep from Kulem (about 3 hours, arrive early); the 7-hour guided trek is only June to early October, guide compulsory from the Kulem desk."
+        "note": "Commenter recommends it from Agonda/Palolem: a 2-3 hour jungle trail to the waterfall, said to be worth the effort."
       },
       {
-        "candidate": "Dudhsagar Falls",
-        "key": "dudhsagar-jeep-safari",
+        "candidate": "Savari waterfall",
+        "key": "savari-waterfall-netravali",
         "category": "adventure",
-        "area": "mollem",
-        "source": "list",
-        "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
-        "date": "2026-02-19",
+        "area": "netravali",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1wnvuh3/south_goa_trailshikes_to_propose_to_my_girlfriend/",
+        "date": "2026-09-23",
         "sentiment": "pos",
-        "note": "Nat Geo Traveller pick, with the advice to start early to beat crowds; access rules change by season and authorised 4WD vehicles may be required."
+        "note": "Easy trek inside Netravali so it draws crowds; commenter says reach the sanctuary gate by 8am to have it to yourself."
+      },
+      {
+        "candidate": "Savari Waterfall trek",
+        "key": "savari-waterfall-netravali",
+        "category": "adventure",
+        "area": "netravali",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=R2siA2Ew7lo",
+        "date": "2026-10-18",
+        "sentiment": "pos",
+        "note": "Travel vlogger Hinterland Traveller Sumoy does the Netravali forest drive and Savari waterfall trek as the South Goa few visitors see in episode 4 (October 2026). Title only; small channel."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "arambol-sweet-water-lake-hike",
+    "category": "adventure",
+    "names": [
+      "Arambol Sweet Water Lake hike",
+      "Sweet water lake cliff",
+      "Sweet Water Lake"
+    ],
+    "score": 6,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Arambol Sweet Water Lake hike",
+        "key": "arambol-sweet-water-lake-hike",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1he01oe/things_to_do_in_around_arambol/",
+        "date": "2024-12-14",
+        "sentiment": "mixed",
+        "note": "Suggested as a short hike from Arambol beach, along with a 200 m climb to the cliff top for sunset; a 2026 reply says it is now very touristy and not worth recommending."
+      },
+      {
+        "candidate": "Sweet water lake cliff",
+        "key": "arambol-sweet-water-lake-hike",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1x1evfu/itermary_and_travel_arrangements_to_goa_in/",
+        "date": "2026-10-09",
+        "sentiment": "pos",
+        "note": "Tip to climb the cliff on the north side of the lake early, around 6-7am."
+      },
+      {
+        "candidate": "Sweet Water Lake",
+        "key": "arambol-sweet-water-lake-hike",
+        "category": "adventure",
+        "area": "arambol",
+        "source": "x",
+        "url": "https://x.com/i/status/2121477701123113118",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Two repliers: one names the lake, another says take the trail on the right as you face the sea at Arambol."
       }
     ],
     "tier": 2
@@ -621,37 +1002,46 @@
     "tier": 2
   },
   {
-    "key": "salim-ali-bird-sanctuary",
+    "key": "swell-cats-surf-club",
     "category": "adventure",
     "names": [
-      "Mangroves of Salim Ali Bird Sanctuary",
-      "Chorao bird sanctuary"
+      "Swell Cats Surf Club"
     ],
     "score": 6,
-    "independent": 2,
+    "independent": 3,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Mangroves of Salim Ali Bird Sanctuary",
-        "key": "salim-ali-bird-sanctuary",
+        "candidate": "Swell Cats Surf Club",
+        "key": "swell-cats-surf-club",
         "category": "adventure",
-        "area": "chorao",
-        "source": "list",
-        "url": "https://www.nationalgeographic.com/travel/article/what-to-see-and-do-in-goa-beyond-the-beach",
-        "date": "2026-02-19",
+        "area": "ashwem",
+        "source": "web",
+        "url": "https://lbb.in/goa/surfing-classes-in-goa",
         "sentiment": "pos",
-        "note": "Nat Geo Traveller pick: canoe or kayak the mangrove creeks on Chorao with a community boatman; permit from the forest counter. Boardwalk may be shut for renovation, so check locally."
+        "note": "LBB roundup: Ashwem club with ISA-certified instructors, lessons from about Rs 2,500, board rental and 3/5/8-day courses."
       },
       {
-        "candidate": "Chorao bird sanctuary",
-        "key": "salim-ali-bird-sanctuary",
+        "candidate": "Swell Cats Surf Club",
+        "key": "swell-cats-surf-club",
         "category": "adventure",
-        "area": "chorao",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1usjh9j/chorao_and_divar_traveling_on_islands/",
-        "date": "2026-07-10",
+        "area": "ashwem",
+        "source": "list",
+        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
+        "date": "2025-08-21",
         "sentiment": "pos",
-        "note": "Local advice: take the Ribandar ferry to Chorao for the bird sanctuary and quiet lanes, then the separate ferry to Divar; you need wheels on both islands."
+        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon."
+      },
+      {
+        "candidate": "Swell Cats Surf Club",
+        "key": "swell-cats-surf-club",
+        "category": "adventure",
+        "area": "ashwem",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Named among surf schools to look out for on the northern beaches."
       }
     ],
     "tier": 2
@@ -729,6 +1119,43 @@
     "tier": 2
   },
   {
+    "key": "baga-kayaks",
+    "category": "adventure",
+    "names": [
+      "Baga Kayaks",
+      "Kayaking at Baga"
+    ],
+    "score": 5,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Baga Kayaks",
+        "key": "baga-kayaks",
+        "category": "adventure",
+        "area": "baga",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
+        "date": "2024-11-05",
+        "sentiment": "pos",
+        "note": "Commenter calls them a trusted agent for booking Grande Island trips; otherwise book direct with boat owners at Nerul or the foot of Aguada hill.",
+        "handle": "bagakayaks"
+      },
+      {
+        "candidate": "Kayaking at Baga",
+        "key": "baga-kayaks",
+        "category": "adventure",
+        "area": "baga",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/hyderabad/comments/1r1odv1/help_needed_planning_a_trip_to_goa/",
+        "date": "2026-02-11",
+        "sentiment": "pos",
+        "note": "Suggested at the Baga sunset point."
+      }
+    ],
+    "tier": 2
+  },
+  {
     "key": "bat-island-pequeno",
     "category": "adventure",
     "names": [
@@ -760,6 +1187,146 @@
         "date": "2022-04-16",
         "sentiment": "pos",
         "note": "On Travel + Leisure Asia's hidden-gems list for Goa: small island about a kilometre off busy Baina beach in Vasco, pitched for water sports away from the usual beach crowds."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "cola-beach-lagoon-kayaking",
+    "category": "adventure",
+    "names": [
+      "Cola Kayaking",
+      "Cola Beach kayaking",
+      "Cola kayaking",
+      "Cola beach kayaking",
+      "Cola beach",
+      "Cola",
+      "Kayak at cola beach"
+    ],
+    "score": 5,
+    "independent": 8,
+    "negatives": 3,
+    "mentions": [
+      {
+        "candidate": "Cola Kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
+        "date": "2025-11-24",
+        "sentiment": "neg",
+        "note": "Called a waste of money: Rs 200 jeep from the parking plus Rs 400 for a short loop in a shallow, packed lagoon where kayaks keep bumping. Several commenters agree."
+      },
+      {
+        "candidate": "Cola Beach kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1p4eqa2/need_help_in_kayaking/",
+        "date": "2025-11-24",
+        "sentiment": "neg",
+        "note": "A commenter reported Cola kayaking had been closed recently (late Nov 2025); the poster had already heard the lagoon run is short and crowded. Check it is operating before going."
+      },
+      {
+        "candidate": "Cola kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
+        "date": "2025-09-30",
+        "sentiment": "neg",
+        "note": "Commenter says Cola has become too commercial and crowded for a quiet backwater paddle."
+      },
+      {
+        "candidate": "Cola Beach kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1osbd3m/which_beach_should_i_go_to_for_kayaking_in_south/",
+        "date": "2025-11-09",
+        "sentiment": "pos",
+        "note": "Two commenters pick Cola for calm water and the view; one paid Rs 400 pp in October. Poster skipped it after an auto driver asked Rs 800 for the ride."
+      },
+      {
+        "candidate": "Cola beach kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1wji95y/this_southern_goas_cola_beach_is_too_good/",
+        "date": "2026-09-18",
+        "sentiment": "mixed",
+        "note": "Poster liked it, but top replies say it is ruined: 80-100 kayaks jamming the stream, price up from Rs 200 to about Rs 700, one found the water smelly. Expect chaos in December."
+      },
+      {
+        "candidate": "Cola beach kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
+        "date": "2025-10-29",
+        "sentiment": "pos",
+        "note": "Two commenters suggest an auto from Agonda to Cola for lagoon kayaking, then a walk on the beach."
+      },
+      {
+        "candidate": "Cola Beach kayaking",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "web",
+        "url": "https://timesofindia.indiatimes.com/travel/things-to-do/south-goas-best-beaches-experiences-for-this-winter/photostory/96332837.cms",
+        "date": "2022-12-19",
+        "sentiment": "pos",
+        "note": "Times of India winter roundup (2022) recommends tiny Cola for kayaking its river lagoon, swimming and short hikes; predates the crowding complaints of 2025-26."
+      },
+      {
+        "candidate": "Cola beach",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+        "date": "2026-01-19",
+        "sentiment": "pos",
+        "note": "One of two answers a local gives for the best kayaking in South Goa."
+      },
+      {
+        "candidate": "Cola beach",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/SoloTravel_India/comments/1xvy7sl/planning_to_visit_south_goa_solo/",
+        "date": "2026-11-14",
+        "sentiment": "pos",
+        "note": "Named for kayaking by a just-returned solo traveller."
+      },
+      {
+        "candidate": "Cola",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1wjvoqs/south_goa_itinerary_help/",
+        "date": "2026-09-18",
+        "sentiment": "pos",
+        "note": "Rated the more interesting kayaking in the south because you paddle a lagoon rather than fight waves; the lagoon-plus-beach setting is called a must."
+      },
+      {
+        "candidate": "Kayak at cola beach",
+        "key": "cola-beach-lagoon-kayaking",
+        "category": "adventure",
+        "area": "cola",
+        "source": "x",
+        "url": "https://x.com/i/status/2108879727876616541",
+        "date": "2026-10-10",
+        "sentiment": "pos",
+        "note": "Replier's suggestion for things to do in the south beyond Butterfly Beach."
       }
     ],
     "tier": 2
@@ -880,71 +1447,48 @@
     "tier": 2
   },
   {
-    "key": "savari-waterfall-netravali",
+    "key": "sahasea",
     "category": "adventure",
     "names": [
-      "Netravali waterfall trek",
-      "Savari waterfall"
+      "Sahasea",
+      "SahaSea",
+      "Saha Sea"
     ],
     "score": 5,
-    "independent": 2,
+    "independent": 3,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Netravali waterfall trek",
-        "key": "savari-waterfall-netravali",
+        "candidate": "Sahasea",
+        "key": "sahasea",
         "category": "adventure",
-        "area": "netravali",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
-        "date": "2025-10-29",
-        "sentiment": "pos",
-        "note": "Commenter recommends it from Agonda/Palolem: a 2-3 hour jungle trail to the waterfall, said to be worth the effort."
-      },
-      {
-        "candidate": "Savari waterfall",
-        "key": "savari-waterfall-netravali",
-        "category": "adventure",
-        "area": "netravali",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1wnvuh3/south_goa_trailshikes_to_propose_to_my_girlfriend/",
-        "date": "2026-09-23",
-        "sentiment": "pos",
-        "note": "Easy trek inside Netravali so it draws crowds; commenter says reach the sanctuary gate by 8am to have it to yourself."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "swell-cats-surf-club",
-    "category": "adventure",
-    "names": [
-      "Swell Cats Surf Club"
-    ],
-    "score": 5,
-    "independent": 2,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Swell Cats Surf Club",
-        "key": "swell-cats-surf-club",
-        "category": "adventure",
-        "area": "ashwem",
+        "area": "hollant",
         "source": "web",
-        "url": "https://lbb.in/goa/surfing-classes-in-goa",
+        "url": "https://www.tripadvisor.in/Attraction_Review-g2531484-d12002856-Reviews-Sahasea-Mormugao_North_Goa_District_Goa.html",
+        "date": "2026-10-19",
         "sentiment": "pos",
-        "note": "LBB roundup: Ashwem club with ISA-certified instructors, lessons from about Rs 2,500, board rental and 3/5/8-day courses."
+        "note": "Tripadvisor 5.0 over ~120 reviews, newest Oct 2026: guided sunrise sea kayaking and SUP on calm Hollant beach, dolphins often seen, patient instructors, breakfast after. Arranged over WhatsApp."
       },
       {
-        "candidate": "Swell Cats Surf Club",
-        "key": "swell-cats-surf-club",
+        "candidate": "SahaSea",
+        "key": "sahasea",
         "category": "adventure",
-        "area": "ashwem",
-        "source": "list",
-        "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-goa",
-        "date": "2025-08-21",
+        "area": "hollant",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+        "date": "2026-01-19",
         "sentiment": "pos",
-        "note": "Lonely Planet's best-things list names it among Goa's popular surf schools; lessons run in the mornings all year except the monsoon."
+        "note": "Kayak outfit near Hollant bay recommended by two commenters."
+      },
+      {
+        "candidate": "Saha Sea",
+        "key": "sahasea",
+        "category": "adventure",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
+        "sentiment": "pos",
+        "note": "Runs mangrove kayaking tours, quoted at about Rs2,500."
       }
     ],
     "tier": 2
@@ -969,99 +1513,6 @@
         "date": "2026-10-22",
         "sentiment": "pos",
         "note": "Time Out pick: naturalist-guided paddle through the Siolim and Chapora mangrove channels, evening slot singled out. From about Rs 1,530 pp; must be booked ahead."
-      }
-    ],
-    "tier": 2
-  },
-  {
-    "key": "cola-beach-lagoon-kayaking",
-    "category": "adventure",
-    "names": [
-      "Cola Kayaking",
-      "Cola Beach kayaking",
-      "Cola kayaking",
-      "Cola beach kayaking"
-    ],
-    "score": 4,
-    "independent": 4,
-    "negatives": 3,
-    "mentions": [
-      {
-        "candidate": "Cola Kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
-        "date": "2025-11-24",
-        "sentiment": "neg",
-        "note": "Called a waste of money: Rs 200 jeep from the parking plus Rs 400 for a short loop in a shallow, packed lagoon where kayaks keep bumping. Several commenters agree."
-      },
-      {
-        "candidate": "Cola Beach kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1p4eqa2/need_help_in_kayaking/",
-        "date": "2025-11-24",
-        "sentiment": "neg",
-        "note": "A commenter reported Cola kayaking had been closed recently (late Nov 2025); the poster had already heard the lagoon run is short and crowded. Check it is operating before going."
-      },
-      {
-        "candidate": "Cola kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
-        "date": "2025-09-30",
-        "sentiment": "neg",
-        "note": "Commenter says Cola has become too commercial and crowded for a quiet backwater paddle."
-      },
-      {
-        "candidate": "Cola Beach kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1osbd3m/which_beach_should_i_go_to_for_kayaking_in_south/",
-        "date": "2025-11-09",
-        "sentiment": "pos",
-        "note": "Two commenters pick Cola for calm water and the view; one paid Rs 400 pp in October. Poster skipped it after an auto driver asked Rs 800 for the ride."
-      },
-      {
-        "candidate": "Cola beach kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1wji95y/this_southern_goas_cola_beach_is_too_good/",
-        "date": "2026-09-18",
-        "sentiment": "mixed",
-        "note": "Poster liked it, but top replies say it is ruined: 80-100 kayaks jamming the stream, price up from Rs 200 to about Rs 700, one found the water smelly. Expect chaos in December."
-      },
-      {
-        "candidate": "Cola beach kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1oiidm2/things_to_do_in_agondapalolem_as_solo_female/",
-        "date": "2025-10-29",
-        "sentiment": "pos",
-        "note": "Two commenters suggest an auto from Agonda to Cola for lagoon kayaking, then a walk on the beach."
-      },
-      {
-        "candidate": "Cola Beach kayaking",
-        "key": "cola-beach-lagoon-kayaking",
-        "category": "adventure",
-        "area": "cola",
-        "source": "web",
-        "url": "https://timesofindia.indiatimes.com/travel/things-to-do/south-goas-best-beaches-experiences-for-this-winter/photostory/96332837.cms",
-        "date": "2022-12-19",
-        "sentiment": "pos",
-        "note": "Times of India winter roundup (2022) recommends tiny Cola for kayaking its river lagoon, swimming and short hikes; predates the crowding complaints of 2025-26."
       }
     ],
     "tier": 2
@@ -1102,6 +1553,95 @@
     "tier": 2
   },
   {
+    "key": "konkan-explorers",
+    "category": "adventure",
+    "names": [
+      "Konkan Explorers",
+      "Urbanaut: Konkan Explorers Chapora river trip"
+    ],
+    "score": 4,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Konkan Explorers",
+        "key": "konkan-explorers",
+        "category": "adventure",
+        "area": "morjim",
+        "source": "web",
+        "url": "https://lbb.in/goa/konkan-explorers-kayaking",
+        "sentiment": "pos",
+        "note": "LBB writer's morning cruise up the Chapora from the old Morjim jetty with kayaking in the mangroves: max about 15 aboard, life jackets, toilet, poi burgers pre-ordered. About Rs 3k for 3 hours, Rs 1k for 1 hour."
+      },
+      {
+        "candidate": "Konkan Explorers",
+        "key": "konkan-explorers",
+        "category": "adventure",
+        "area": "chopdem",
+        "source": "web",
+        "url": "https://wanderlog.com/place/details/614014/konkan-explorers",
+        "date": "2026-06-05",
+        "sentiment": "pos",
+        "note": "Old ferry ramp at Chopdem on the Chapora: 4.8 over ~715 Google reviews, newest mid-2026. Safety-minded crew, food and drink on the 3.5-hour cruise, sunset kayaking the highlight, fine for non-swimmers. Go at high tide."
+      },
+      {
+        "candidate": "Urbanaut: Konkan Explorers Chapora river trip",
+        "key": "konkan-explorers",
+        "category": "adventure",
+        "area": "chapora",
+        "source": "web",
+        "url": "https://brownpaperbag.in/goa",
+        "sentiment": "pos",
+        "note": "Three-hour yacht outing on the Chapora with kayaks, paddleboards and swim stops, beer and snacks included; booked through the Urbanaut app."
+      }
+    ],
+    "tier": 2
+  },
+  {
+    "key": "mrugaya-xpeditions",
+    "category": "adventure",
+    "names": [
+      "Mrugaya Xpeditions"
+    ],
+    "score": 4,
+    "independent": 3,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Mrugaya Xpeditions",
+        "key": "mrugaya-xpeditions",
+        "category": "adventure",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Recommended alongside Terra Conscious as a trustworthy guided outdoors operator."
+      },
+      {
+        "candidate": "Mrugaya Xpeditions",
+        "key": "mrugaya-xpeditions",
+        "category": "adventure",
+        "area": "mollem",
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/travel-adventure/go-on-a-bioluminescent-trail-in-goa",
+        "date": "2025-07-13",
+        "sentiment": "pos",
+        "note": "Runs guided night forest trails near Tambdi Surla on the edge of the Mollem sanctuary; monsoon highlight is glowing fungi, plus frogs, snakes and tree crabs."
+      },
+      {
+        "candidate": "Mrugaya Xpeditions",
+        "key": "mrugaya-xpeditions",
+        "category": "adventure",
+        "area": "netravali",
+        "source": "web",
+        "url": "https://brownpaperbag.in/goa",
+        "sentiment": "pos",
+        "note": "Naturalists' night forest walk near Netravali and Mollem for glowing mushrooms, pit vipers and frogs; flagged as a monsoon activity."
+      }
+    ],
+    "tier": 2
+  },
+  {
     "key": "socorro-plateau-trail",
     "category": "adventure",
     "names": [
@@ -1126,6 +1666,124 @@
     "tier": 2
   },
   {
+    "key": "grande-island-scuba",
+    "category": "adventure",
+    "names": [
+      "Grand Island diving",
+      "Scuba diving at Grande Island",
+      "Grande Island scuba",
+      "Scuba Diving in Grand Island",
+      "Scuba diving in Goa",
+      "Scuba diving / snorkelling"
+    ],
+    "score": 3.5,
+    "independent": 4,
+    "negatives": 3,
+    "mentions": [
+      {
+        "candidate": "Grand Island diving",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/scuba/comments/1nzl8c0/recommendations_for_diving_in_goa_kerala/",
+        "date": "2025-10-08",
+        "sentiment": "neg",
+        "note": "On r/scuba an experienced diver tells a 50-dive visitor that Goa is not worth diving (poor visibility and sea life) and to go to the Andamans instead."
+      },
+      {
+        "candidate": "Scuba diving at Grande Island",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1d5pzkq/do_not_book_for_scuba_diving/",
+        "date": "2025-06-30",
+        "sentiment": "mixed",
+        "note": "2025 reply: use one of the 3-4 PADI/SSI centres or expect to be scammed; real centres train you in a pool first, dive to ~40 ft on a wreck and coral garden; visibility 6-30 ft."
+      },
+      {
+        "candidate": "Grande Island scuba",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "web",
+        "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+        "sentiment": "pos",
+        "note": "Holidify guide: main Goa dive area, about an hour by boat; sites 4-20 m incl. Suzy's Wreck; visibility 5-10 m; best Oct-Feb, no diving Jun-Sep. Prices Rs 2,500-16,000; check what the entry-level rate covers."
+      },
+      {
+        "candidate": "Scuba Diving in Grand Island",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=YD7RleV0E0s",
+        "date": "2025-04-04",
+        "sentiment": "mixed",
+        "note": "Vlogger's description says he did the Grande Island scuba trip and uses the video to flag scams in how scuba is sold in Goa. Description only; the transcript could not be fetched."
+      },
+      {
+        "candidate": "Scuba diving in Goa",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1xp9spm/",
+        "date": "2026-11-06",
+        "sentiment": "neg",
+        "note": "Nov 2026 replies to a would-be first-time diver: not worth it, beginners mostly get a pool or shallow session, no natural reef close to shore. If you still go, do not pick the cheapest; accidents have been fatal."
+      },
+      {
+        "candidate": "Scuba diving / snorkelling",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1xaydca/",
+        "date": "2026-10-21",
+        "sentiment": "neg",
+        "note": "Asked about pre-booking scuba for early December, three replies say skip it: not worth it, the worst in Goa and more so in December, and most tours leave Goan waters anyway."
+      },
+      {
+        "candidate": "Grande Island scuba",
+        "key": "grande-island-scuba",
+        "category": "adventure",
+        "area": "grande island",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/SoloTravel_India/comments/1xzh8qk/goa_over_christmas_and_new_year/",
+        "date": "2026-11-18",
+        "sentiment": "pos",
+        "note": "Advice for a Christmas-week visitor: dive from the island rather than a beach, book through a local operator and beware online booking scams."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "agonda-beach",
+    "category": "adventure",
+    "names": [
+      "Agonda surfing"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Agonda surfing",
+        "key": "agonda-beach",
+        "category": "adventure",
+        "area": "agonda",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1wjvoqs/south_goa_itinerary_help/",
+        "date": "2026-09-18",
+        "sentiment": "pos",
+        "note": "Suggested for beginner surfers, with instructors usually found on the beach."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "agonda-sea-kayaking",
     "category": "adventure",
     "names": [
@@ -1145,6 +1803,42 @@
         "date": "2025-10-30",
         "sentiment": "pos",
         "note": "Sea kayaks rented from the middle of Agonda beach; commenter paid Rs 800 for three people for half an hour."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "aguada-lighthouse",
+    "category": "adventure",
+    "names": [
+      "Aguada lighthouse cliff walk",
+      "Aguada Lighthouse cliff walk"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Aguada lighthouse cliff walk",
+        "key": "aguada-lighthouse",
+        "category": "adventure",
+        "area": "sinquerim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Short trail through laterite and low forest to a headland where the Mandovi meets the sea; a resident's favourite morning walk."
+      },
+      {
+        "candidate": "Aguada Lighthouse cliff walk",
+        "key": "aguada-lighthouse",
+        "category": "adventure",
+        "area": "sinquerim",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/ask-a-local-siddharth-kerkars-guide-to-north-goa/",
+        "date": "2026-02-28",
+        "sentiment": "pos",
+        "note": "A local artist's favourite short trail past laterite outcrops to a dramatic headland."
       }
     ],
     "tier": 3
@@ -1209,6 +1903,30 @@
     "tier": 3
   },
   {
+    "key": "aquatrails-south-goa",
+    "category": "adventure",
+    "names": [
+      "aquatrails"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "aquatrails",
+        "key": "aquatrails-south-goa",
+        "category": "adventure",
+        "area": "south goa",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1qgzpfv/21_f_looking_to_do_kayaking_whats_the_best/",
+        "date": "2026-01-19",
+        "sentiment": "mixed",
+        "note": "Offbeat South Goa paddling trips; a local warns it is expensive compared with the usual sea-kayak rates."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "barracuda-diving",
     "category": "adventure",
     "names": [
@@ -1245,25 +1963,49 @@
     "tier": 3
   },
   {
-    "key": "cabo-de-rama-kayaking",
+    "key": "benaulim-beach",
     "category": "adventure",
     "names": [
-      "Cabo de Rama kayaking"
+      "Benaulim beach"
     ],
     "score": 3,
     "independent": 1,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Cabo de Rama kayaking",
-        "key": "cabo-de-rama-kayaking",
+        "candidate": "Benaulim beach",
+        "key": "benaulim-beach",
         "category": "adventure",
-        "area": "cabo de rama",
+        "area": "benaulim",
         "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1nts79n/best_kayaking_spot_cola_cabo_de_rama_or_something/",
-        "date": "2025-09-30",
+        "url": "https://www.reddit.com/r/Goa/comments/1ye0bkl/is_anyone_interested_in_open_water_swim_in_goa/",
+        "date": "2026-12-06",
         "sentiment": "pos",
-        "note": "Recommended over Cola as pretty, serene and far less crowded for kayaking."
+        "note": "Local says South Goa is best for sea swimming and that groups gather here at 7am by one of the shacks."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "butterfly-beach",
+    "category": "adventure",
+    "names": [
+      "Butterfly Beach trail"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Butterfly Beach trail",
+        "key": "butterfly-beach",
+        "category": "adventure",
+        "area": "palolem",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/IndiaTripPlanning/comments/1wjvoqs/south_goa_itinerary_help/",
+        "date": "2026-09-18",
+        "sentiment": "pos",
+        "note": "Recommended as a short, pleasant hike; wear proper shoes because the path turns muddy."
       }
     ],
     "tier": 3
@@ -1372,30 +2114,6 @@
         "date": "2019-03-14",
         "sentiment": "pos",
         "note": "Birder's review: crocodile-spotting trips with lunch or dedicated early-morning birding runs into the canal; crew know their birds. Three kingfisher species, osprey and crocodiles seen."
-      }
-    ],
-    "tier": 3
-  },
-  {
-    "key": "devas-kayak-palolem",
-    "category": "adventure",
-    "names": [
-      "Devas Kayak"
-    ],
-    "score": 3,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Devas Kayak",
-        "key": "devas-kayak-palolem",
-        "category": "adventure",
-        "area": "palolem",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1p5ontj/cola_kayaking_waste_of_money_palolem_kayaking/",
-        "date": "2025-11-26",
-        "sentiment": "pos",
-        "note": "Commenter names this Palolem kayak vendor, toward the chapel end of the beach, as one they have used and trust."
       }
     ],
     "tier": 3
@@ -1516,6 +2234,39 @@
     "tier": 3
   },
   {
+    "key": "goa-yacht-story",
+    "category": "adventure",
+    "names": [
+      "Goa Yacht Story"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Goa Yacht Story",
+        "key": "goa-yacht-story",
+        "category": "adventure",
+        "source": "instagram",
+        "url": "https://www.instagram.com/goa_story/reel/DgmdoAsxm2y/",
+        "date": "2026-12-06",
+        "sentiment": "pos",
+        "note": "ad: river dinner cruise with unlimited food and drinks, pitched at couples, families and groups; booking by phone. No price or jetty named in the part read."
+      },
+      {
+        "candidate": "Goa Yacht Story",
+        "key": "goa-yacht-story",
+        "category": "adventure",
+        "source": "instagram",
+        "url": "https://www.instagram.com/goa_story/reel/DgfNDQES8Y_/",
+        "date": "2026-12-03",
+        "sentiment": "pos",
+        "note": "ad: private yacht hire pitched for Christmas and New Year with music on board; says slots are limited and to book ahead by phone or WhatsApp."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "iisda-tarkarli",
     "category": "adventure",
     "names": [
@@ -1574,40 +2325,6 @@
     "tier": 3
   },
   {
-    "key": "konkan-explorers",
-    "category": "adventure",
-    "names": [
-      "Konkan Explorers"
-    ],
-    "score": 3,
-    "independent": 2,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Konkan Explorers",
-        "key": "konkan-explorers",
-        "category": "adventure",
-        "area": "morjim",
-        "source": "web",
-        "url": "https://lbb.in/goa/konkan-explorers-kayaking",
-        "sentiment": "pos",
-        "note": "LBB writer's morning cruise up the Chapora from the old Morjim jetty with kayaking in the mangroves: max about 15 aboard, life jackets, toilet, poi burgers pre-ordered. About Rs 3k for 3 hours, Rs 1k for 1 hour."
-      },
-      {
-        "candidate": "Konkan Explorers",
-        "key": "konkan-explorers",
-        "category": "adventure",
-        "area": "chopdem",
-        "source": "web",
-        "url": "https://wanderlog.com/place/details/614014/konkan-explorers",
-        "date": "2026-06-05",
-        "sentiment": "pos",
-        "note": "Old ferry ramp at Chopdem on the Chapora: 4.8 over ~715 Google reviews, newest mid-2026. Safety-minded crew, food and drink on the 3.5-hour cruise, sunset kayaking the highlight, fine for non-swimmers. Go at high tide."
-      }
-    ],
-    "tier": 3
-  },
-  {
     "key": "mainapi-waterfall-trek",
     "category": "adventure",
     "names": [
@@ -1632,6 +2349,30 @@
     "tier": 3
   },
   {
+    "key": "miramar-beach",
+    "category": "adventure",
+    "names": [
+      "Miramar beach"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Miramar beach",
+        "key": "miramar-beach",
+        "category": "adventure",
+        "area": "panaji",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/Goa/comments/1ye0bkl/is_anyone_interested_in_open_water_swim_in_goa/",
+        "date": "2026-12-06",
+        "sentiment": "pos",
+        "note": "An open-water swim club meets here three mornings a week, about Rs 4,000 a month, with occasional free sessions; asked about for Christmas week 2026."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "miramar-beach-watersports",
     "category": "adventure",
     "names": [
@@ -1651,6 +2392,30 @@
         "date": "2026-02-02",
         "sentiment": "mixed",
         "note": "Commenter liked Miramar because competing vendors keep prices down, but some add charges once you are in line; fix the final price first."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "mobor-yacht-fishing-trips",
+    "category": "adventure",
+    "names": [
+      "Yacht and fishing boats from Mobor"
+    ],
+    "score": 3,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Yacht and fishing boats from Mobor",
+        "key": "mobor-yacht-fishing-trips",
+        "category": "adventure",
+        "area": "mobor",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1y8jgoz/can_i_rent_a_yacht_in_goa_and_swim_in_the_open/",
+        "date": "2026-11-29",
+        "sentiment": "pos",
+        "note": "Two or three operators run 2-5 hour boat trips around Cabo de Rama, anchoring to swim or fish; early morning is calmest. Reported second-hand."
       }
     ],
     "tier": 3
@@ -1752,6 +2517,54 @@
     "tier": 3
   },
   {
+    "key": "sinquerim-coco-beach-dolphin-boats",
+    "category": "adventure",
+    "names": [
+      "Sinquerim and Coco beach dolphin boats",
+      "Dolphin tours, Candolim-Anjuna side",
+      "dolphin spotting near Fort Aguada"
+    ],
+    "score": 3,
+    "independent": 2,
+    "negatives": 1,
+    "mentions": [
+      {
+        "candidate": "Sinquerim and Coco beach dolphin boats",
+        "key": "sinquerim-coco-beach-dolphin-boats",
+        "category": "adventure",
+        "area": "sinquerim",
+        "source": "web",
+        "url": "https://thebetterindia.com/150908/eco-ethical-water-sports-goa-dolphin-boat",
+        "date": "2018-07-20",
+        "sentiment": "neg",
+        "note": "Better India: about 400 operators, mostly here, sell 45-60 minute dolphin rides for about Rs 300; conservationist says cheap trips mean overloaded boats, loud music, ignored safety rules and dolphins being chased."
+      },
+      {
+        "candidate": "Dolphin tours, Candolim-Anjuna side",
+        "key": "sinquerim-coco-beach-dolphin-boats",
+        "category": "adventure",
+        "area": "candolim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1x4yd65/",
+        "date": "2026-10-14",
+        "sentiment": "mixed",
+        "note": "Mid-October 2026: a visitor found many boat trips still shut and agencies short of numbers; a local replied that some dolphin tours had only just reopened. Season builds from late October."
+      },
+      {
+        "candidate": "dolphin spotting near Fort Aguada",
+        "key": "sinquerim-coco-beach-dolphin-boats",
+        "category": "adventure",
+        "area": "sinquerim",
+        "source": "reddit",
+        "url": "https://www.reddit.com/r/goatravel/comments/1yetq10/25f_reaching_north_goa_on_wednesday_anyone_who/",
+        "date": "2026-12-07",
+        "sentiment": "pos",
+        "note": "Commenter says December is the peak for dolphins off Fort Aguada: many, and close to the boat."
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "tiger-balloon-safaris",
     "category": "adventure",
     "names": [
@@ -1847,50 +2660,48 @@
     "tier": 3
   },
   {
-    "key": "arambol-sweet-water-lake-hike",
+    "key": "canopy-by-the-coast",
     "category": "adventure",
     "names": [
-      "Arambol Sweet Water Lake hike"
+      "Canopy by the Coast"
     ],
     "score": 2,
     "independent": 1,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Arambol Sweet Water Lake hike",
-        "key": "arambol-sweet-water-lake-hike",
+        "candidate": "Canopy by the Coast",
+        "key": "canopy-by-the-coast",
         "category": "adventure",
-        "area": "arambol",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1he01oe/things_to_do_in_around_arambol/",
-        "date": "2024-12-14",
-        "sentiment": "mixed",
-        "note": "Suggested as a short hike from Arambol beach, along with a 200 m climb to the cliff top for sunset; a 2026 reply says it is now very touristy and not worth recommending."
+        "source": "web",
+        "url": "https://www.gomantaktimes.com/my-goa/travel-adventure/get-local-real-and-personal-with-goas-canopy-by-the-coast",
+        "date": "2025-07-02",
+        "sentiment": "pos",
+        "note": "Nature-education outfit founded by a marine biologist (registered August 2024) running guided mangrove walks, forest trails and marine sessions with an ethics-first approach."
       }
     ],
     "tier": 3
   },
   {
-    "key": "baga-kayaks",
+    "key": "chapora-river-sunset-boat-ride",
     "category": "adventure",
     "names": [
-      "Baga Kayaks"
+      "Chapora river sunset boat ride"
     ],
     "score": 2,
     "independent": 1,
     "negatives": 0,
     "mentions": [
       {
-        "candidate": "Baga Kayaks",
-        "key": "baga-kayaks",
+        "candidate": "Chapora river sunset boat ride",
+        "key": "chapora-river-sunset-boat-ride",
         "category": "adventure",
-        "area": "baga",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1gjy1ms/grand_island_suggestions_how_to_avoid_scams_find/",
-        "date": "2024-11-05",
+        "area": "chapora",
+        "source": "web",
+        "url": "https://www.soultravelling.in/post/15-things-to-do-in-north-goa-a-local-s-bucket-list-that-s-not-just-beaches-booze",
+        "date": "2025-06-14",
         "sentiment": "pos",
-        "note": "Commenter calls them a trusted agent for booking Grande Island trips; otherwise book direct with boat owners at Nerul or the foot of Aguada hill.",
-        "handle": "bagakayaks"
+        "note": "Called underrated: hire a small boat or kayak for golden light on the mangroves with few people around."
       }
     ],
     "tier": 3
@@ -2025,6 +2836,54 @@
     "tier": 3
   },
   {
+    "key": "local-beat-nanoli-forest-stream",
+    "category": "adventure",
+    "names": [
+      "The Local Beat: Nanoli forest stream"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "The Local Beat: Nanoli forest stream",
+        "key": "local-beat-nanoli-forest-stream",
+        "category": "adventure",
+        "area": "valpoi",
+        "source": "web",
+        "url": "https://www.cntraveller.in/story/8-goa-insiders-tell-us-how-to-do-goa-right/",
+        "date": "2025-12-21",
+        "sentiment": "pos",
+        "note": "Guided outing to a private stream in a rubber plantation near Valpoi: natural pool, rope swing and a thatched farmer's hut; go only with a proper guide."
+      }
+    ],
+    "tier": 3
+  },
+  {
+    "key": "local-goa-kayaking",
+    "category": "adventure",
+    "names": [
+      "Local Goa Kayaking"
+    ],
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
+    "mentions": [
+      {
+        "candidate": "Local Goa Kayaking",
+        "key": "local-goa-kayaking",
+        "category": "adventure",
+        "source": "instagram",
+        "url": "https://www.instagram.com/goainsider_/reel/DgfludVKA1C/",
+        "date": "2026-12-03",
+        "sentiment": "pos",
+        "note": "North Goa guide page shows a sunset kayaking outing with this operator and tags it; no price, launch point or timing in the caption.",
+        "handle": "local_goa_kayaking"
+      }
+    ],
+    "tier": 3
+  },
+  {
     "key": "mhadei-sanctuary-trails",
     "category": "adventure",
     "names": [
@@ -2068,30 +2927,6 @@
         "date": "2025-07-11",
         "sentiment": "mixed",
         "note": "GTDC and Southern River Adventures run rafting on the Mhadei at Valpoi only in the monsoon, June to September, two sessions a day. Not on offer in December-January."
-      }
-    ],
-    "tier": 3
-  },
-  {
-    "key": "sahasea",
-    "category": "adventure",
-    "names": [
-      "Sahasea"
-    ],
-    "score": 2,
-    "independent": 1,
-    "negatives": 0,
-    "mentions": [
-      {
-        "candidate": "Sahasea",
-        "key": "sahasea",
-        "category": "adventure",
-        "area": "hollant",
-        "source": "web",
-        "url": "https://www.tripadvisor.in/Attraction_Review-g2531484-d12002856-Reviews-Sahasea-Mormugao_North_Goa_District_Goa.html",
-        "date": "2026-10-19",
-        "sentiment": "pos",
-        "note": "Tripadvisor 5.0 over ~120 reviews, newest Oct 2026: guided sunrise sea kayaking and SUP on calm Hollant beach, dolphins often seen, patient instructors, breakfast after. Arranged over WhatsApp."
       }
     ],
     "tier": 3
@@ -2145,87 +2980,28 @@
     "tier": 3
   },
   {
-    "key": "grande-island-scuba",
+    "key": "wild-otter-chorao",
     "category": "adventure",
     "names": [
-      "Grand Island diving",
-      "Scuba diving at Grande Island",
-      "Grande Island scuba",
-      "Scuba Diving in Grand Island",
-      "Scuba diving in Goa",
-      "Scuba diving / snorkelling"
+      "Wild Otter"
     ],
-    "score": 1.5,
-    "independent": 3,
-    "negatives": 3,
+    "score": 2,
+    "independent": 1,
+    "negatives": 0,
     "mentions": [
       {
-        "candidate": "Grand Island diving",
-        "key": "grande-island-scuba",
+        "candidate": "Wild Otter",
+        "key": "wild-otter-chorao",
         "category": "adventure",
-        "area": "grande island",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/scuba/comments/1nzl8c0/recommendations_for_diving_in_goa_kerala/",
-        "date": "2025-10-08",
-        "sentiment": "neg",
-        "note": "On r/scuba an experienced diver tells a 50-dive visitor that Goa is not worth diving (poor visibility and sea life) and to go to the Andamans instead."
-      },
-      {
-        "candidate": "Scuba diving at Grande Island",
-        "key": "grande-island-scuba",
-        "category": "adventure",
-        "area": "grande island",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1d5pzkq/do_not_book_for_scuba_diving/",
-        "date": "2025-06-30",
-        "sentiment": "mixed",
-        "note": "2025 reply: use one of the 3-4 PADI/SSI centres or expect to be scammed; real centres train you in a pool first, dive to ~40 ft on a wreck and coral garden; visibility 6-30 ft."
-      },
-      {
-        "candidate": "Grande Island scuba",
-        "key": "grande-island-scuba",
-        "category": "adventure",
-        "area": "grande island",
+        "area": "chorao",
         "source": "web",
-        "url": "https://www.holidify.com/pages/scuba-diving-in-goa-612.html",
+        "url": "https://www.cntraveller.in/story/places-to-visit-in-goa-that-are-not-tourist-traps/",
+        "date": "2025-04-10",
         "sentiment": "pos",
-        "note": "Holidify guide: main Goa dive area, about an hour by boat; sites 4-20 m incl. Suzy's Wreck; visibility 5-10 m; best Oct-Feb, no diving Jun-Sep. Prices Rs 2,500-16,000; check what the entry-level rate covers."
-      },
-      {
-        "candidate": "Scuba Diving in Grand Island",
-        "key": "grande-island-scuba",
-        "category": "adventure",
-        "area": "grande island",
-        "source": "youtube",
-        "url": "https://www.youtube.com/watch?v=YD7RleV0E0s",
-        "date": "2025-04-04",
-        "sentiment": "mixed",
-        "note": "Vlogger's description says he did the Grande Island scuba trip and uses the video to flag scams in how scuba is sold in Goa. Description only; the transcript could not be fetched."
-      },
-      {
-        "candidate": "Scuba diving in Goa",
-        "key": "grande-island-scuba",
-        "category": "adventure",
-        "area": "grande island",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1xp9spm/",
-        "date": "2026-11-06",
-        "sentiment": "neg",
-        "note": "Nov 2026 replies to a would-be first-time diver: not worth it, beginners mostly get a pool or shallow session, no natural reef close to shore. If you still go, do not pick the cheapest; accidents have been fatal."
-      },
-      {
-        "candidate": "Scuba diving / snorkelling",
-        "key": "grande-island-scuba",
-        "category": "adventure",
-        "area": "grande island",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1xaydca/",
-        "date": "2026-10-21",
-        "sentiment": "neg",
-        "note": "Asked about pre-booking scuba for early December, three replies say skip it: not worth it, the worst in Goa and more so in December, and most tours leave Goan waters anyway."
+        "note": "Runs walks explaining Chorao's mangroves and wetlands, quoted at about Rs600."
       }
     ],
-    "tier": null
+    "tier": 3
   },
   {
     "key": "agonda-royal-boating-kayaking",
@@ -2531,42 +3307,6 @@
         "date": "2024-02-23",
         "sentiment": "pos",
         "note": "Outlook Traveller: yacht charters with five set cruises; the Sea to Mountain route goes inland past mangroves to Karapur village with a short nature walk; strict no-litter rules."
-      }
-    ],
-    "tier": null
-  },
-  {
-    "key": "sinquerim-coco-beach-dolphin-boats",
-    "category": "adventure",
-    "names": [
-      "Sinquerim and Coco beach dolphin boats",
-      "Dolphin tours, Candolim-Anjuna side"
-    ],
-    "score": 1,
-    "independent": 1,
-    "negatives": 1,
-    "mentions": [
-      {
-        "candidate": "Sinquerim and Coco beach dolphin boats",
-        "key": "sinquerim-coco-beach-dolphin-boats",
-        "category": "adventure",
-        "area": "sinquerim",
-        "source": "web",
-        "url": "https://thebetterindia.com/150908/eco-ethical-water-sports-goa-dolphin-boat",
-        "date": "2018-07-20",
-        "sentiment": "neg",
-        "note": "Better India: about 400 operators, mostly here, sell 45-60 minute dolphin rides for about Rs 300; conservationist says cheap trips mean overloaded boats, loud music, ignored safety rules and dolphins being chased."
-      },
-      {
-        "candidate": "Dolphin tours, Candolim-Anjuna side",
-        "key": "sinquerim-coco-beach-dolphin-boats",
-        "category": "adventure",
-        "area": "candolim",
-        "source": "reddit",
-        "url": "https://www.reddit.com/r/goatravel/comments/1x4yd65/",
-        "date": "2026-10-14",
-        "sentiment": "mixed",
-        "note": "Mid-October 2026: a visitor found many boat trips still shut and agencies short of numbers; a local replied that some dolphin tours had only just reopened. Season builds from late October."
       }
     ],
     "tier": null
