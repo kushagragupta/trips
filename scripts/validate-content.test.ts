@@ -72,6 +72,48 @@ describe('schema', () => {
     expect(ok(VerifiedSchema, verified({ unconfirmed: ['Hours'] }))).toBe(false)
     expect(ok(VerifiedSchema, verified({ unconfirmed: 'hours' }))).toBe(false)
   })
+
+  // The optional fields the walkthrough asked for. Each is left out when it does not apply, never set to false or ''.
+  const event = () => sample().events[0]
+  it('takes timeTba on an event, as true only: the clock time in start is a placeholder', () => {
+    expect(ok(EventSchema, { ...event(), timeTba: true })).toBe(true)
+    expect(ok(EventSchema, { ...event(), timeTba: false })).toBe(false)
+    expect(ok(PlaceSchema, { ...place(), timeTba: true })).toBe(false) // a place has no start
+  })
+  it('takes approx on a place and on an event, as true only: the pin is a street or village centre', () => {
+    expect(ok(PlaceSchema, { ...place(), approx: true })).toBe(true)
+    expect(ok(PlaceSchema, { ...place(), approx: false })).toBe(false)
+    expect(ok(EventSchema, { ...event(), approx: true })).toBe(true)
+    expect(ok(EventSchema, { ...event(), approx: false })).toBe(false)
+  })
+  it('takes a locality and a meeting point on a place, never empty', () => {
+    expect(ok(PlaceSchema, { ...place(), locality: 'Dandeli, Karnataka' })).toBe(true)
+    expect(ok(PlaceSchema, { ...place(), locality: '' })).toBe(false)
+    expect(ok(PlaceSchema, { ...place(), meetAt: 'Collem jeep counter' })).toBe(true)
+    expect(ok(PlaceSchema, { ...place(), meetAt: '' })).toBe(false)
+  })
+  it('takes openDays on a place as whole numbers, at least one', () => {
+    expect(ok(PlaceSchema, { ...place(), openDays: [3] })).toBe(true)
+    expect(ok(PlaceSchema, { ...place(), openDays: [0, 6] })).toBe(true)
+    expect(ok(PlaceSchema, { ...place(), openDays: [] })).toBe(false) // open on no day is not a fact about a place
+    expect(ok(PlaceSchema, { ...place(), openDays: [1.5] })).toBe(false)
+    expect(ok(PlaceSchema, { ...place(), openDays: ['wed'] })).toBe(false)
+    expect(ok(PlaceSchema, { ...place(), openDays: 3 })).toBe(false)
+  })
+  it('takes ranks on a list as whole numbers from 1', () => {
+    const list = sample().lists[0]
+    expect(ok(ListSchema, { ...list, ranks: [28, 49] })).toBe(true)
+    expect(ok(ListSchema, { ...list, ranks: [0, 1] })).toBe(false)
+    expect(ok(ListSchema, { ...list, ranks: [1.5, 2] })).toBe(false)
+    expect(ok(ListSchema, { ...list, ranks: ['1', '2'] })).toBe(false)
+  })
+  it('takes related place ids and related days on a guide', () => {
+    const guide = sample().guides[0]
+    expect(ok(GuideSchema, { ...guide, related: ['a-place', 'another-place'], relatedDays: ['2026-12-24', '2026-12-25'] })).toBe(true)
+    expect(ok(GuideSchema, { ...guide, related: ['Not A Slug'] })).toBe(false)
+    expect(ok(GuideSchema, { ...guide, relatedDays: ['31 December'] })).toBe(false)
+    expect(ok(GuideSchema, { ...guide, relatedDays: ['2026-12-32'] })).toBe(false)
+  })
 })
 
 describe('validateContent', () => {

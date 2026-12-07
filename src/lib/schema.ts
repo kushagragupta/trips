@@ -71,15 +71,19 @@ export const PlaceSchema = z
     category: z.enum(CATEGORIES),
     tags: z.array(z.enum(TAGS)),
     area: Slug,
+    locality: z.string().min(1).optional(), // its own town, when the listed area misnames it: "Aldona", "Dandeli, Karnataka"
     lat: z.number(),
     lng: z.number(),
+    approx: z.literal(true).optional(), // the pin is a street, ward or village centre, not the door
     outsideGoa: z.literal(true).optional(),
+    meetAt: z.string().min(1).optional(), // a name a cab driver can find for where an activity starts
     tier: Tier,
     why: z.string().min(1).max(140),
     tips: z.array(z.string().min(1)).max(3),
     slots: z.array(z.enum(SLOTS)).min(1),
     durationMin: z.number().int().positive(),
     hours: HoursSchema.nullable(),
+    openDays: z.array(z.number().int()).min(1).optional(), // weekdays it operates, 0 is Sunday, when the days are confirmed but hours are not
     price: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]).nullable(),
     priceNote: z.string().optional(),
     bookAhead: z.boolean(),
@@ -109,7 +113,9 @@ export const EventSchema = z
     area: Slug,
     lat: z.number(),
     lng: z.number(),
+    approx: z.literal(true).optional(), // the pin is a street, ward or village centre, not the door
     start: GoaDateTime,
+    timeTba: z.literal(true).optional(), // the clock time in start is a placeholder: only the date is known
     end: GoaDateTime.optional(),
     lineup: z.array(z.string()),
     price: z.string().optional(),
@@ -129,6 +135,7 @@ export const ListSchema = z
     source: z.object({ name: z.string().min(1), url: Url, year: z.number().int().optional() }).strict(),
     note: z.string().optional(),
     items: z.array(Slug),
+    ranks: z.array(z.number().int().positive()).optional(), // the published rank of each item, same length and order as items
   })
   .strict()
 
@@ -140,6 +147,8 @@ export const GuideSchema = z
     steps: z.array(
       z.object({ text: z.string().min(1), link: z.object({ label: z.string().min(1), url: Url }).strict().optional() }).strict(),
     ),
+    related: z.array(Slug).optional(), // place ids this guide links to
+    relatedDays: z.array(IsoDate).optional(), // trip days this guide links to
     verified: VerifiedSchema,
   })
   .strict()
