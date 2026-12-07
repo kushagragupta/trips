@@ -19,7 +19,6 @@ const listed = files
   .filter(({ u }) => u !== '/sw.js' && u !== '/precache.json')
   .sort((a, b) => a.u.localeCompare(b.u))
 const urls = listed.map(({ u }) => base + (u.endsWith('/index.html') ? u.slice(0, -'index.html'.length) : u))
-fs.writeFileSync(path.join(out, 'precache.json'), JSON.stringify(urls))
 
 // The worker's cache is named for what was built, so a phone that has the app sees a new build as a new worker.
 const hash = crypto.createHash('sha256')
@@ -30,5 +29,12 @@ const worker = fs.readFileSync(sw, 'utf8')
 if (!/^const CACHE = '[^']*'$/m.test(worker)) throw new Error('precache: no CACHE line to stamp in out/sw.js')
 fs.writeFileSync(sw, worker.replace(/^const CACHE = '[^']*'$/m, stamp))
 
+// The offline copy comes in two stages. `core` is fetched whole before the worker takes over: the shell and every screen
+// but the place and event pages. Those are `rest`: most of the files, fetched afterwards in batches by the open app
+// (src/lib/offline.ts) into the cache named here.
+const later = new RegExp(`^${base}/goa/(place|event)/`)
+const list = { cache: stamp.slice(15, -1), core: urls.filter(u => !later.test(u)), rest: urls.filter(u => later.test(u)) }
+fs.writeFileSync(path.join(out, 'precache.json'), JSON.stringify(list))
+
 const mb = files.reduce((n, f) => n + fs.statSync(f).size, 0) / 1e6
-console.log(`precache: ${urls.length} files, ${mb.toFixed(1)} MB, ${stamp.slice(15, -1)}`)
+console.log(`precache: ${list.core.length} core files, ${list.rest.length} fetched later, ${mb.toFixed(1)} MB, ${list.cache}`)
