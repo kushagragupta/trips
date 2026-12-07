@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { META, PLACES } from './data'
 import { PANJIM } from './geo'
-import { dayCounts, dayPlan, eventDays, goodOn, plannedDay, slotOn } from './plan'
+import { dayCounts, dayPlan, eventDays, goodOn, planDays, plannedDay, slotOn } from './plan'
 import type { GoaEvent, Hours, Meta, Place } from './schema'
 import { goaInstant } from './time'
 import type { ItemState } from './store'
@@ -182,6 +182,28 @@ describe('dayCounts', () => {
   it('counts what is planned or booked for each day, done or not', () => {
     const items = { a: on(SAT), b: booked('2026-12-27T01:00'), c: { ...on(SUN), done: SUN }, d: { saved: true as const }, e: { done: SAT } }
     expect(dayCounts(items)).toEqual({ [SAT]: 2, [SUN]: 1 })
+  })
+})
+
+describe('planDays', () => {
+  const places = [place({ id: 'dinner', slots: ['dinner'] }), place({ id: 'lunch' }), place({ id: 'bar', slots: ['late'] })]
+  const events = [event({ id: 'gig' })]
+  const days = (items: Record<string, ItemState>) =>
+    planDays({ places, events, items, meta }).map(d => [d.day, d.rows.map(r => r.id)])
+
+  it('gives each day that has a plan, in date order, each in the order of its day', () => {
+    const items = { bar: on(MON), dinner: on(SAT), gig: on(SAT), lunch: booked('2026-12-26T13:00') }
+    expect(days(items)).toEqual([[SAT, ['lunch', 'gig', 'dinner']], [MON, ['bar']]])
+  })
+  it('puts a booking after midnight under the night before', () => {
+    expect(days({ bar: booked('2026-12-28T01:00'), dinner: on(SUN) })).toEqual([[SUN, ['dinner', 'bar']]])
+  })
+  it('keeps done items under their day, and leaves out what is only saved', () => {
+    expect(days({ dinner: { ...on(SUN), done: SUN }, lunch: { saved: true } })).toEqual([[SUN, ['dinner']]])
+  })
+  it('lists no day that holds only an id the content no longer has', () => {
+    expect(days({ gone: on(SAT), dinner: on(SUN) })).toEqual([[SUN, ['dinner']]])
+    expect(days({})).toEqual([])
   })
 })
 

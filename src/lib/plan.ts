@@ -82,5 +82,9 @@ export function dayCounts(items: Record<string, ItemState>): Record<string, numb
   return counts
 }
 
+/** Every day that has a plan, in date order, each as `dayPlan` orders it: Saved's By day view. */
+export const planDays = (input: Parameters<typeof dayPlan>[1]): { day: string; rows: Planned[] }[] =>
+  Object.keys(dayCounts(input.items)).sort().map(day => ({ day, rows: dayPlan(day, input) })).filter(d => d.rows.length)
+
 /** The days an event runs, as trip days inside the window. */
 export const eventDays = (e: GoaEvent, meta: Meta): string[] => tripDays(meta).filter(day => onDay(e, day, meta))
