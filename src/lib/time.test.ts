@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Hours, Meta } from './schema'
-import { dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
+import { dayMinute, dayRange, eventSpan, fmtDay, fmtDur, fmtMin, goaClock, goaInstant, isHoliday, openBetween, openOn, openState, openTonight, opensAt, phase, slotAt, sunFor, tripDay, tripDays, weekday } from './time'
 
 const meta: Meta = {
   destination: 'goa',
@@ -200,5 +200,22 @@ describe('time', () => {
   })
   it('counts the minutes of a trip day past midnight, to 03:00', () => {
     expect([dayMinute(at('17:00')), dayMinute(at('00:30', '2026-12-27')), dayMinute(at('02:59', '2026-12-27')), dayMinute(at('03:00', '2026-12-27'))]).toEqual([1020, 1470, 1619, 180])
+  })
+  it('knows the public holidays: 25 December and 1 January all day, 31 December from 18:00 (W24)', () => {
+    expect([isHoliday('2026-12-25', 180), isHoliday('2026-12-25', 600), isHoliday('2026-12-25', 1619)]).toEqual([true, true, true])
+    expect([isHoliday('2027-01-01', 180), isHoliday('2027-01-01', 1200)]).toEqual([true, true])
+    expect([isHoliday('2026-12-31', 600), isHoliday('2026-12-31', 1079), isHoliday('2026-12-31', 1080)]).toEqual([false, false, true])
+    expect(isHoliday('2026-12-31', 1500)).toBe(true) // 1:00 am on New Year's Day is still the night of the 31st
+    expect([isHoliday('2026-12-24', 1200), isHoliday('2026-12-26', 600), isHoliday('2027-01-02', 600)]).toEqual([false, false, false])
+  })
+  it('reads the holiday of an instant from its trip day', () => {
+    const holiday = (hhmm: string, date: string) => isHoliday(tripDay(at(hhmm, date)), dayMinute(at(hhmm, date)))
+    expect(holiday('10:00', '2026-12-25')).toBe(true)
+    expect(holiday('02:00', '2026-12-25')).toBe(false) // the small hours of Christmas morning are Christmas Eve's night
+    expect(holiday('02:00', '2026-12-26')).toBe(true)
+    expect(holiday('17:59', '2026-12-31')).toBe(false)
+    expect(holiday('18:00', '2026-12-31')).toBe(true)
+    expect(holiday('02:00', '2027-01-02')).toBe(true)
+    expect(holiday('03:00', '2027-01-02')).toBe(false)
   })
 })

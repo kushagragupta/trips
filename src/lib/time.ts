@@ -133,6 +133,16 @@ export function dayMinute(d: Date): number {
   return c.date === tripDay(d) ? c.minutes : c.minutes + 1440
 }
 
+/**
+ * Whether a moment falls on a public holiday, when the weekly hours on record may not hold: 25 December and 1 January
+ * all day, 31 December from 18:00. `day` is a trip day and `minutes` are counted from its midnight, as `dayMinute`
+ * gives them. For a caveat only: nothing is ranked by it.
+ */
+export function isHoliday(day: string, minutes: number): boolean {
+  const date = day.slice(5)
+  return date === '12-25' || date === '01-01' || (date === '12-31' && minutes >= 18 * 60)
+}
+
 export type SlotInfo = { current: Slot | null; next: Slot; nextInMin: number }
 
 export function slotAt(d: Date, meta: Meta): SlotInfo {
