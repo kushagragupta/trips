@@ -32,6 +32,22 @@ test.afterAll(() => {
   if (site) fs.rmSync(site, { recursive: true, force: true })
 })
 
+test('the first open reaches "Ready for offline use", and every page then opens with no signal (W26)', async ({ page, context }) => {
+  await page.goto(`${origin}/goa/trip/`)
+  // The count is shown while the pages come in, or the copy is already whole.
+  await expect(page.getByText(/Saving for offline use: \d+ of 10 pages\.|Ready for offline use\./)).toBeVisible()
+  await expect(page.getByText('Ready for offline use.')).toBeVisible()
+
+  await context.setOffline(true)
+  for (const [address, title] of [['/goa/', 'Next up'], ['/goa/place/sample-waterfall-day-trip/', 'Sample Waterfall Day Trip'], ['/goa/event/sample-nye-party-vagator/', "Sample New Year's Eve Party"], ['/goa/day/2027-01-03/', 'Sun 3 Jan']]) {
+    await page.goto(origin + address)
+    await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible()
+  }
+  // Reopened with no signal, Trip still says the copy is whole.
+  await page.goto(`${origin}/goa/trip/`)
+  await expect(page.getByText('Ready for offline use.')).toBeVisible()
+})
+
 test('pages are fetched after the core, a failed batch is retried on the next open, and offline the app answers for itself (W26)', async ({ page, context }) => {
   // One place page is missing from the server, as when the signal drops part way: its batch fails.
   const lost = path.join(out, 'goa/place/sample-night-market-anjuna')

@@ -18,7 +18,7 @@
   {
     "id": "sample-nye-party-vagator", "title": "Sample New Year's Eve Party", "type": "party",
     "venueName": "Sample Venue", "area": "vagator", "lat": 15.6021, "lng": 73.7338,
-    "start": "2026-12-31T21:00:00+05:30", "end": "2027-01-01T03:00:00+05:30",
+    "start": "2026-12-31T21:00:00+05:30",
     "lineup": ["Sample DJ One", "Sample DJ Two"], "price": "Sample price", "ticketUrl": "https://example.com/tickets-2", "sourceUrl": "https://example.com/post-3",
     "status": "confirmed", "tier": 1, "why": "Sample entry: a ticketed party, here to test the book-ahead list.",
     "verified": { "on": "2026-11-30", "sources": { "dates": "https://example.com/dates-proof-nye" }, "unconfirmed": [] }
