@@ -273,7 +273,7 @@ export function DayRows({ rows, day, from, now }: { rows: { id: string; kind: 'p
         return (
           <li key={row.id}>
             {event ? (
-              <EventRow brief event={event} now={noon} action={<EventPlan event={event} mine={items[event.id]} day={day} add={add} />} />
+              <EventRow brief ofDay event={event} now={noon} action={<EventPlan event={event} mine={items[event.id]} day={day} add={add} />} />
             ) : place ? (
               <GoodRow
                 brief
@@ -392,7 +392,7 @@ function Day({ day }: { day: string }) {
                 {on.map(event => (
                   <li key={event.id}>
                     {/* Read at noon of this day, so a row gives its date only when the event began on another day. */}
-                    <EventRow event={event} now={noon} action={<EventPlan event={event} mine={state.items[event.id]} day={day} add={add} />} />
+                    <EventRow ofDay event={event} now={noon} action={<EventPlan event={event} mine={state.items[event.id]} day={day} add={add} />} />
                   </li>
                 ))}
               </ul>

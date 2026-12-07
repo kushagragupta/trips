@@ -5,7 +5,7 @@ import { Suspense, useId, useRef, useState, type ReactNode, type Ref } from 'rea
 import { AREAS, EVENTS, META, PLACES, getEvent, getGuide, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
-import { bookAhead, flightRows, rankNow, slotTime, tripEndsToday, type Mode } from '@/lib/now'
+import { bookAhead, flightRows, rankNow, tripEndsToday, type Mode } from '@/lib/now'
 import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, isHoliday, phase, slotAt, sunFor, tripDay } from '@/lib/time'
 import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
@@ -210,12 +210,9 @@ function Now() {
   const leaving = flights.some(f => f.dir === 'out')
   const first = Math.max(1, 3 - flights.length)
   const rest = Math.min(3, ranked.length - first)
-  // Where rides are measured from is said once, under the date. The slot a place is listed for comes with the time it
-  // comes round, which pins it on the arc; its row names the slot and gives only the place's own hours.
-  const shown = ranked.slice(0, more ? first + 3 : first).map((r): Row => {
-    const place = mode !== 'tomorrow' && r.kind === 'place' && !r.pinned ? getPlace(r.id) : undefined
-    return { ...r, ...(place && slotTime(place, now, META)) }
-  })
+  // Where rides are measured from is said once, under the date. A place gets no time from the slot it is listed for,
+  // on its row or on the arc: a row gives the place's own hours, and the arc pins what has a time of its own.
+  const shown: Row[] = ranked.slice(0, more ? first + 3 : first)
   // From midnight to 03:00 the calendar has moved on and the night has not: the date is the calendar's, and the night's page is named under it.
   const late = clock.date !== day && day >= META.window.start
   const dayLink = (
@@ -241,7 +238,7 @@ function Now() {
   }
   for (const row of shown) {
     const label = getPlace(row.id)?.name ?? getEvent(row.id)?.title
-    if (label && !row.pinned && !state.items[row.id]?.booking) pin(row.at, label, 'next')
+    if (label && row.kind === 'event' && !row.pinned && !state.items[row.id]?.booking) pin(row.at, label, 'next')
   }
 
   return (

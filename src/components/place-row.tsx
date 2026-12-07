@@ -25,7 +25,7 @@ type LineProps = {
  * Browsing adds `why` with its sources and Save. Saved leaves those out and puts its own control in `aside`, at the right edge.
  * `action` stands in for Save: the pills of a row that is planned from, under its text and out to the right edge.
  * `as` is the heading its name is: `h4` under a list that has a heading of its own inside a section.
- * `brief` is a line on Now: why holds two lines and carries no sources, as Now's own rows do, so three fit the screen.
+ * `brief` is a line on Now: why holds one line and carries no sources, so three lines with their where and their action fit the screen.
  */
 export function Line({ id, href, title, left, where, why, mentions = [], aside, action, as: Name = 'h3', brief }: LineProps) {
   const mine = useStore().items[id]
@@ -47,7 +47,7 @@ export function Line({ id, href, title, left, where, why, mentions = [], aside, 
         <p className="mt-1 text-sm leading-[1.35] font-bold">{where}</p>
         {why ? (
           <>
-            <p className={`mt-1 text-sm leading-normal font-semibold ${brief ? 'line-clamp-2' : ''}`}>
+            <p className={`mt-1 text-sm leading-normal font-semibold ${brief ? 'line-clamp-1' : ''}`}>
               {why}
               {brief ? null : <SourceChips mentions={mentions} max={2} />}
             </p>
@@ -123,7 +123,8 @@ export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
 }
 
 /** One event on a browsing list. Its left column is when, as on the Now screen. `action` stands in for Save, as on a line. */
-export function EventRow({ event, now, action, brief }: { event: GoaEvent; now: Date | null; action?: ReactNode; brief?: boolean }) {
+/** `ofDay`: on a day's list, where `now` is that day's noon. */
+export function EventRow({ event, now, action, brief, ofDay }: { event: GoaEvent; now: Date | null; action?: ReactNode; brief?: boolean; ofDay?: true }) {
   const mine = useStore().items[event.id] ?? {}
   return (
     <Line
@@ -137,7 +138,7 @@ export function EventRow({ event, now, action, brief }: { event: GoaEvent; now: 
       brief={brief}
       left={
         now ? (
-          <WhenColumn row={{ id: event.id, kind: 'event' }} item={event} mine={mine} now={now} />
+          <WhenColumn row={{ id: event.id, kind: 'event', ofDay }} item={event} mine={mine} now={now} />
         ) : (
           <div aria-hidden className="h-9 w-16 rounded-full bg-ink/10" />
         )

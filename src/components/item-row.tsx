@@ -12,10 +12,11 @@ import { Flag, Mark, markOf } from './mark'
 /**
  * What a row needs to know. `Ranked` and `Ahead` from `now.ts` both fit, and a screen can build one from an id.
  * `from` names where the ride is measured from when the screen does not say so elsewhere.
- * `slot` with `at`: the slot a place is listed for and when it comes round, from `slotTime`. The time pins the arc; the row never shows it as the place's.
+ * `slot`: the slot a place is listed for, named when its hours are unknown. Its clock time (`at`) is never shown as the place's.
  * `planned`: on the plan for the day the list is about, from `rankNow`.
+ * `ofDay`: the list is about a day and reads the row at that day's noon, so an event running then is "On", not "On now".
  */
-export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: string; slot?: Slot; leaveBy?: string; travelMin?: number; from?: string; planned?: true }
+export type Row = { id: string; kind: 'place' | 'event'; pinned?: boolean; at?: string; slot?: Slot; leaveBy?: string; travelMin?: number; from?: string; planned?: true; ofDay?: true }
 
 export const MEDIUM = 'font-display text-[1.375rem] leading-none font-extrabold'
 export const EVENT_STATUS = { confirmed: undefined, rumoured: 'unconfirmed', 'sold-out': 'sold out', cancelled: 'cancelled' } as const
@@ -64,10 +65,12 @@ function timing(row: Row, item: Place | GoaEvent, mine: ItemState, now: Date): W
     }
     if (span.start <= t) {
       // An end nobody announced is a guess, so it is not given. The weekday and the date, without the month, fit the column.
-      const till = item.end ? [`till ${fmtTime(new Date(item.end))}`] : []
-      const began = goaClock(new Date(span.start)).date
-      const since = tripDay(new Date(span.start)) === today ? [] : [`since ${fmtDay(began).split(' ', 2).join(' ')}`]
-      return { big: 'On now', lines: [...till, ...since, ...tags, ...about] }
+      const short = (d: Date) => fmtDay(goaClock(d).date).split(' ', 2).join(' ')
+      // A clock time alone is read as the next one to come round: an end a day or more off gives its day instead.
+      const ends = item.end ? new Date(item.end) : null
+      const till = !ends ? [] : [`till ${ends.getTime() - t < 86_400_000 ? fmtTime(ends) : short(ends)}`]
+      const since = tripDay(new Date(span.start)) === today ? [] : [`since ${short(new Date(span.start))}`]
+      return { big: row.ofDay ? 'On' : 'On now', lines: [...till, ...since, ...tags, ...about] }
     }
     const c = clock(item.start, status)
     return { big: c.big, lines: [...c.lines, ...about] }

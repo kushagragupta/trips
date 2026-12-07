@@ -65,6 +65,15 @@ describe('an event in the when column', () => {
     expect(when({ id: gig.id, kind: 'event' }, rave, {}, at('2027-01-01', '02:00'))).toEqual({ big: 'On now', lines: ['till 9:00 am'] }) // still the night of the 31st
     expect(when({ id: gig.id, kind: 'event' }, rave, {}, at('2027-01-01', '08:00'))).toEqual({ big: 'On now', lines: ['till 9:00 am', 'since Thu 31'] })
   })
+  it('gives the day it ends, not a bare clock time, when that is not tonight', () => {
+    const festival = { ...gig, start: '2026-12-25T21:00:00+05:30', end: '2026-12-28T05:00:00+05:30' }
+    expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-26', '17:00')).lines).toEqual(['till Mon 28', 'since Fri 25'])
+    expect(when({ id: gig.id, kind: 'event' }, festival, {}, at('2026-12-28', '04:00')).lines).toEqual(['till 5:00 am', 'since Fri 25'])
+  })
+  it('says On, not On now, on a list that is about a day and read at its noon', () => {
+    const festival = { ...gig, start: '2026-12-25T21:00:00+05:30', end: '2026-12-28T05:00:00+05:30' }
+    expect(when({ id: gig.id, kind: 'event', ofDay: true }, festival, {}, at('2026-12-27', '12:00'))).toEqual({ big: 'On', lines: ['till 5:00 am', 'since Fri 25'] })
+  })
   it('gives no closing time nobody announced', () => {
     const open = { ...gig, end: undefined }
     expect(when({ id: gig.id, kind: 'event' }, open, {}, at('2026-12-26', '23:00'))).toEqual({ big: 'On now', lines: [] })
