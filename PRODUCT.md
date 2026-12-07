@@ -30,13 +30,14 @@ A guide bounded to one place and one date window. It is researched across award 
 
 - Opening screen is "Now": the next three things worth doing, re-rankable as For now, Near me, Tonight, Tomorrow.
 - Other areas: Explore (categories, curated lists, events by date), Map, Saved (shortlist, booked, done), Trip (flights, stays, guides).
+- Day pages: any trip day shows the owner's plan for it, its events, and places good that day. Any place or event can be assigned to a day; Now puts today's plan first.
 - Actions leave the app: phone call, WhatsApp with a prefilled message, booking page, ticket page, Google Maps directions, cab app.
 - Before 20 December the Now screen shows a "Book ahead" list of things that sell out.
 - Event data is refreshed on demand by re-running research. Nothing refreshes automatically.
 
 ## Capabilities and Constraints
 
-- Stored on the device only: shortlist, done checklist, booking status with a note, flights, stays, name and party size for prefilled messages.
+- Stored on the device only: shortlist, done checklist, the day each item is planned for, booking status with a note, flights, stays, name and party size for prefilled messages.
 - Content types: places, events, named lists, how-to guides.
 - Each fact carries a source link and a check date. Unconfirmed facts are marked, never guessed.
 - Content rights: facts, own-words summaries and source links only. No copied review text. No scraped photos; places link out to Maps and Instagram for photos.

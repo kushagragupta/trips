@@ -45,7 +45,7 @@ It is built for one person now. It is shaped so that opening it to other Goa vis
 
 - Accounts, sync, sharing with friends.
 - Payments or bookings completed inside the app.
-- AI chat and auto-built itineraries.
+- AI chat and auto-built itineraries. (Planning a day by hand is in: see section 13.)
 - Live weather and tide data.
 - Offline map tiles.
 - Photos inside the app. Each place links out to Google Maps and Instagram for photos. Scraped photos cannot be published later, so none are stored.
@@ -418,3 +418,26 @@ This becomes two implementation plans: one for the app (steps 1, 2 and 4) and on
 2. **Public or private repo.** Decides GitHub Pages or Cloudflare Pages (section 4.3).
 3. **Events not yet announced.** Many New Year's Eve lineups will only appear in a later refresh.
 4. **"CND 13".** Interpretation in section 6.5 to be confirmed by the owner or by research.
+
+## 13. Day planner (added 7 December 2026)
+
+The owner reviewed the app and found two gaps: nothing but events could be explored by date, and nothing could be assigned to a day. Approved the same day.
+
+### 13.1 What it is
+
+- **Day pages.** One page per trip day, with a strip of all 15 days. Each shows *Your plan* (what is assigned or booked that day, in time order), *Events* (what is on), and *Good that day* (places open that weekday, grouped by breakfast, day, sunset, dinner and late, with a category filter). Reachable in one tap from Now, Explore and Saved.
+- **Assign to a day.** "Plan for a day" on every place page, event page and saved row; the visitor taps a day. An event offers only the days it runs, in one tap when there is one. "Add to this day" on every row of a day page. A booking decides its own day: the trip day of its time, so a 1 am table belongs to the night before.
+- **Now uses the plan.** In each mode, an item planned for the day in view gains 50 points and is marked "On your plan". An item planned for another day is left out of the ranked list; a booking within 3 hours is still pinned as before.
+
+### 13.2 Rules
+
+- State: `ItemState.day?: string`, a trip day `YYYY-MM-DD`. Setting it also saves the item; clearing it leaves the item saved. The stored format stays version 1: the field is optional.
+- `plannedDay(mine)` is the trip day of `booking.at` when there is a booking, else `day`.
+- Order within a day: booking time; else the event's start; else the minute of the place's first slot on that day (sunset from the sun table); ties by name. Done items stay on their day, ticked.
+- *Good that day* leaves out a place whose confirmed hours show it closed in that slot on that weekday, keeps a place with unknown hours (marked as unconfirmed, as everywhere), and leaves out what is already planned for any day or done. Rank: tier, then saved, then research score, then distance from the stay in use that day (else Panjim).
+- Works before, during and after the trip; planning ahead is the main use.
+
+### 13.3 Not in this version
+
+Times within a day beyond a booking's own, dragging to reorder, a place on two days, auto-built itineraries, sharing a plan.
+
