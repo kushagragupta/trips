@@ -22,8 +22,10 @@ test('Now keeps its mode and Show more when the visitor comes Back', async ({ pa
   await expect(rows).toHaveCount(6)
 
   // Another mode starts again from three rows, and the Now tab starts from For now
+  // Tomorrow is drawn with the day page's rows, under tomorrow's date (W12)
   await page.getByRole('radio', { name: 'Tomorrow' }).check()
-  await expect(rows).toHaveCount(3)
+  await expect(page.getByRole('region', { name: 'Sun 27 Dec' }).getByRole('listitem')).toHaveCount(3)
+  await expect(rows).toHaveCount(0)
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Now' }).press('Enter')
   await expect(page.getByRole('radio', { name: 'For now' })).toBeChecked()
 })

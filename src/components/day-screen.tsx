@@ -2,13 +2,13 @@
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useId, useRef, useState, useSyncExternalStore, type ReactNode, type Ref } from 'react'
 import { EVENTS, META, PLACES, eventsOn, getArea, getEvent, getPlace, venueArea } from '@/lib/data'
-import { PANJIM, haversineKm, rideMinutes } from '@/lib/geo'
+import { PANJIM, haversineKm, rideMinutes, type LatLng } from '@/lib/geo'
 import { CATEGORY_LABEL, SLOT_LABEL, TIER_LABEL } from '@/lib/labels'
 import { setPending } from '@/lib/pending'
 import { dayCounts, dayPlan, goodOn, plannedDay, slotOn, slotState, type Good, type Planned } from '@/lib/plan'
 import type { GoaEvent, Meta, Place } from '@/lib/schema'
 import { currentStay, setDay, setDone, type ItemState } from '@/lib/store'
-import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, goaInstant, sunFor, tripDay, tripDays } from '@/lib/time'
+import { fmtDay, fmtDur, fmtMin, fmtTime, goaClock, goaInstant, isHoliday, sunFor, tripDay, tripDays } from '@/lib/time'
 import { useClock } from '@/lib/use-now'
 import { update, useStore } from '@/lib/use-store'
 import { CATEGORIES, SLOTS } from '@/lib/vocab'
@@ -197,10 +197,12 @@ function DayLoading({ day, query }: { day: string; query?: string }) {
 }
 
 /** One place that is good that day: how much it matters and the ride to it on the left, then why, and the one tap that plans it. */
-function GoodRow({ good: { place, open }, km, onAdd }: { good: Good; km: number; onAdd(button: HTMLButtonElement): void }) {
+function GoodRow({ good: { place, open }, km, onAdd, brief }: { good: Good; km: number; onAdd(button: HTMLButtonElement): void; brief?: boolean }) {
   return (
     <Line
-      as="h4"
+      // On the day's page it sits under its slot's heading; on Now the list has only the day's.
+      as={brief ? 'h3' : 'h4'}
+      brief={brief}
       id={place.id}
       href={`/goa/place/${place.id}/`}
       title={place.name}
@@ -220,6 +222,74 @@ function GoodRow({ good: { place, open }, km, onAdd }: { good: Good; km: number;
         </button>
       }
     />
+  )
+}
+
+/** What an event's row offers on a day's list: the tap that plans it for that day, or where it already stands. A cancelled event is not planned. */
+function EventPlan({ event, mine = {}, day, add }: { event: GoaEvent; mine?: ItemState; day: string; add(id: string): void }) {
+  const on = plannedDay(mine)
+  const says = on === day ? 'On your plan' : planLine(mine)
+  const offer = on !== day && !mine.booking && event.status !== 'cancelled'
+  return (
+    <>
+      {offer ? (
+        <button
+          type="button"
+          className={`${PILL.sm} ${PILL.line}`}
+          onClick={e => {
+            // The button gives way to "On your plan": focus stays on the row, at its name.
+            const name = e.currentTarget.closest('article')?.querySelector('a')
+            add(event.id)
+            refocus(() => name)
+          }}
+        >
+          Add to this day
+        </button>
+      ) : null}
+      {says ? <p className={NOTE}>{says}</p> : null}
+    </>
+  )
+}
+
+/**
+ * Rows of one day in an order given from outside, as Now's Tomorrow gives them, each drawn as the day's own page draws
+ * it: a planned thing as a plan row, an event with the tap that plans it, a place as one that is good that day.
+ * `from` is where rides are measured from.
+ */
+export function DayRows({ rows, day, from, now }: { rows: { id: string; kind: 'place' | 'event' }[]; day: string; from: LatLng; now: Date }) {
+  const { items } = useStore()
+  const list = useRef<HTMLUListElement>(null)
+  const plan = dayPlan(day, { places: PLACES, events: EVENTS, items, meta: META })
+  const lead = nextUp(plan, day, now)
+  const noon = goaInstant(day, '12:00')
+  const add = (id: string) => update(s => setDay(s, id, day))
+  return (
+    <ul ref={list} role="list" className={ROWS}>
+      {rows.map(row => {
+        const planned = plan.find(p => p.id === row.id)
+        if (planned) return <PlanRow key={row.id} row={planned} day={day} lead={row.id === lead} />
+        const event = row.kind === 'event' ? getEvent(row.id) : undefined
+        const place = row.kind === 'place' ? getPlace(row.id) : undefined
+        return (
+          <li key={row.id}>
+            {event ? (
+              <EventRow brief event={event} now={noon} action={<EventPlan event={event} mine={items[event.id]} day={day} add={add} />} />
+            ) : place ? (
+              <GoodRow
+                brief
+                good={{ place, open: place.hours ? 'open' : 'unknown' }}
+                km={haversineKm(from, place)}
+                onAdd={() => {
+                  // The row is drawn again as a plan row, perhaps higher up: focus follows its name.
+                  add(place.id)
+                  refocus(() => list.current?.querySelector(`a[href$="/place/${place.id}/"]`))
+                }}
+              />
+            ) : null}
+          </li>
+        )
+      })}
+    </ul>
   )
 }
 
@@ -297,34 +367,6 @@ function Day({ day }: { day: string }) {
     if (el && unseen) requestAnimationFrame(() => window.scrollBy(0, el.getBoundingClientRect().bottom - before))
   }
 
-  /** What an event's row offers: the tap that plans it, or where it already stands. A cancelled event is not planned. */
-  const eventAction = (event: GoaEvent) => {
-    const mine = state.items[event.id] ?? {}
-    const on = plannedDay(mine)
-    const says = on === day ? 'On your plan' : planLine(mine)
-    const offer = on !== day && !mine.booking && event.status !== 'cancelled'
-    if (!offer && !says) return undefined
-    return (
-      <>
-        {offer ? (
-          <button
-            type="button"
-            className={`${PILL.sm} ${PILL.line}`}
-            onClick={e => {
-              // The button gives way to "On your plan": focus stays on the row, at its name.
-              const name = e.currentTarget.closest('article')?.querySelector('a')
-              add(event.id)
-              refocus(() => name)
-            }}
-          >
-            Add to this day
-          </button>
-        ) : null}
-        {says ? <p className={NOTE}>{says}</p> : null}
-      </>
-    )
-  }
-
   return (
     <Frame day={day} counts={dayCounts(state.items)} today={now ? tripDay(now) : undefined} query={query} bar={bar}>
       {/* The page is moved by `add` when the plan grows, so the browser is not to move it as well. */}
@@ -350,7 +392,7 @@ function Day({ day }: { day: string }) {
                 {on.map(event => (
                   <li key={event.id}>
                     {/* Read at noon of this day, so a row gives its date only when the event began on another day. */}
-                    <EventRow event={event} now={noon} action={eventAction(event)} />
+                    <EventRow event={event} now={noon} action={<EventPlan event={event} mine={state.items[event.id]} day={day} add={add} />} />
                   </li>
                 ))}
               </ul>
@@ -373,6 +415,8 @@ function Day({ day }: { day: string }) {
             </Select>
             {/* Said once, for every ride below. */}
             <p className="mt-2 text-sm leading-[1.3] font-semibold">Distances from {from === PANJIM ? 'Panjim' : stay?.name || 'your stay'}</p>
+            {/* Said once for the day: the weekly hours the lists below are read from are not a holiday's. */}
+            {isHoliday(day, 20 * 60) ? <p className="mt-1 text-sm leading-[1.3] font-bold">Holiday: hours may differ</p> : null}
           </div>
           {SLOTS.map(slot => {
             const all = good[slot]

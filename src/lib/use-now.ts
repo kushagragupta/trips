@@ -1,8 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { PANJIM, inGoa, type LatLng } from './geo'
-import { currentStay, type UserState } from './store'
-import { tripDay } from './time'
+import { stayAt, type UserState } from './store'
 
 /**
  * `away`: the phone has a fix, but outside Goa, so the stay or Panjim stands in for it. `refused`: the browser answered
@@ -93,7 +92,7 @@ export function useWhere(state: UserState, now: Date | null, ask: number): Where
   if (gps && inGoa(gps)) return { pos: gps, source: 'gps' }
   const away = !!gps
   const refused = ask > 0 && failed === ask
-  const stay = now ? currentStay(state, tripDay(now)) : undefined
+  const stay = now ? stayAt(state, now) : undefined // on a changeover day the stay being left is in use until noon
   if (stay?.lat !== undefined && stay.lng !== undefined) return { pos: { lat: stay.lat, lng: stay.lng }, source: 'stay', away, refused }
   return { pos: PANJIM, source: 'panjim', away, refused }
 }

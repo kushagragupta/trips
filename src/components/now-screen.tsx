@@ -1,16 +1,18 @@
 'use client'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { Suspense, useRef, useState, type ReactNode, type Ref } from 'react'
-import { AREAS, EVENTS, META, PLACES, getEvent, getPlace } from '@/lib/data'
+import { Suspense, useId, useRef, useState, type ReactNode, type Ref } from 'react'
+import { AREAS, EVENTS, META, PLACES, getEvent, getGuide, getPlace } from '@/lib/data'
 import { haversineKm } from '@/lib/geo'
 import { SLOT_LABEL, WHERE_LABEL } from '@/lib/labels'
-import { bookAhead, rankNow, slotTime, type Mode } from '@/lib/now'
-import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, phase, slotAt, sunFor, tripDay } from '@/lib/time'
+import { bookAhead, flightRows, rankNow, slotTime, tripEndsToday, type Mode } from '@/lib/now'
+import { addDays, dayRange, fmtDay, fmtDur, fmtTime, goaClock, goaInstant, isHoliday, phase, slotAt, sunFor, tripDay } from '@/lib/time'
 import { useClock, useLocationBlocked, useWhere } from '@/lib/use-now'
 import { useStore } from '@/lib/use-store'
 import { PILL } from './action-bar'
 import { Empty, setQuery } from './browse-parts'
+import { DayRows } from './day-screen'
+import { FlightRow } from './flight-row'
 import { ItemRow, type Row } from './item-row'
 import { ModeSwitch } from './mode-switch'
 import { Notices } from './notices'
@@ -35,11 +37,11 @@ function Header({ line, children }: { line?: ReactNode; children?: ReactNode }) 
   )
 }
 
-function Rows({ rows, now, lead, label, ref }: { rows: Row[]; now: Date; lead?: boolean; label?: string; ref?: Ref<HTMLElement> }) {
+function Rows({ rows, now, lead, ahead, label, ref }: { rows: Row[]; now: Date; lead?: boolean; ahead?: boolean; label?: string; ref?: Ref<HTMLElement> }) {
   return (
     <section ref={ref} aria-label={label} className="mx-5 divide-y-[1.5px] divide-line">
       {rows.map((row, i) => (
-        <ItemRow key={row.id} row={row} now={now} lead={lead && i === 0} />
+        <ItemRow key={row.id} row={row} now={now} lead={lead && i === 0} ahead={ahead} />
       ))}
     </section>
   )
@@ -133,6 +135,7 @@ function Now() {
   const asking = asks > 0 && !where.refused
   const ask = () => setAsks(n => n + 1)
   const blocked = useLocationBlocked(asks > 0)
+  const tomorrowId = useId()
 
   const notices = <Notices />
 
@@ -143,7 +146,8 @@ function Now() {
 
   if (stage === 'before') {
     const days = Math.round((Date.parse(META.window.start) - Date.parse(clock.date)) / 86_400_000)
-    const ahead = bookAhead(PLACES, EVENTS, state)
+    const ahead = bookAhead(PLACES, EVENTS, state, { now, meta: META })
+    const guide = getGuide('book-ahead')
     // Most important first, so the top of the list is what to book; the rest waits for a tap, as on the trip's own Now.
     const hidden = more ? 0 : Math.max(0, ahead.length - AHEAD)
     return (
@@ -164,7 +168,16 @@ function Now() {
           Trip starts in <span className="text-go">{days === 1 ? '1 day' : `${days} days`}</span>
         </p>
         <ListLabel>Book ahead</ListLabel>
-        {ahead.length ? <Rows ref={list} rows={hidden ? ahead.slice(0, AHEAD) : ahead} now={now} lead label="Book ahead" /> : <Empty>Nothing left to book ahead.</Empty>}
+        {guide ? (
+          // The list below is places and tickets. Trains, rooms and scooters are booked ahead too, and the guide says which.
+          <p className="mx-5 border-b-[1.5px] border-line py-3 text-sm leading-normal font-semibold">
+            Guide:{' '}
+            <Link href={`/goa/guides/${guide.id}/`} className="relative font-bold underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-3">
+              {guide.title}
+            </Link>
+          </p>
+        ) : null}
+        {ahead.length ? <Rows ref={list} rows={hidden ? ahead.slice(0, AHEAD) : ahead} now={now} lead ahead label="Book ahead" /> : <Empty>Nothing left to book ahead.</Empty>}
         {hidden ? <ShowMore n={hidden} onClick={() => setView({ mode, more: true })} reveal={() => list.current?.querySelectorAll('h2 a')[AHEAD]} /> : null}
       </>
     )
@@ -191,14 +204,25 @@ function Now() {
   const slot = slotAt(now, META)
   const area = [...AREAS].sort((a, b) => haversineKm(where.pos, a) - haversineKm(where.pos, b))[0]
   const ranked = rankNow({ now, pos: where.pos, mode, places: PLACES, events: EVENTS, state, meta: META })
-  const rest = Math.min(3, ranked.length - 3)
-  // A row describes the moment its mode is about: tomorrow's rows are read at the start of tomorrow, so "opens" and "Closed" are tomorrow's.
-  const rowNow = mode === 'tomorrow' ? new Date(dayRange(addDays(day, 1), META).from) : now
-  // Where rides are measured from is said once, under the date. A place whose slot is coming round leads with its time.
-  const shown = ranked.slice(0, more ? 6 : 3).map((r): Row => {
-    const place = r.kind === 'place' && !r.pinned ? getPlace(r.id) : undefined
-    return { ...r, ...(place && slotTime(place, rowNow, META)) }
+  const tomorrow = addDays(day, 1)
+  // Today's flights are rows of today's lists and count toward the three, so the first screen still ends at the tab bar.
+  const flights = mode === 'tomorrow' ? [] : flightRows(state.flights, now, where.pos)
+  const leaving = flights.some(f => f.dir === 'out')
+  const first = Math.max(1, 3 - flights.length)
+  const rest = Math.min(3, ranked.length - first)
+  // Where rides are measured from is said once, under the date. The slot a place is listed for comes with the time it
+  // comes round, which pins it on the arc; its row names the slot and gives only the place's own hours.
+  const shown = ranked.slice(0, more ? first + 3 : first).map((r): Row => {
+    const place = mode !== 'tomorrow' && r.kind === 'place' && !r.pinned ? getPlace(r.id) : undefined
+    return { ...r, ...(place && slotTime(place, now, META)) }
   })
+  // From midnight to 03:00 the calendar has moved on and the night has not: the date is the calendar's, and the night's page is named under it.
+  const late = clock.date !== day && day >= META.window.start
+  const dayLink = (
+    <Link href={`/goa/day/${day < META.window.start ? META.window.start : day}/`} className={HEAD_LINK}>
+      {fmtDay(late ? day : clock.date)}
+    </Link>
+  )
 
   // Today's plans on the arc: what is booked, what was done at a known time, and the timed rows below.
   const { from, to } = dayRange(day, META)
@@ -227,10 +251,9 @@ function Now() {
         line={
           <>
             {/* Today's date leads to today's page: its plan, its events and what is good. */}
-            <Link href={`/goa/day/${day}/`} className={HEAD_LINK}>
-              {fmtDay(day)}
-            </Link>
+            {late ? fmtDay(clock.date) : dayLink}
             {area ? `, ${area.name}` : null}
+            {late ? <span className="block">Night of {dayLink}</span> : null}
             {/* One line for every ride and time to leave below, booked rows included (spec 9). */}
             <span ref={distances} tabIndex={-1} className="block">
               Distances from {WHERE_LABEL[where.source]}
@@ -274,12 +297,37 @@ function Now() {
           }}
         />
       </div>
-      {shown.length ? (
-        <Rows ref={list} rows={shown} now={rowNow} lead />
+      {flights.length ? (
+        <section aria-label="Flights today" className="mx-5 divide-y-[1.5px] divide-line border-b-[1.5px] border-line">
+          {flights.map(f => (
+            <FlightRow key={f.id} row={f} now={now} />
+          ))}
+        </section>
+      ) : null}
+      {mode === 'tomorrow' ? (
+        tripEndsToday(now, META) ? (
+          <Empty>The trip ends today.</Empty>
+        ) : (
+          // Tomorrow is tomorrow's page in short: its plan, its events and what is good that day, drawn as that page draws them.
+          <section ref={list} aria-labelledby={tomorrowId} className="mx-5 mt-4">
+            <h2 id={tomorrowId} className="border-b-[1.5px] border-ink pb-2 text-sm font-bold">
+              <Link href={`/goa/day/${tomorrow}/`} className="relative inline-block underline underline-offset-4 after:absolute after:-inset-x-2 after:-inset-y-3">
+                {fmtDay(tomorrow)}
+              </Link>
+              {isHoliday(tomorrow, 20 * 60) ? <span className="ml-2">Holiday: hours may differ</span> : null}
+            </h2>
+            {shown.length ? <DayRows rows={shown} day={tomorrow} from={where.pos} now={now} /> : <p className="py-3.5 text-base font-semibold">Nothing is listed for tomorrow yet.</p>}
+          </section>
+        )
+      ) : shown.length ? (
+        // A departure is the day's next step and carries the red, so no row under it does.
+        <Rows ref={list} rows={shown} now={now} lead={!leaving} />
       ) : (
         <Empty>Nothing fits right now.</Empty>
       )}
-      {!more && rest > 0 ? <ShowMore n={rest} onClick={() => setView({ mode, more: true })} reveal={() => list.current?.querySelectorAll('h2 a')[3]} /> : null}
+      {!more && rest > 0 ? (
+        <ShowMore n={rest} onClick={() => setView({ mode, more: true })} reveal={() => list.current?.querySelectorAll(mode === 'tomorrow' ? 'h3 a' : 'h2 a')[first]} />
+      ) : null}
     </>
   )
 }

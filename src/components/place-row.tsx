@@ -17,7 +17,7 @@ const SMALL = 'text-[0.78125rem] leading-[1.3] font-bold'
 
 type LineProps = {
   id: string; href: string; title: string; left: ReactNode; where: string; why?: string; mentions?: Mention[]
-  aside?: ReactNode; action?: ReactNode; as?: 'h3' | 'h4'
+  aside?: ReactNode; action?: ReactNode; as?: 'h3' | 'h4'; brief?: boolean
 }
 
 /**
@@ -25,8 +25,9 @@ type LineProps = {
  * Browsing adds `why` with its sources and Save. Saved leaves those out and puts its own control in `aside`, at the right edge.
  * `action` stands in for Save: the pills of a row that is planned from, under its text and out to the right edge.
  * `as` is the heading its name is: `h4` under a list that has a heading of its own inside a section.
+ * `brief` is a line on Now: why holds two lines and carries no sources, as Now's own rows do, so three fit the screen.
  */
-export function Line({ id, href, title, left, where, why, mentions = [], aside, action, as: Name = 'h3' }: LineProps) {
+export function Line({ id, href, title, left, where, why, mentions = [], aside, action, as: Name = 'h3', brief }: LineProps) {
   const mine = useStore().items[id]
   return (
     <article className={`grid gap-x-2.5 py-3.5 ${aside ? 'grid-cols-[5.75rem_minmax(0,1fr)_auto]' : 'grid-cols-[5.75rem_minmax(0,1fr)]'}`}>
@@ -46,9 +47,9 @@ export function Line({ id, href, title, left, where, why, mentions = [], aside, 
         <p className="mt-1 text-sm leading-[1.35] font-bold">{where}</p>
         {why ? (
           <>
-            <p className="mt-1 text-sm leading-normal font-semibold">
+            <p className={`mt-1 text-sm leading-normal font-semibold ${brief ? 'line-clamp-2' : ''}`}>
               {why}
-              <SourceChips mentions={mentions} max={2} />
+              {brief ? null : <SourceChips mentions={mentions} max={2} />}
             </p>
             {action ? null : (
               <button type="button" className={`${PILL.sm} ${mine?.saved ? PILL.on : PILL.line} mt-3`} onClick={() => update(s => toggleSaved(s, id))}>
@@ -122,7 +123,7 @@ export function PlaceRow({ place, now }: { place: Place; now: Date | null }) {
 }
 
 /** One event on a browsing list. Its left column is when, as on the Now screen. `action` stands in for Save, as on a line. */
-export function EventRow({ event, now, action }: { event: GoaEvent; now: Date | null; action?: ReactNode }) {
+export function EventRow({ event, now, action, brief }: { event: GoaEvent; now: Date | null; action?: ReactNode; brief?: boolean }) {
   const mine = useStore().items[event.id] ?? {}
   return (
     <Line
@@ -133,6 +134,7 @@ export function EventRow({ event, now, action }: { event: GoaEvent; now: Date | 
       why={event.why}
       mentions={announced(event)}
       action={action}
+      brief={brief}
       left={
         now ? (
           <WhenColumn row={{ id: event.id, kind: 'event' }} item={event} mine={mine} now={now} />
