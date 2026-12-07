@@ -24,6 +24,8 @@ const area = (id: string) => getArea(id)?.name
  * price note; a place named for the search comes before one that only mentions it, then the most worth doing first.
  * Events: title, venue, area, type and line-up, soonest first. Lists: title and source. Guides: title, summary and steps.
  * An empty query finds nothing: the screen shows browsing then.
+ * ponytail: every field is folded again on each keystroke (about 0.3 MB of text at 550 items). Keep a folded copy per
+ * item if typing ever lags.
  */
 export function search(query: string, pool: SearchPool = EVERYTHING): SearchResults {
   if (!query.trim()) return { places: [], events: [], lists: [], guides: [] }

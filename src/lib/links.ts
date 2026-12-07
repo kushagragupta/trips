@@ -14,9 +14,10 @@ export function cabText(item: Place | GoaEvent): string {
   if ('name' in item && item.meetAt) return item.meetAt
   const name = 'name' in item ? item.name : item.venueName
   const town = 'name' in item ? item.locality : item.placeId && getPlace(item.placeId)?.locality
-  const said = fold(name)
+  // Whole words, so Arambol is still added to a venue called "Arambolians".
+  const words = (s: string) => ` ${fold(s).replace(/[^a-z0-9]+/g, ' ').trim()} `
   const rest = (town || getArea(item.area)?.name || '').split(',').map(part => part.trim())
-  return [name, ...rest.filter(part => part && !said.includes(fold(part)))].join(', ')
+  return [name, ...rest.filter(part => part && !words(name).includes(words(part)))].join(', ')
 }
 
 type Destination = LatLng | Place | GoaEvent | Pick<Stay, 'name' | 'address' | 'lat' | 'lng'>

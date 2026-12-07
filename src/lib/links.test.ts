@@ -73,6 +73,9 @@ describe('the text Copy gives for a cab (W17)', () => {
     expect(cabText({ ...sunset, name: 'Sampletown', locality: 'Sampletown, Karnataka' })).toBe('Sampletown, Karnataka')
     expect(cabText({ ...sunset, name: 'Sample Palacio', locality: 'Palácio' })).toBe('Sample Palacio')
   })
+  it('still says the area when the name only holds it inside a longer word', () => {
+    expect(cabText({ ...sunset, name: 'Sample Vagatorians' })).toBe('Sample Vagatorians, Vagator')
+  })
   it("gives an event's venue, with the venue's own town when it has one", () => {
     expect(cabText(gig)).toBe('Sample Cocktail Bar, Anjuna')
     expect(cabText({ ...gig, venueName: 'Sample Jetty, Anjuna' })).toBe('Sample Jetty, Anjuna')
