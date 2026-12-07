@@ -521,6 +521,13 @@ describe('rankNow near sunset (W13)', () => {
     const places = [spot({ id: 'far-view', tags: ['sunset-view'], lat: km(11) }), spot({ id: 'near-view', tags: ['sunset-view'], lat: km(2) })]
     expect(order('17:00', places).slice(0, 3)).toEqual(['drink', 'eat', 'near-view'])
   })
+  it('weighs the ride as Near me does: a Great view two minutes away is offered before a Must-do one 10 km off', () => {
+    const places = [spot({ id: 'must-far', tier: 1, tags: ['sunset-view'] }), spot({ id: 'great-near', tier: 2, tags: ['sunset-view'], lat: km(0.4) })]
+    const far = rank({ now: at('17:30'), places }).find(r => r.id === 'must-far')!
+    const near = rank({ now: at('17:30'), places }).find(r => r.id === 'great-near')!
+    expect(far.score).toBeGreaterThan(near.score) // by For now's own score the far one is ahead: it was the lead from Anjuna
+    for (const mode of ['now', 'near'] as const) expect(order('17:30', places, { mode })[0], mode).toBe('great-near')
+  })
   it('looks no farther than 12 km', () => {
     expect(order('17:30', [spot({ lat: km(13) })])).toEqual(['drink', 'eat', 'shop', 'spot'])
     expect(order('17:30', [spot({ lat: km(11.9) })])).toEqual(['spot', 'drink', 'eat', 'shop'])

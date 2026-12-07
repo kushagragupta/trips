@@ -150,9 +150,12 @@ export function rankNow(input: {
 
   pinned.sort((a, b) => a.at!.localeCompare(b.at!))
   scored.sort((a, b) => b.score - a.score || b.signal - a.signal || a.id.localeCompare(b.id))
-  // From 90 minutes before sunset until it, the live lists offer somewhere to watch it from, and inside 45 minutes it leads.
+  // From 90 minutes before sunset until it, the live lists offer somewhere to watch it from, and inside 45 minutes it
+  // leads. The sun will not wait for a ride, so the best one is found with Near me's weight on distance in For now too.
   const toSunset = live ? sunFor(day, meta).sunset - dayMinute(now) : 0
-  const sun = toSunset > 0 && toSunset <= 90 ? (scored.find(r => r.sun === 2) ?? scored.find(r => r.sun)) : undefined
+  const pull = (r: Scored) => r.score - (WEIGHT.near.km - weight.km) * r.km
+  const best = (view: number) => scored.filter(r => r.sun === view).sort((a, b) => pull(b) - pull(a))[0]
+  const sun = toSunset > 0 && toSunset <= 90 ? (best(2) ?? best(1)) : undefined
   return [...pinned, ...mixed(pinned, scored, sun, toSunset <= 45)].map(({ signal: _signal, cat: _cat, draw: _draw, sun: _sun, ...r }) => r)
 }
 
