@@ -1,0 +1,597 @@
+[
+  {
+    "id": "malaga-satellite-sunrise-0102",
+    "title": "Satellite Beachside 10th edition - sunrise session (day 1)",
+    "type": "party",
+    "venueName": "Malaga Beach Paradise",
+    "area": "vagator",
+    "lat": 15.59585,
+    "lng": 73.7347,
+    "start": "2027-01-02T03:00:00+05:30",
+    "lineup": [
+      "Nikhil Chinapa (host)"
+    ],
+    "price": "Rs 2,950 to 8,850",
+    "ticketUrl": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq",
+    "sourceUrl": "https://www.instagram.com/satellitebeachside/p/DgFhL83EX0_/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Beach session at Malaga from 3am into sunrise; tickets admit on 2 and 3 January. Passes are for women or couples, not single men.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/malaga-beach-paradise",
+        "dates": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq",
+        "price": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "malaga-satellite-sunrise-0103",
+    "title": "Satellite Beachside 10th edition - sunrise session (day 2)",
+    "type": "party",
+    "venueName": "Malaga Beach Paradise",
+    "area": "vagator",
+    "lat": 15.59585,
+    "lng": 73.7347,
+    "start": "2027-01-03T03:00:00+05:30",
+    "lineup": [
+      "Nikhil Chinapa (host)"
+    ],
+    "price": "Rs 2,950 to 8,850",
+    "ticketUrl": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq",
+    "sourceUrl": "https://www.instagram.com/satellitebeachside/p/DgFhL83EX0_/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Second sunrise session at Malaga, from 3am into first light. Passes on general sale are for women or couples, not single men.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/malaga-beach-paradise",
+        "dates": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq",
+        "price": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "thalassa-satellite-sundowner-0102",
+    "title": "Satellite Beachside 10th edition - sundowner session (day 1)",
+    "type": "party",
+    "placeId": "thalassa-ashwem",
+    "venueName": "Thalassa Beach Boutique Resort",
+    "area": "ashwem",
+    "lat": 15.641657,
+    "lng": 73.719286,
+    "start": "2027-01-02T16:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,540 to 8,850",
+    "ticketUrl": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp",
+    "sourceUrl": "https://www.instagram.com/satellitebeachside/p/DgFhL83EX0_/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Tenth-edition sundowner on Thalassa's beach at Ashwem, from 4pm. Single men's passes are not on general sale.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp",
+        "price": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "thalassa-satellite-sundowner-0103",
+    "title": "Satellite Beachside 10th edition - sundowner session (day 2)",
+    "type": "party",
+    "placeId": "thalassa-ashwem",
+    "venueName": "Thalassa Beach Boutique Resort",
+    "area": "ashwem",
+    "lat": 15.641657,
+    "lng": 73.719286,
+    "start": "2027-01-03T16:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,540 to 8,850",
+    "ticketUrl": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp",
+    "sourceUrl": "https://www.instagram.com/satellitebeachside/p/DgFhL83EX0_/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Closing sundowner of the tenth edition at Thalassa, Ashwem, from 4pm. Single men's passes are not on general sale.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp",
+        "price": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "salud-fenix-new-year-1231",
+    "title": "FENIX New Year 2027 (day 2)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2026-12-31T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Night 2 of 4 in a festival known only from a small new account, silent since 4 December; Salud has not posted it, so call first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    },
+    "placeId": "salud"
+  },
+  {
+    "id": "salud-fenix-new-year-0101",
+    "title": "FENIX New Year 2027 (day 3)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2027-01-01T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Night 3 of 4 in a festival known only from a small new account, silent since 4 December; Salud has not posted it, so call first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    },
+    "placeId": "salud"
+  },
+  {
+    "id": "salud-fenix-new-year-0102",
+    "title": "FENIX New Year 2027 (day 4)",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2027-01-02T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/fenix_musicfestival/p/Dgh2lOgBAxw/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Night 4 of 4 in a festival known only from a small new account, silent since 4 December; Salud has not posted it, so call first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/salud"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    },
+    "placeId": "salud"
+  },
+  {
+    "id": "museum-of-goa-mog-sundays-borges-1220",
+    "title": "MOG Sundays: Peter F. Borges on Goa's Kathkari community",
+    "type": "other",
+    "placeId": "museum-of-goa",
+    "venueName": "Museum of Goa",
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "start": "2026-12-20T11:30:00+05:30",
+    "lineup": [
+      "Peter F. Borges"
+    ],
+    "price": "Free entry, RSVP required",
+    "sourceUrl": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Free Sunday talk at the museum by a social worker on the Kathkari tribal families settled in Goa; register by WhatsApp first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/",
+        "price": "https://www.instagram.com/museumofgoa/reel/Dgj7R8Tppal/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-blondish-1228",
+    "title": "BLOND:ISH India Tour 2026 - Goa",
+    "type": "gig",
+    "venueName": "Gate No. 3",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-28T21:00:00+05:30",
+    "lineup": [
+      "BLOND:ISH"
+    ],
+    "sourceUrl": "https://www.instagram.com/nichoexperience/reel/Df9cPtMBxqP/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "BLOND:ISH brings her India tour to Gate No. 3 in Vagator, one of the new venue's run of headline nights, from 9pm.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.instagram.com/nichoexperience/reel/Df9cPtMBxqP/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dynamo-krank-weekender-1220",
+    "title": "Krank Goa Weekender (night 3)",
+    "type": "party",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-20T22:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 950",
+    "ticketUrl": "https://sortmyscene.com/event/krank-goa-weekender-dec-18-2026",
+    "sourceUrl": "https://www.instagram.com/krankgoa/p/DgXPBa1yeBP/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Closing night of the Krank weekender at Dynamo, Vagator: melodic techno and progressive house from 10pm; tickets on SortMyScene.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://sortmyscene.com/event/krank-goa-weekender-dec-18-2026",
+        "price": "https://sortmyscene.com/event/krank-goa-weekender-dec-18-2026"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "cohiba-kissmas-1225",
+    "title": "Kissmas: Christmas party at Cohiba",
+    "type": "party",
+    "placeId": "cohiba",
+    "venueName": "Cohiba",
+    "area": "sinquerim",
+    "lat": 15.49819,
+    "lng": 73.77571,
+    "start": "2026-12-25T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/cohibagoa/reel/Dg7TkstNryy/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Christmas night party at Cohiba, the live-music bar in Sinquerim, in place of its usual Friday; start time not announced.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/cohibagoa/reel/Dg7TkstNryy/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "cohiba-the-final-countdown-1231",
+    "title": "The Final Countdown: New Year's Eve at Cohiba",
+    "type": "party",
+    "placeId": "cohiba",
+    "venueName": "Cohiba",
+    "area": "sinquerim",
+    "lat": 15.49819,
+    "lng": 73.77571,
+    "start": "2026-12-31T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/dsound_goa/reel/DhA4eR1g46y/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "New Year's Eve at Cohiba in Sinquerim, announced through DSound; no hours, acts or price out, so call to reserve.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/dsound_goa/reel/DhA4eR1g46y/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley-new-years-eve-1231",
+    "title": "New Year's Eve at Leopard Valley",
+    "type": "party",
+    "placeId": "leopard-valley",
+    "venueName": "Leopard Valley",
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "start": "2026-12-31T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/leopardvalleygoa/reel/Dgrgj7EPPBq/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Open-air jungle club between Agonda and Palolem is taking New Year table bookings; hours, acts and price are not out.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/leopardvalleygoa/reel/Dgrgj7EPPBq/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "w-goa-christmas-unwrapped-lunch-1225",
+    "title": "Christmas Unwrapped lunch",
+    "type": "other",
+    "venueName": "The Kitchen Table, W Goa",
+    "area": "vagator",
+    "lat": 15.604,
+    "lng": 73.7335,
+    "start": "2026-12-25T13:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/w_goa/reel/Dg7dZt_tEYO/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Christmas Day lunch at W Goa's Kitchen Table in Vagator, from 1pm; the price is not posted, so ring the hotel.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/w_goa/reel/Dg7dZt_tEYO/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soul-travelling-christmas-feast-1227",
+    "title": "Christmas Feast with a Goan family",
+    "type": "other",
+    "venueName": "Sinquerim car park (meeting point)",
+    "area": "sinquerim",
+    "lat": 15.5,
+    "lng": 73.771,
+    "approx": true,
+    "start": "2026-12-27T16:30:00+05:30",
+    "end": "2026-12-27T20:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,540",
+    "ticketUrl": "https://www.soultravelling.in/service-page/christmas-feast",
+    "sourceUrl": "https://www.soultravelling.in/service-page/christmas-feast",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Sunset walk in Aguada village, punch-making, carols and a Goan Christmas dinner in a family home; about 4 hours.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/christmas-feast",
+        "price": "https://www.soultravelling.in/service-page/christmas-feast"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "soul-travelling-crib-hopping-1227",
+    "title": "Crib hopping in south Goa",
+    "type": "other",
+    "venueName": "Silva Heritage, Benaulim (meeting point)",
+    "area": "benaulim",
+    "lat": 15.26,
+    "lng": 73.928,
+    "approx": true,
+    "start": "2026-12-27T17:00:00+05:30",
+    "end": "2026-12-27T20:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,299",
+    "ticketUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "sourceUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Tour of Benaulim's Christmas cribs, a water crib among them, then build one together over snacks and tea; 3 hours.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+        "price": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "soul-travelling-christmas-socials-1226",
+    "title": "The Christmas Socials in Panjim",
+    "type": "other",
+    "placeId": "soul-travelling",
+    "venueName": "Petisco, opposite the Municipal Garden, Panjim (meeting point)",
+    "area": "panjim",
+    "lat": 15.49947,
+    "lng": 73.82873,
+    "start": "2026-12-26T16:30:00+05:30",
+    "end": "2026-12-26T20:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,799",
+    "ticketUrl": "https://www.soultravelling.in/service-page/the-christmas-socials",
+    "sourceUrl": "https://www.soultravelling.in/service-page/the-christmas-socials",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Sociable walk for strangers: feni cocktails, a clue hunt, homemade wine in an old house and shared cafreal; 4 hours.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/the-christmas-socials",
+        "price": "https://www.soultravelling.in/service-page/the-christmas-socials"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "raeeth-raeeth-experience-1225",
+    "title": "Raeeth Experience: nightly to 30 December",
+    "type": "party",
+    "placeId": "raeeth",
+    "venueName": "Raeeth",
+    "area": "vagator",
+    "lat": 15.59466,
+    "lng": 73.73639,
+    "start": "2026-12-25T19:00:00+05:30",
+    "end": "2026-12-31T04:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 2,000",
+    "ticketUrl": "https://www.district.in/events/rath-experience-presented-by-raeeth-goa-dec24-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/rath-experience-presented-by-raeeth-goa-dec24-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Nightly techno and LED shows from 25 to 30 December, 7pm to 4am; 21 and over. Guest acts are not tied to dates yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/rath-experience-presented-by-raeeth-goa-dec24-2026-buy-tickets",
+        "price": "https://www.district.in/events/rath-experience-presented-by-raeeth-goa-dec24-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-bollywood-sundowner-0101",
+    "title": "Bollywood Sundowner at Tito's",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2027-01-01T18:00:00+05:30",
+    "end": "2027-01-02T03:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 1,000",
+    "ticketUrl": "https://titosgoa.com/events",
+    "sourceUrl": "https://titosgoa.com/events",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "New Year's Day at Club Tito's in Baga, 6pm to 3am, part of the club's nine-night holiday run; no act named for the night.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://titosgoa.com/events",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-saturday-night-0102",
+    "title": "Saturday Night at Tito's",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2027-01-02T18:00:00+05:30",
+    "end": "2027-01-03T03:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 1,000",
+    "ticketUrl": "https://titosgoa.com/events",
+    "sourceUrl": "https://titosgoa.com/events",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Last of Club Tito's nine holiday nights in Baga, 6pm to 3am; no act named for the night.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://titosgoa.com/events",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "unvrs-dj-ganesh-1220",
+    "title": "DJ Ganesh live at UNVRS",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2026-12-20T22:00:00+05:30",
+    "end": "2026-12-21T04:00:00+05:30",
+    "lineup": [
+      "DJ Ganesh"
+    ],
+    "price": "Entry Rs 1,000 women, Rs 2,500 men, Rs 3,000 couple; redeemable cover from Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood and commercial club night with DJ Ganesh at UNVRS in Vagator, 10pm to 4am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "unvrs-dj-sahil-gulati-1224",
+    "title": "DJ Sahil Gulati live at UNVRS",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2026-12-24T22:00:00+05:30",
+    "end": "2026-12-25T04:00:00+05:30",
+    "lineup": [
+      "DJ Sahil Gulati"
+    ],
+    "price": "Entry Rs 1,000 women, Rs 2,500 men, Rs 3,000 couple; redeemable cover from Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood Christmas Eve with DJ Sahil Gulati at UNVRS in Vagator, 10pm to 4am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  }
+]

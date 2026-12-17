@@ -18,7 +18,7 @@
     "tips": [
       "Cover shoulders and knees: the Old Goa churches hold visitors to a dress code.",
       "Go in the morning: it is cooler, and listings disagree on whether it shuts at 5 or 6 pm.",
-      "At Christmas the Cardinal leads the midnight mass here, a calmer pick than the crowds at Bom Jesus."
+      "At Christmas the Cardinal leads the midnight mass here, a calmer pick than the crowds at Bom Jesus. No 2026 time was found online, so confirm it and go early."
     ],
     "slots": [
       "day"
@@ -104,10 +104,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/201243945",
-        "hours": "https://www.incredibleindia.gov.in/en/goa/goa/se-cathedral",
+        "hours": "https://www.holidify.com/places/goa/se-cathedral-sightseeing-1864.html",
         "price": "https://www.holidify.com/places/goa/se-cathedral-sightseeing-1864.html"
       },
       "unconfirmed": [
@@ -136,7 +136,7 @@
     "tips": [
       "Wear long clothes or carry a shawl; the dress code is said to be enforced strictly.",
       "Go on a weekday morning: weekends are crowded, afternoons hot, and one map listing has it shutting at 5 pm.",
-      "The Christmas midnight mass draws thousands, so arrive early for the carols."
+      "The Christmas Eve midnight mass draws thousands, so arrive early for the carols; this year's time is not published, so check with the parish."
     ],
     "slots": [
       "day"
@@ -222,10 +222,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/3569663",
-        "hours": "https://www.goa.gov.in/places/basilica-church-for-churches/",
+        "hours": "https://www.holidify.com/places/goa/basilica-of-bom-jesus-sightseeing-1840.html",
         "price": "https://www.holidify.com/places/goa/basilica-of-bom-jesus-sightseeing-1840.html"
       },
       "unconfirmed": [
@@ -366,8 +366,8 @@
     "why": "Artist Subodh Kerkar's contemporary art museum, telling Goa's story through large installations, with a well-liked cafe.",
     "tips": [
       "Give it half a day; it suits people after art more than a history lesson.",
-      "Check the programme for weekend film screenings and talks.",
-      "Stop at the canteen for tea with a view of the trees."
+      "Free Sunday talks run on 20 December at 11.30am, with a film screening on 27 December at 11.30am; the film needs an RSVP.",
+      "Closed on Mondays, so not 21 or 28 December; last entry is 5pm. Its posted holidays do not include Christmas Day."
     ],
     "slots": [
       "day"
@@ -453,12 +453,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4288424613",
         "hours": "https://www.museumofgoa.com/",
         "price": "https://www.museumofgoa.com/",
-        "contact": "https://www.museumofgoa.com/"
+        "contact": "https://www.museumofgoa.com/",
+        "dates": "https://museumofgoa.com/programs/"
       },
       "unconfirmed": []
     }
@@ -648,7 +649,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1459345782",
         "contact": "http://palaciododeao.com/contacts.html"
@@ -994,7 +995,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/15959326",
         "hours": "https://www.openstreetmap.org/relation/15959326",
@@ -1970,7 +1971,7 @@
     "tips": [
       "The Fontainhas walk meets at the Panjim head post office, with slots at 8:30, 10:30, 16:30 and 18:00.",
       "Walkers say it ends with a short music set and sweets, and keeps photos to spots residents allow.",
-      "For Christmas it also sells a two-hour Fontainhas Christmas Walk from Rs 2,000, with carols and home-made sweets."
+      "Its two-hour Fontainhas Christmas Walk, Rs 2,000 with carols and home-made sweets, is not offered on 25 or 31 December; the regular walk can be booked on both."
     ],
     "slots": [
       "breakfast",
@@ -2093,12 +2094,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1155877316",
         "price": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/",
         "contact": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/",
-        "hours": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/"
+        "hours": "https://makeithappen.co.in/tour/fontainhas-heritage-walk/",
+        "dates": "https://makeithappen.co.in/tour/fontainhas-christmas-walk/"
       },
       "unconfirmed": []
     }
@@ -2534,7 +2536,7 @@
     "why": "Local firm running small-group heritage, food and village trails around Goa; each December it adds a run of dated Christmas trails.",
     "tips": [
       "Trails run on set dates, mostly in the afternoon: pick one on its site, then book there or on WhatsApp and name the trail.",
-      "Christmas 2026: Festa de Natal in Panjim on 20 and 24 December at 3 pm, a Panjim food trail on 23 December, South Goa crib hopping on 27 December at 5 pm.",
+      "Christmas 2026: Festa de Natal in Panjim on 20 and 24 December at 3 pm, sweet-making on 21, a Panjim food trail on 23, South Goa crib hopping on 27 at 5 pm.",
       "Festa de Natal starts at Petisco, opposite Panjim's Municipal Garden, and lasts about three hours."
     ],
     "slots": [
@@ -2544,7 +2546,7 @@
     "durationMin": 180,
     "hours": null,
     "price": 3,
-    "priceNote": "Its Christmas trails are priced from Rs 999 to Rs 2,899, plus 18% GST; Festa de Natal is Rs 2,899.",
+    "priceNote": "Its Christmas trails are priced from Rs 799 to Rs 2,899, plus GST; Festa de Natal is Rs 2,899.",
     "bookAhead": true,
     "bookAheadNote": "Trails run on set dates and are booked through its site or on WhatsApp.",
     "links": {
@@ -2586,7 +2588,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/petisco-goa-panaji",
         "price": "https://www.soultravelling.in/12-days-of-christmas",
@@ -4575,7 +4577,7 @@
     "tips": [
       "Lunch from the studio's vegetarian home kitchen is included, and you take home a set of pigments.",
       "Wear clothes you do not mind staining.",
-      "Its booking page showed no open sessions in early December 2026 and says to contact the studio, so phone to ask for a date."
+      "Its booking page still showed no open sessions on 17 December 2026 and says to contact the studio, so phone to ask for a date."
     ],
     "slots": [
       "day"
@@ -4602,7 +4604,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.matiearth.com/service-page/colours-of-earth",
         "contact": "https://www.matiearth.com/service-page/colours-of-earth",
@@ -4764,10 +4766,11 @@
     "price": 2,
     "priceNote": "Rs 1,499 per person for the one-hour tasting sold by Soul Travelling.",
     "bookAhead": true,
-    "bookAheadNote": "By request only: send a booking request for a date through Soul Travelling.",
+    "bookAheadNote": "By request only: send a booking request for a date through Soul Travelling, or ring them; the number here is theirs, not the family's.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Solar%20Andrade%2C%20Fontainhas%2C%20Panaji%2C%20Goa",
-      "booking": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas"
+      "booking": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas",
+      "phone": "+919699766250"
     },
     "signal": {
       "score": 5,
@@ -4785,14 +4788,14 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1687185066",
-        "price": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas"
+        "price": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas",
+        "contact": "https://www.soultravelling.in/service-page/wine-tasting-experience-at-fontainhas"
       },
       "unconfirmed": [
-        "hours",
-        "contact"
+        "hours"
       ]
     }
   },

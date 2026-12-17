@@ -102,7 +102,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/hideaway-vagator",
         "hours": "https://www.district.in/dining/goa/hideaway-vagator",
@@ -130,7 +130,7 @@
     "tips": [
       "Order a rum cocktail; the shelf is the point of the place.",
       "Arrive near sunset and take your drink out to the small beach.",
-      "Reserve, above all on weekends: the bar then sends directions, as map apps go wrong on the last stretch."
+      "Closed on Tuesdays, 22 and 29 December included, per Time Out. Reserve: the bar then sends directions, as map apps go wrong on the last stretch."
     ],
     "slots": [
       "sunset",
@@ -182,7 +182,7 @@
     "bookAheadNote": "Time Out advises reserving and calls it busy from sunset to midnight; The Nod notes it takes bookings.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Bar%20Outrigger%2C%20Dona%20Paula%2C%20Goa",
-      "phone": "+918943834103",
+      "phone": "+919146867585",
       "booking": "https://dineo.in/book/bar-outrigger"
     },
     "signal": {
@@ -216,7 +216,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/bar-outrigger-panaji",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -243,7 +243,8 @@
     "why": "Garden bar behind an old Sangolda house with song-named cocktails and Asian small plates; a 2026 national top-50 restaurant.",
     "tips": [
       "Order from the Asian small plates; the food is rated as highly as the drinks.",
-      "Good for drinking alone; there is a long shared table under a chikoo tree."
+      "Good for drinking alone; there is a long shared table under a chikoo tree.",
+      "Weekend lunch is in Time Out but not on District, which shows evenings only: call before going for lunch. Closed on Tuesdays."
     ],
     "slots": [
       "dinner"
@@ -334,7 +335,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12243907296",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -363,7 +364,7 @@
     "tips": [
       "Whisky drinkers can ask the bar team for off-menu pours.",
       "Draught beer is the cheaper route if the cocktail prices bite.",
-      "It gets lively late; good after dinner in Siolim."
+      "District now lists it open every night, but Time Out still says closed on Wednesdays: ring before going on 23 or 30 December."
     ],
     "slots": [
       "dinner",
@@ -448,7 +449,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1547174939",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -477,7 +478,7 @@
     "tips": [
       "Go on a Tuesday for the gypsy jazz trio.",
       "Try one of the cocktails built on barrel-aged feni.",
-      "Susegado craft beer is on tap if cocktails are not your thing."
+      "It reopened in October 2026 after a refit, with a new menu from the team behind the Himalayan restaurant Naar. Closed on Wednesdays."
     ],
     "slots": [
       "dinner"
@@ -486,7 +487,7 @@
     "hours": {
       "0": [
         [
-          "10:00",
+          "12:30",
           "15:00"
         ],
         [
@@ -585,10 +586,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/for-the-record-vinyl-bar-panaji",
-        "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+        "hours": "https://www.district.in/dining/goa/for-the-record-vinyl-bar-panaji",
         "contact": "https://www.district.in/dining/goa/for-the-record-vinyl-bar-panaji",
         "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa"
       },
@@ -820,7 +821,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/pablos-assagao",
         "hours": "https://www.district.in/dining/goa/pablos-assagao",
@@ -1577,7 +1578,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12238203263",
         "hours": "https://www.district.in/dining/goa/pisco-by-the-beach-anjuna",
@@ -1676,7 +1677,7 @@
     "tips": [
       "Book the floating feni tasting in advance; it is an arranged visit, not a walk-in bar.",
       "Pick up a bottle of Cazulo cashew feni to take home; locals call it the genuine article.",
-      "Sessions start at 11.30am and 2.30pm and last two hours, for two people or more; eat first, as the platter is not a meal."
+      "Two-hour sessions start at 11.30am and 2.30pm, for two people or more, never on Sundays (20 and 27 December, 3 January). Eat first, as the platter is not a meal."
     ],
     "slots": [
       "day"
@@ -1786,7 +1787,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://wanderlog.com/place/details/2133529/cazulo-premium-feni",
         "hours": "https://urbanaut.app/spot/luxury-water-experience-at-fazenda-cazulo",
@@ -4896,7 +4897,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/18055283",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -6037,7 +6038,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/quinta-cantina-panaji",
         "hours": "https://thenodmag.com/content/quinta-cantina-portuguese-mexican-restaurant-panjim-goa",

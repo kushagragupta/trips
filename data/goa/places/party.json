@@ -109,7 +109,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.eazydiner.com/goa/elephant-and-co-anjuna-beach-anjuna-683088",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -139,7 +139,7 @@
     "tips": [
       "Start with the cocktails, then move to the sound room once the DJ gets going.",
       "The door favours mixed groups; big all-male groups are often turned away.",
-      "Closed on Tuesdays. Listings disagree on the close, from 1am to 3.30am, so check the night before a late arrival."
+      "Closed on Tuesdays, including 22 and 29 December. Listings have it opening at 7pm or 8pm and closing anywhere from 1am to 3.30am, so check before a late arrival."
     ],
     "slots": [
       "dinner",
@@ -185,10 +185,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://wanderlog.com/place/details/9740568/juna",
-        "contact": "https://wanderlog.com/place/details/9740568/juna",
+        "contact": "https://www.district.in/dining/goa/juna-anjuna",
         "price": "https://www.district.in/dining/goa/juna-anjuna"
       },
       "unconfirmed": [
@@ -219,7 +219,7 @@
     "tips": [
       "Saturday is the big night, and weekend queues get long.",
       "Expect Bollywood and chart music rather than underground electronic sets.",
-      "New Year's Eve is ticketed, 6pm to 3am; buy ahead on its events site. Cafe Mambo next door sells separate tickets."
+      "New Year's Eve is ticketed, 6pm to 3am. Christmas Eve and Christmas Day have themed nights, also ticketed. Cafe Mambo next door sells separate tickets."
     ],
     "slots": [
       "late"
@@ -270,7 +270,7 @@
       ]
     },
     "price": 3,
-    "priceNote": "LBB lists cover of about Rs 2,500 for a man alone and Rs 2,100 for a couple.",
+    "priceNote": "New Year's Eve: Rs 3,000 a couple and Rs 1,000 for a woman alone, all redeemable; Rs 4,000 for a man alone, Rs 3,500 of it redeemable.",
     "bookAhead": true,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Club%20Tito%27s%2C%20Baga%2C%20Goa",
@@ -278,7 +278,7 @@
       "website": "https://titosgoa.com/",
       "instagram": "https://www.instagram.com/clubtitosgoaofficial/",
       "whatsapp": "919657570428",
-      "booking": "https://www.titos.in/events"
+      "booking": "https://titosgoa.com/events"
     },
     "signal": {
       "score": 11,
@@ -311,17 +311,17 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4692590591",
         "hours": "https://titosgoa.com/",
         "contact": "https://titosgoa.com/",
-        "price": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "dates": "https://www.titos.in/goa-new-year-parties"
+        "price": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn",
+        "dates": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn"
       },
       "unconfirmed": []
     },
-    "bookAheadNote": "Its own site says weekends sell out and sells New Year's Eve by ticket; book through its events page."
+    "bookAheadNote": "New Year's Eve tickets are on its events page now, and it says prices may rise as the night nears; it advises booking ahead for tables and the popular entry types."
   },
   {
     "id": "unvrs",
@@ -464,8 +464,8 @@
     "tier": 1,
     "why": "Hilltop lounge in Vagator that turns into a big open-air techno and EDM party after dark, with touring techno acts on its calendar.",
     "tips": [
-      "Come before sunset for the hilltop view, then stay as the party builds.",
-      "The big techno nights are ticketed events, so check the line-up first.",
+      "Come before sunset for the hilltop view, but check the day's hours first: one listing opens at 4pm, another starts evenings at 6.30pm and shuts on Tuesdays.",
+      "New Year is a ticketed festival: Spacetech runs from 6pm on 31 December to 3 January, from Rs 6,499, over-18s with ID only. Other big techno nights are ticketed too.",
       "Some residents find it overpriced; set a budget."
     ],
     "slots": [
@@ -555,11 +555,12 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/goa/dynamo-vagator",
         "hours": "https://lbb.in/goa/best-night-clubs-in-goa/",
-        "contact": "https://www.district.in/dining/goa/dynamo-vagator"
+        "contact": "https://www.district.in/dining/goa/dynamo-vagator",
+        "dates": "https://www.district.in/events/spacetech-festival-new-year-edition-goa-dec31-2026-buy-tickets"
       },
       "unconfirmed": [
         "price"
@@ -589,7 +590,7 @@
     "tips": [
       "Buy entry online; the door costs more, and stag groups can be refused on busy weekends.",
       "Women pay far less than men or couples, especially before about 10:30pm.",
-      "New Year's Eve (31 Dec, 9.30pm to 3.30am) is a ticketed night on District from Rs 4,000, for over-21s."
+      "New Year's Eve (31 Dec, 9.30pm to 3.30am) is ticketed on District from Rs 4,000, for over-21s; carry photo ID, which is required to get in."
     ],
     "slots": [
       "late"
@@ -679,7 +680,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10821335864",
         "contact": "https://www.district.in/dining/goa/hammerzz-baga",
@@ -980,7 +981,7 @@
     "tips": [
       "Friday and Saturday are the busiest nights, with Saturday leaning EDM.",
       "Men should wear smart casual with closed shoes.",
-      "It is one of the few clubs that stays open through the off-season."
+      "New Year's Eve is a separate event, SinQ NYE 2027, listed from 8pm on 31 December with no price shown: call for entry and tables."
     ],
     "slots": [
       "late"
@@ -1070,12 +1071,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.district.in/dining/sinqgoa",
         "contact": "https://www.district.in/dining/sinqgoa",
         "price": "https://www.district.in/dining/sinqgoa",
-        "hours": "https://www.district.in/dining/sinqgoa"
+        "hours": "https://www.district.in/dining/sinqgoa",
+        "dates": "https://allevents.in/goa/new-year"
       },
       "unconfirmed": []
     }
@@ -2223,7 +2225,7 @@
     "why": "Greek-themed riverside venue in Siolim: sunset views, fire and belly-dance shows, then DJ nights. As often called overhyped as loved.",
     "tips": [
       "Reserve: booked guests get in free, while walk-ins have been charged a cover of about Rs 1,500 to 2,000 a head.",
-      "Go for sunset or around 10pm for a couple of hours, then move on; it closes by 1am.",
+      "Go for sunset or around 10pm for a couple of hours, then move on; District lists a 2am close, though its own site has said 1am.",
       "Book a taxi back in advance, as app cabs can be hard to get here."
     ],
     "slots": [
@@ -2235,51 +2237,51 @@
     "hours": {
       "0": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "1": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "2": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "3": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "4": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "5": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ],
       "6": [
         [
-          "12:00",
-          "01:00"
+          "09:00",
+          "02:00"
         ]
       ]
     },
     "price": 3,
     "priceNote": "About Rs 2,200 for two on food and drink (District); walk-ins may pay a cover.",
     "bookAhead": true,
-    "bookAheadNote": "LBB says it is mostly booked and only reserved guests skip the cover; Reddit regulars say it is always full.",
+    "bookAheadNote": "It is usually full, and only reserved guests skip the cover. New Year's Eve is a ticketed masquerade, 8pm to 3am; the ticket covers entry only, so ring to reserve a table as well.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Thalassa%20Siolim%2C%20Siolim%2C%20Goa",
       "phone": "+917447441771",
@@ -2318,12 +2320,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10966010301",
-        "hours": "https://thalassaindia.com",
+        "hours": "https://www.district.in/dining/goa/thalassa-siolim",
         "contact": "https://thalassaindia.com",
-        "price": "https://www.district.in/dining/goa/thalassa-siolim"
+        "price": "https://www.district.in/dining/goa/thalassa-siolim",
+        "dates": "https://allevents.in/goa/nye-2027-the-royal-greek-masquerade/3900031205175219"
       },
       "unconfirmed": []
     }
@@ -2892,118 +2895,6 @@
       "unconfirmed": [
         "hours"
       ]
-    }
-  },
-  {
-    "id": "misfit-saligao",
-    "name": "Misfit",
-    "category": "party",
-    "tags": [
-      "live-music",
-      "goan",
-      "heritage"
-    ],
-    "area": "saligao",
-    "lat": 15.540587,
-    "lng": 73.7870262,
-    "tier": 2,
-    "why": "Saligao bar and restaurant, the former Cantare, where a live jazz band and old-style partner dancing fill Monday nights.",
-    "tips": [
-      "Go on a Monday for the jazz band, and book a table early.",
-      "Thursdays have also had live music.",
-      "Try the Goan dishes, such as the beef roast."
-    ],
-    "slots": [
-      "dinner",
-      "late"
-    ],
-    "durationMin": 150,
-    "hours": {
-      "0": [
-        [
-          "12:00",
-          "18:00"
-        ]
-      ],
-      "1": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ],
-      "2": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ],
-      "3": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ],
-      "4": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ],
-      "5": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ],
-      "6": [
-        [
-          "19:00",
-          "23:59"
-        ]
-      ]
-    },
-    "price": 3,
-    "priceNote": "About Rs 1,800 for two on food and drink (District listing).",
-    "bookAhead": false,
-    "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Misfit%2C%20Saligao%2C%20Goa",
-      "phone": "+917218381533",
-      "instagram": "https://www.instagram.com/misfit.goa/"
-    },
-    "signal": {
-      "score": 6,
-      "mentions": [
-        {
-          "source": "list",
-          "url": "https://thenodmag.com/content/goa-restaurants-bars-live-music-monsoon-guide-2025",
-          "note": "The Nod says the old Cantare reopened under new owners and kept its Monday jazz band."
-        },
-        {
-          "source": "reddit",
-          "url": "https://www.reddit.com/r/goatravel/comments/1nccj6o/need_food_and_restaurant_recommendations_in/",
-          "note": "A Saligao local's pick; go Monday or Thursday for live jazz."
-        },
-        {
-          "source": "web",
-          "url": "https://lbb.in/goa/best-night-clubs-in-goa/",
-          "note": "Monday jazz with jive and foxtrot dancing for all ages; book a table early."
-        },
-        {
-          "source": "web",
-          "url": "https://lbb.in/goa/live-music-in-goa/",
-          "note": "Older write-up under the Cantare name: jazz and rock nights in a restored Goan house."
-        }
-      ]
-    },
-    "verified": {
-      "on": "2026-12-01",
-      "sources": {
-        "location": "https://www.district.in/dining/goa/misfit-saligao",
-        "hours": "https://www.district.in/dining/goa/misfit-saligao",
-        "price": "https://www.district.in/dining/goa/misfit-saligao",
-        "contact": "https://www.district.in/dining/goa/misfit-saligao"
-      },
-      "unconfirmed": []
     }
   },
   {
@@ -3802,9 +3693,9 @@
     "tier": 2,
     "why": "Open-air club at the beach end of Tito's Lane with commercial, Bollywood and EDM sets; the usual first stop of a Baga night.",
     "tips": [
-      "Start here around 9pm, then move on to Tito's next door.",
+      "Start here around 9pm, then move on to Tito's next door. Listings disagree on daytime opening, so count on evenings only.",
       "Weekend covers are higher than weekdays, and stag entry costs the most.",
-      "New Year's Eve is a separate ticketed party, 6pm to 3am, with unlimited drinks and food charged extra; buy ahead."
+      "New Year's Eve is a ticketed party, 6pm to 3am with unlimited drinks and food extra: early-bird Rs 1,500 single women, Rs 3,000 couples, Rs 4,000 single men."
     ],
     "slots": [
       "dinner",
@@ -3860,7 +3751,7 @@
     "bookAhead": true,
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Mambo%2C%20Baga%2C%20Goa",
-      "phone": "+919822765002",
+      "phone": "+919657570428",
       "website": "https://titosgoa.com/cafe-mambo",
       "booking": "https://www.titos.in/events"
     },
@@ -3895,13 +3786,13 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1321187281",
         "hours": "https://www.district.in/dining/goa/cafe-mambo-baga",
         "price": "https://www.district.in/dining/goa/cafe-mambo-baga",
-        "contact": "https://www.district.in/dining/goa/cafe-mambo-baga",
-        "dates": "https://www.titos.in/goa-new-year-parties"
+        "contact": "https://titosgoa.com/cafe-mambo",
+        "dates": "https://titosgoa.com/events/cmvtpahc61fvm13dq62ooxgps"
       },
       "unconfirmed": []
     },
@@ -4390,7 +4281,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://sohogoa.com",
         "contact": "https://sohogoa.com",

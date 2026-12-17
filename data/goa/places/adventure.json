@@ -1278,7 +1278,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1687185073",
         "price": "https://www.beatroutexplorers.fun/service-page/mangrove-kayaking",
@@ -1436,7 +1436,7 @@
     "tips": [
       "Walks set out at 8am from a meeting point a 10-minute drive from the trail, so bring your own transport.",
       "Bring binoculars, and wear long trousers and sturdy shoes.",
-      "Walks run only on set dates, so reserve early."
+      "Time Out says walks run only on set dates and the page does not list any, so ask about your day early."
     ],
     "slots": [
       "day"
@@ -1446,7 +1446,7 @@
     "price": 3,
     "priceNote": "From Rs 1,800 a person, per its tour page.",
     "bookAhead": true,
-    "bookAheadNote": "Walks run on set dates only and Time Out advises booking ahead; reserve on Make It Happen's site, which sends the start point afterwards.",
+    "bookAheadNote": "Places are capped at six and need at least two people; send an enquiry on Make It Happen's site, which sends the start point afterwards.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=15.54275%2C73.82167",
       "phone": "+919764972646",
@@ -1465,7 +1465,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
         "price": "https://makeithappen.co.in/tour/socorro-plateau-trail/",
@@ -1668,7 +1668,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1153314361",
         "price": "https://thegoanfriend.com/",
@@ -1842,7 +1842,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1043498139",
         "price": "https://www.sahasea.com/sea-kayaking",
@@ -1957,7 +1957,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://wanderlog.com/place/details/614014/konkan-explorers",
         "hours": "https://wanderlog.com/place/details/614014/konkan-explorers",

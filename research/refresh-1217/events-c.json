@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "cafe-mambo-nye-1231",
+    "title": "The Mambo NYE 2027",
+    "type": "party",
+    "placeId": "cafe-mambo",
+    "venueName": "Cafe Mambo",
+    "area": "baga",
+    "lat": 15.55606,
+    "lng": 73.75216,
+    "start": "2026-12-31T18:00:00+05:30",
+    "end": "2027-01-01T03:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,500 single women, Rs 3,000 couple, Rs 4,000 stag (early bird, open bar)",
+    "ticketUrl": "https://titosgoa.com/events/cmvtpahc61fvm13dq62ooxgps",
+    "sourceUrl": "https://titosgoa.com/events/cmvtpahc61fvm13dq62ooxgps",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Open-bar New Year at Cafe Mambo on Tito's Lane until 3am; the venue page gives both 6pm and 8pm as the start.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmvtpahc61fvm13dq62ooxgps",
+        "price": "https://titosgoa.com/events/cmvtpahc61fvm13dq62ooxgps"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-nye-1231",
+    "title": "Club Tito's NYE 2027",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-31T18:00:00+05:30",
+    "lineup": [
+      "Audrey D'silva"
+    ],
+    "price": "Rs 1,000 single women, Rs 3,000 couple (full cover); Rs 4,000 stag (Rs 3,500 cover)",
+    "ticketUrl": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn",
+    "sourceUrl": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Tito's own New Year party from 6pm: Bollywood DJs, several stages and champagne showers; cover redeemable on food and drink.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn",
+        "price": "https://titosgoa.com/events/cmuccqyfq0183wjht8swglvyn"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soma-ritual-the-ritual-night-1231",
+    "title": "The Ritual Night",
+    "type": "festival",
+    "venueName": "Mandrem (venue not named)",
+    "area": "mandrem",
+    "lat": 15.655,
+    "lng": 73.72,
+    "approx": true,
+    "start": "2026-12-31T18:00:00+05:30",
+    "end": "2027-01-02T06:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,999 festival pass",
+    "ticketUrl": "https://tickets.partyhunt.com/events/the-ritual-night-31-dec-2026-mandrem-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/the-ritual-night-31-dec-2026-mandrem-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Soma Ritual's New Year gathering in Mandrem: 6pm to 6am on the 31st, then midnight to 6am on 1 January; venue not named.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/the-ritual-night-31-dec-2026-mandrem-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/the-ritual-night-31-dec-2026-mandrem-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "the-mount-shunya-nye-1231",
+    "title": "When the Clock Strikes Shunya",
+    "type": "party",
+    "venueName": "The Mount",
+    "area": "palolem",
+    "lat": 15.00561,
+    "lng": 74.03364,
+    "start": "2026-12-31T18:00:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [
+      "DJ Maya",
+      "DJ Shark",
+      "DJ Nomaddict",
+      "DJ Boyfriend",
+      "Mojotraxx"
+    ],
+    "price": "Rs 1,000 early bird",
+    "ticketUrl": "https://tickets.partyhunt.com/events/shunya-pure-trance-state-31-dec-2026-the-mount-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/shunya-pure-trance-state-31-dec-2026-the-mount-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "New Year's Eve on The Mount's hilltop dance floor in Palolem: five psytrance and psy-techno DJs from sunset to morning.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://tickets.partyhunt.com/events/naughty-santa-24-dec-2026-the-mount-buy-tickets",
+        "dates": "https://tickets.partyhunt.com/events/shunya-pure-trance-state-31-dec-2026-the-mount-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/shunya-pure-trance-state-31-dec-2026-the-mount-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-chapora-reloaded-1231",
+    "title": "Chapora Reloaded: New Year's Eve",
+    "type": "party",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [
+      "Astrida",
+      "Dristeekon",
+      "Goblin Chaos",
+      "Mutaliens",
+      "Raveen",
+      "Singha",
+      "Svaaha",
+      "Xeno Fluid"
+    ],
+    "price": "Rs 1,500 stag, Rs 2,000 couple",
+    "ticketUrl": "https://tickets.partyhunt.com/events/chapora-reloaded-31-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/chapora-reloaded-31-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Psytrance New Year at the Chapora jetty, eight UK and Indian acts with LED dancers, 8pm to 6am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/chapora-reloaded-31-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/chapora-reloaded-31-dec-2026-house-of-chapora-by-the-bay-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "the-park-noir-and-mauve-nye-1231",
+    "title": "Noir & Mauve New Year's Eve",
+    "type": "party",
+    "venueName": "The Park, Calangute",
+    "area": "calangute",
+    "lat": 15.53372,
+    "lng": 73.75977,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [
+      "DJ Parshu"
+    ],
+    "sourceUrl": "https://allevents.in/goa/noir-and-mauve-new-years-eve/3900031019015200",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Black-and-purple dress-code gala dinner with beach grills and a DJ at The Park hotel; seen only on a listing site.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "joy-goa-nye-dinner-cruise-1231",
+    "title": "Goa New Year Dinner Cruise",
+    "type": "other",
+    "venueName": "Joy Goa, Tourism Jetty, Panaji",
+    "area": "panjim",
+    "lat": 15.49863,
+    "lng": 73.8366,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T00:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,800 adult, Rs 3,200 child",
+    "ticketUrl": "https://www.district.in/events/goa-new-year-2026-dinner-cruise-luxury-family-nye-party-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/goa-new-year-2026-dinner-cruise-luxury-family-nye-party-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Family dinner cruise on the Mandovi through the midnight countdown: DJ, Goan dance, buffet and drinks.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/goa-new-year-2026-dinner-cruise-luxury-family-nye-party-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/goa-new-year-2026-dinner-cruise-luxury-family-nye-party-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/goa-new-year-2026-dinner-cruise-luxury-family-nye-party-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hammerzz-champagne-shot-nye-1231",
+    "title": "NYE 2027: The Champagne Shot",
+    "type": "party",
+    "placeId": "hammerzz",
+    "venueName": "Hammerzz Nightclub",
+    "area": "baga",
+    "lat": 15.56507,
+    "lng": 73.75082,
+    "start": "2026-12-31T21:30:00+05:30",
+    "end": "2027-01-01T03:30:00+05:30",
+    "lineup": [
+      "Ryan Nogar"
+    ],
+    "price": "Rs 4,000 women, Rs 9,000 men or couples (full cover, phase 1)",
+    "ticketUrl": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Baga superclub's New Year night with Ryan Nogar on the decks and champagne showers; cover redeemable.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-mrak-0101",
+    "title": "MRAK at Gate No. 3",
+    "type": "party",
+    "venueName": "Gate No. 3, Vagator",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2027-01-01T18:00:00+05:30",
+    "end": "2027-01-02T04:00:00+05:30",
+    "lineup": [
+      "MRAK"
+    ],
+    "price": "From Rs 3,500",
+    "ticketUrl": "https://www.district.in/events/mrak-goa-jan1-2027-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/mrak-goa-jan1-2027-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Solo project of Tale Of Us co-founder Carmine Conte plays the last Gate No. 3 headliner night before Zamna.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/mrak-goa-jan1-2027-buy-tickets",
+        "price": "https://www.district.in/events/mrak-goa-jan1-2027-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-psy-on-the-fly-0101",
+    "title": "Psy on the Fly",
+    "type": "festival",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora, Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2027-01-01T20:00:00+05:30",
+    "end": "2027-01-03T06:00:00+05:30",
+    "lineup": [
+      "Crank Flank",
+      "Dark Fluid",
+      "Doctor Vagator",
+      "Gabaa",
+      "Goa Dev",
+      "Kalyani Doll",
+      "Raveen",
+      "Shastra",
+      "Tandav",
+      "Tathagat (Swami Harami)",
+      "Twister",
+      "V Society",
+      "Veneficius",
+      "Yan Gant",
+      "Zameer"
+    ],
+    "price": "Rs 1,000 a night solo",
+    "ticketUrl": "https://tickets.partyhunt.com/events/psy-to-the-fly-01-jan-2027-house-of-chapora-by-the-bay-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/psy-to-the-fly-01-jan-2027-house-of-chapora-by-the-bay-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two nights of psytrance with LED dancers at House of Chapora to start 2027, on 1 and 2 January.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/psy-to-the-fly-01-jan-2027-house-of-chapora-by-the-bay-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/psy-to-the-fly-01-jan-2027-house-of-chapora-by-the-bay-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "ocean-pirates-unmada-vara-1231",
+    "title": "Unmada Vara 2.0: The Pulse of Prana",
+    "type": "party",
+    "placeId": "ocean-pirate-cafe",
+    "venueName": "Ocean Pirates Cafe, Anjuna",
+    "area": "anjuna",
+    "lat": 15.57839,
+    "lng": 73.73935,
+    "start": "2026-12-31T16:00:00+05:30",
+    "end": "2027-01-01T09:00:00+05:30",
+    "lineup": [
+      "AudioSyntax",
+      "Knusperjungs",
+      "Oroboro",
+      "Infra",
+      "Tzu-Jan",
+      "Magikastel",
+      "Magic Scroll",
+      "Naudible",
+      "Telekastel",
+      "Quadrahedron",
+      "Seldom Timbre",
+      "Drastic Step",
+      "Audiokraft",
+      "Psykoacoustics",
+      "Magik Kalan"
+    ],
+    "price": "From Rs 5,999",
+    "ticketUrl": "https://www.district.in/events/unmada-vara-pulse-of-prana-202627-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/unmada-vara-pulse-of-prana-202627-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Psychedelic New Year gathering by Madmuzik at Ocean Pirates, 4pm to 9am per District; one listing still puts it in Vagator.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/unmada-vara-pulse-of-prana-202627-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/unmada-vara-pulse-of-prana-202627-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "thalassa-anjunadeep-open-air-nye-1231",
+    "title": "Anjunadeep Open Air Goa: New Year's Eve",
+    "type": "party",
+    "placeId": "thalassa-ashwem",
+    "venueName": "Thalassa Beach",
+    "area": "ashwem",
+    "lat": 15.641657,
+    "lng": 73.719286,
+    "start": "2026-12-31T16:00:00+05:30",
+    "end": "2027-01-01T03:00:00+05:30",
+    "lineup": [
+      "David Phimister",
+      "Lawrence Hart",
+      "Mera Bhai",
+      "Nicky Elisabeth",
+      "Quivver",
+      "Rezident",
+      "Romain Garcia"
+    ],
+    "price": "Rs 3,500 (phase 5)",
+    "ticketUrl": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "The deep-house label's open-air New Year on Ashwem beach, 4pm to 3am, with Quivver, Rezident and five more label acts.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets",
+        "price": "https://www.district.in/events/anjunadeep-open-air-goa-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-massano-nye-1231",
+    "title": "NYE with Massano",
+    "type": "party",
+    "venueName": "Gate No. 3",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-31T18:00:00+05:30",
+    "end": "2027-01-01T04:00:00+05:30",
+    "lineup": [
+      "Massano"
+    ],
+    "price": "Rs 4,500 premium (2nd release); backstage sold out",
+    "ticketUrl": "https://www.district.in/events/nye-with-massano-goa-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/nye-with-massano-goa-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Melodic techno headliner Massano plays New Year at Gate No. 3, the new Vagator dancefloor from Nicho.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/nye-with-massano-goa-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/nye-with-massano-goa-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "dynamo-spacetech-festival-1231",
+    "title": "Spacetech Festival: New Year Edition",
+    "type": "festival",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-31T18:00:00+05:30",
+    "end": "2027-01-03T09:00:00+05:30",
+    "lineup": [],
+    "price": "Festival pass Rs 6,499 solo, Rs 9,999 couple; VIP from Rs 9,999",
+    "ticketUrl": "https://www.district.in/events/spacetech-festival-new-year-edition-goa-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/spacetech-festival-new-year-edition-goa-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Three-day New Year festival at Dynamo, Vagator, from 6pm on the 31st to the morning of 3 January; acts not named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/spacetech-festival-new-year-edition-goa-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/spacetech-festival-new-year-edition-goa-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "dpedro-vanaghotra-decade-ritual-1231",
+    "title": "Vanaghotra: The Decade Ritual",
+    "type": "party",
+    "venueName": "DPedro Inn",
+    "area": "mandrem",
+    "lat": 15.67356,
+    "lng": 73.75531,
+    "start": "2026-12-31T19:00:00+05:30",
+    "end": "2027-01-02T02:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 4,999 single",
+    "ticketUrl": "https://tickets.partyhunt.com/events/vanaghotra-31-dec-2026-dpedro-inn-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/vanaghotra-31-dec-2026-dpedro-inn-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Forest-trance crew Vanaghotra marks ten years at DPedro, into 1 Jan; listings start it anywhere from 3pm to 9pm, so ask first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/dpedro",
+        "dates": "https://tickets.partyhunt.com/events/vanaghotra-31-dec-2026-dpedro-inn-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/vanaghotra-31-dec-2026-dpedro-inn-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "lpk-chasing-2027-nye-1231",
+    "title": "Chasing 2027: New Year's Eve at LPK Waterfront",
+    "type": "party",
+    "placeId": "lpk-waterfront",
+    "venueName": "LPK Waterfront",
+    "area": "nerul",
+    "lat": 15.51329,
+    "lng": 73.78342,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,999 single women, Rs 5,999 couple or stag (early bird, open bar and food)",
+    "ticketUrl": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Riverside club splits New Year into Bollywood, EDM and techno stages, with open bar and fireworks at midnight.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/lpk-waterfront-new-years-eve-chasing-2027-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "sinq-nye-1231",
+    "title": "SinQ NYE 2027",
+    "type": "party",
+    "placeId": "sinq",
+    "venueName": "SinQ Nightclub",
+    "area": "sinquerim",
+    "lat": 15.5013911,
+    "lng": 73.7715736,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T04:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/sinqnightclub/reel/Dgo326gOq4i/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "SinQ's own New Year night: Bollywood, hip-hop and EDM with an open bar, 8pm to 4am, ages 21 and up; no price out yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/sinqnightclub/reel/Dgo326gOq4i/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "thalassa-siolim-royal-greek-masquerade-1231",
+    "title": "NYE 2027: The Royal Greek Masquerade",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Thalassa Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T03:00:00+05:30",
+    "lineup": [
+      "Ansick",
+      "Savio",
+      "Russel",
+      "Jennox"
+    ],
+    "sourceUrl": "https://www.instagram.com/thalassagreektaverna/p/Dgub9HCNrIZ/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Greek masquerade New Year at Thalassa Siolim, 8pm to 3am. A pass covers entry only, so reserve a table separately.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.instagram.com/thalassagreektaverna/p/Dgub9HCNrIZ/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "rrov-innellea-nye-1231",
+    "title": "Innellea: New Year's Eve at RROV",
+    "type": "party",
+    "venueName": "RROV, Vagator",
+    "area": "vagator",
+    "lat": 15.59519,
+    "lng": 73.73631,
+    "start": "2026-12-31T20:00:00+05:30",
+    "lineup": [
+      "Innellea"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6ab6866f9484ef30cba0da1b",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "German melodic techno producer Innellea billed for New Year at RROV; still one listing only, with no ticket link or price.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/rrov"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "tikitii-new-years-eve-1231",
+    "title": "New Year's Eve countdown at Tikitii",
+    "type": "party",
+    "venueName": "Tikitii, Morjim",
+    "area": "ashwem",
+    "lat": 15.63479,
+    "lng": 73.72181,
+    "start": "2026-12-31T20:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/tikitii.goa/reel/DgmG0wHBYIp/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Morjim restaurant-bar's New Year countdown with Bollywood and commercial music, listed as 8pm to 1:30am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/11979022969",
+        "dates": "https://www.instagram.com/tikitii.goa/reel/DgmG0wHBYIp/",
+        "price": "https://goa2go.in/event/new-years-eve-20261231-e3fd7a"
+      },
+      "unconfirmed": []
+    },
+    "placeId": "tiktii",
+    "end": "2027-01-01T01:30:00+05:30",
+    "price": "From Rs 2,500"
+  },
+  {
+    "id": "d-dropp-nye-1231",
+    "title": "NYE 2027: The Biggest New Year Eve at D-Dropp",
+    "type": "party",
+    "placeId": "d-dropp-hammerzz",
+    "venueName": "D-Dropp Hammerzz",
+    "area": "vagator",
+    "lat": 15.5948221,
+    "lng": 73.7350726,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T05:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 4,000 women, Rs 7,000 couple (full cover, phase 1); men's tickets sold out",
+    "ticketUrl": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Ticketed New Year club night at the Vagator Hammerzz outpost, 9pm to 5am; men's tickets have sold out, no DJs named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/nye-2027-the-biggest-new-year-eve-at-ddropp-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "unvrs-new-year-bash-1231",
+    "title": "UNVRS First Anniversary and New Year Bash 2027",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2026-12-31T21:00:00+05:30",
+    "lineup": [
+      "Aerreo",
+      "Deep",
+      "Karan",
+      "TBOI"
+    ],
+    "sourceUrl": "https://www.instagram.com/unvrsgoa/p/DgKD0kABUoy/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Vagator superclub marks its first birthday on New Year's Eve with Aerreo headlining, 9pm to 4am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/electric-friday-ft-aerreo-live-at-unvrs-goa-jun26-2026-buy-tickets",
+        "price": "https://www.district.in/events/electric-friday-ft-aerreo-live-at-unvrs-goa-jun26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "ticketUrl": "https://www.district.in/events/electric-friday-ft-aerreo-live-at-unvrs-goa-jun26-2026-buy-tickets",
+    "end": "2027-01-01T04:00:00+05:30",
+    "price": "Rs 5,000 women, Rs 8,000 men, Rs 10,000 couple (cover)"
+  },
+  {
+    "id": "makarena-hammerzz-nye-1231",
+    "title": "NYE 2027 at Hammerzz Makarena",
+    "type": "party",
+    "placeId": "makarena",
+    "venueName": "Hammerzz Makarena",
+    "area": "vagator",
+    "lat": 15.5948229,
+    "lng": 73.7370822,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T03:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 4,000 women, Rs 8,000 men (phase 1), Rs 9,000 couple (phase 2), full cover",
+    "ticketUrl": "https://www.district.in/events/nye-2026-the-biggest-nye-at-hammerzz-makarena-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/nye-2026-the-biggest-nye-at-hammerzz-makarena-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Hammerzz's Vagator outpost Makarena sells its own ticketed New Year night, 9pm to 3:30am; no DJs named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/nye-2026-the-biggest-nye-at-hammerzz-makarena-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/nye-2026-the-biggest-nye-at-hammerzz-makarena-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "boat-cruises-de-goa-nye-dinner-cruise-1231",
+    "title": "New Year luxury dinner cruise",
+    "type": "other",
+    "venueName": "Boat Cruises De Goa, Panaji",
+    "area": "panjim",
+    "lat": 15.49964,
+    "lng": 73.83649,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T00:30:00+05:30",
+    "lineup": [],
+    "price": "From Rs 2,700; Rs 3,900 with unlimited drinks",
+    "ticketUrl": "https://www.district.in/events/goa-new-year-luxury-dinner-cruise-party-dec31-2025-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/goa-new-year-luxury-dinner-cruise-party-dec31-2025-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Mandovi dinner cruise over midnight with DJ, folk dances, buffet and a fireworks countdown; a pricier ticket adds drinks.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/goa-new-year-luxury-dinner-cruise-party-dec31-2025-buy-tickets",
+        "dates": "https://www.district.in/events/goa-new-year-luxury-dinner-cruise-party-dec31-2025-buy-tickets",
+        "price": "https://www.district.in/events/goa-new-year-luxury-dinner-cruise-party-dec31-2025-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "vagalumme-countdown-nye-1231",
+    "title": "Countdown to 2027 with DJ Esha",
+    "type": "party",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-31T21:00:00+05:30",
+    "lineup": [
+      "DJ Esha",
+      "Azim",
+      "Shaw"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DgKJA_mNzci/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "New Year club night from 9pm with DJ Esha, Azim and Shaw at Vagalumme on the Arpora-Baga road; no cover announced.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://allevents.in/goa/countdown-to-2027-ft-dj-esha-vagalumme-goa/3900031227226038",
+        "dates": "https://www.instagram.com/p/DgKJA_mNzci/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    },
+    "end": "2027-01-01T05:40:00+05:30"
+  },
+  {
+    "id": "nines-countdown-to-2027-1231",
+    "title": "Countdown to 2027 at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T05:00:00+05:30",
+    "lineup": [
+      "Rohan Mukati",
+      "Nitish Wadhwa"
+    ],
+    "price": "Rs 2,000 women, Rs 5,000 couple, Rs 6,000 men (early-bird cover)",
+    "ticketUrl": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Indoor club New Year at The Nines on Ozran Beach Road with DJs Rohan Mukati and Nitish Wadhwa, 9pm to 5am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-years-eve-2026-at-the-nines-goa-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gox-new-year-boat-party-1231",
+    "title": "GOX New Year's Eve boat party",
+    "type": "party",
+    "venueName": "Fishing Jetty, Ribandar",
+    "area": "panjim",
+    "lat": 15.505832,
+    "lng": 73.865731,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://highape.com/goa/events/dubai-style-boat-party-weut5s736m",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Techno boat party over midnight; the ticket page boards at Ribandar, other listings say Morjim, so confirm the jetty first.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://highape.com/goa/events/dubai-style-boat-party-weut5s736m",
+        "dates": "https://highape.com/goa/events/dubai-style-boat-party-weut5s736m",
+        "price": "https://highape.com/goa/events/dubai-style-boat-party-weut5s736m"
+      },
+      "unconfirmed": []
+    },
+    "ticketUrl": "https://highape.com/goa/events/dubai-style-boat-party-weut5s736m",
+    "price": "From Rs 3,000"
+  },
+  {
+    "id": "paradise-cruises-nye-dinner-cruise-1231",
+    "title": "New Year's Eve Dinner Cruise on Paradise",
+    "type": "other",
+    "venueName": "Paradise Cruises, Tourism Jetty, Panaji",
+    "area": "panjim",
+    "lat": 15.49962,
+    "lng": 73.83646,
+    "start": "2026-12-31T21:30:00+05:30",
+    "end": "2027-01-01T00:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,750 adult (early bird), Rs 2,300 child",
+    "ticketUrl": "https://www.district.in/events/new-years-eve-dinner-cruise-on-paradise-cruises-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-years-eve-dinner-cruise-on-paradise-cruises-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Three-hour Mandovi cruise across midnight with DJ, dancers, dinner and drinks; early-bird adult tickets are back on sale.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/new-years-eve-dinner-cruise-on-paradise-cruises-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-years-eve-dinner-cruise-on-paradise-cruises-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "blasco-crystal-ball-nye-1231",
+    "title": "Crystal Ball New Year's Eve Dance",
+    "type": "party",
+    "venueName": "Blasco Executive Centre, Navelim",
+    "area": "margao",
+    "lat": 15.24685,
+    "lng": 73.98132,
+    "start": "2026-12-31T22:00:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [
+      "Pure Magic",
+      "Forefront",
+      "Thousand Shades"
+    ],
+    "price": "Rs 500 early bird; tables with entry from Rs 2,000 for four",
+    "ticketUrl": "https://allevents.in/goa/crystal-ball-new-year-eve-dance-in-goa-on-31st-dec-tickets/80008244229610",
+    "sourceUrl": "https://allevents.in/goa/crystal-ball-new-year-eve-dance-in-goa-on-31st-dec-tickets/80008244229610",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Traditional Goan New Year dance with three live pop bands in Navelim, South Goa, until 6 am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://allevents.in/goa/crystal-ball-new-year-eve-dance-in-goa-on-31st-dec-tickets/80008244229610",
+        "price": "https://allevents.in/goa/crystal-ball-new-year-eve-dance-in-goa-on-31st-dec-tickets/80008244229610"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "blueberry-hill-hola-27-1231",
+    "title": "Hola 27",
+    "type": "party",
+    "venueName": "Blueberry Hill, Verna",
+    "area": "majorda",
+    "lat": 15.37662,
+    "lng": 73.91757,
+    "start": "2026-12-31T22:00:00+05:30",
+    "end": "2027-01-01T05:00:00+05:30",
+    "lineup": [
+      "Black Sapphire",
+      "Godgodo",
+      "Mix Magic",
+      "Salvino Miranda",
+      "DJ Aliston",
+      "DJ Kenzz",
+      "DJ Rish"
+    ],
+    "price": "Rs 500 early bird",
+    "ticketUrl": "https://tickets.partyhunt.com/events/hola-27-31-dec-2026-blueberry-hill-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/hola-27-31-dec-2026-blueberry-hill-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Fourth edition of the HOLA New Year dance near Verna: three live bands, four DJs and a midnight countdown, from 10pm.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/274491717",
+        "dates": "https://tickets.partyhunt.com/events/hola-27-31-dec-2026-blueberry-hill-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/hola-27-31-dec-2026-blueberry-hill-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "las-olas-jasmine-sandlas-nye-1231",
+    "title": "Jasmine Sandlas live: New Year's Eve",
+    "type": "gig",
+    "placeId": "las-olas",
+    "venueName": "Las Olas",
+    "area": "baga",
+    "lat": 15.55765,
+    "lng": 73.75118,
+    "start": "2026-12-31T22:00:00+05:30",
+    "end": "2027-01-01T02:00:00+05:30",
+    "lineup": [
+      "Jasmine Sandlas"
+    ],
+    "sourceUrl": "https://lasolasbaga.com/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Punjabi pop singer Jasmine Sandlas sings live at Las Olas in Baga, 10pm to 2am; tickets are on sale and include drinks.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/jasmine-sandlas-live-at-las-olas-new-years-eve-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/jasmine-sandlas-live-at-las-olas-new-years-eve-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "ticketUrl": "https://www.district.in/events/jasmine-sandlas-live-at-las-olas-new-years-eve-dec31-2026-buy-tickets",
+    "price": "Rs 3,000 women, Rs 6,000 men or couple (early bird, food and drinks included)"
+  },
+  {
+    "id": "9bar-noise-control-0101",
+    "title": "Noise Control x 9Bar",
+    "type": "party",
+    "venueName": "9Bar Noise, Vagator",
+    "area": "vagator",
+    "lat": 15.59685,
+    "lng": 73.73485,
+    "start": "2027-01-01T22:00:00+05:30",
+    "lineup": [
+      "Cosmonaut",
+      "Katyagur",
+      "Lobo Miro",
+      "Monkey Space",
+      "Siva Prayojan",
+      "Tash"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6aa19f8df581d12164a7eb31",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Progressive and melodic house opens a five-night, 33-artist Noise Control run at 9Bar; ravist lists it, ticket page not seen.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/2349835664"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    },
+    "placeId": "nine-bar"
+  },
+  {
+    "id": "dpedro-kala-kestro-0102",
+    "title": "Kala Kestro: Goa edition",
+    "type": "festival",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.67356,
+    "lng": 73.75531,
+    "start": "2027-01-02T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "price": "Rs 6,999",
+    "ticketUrl": "https://tickets.madvibes.in/product/kalakestrogoa/",
+    "sourceUrl": "https://tickets.madvibes.in/product/kalakestrogoa/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two nights and three days of psycore and dark prog at DPedro, 2 to 4 January; listings give a 6pm or a 9pm start.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/dpedro",
+        "dates": "https://tickets.madvibes.in/product/kalakestrogoa/",
+        "price": "https://tickets.madvibes.in/product/kalakestrogoa/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "dpedro-dark-awakening-0102",
+    "title": "Dark Awakening 2.0",
+    "type": "party",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.67356,
+    "lng": 73.75531,
+    "start": "2027-01-02T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://ravist.in/goa/event/6acd2c7562fc772aa241dcf1",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Check before going: listings say 2 and 3 January with no fixed venue or hour, but one ticket page now says 9 January.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/dpedro"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "gate-no-3-zamna-0102",
+    "title": "Zamna Goa (day 1)",
+    "type": "festival",
+    "venueName": "Gate No. 3",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2027-01-02T18:00:00+05:30",
+    "end": "2027-01-03T04:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 5,000 (2nd release); both days Rs 8,000",
+    "ticketUrl": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/zamnaindia/p/DgKv3l-lZKx/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day one of Zamna's Goa debut, 6pm to 4am. Billed across both days: Joris Voorn, Agoria, MORTEN, R3HAB, Anyasa and HoneyLuv.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "price": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets",
+        "dates": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-zamna-0103",
+    "title": "Zamna Goa (day 2)",
+    "type": "festival",
+    "venueName": "Gate No. 3",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2027-01-03T18:00:00+05:30",
+    "end": "2027-01-04T04:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 4,500 (1st release); both days Rs 8,000",
+    "ticketUrl": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/zamnaindia/p/DgKv3l-lZKx/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Last day of Zamna's Goa debut, 6pm to 4am. Acts are named for the two days together; which night each plays is not out.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "price": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets",
+        "dates": "https://www.district.in/events/zamna-goa-2027-jan2-2027-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "orion-genesis-0102",
+    "title": "Genesis",
+    "type": "festival",
+    "placeId": "orion-beach-club",
+    "venueName": "Orion Beach Club",
+    "area": "ashwem",
+    "lat": 15.63884,
+    "lng": 73.72024,
+    "start": "2027-01-02T21:00:00+05:30",
+    "end": "2027-01-04T07:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,500 phase 1",
+    "ticketUrl": "https://tickets.partyhunt.com/events/genesis-02-jan-2027-orion-beach-restaurant-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/genesis-02-jan-2027-orion-beach-restaurant-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Inpsyd Vision's two-night hi-tech and experimental psytrance gathering on the beach at Orion, 2 and 3 January.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/genesis-02-jan-2027-orion-beach-restaurant-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/genesis-02-jan-2027-orion-beach-restaurant-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "raeeth-new-year-2027-1231",
+    "title": "New Year 2027 at Raeeth",
+    "type": "party",
+    "placeId": "raeeth",
+    "venueName": "Raeeth",
+    "area": "vagator",
+    "lat": 15.59466,
+    "lng": 73.73639,
+    "start": "2026-12-31T19:00:00+05:30",
+    "end": "2027-01-01T04:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 5,000 women, Rs 10,000 men or couple (cover); Iriss Room Rs 15,000 men",
+    "ticketUrl": "https://www.district.in/events/new-year-2027-presented-by-raeeth-goa-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-year-2027-presented-by-raeeth-goa-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Raeeth's own New Year night in Vagator: techno and LED visuals across the main floor and the Iriss Room, 7pm to 4am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/new-year-2027-presented-by-raeeth-goa-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-year-2027-presented-by-raeeth-goa-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "noah-new-year-weekender-1231",
+    "title": "Noah New Year Weekender (day 2)",
+    "type": "party",
+    "placeId": "noah",
+    "venueName": "Noah",
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "start": "2026-12-31T21:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,000 women, Rs 4,000 men, Rs 5,000 couple (full cover)",
+    "ticketUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "New Year's Eve at Noah in Vagator, second night of a four-night run from 9pm; cover is redeemable, no acts named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "noah-new-year-weekender-0101",
+    "title": "Noah New Year Weekender (day 3)",
+    "type": "party",
+    "placeId": "noah",
+    "venueName": "Noah",
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "start": "2027-01-01T21:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,000 women, Rs 4,000 men, Rs 5,000 couple (full cover)",
+    "ticketUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Third of four New Year nights at Noah in Vagator, from 9pm, with redeemable cover; no acts named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "noah-new-year-weekender-0102",
+    "title": "Noah New Year Weekender (day 4)",
+    "type": "party",
+    "placeId": "noah",
+    "venueName": "Noah",
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "start": "2027-01-02T21:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,000 women, Rs 4,000 men, Rs 5,000 couple (full cover)",
+    "ticketUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Last of four New Year nights at Noah in Vagator, from 9pm, with redeemable cover; no acts named yet.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "echo-bismil-ki-mehfil-1231",
+    "title": "Bismil Ki Mehfil: New Year's Eve",
+    "type": "gig",
+    "venueName": "Echo, Vagator",
+    "area": "vagator",
+    "lat": 15.59455,
+    "lng": 73.73672,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T02:00:00+05:30",
+    "lineup": [
+      "Bismil"
+    ],
+    "price": "Rs 2,500 general, Rs 5,000 VIP (early bird)",
+    "ticketUrl": "https://www.district.in/events/bismil-ki-mehfil-the-grand-finale-of-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/bismil-ki-mehfil-the-grand-finale-of-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Live Sufi and qawwali singing from Bismil instead of a DJ countdown, 9pm to 2am at Echo in Vagator.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/bismil-ki-mehfil-the-grand-finale-of-2026-buy-tickets",
+        "dates": "https://www.district.in/events/bismil-ki-mehfil-the-grand-finale-of-2026-buy-tickets",
+        "price": "https://www.district.in/events/bismil-ki-mehfil-the-grand-finale-of-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "riverbanks-countdown-2027-1231",
+    "title": "Countdown 2027 at The RiverBanks",
+    "type": "party",
+    "venueName": "The RiverBanks, Siolim",
+    "area": "siolim",
+    "lat": 15.63165,
+    "lng": 73.7567,
+    "start": "2026-12-31T21:15:00+05:30",
+    "end": "2027-01-01T06:00:00+05:30",
+    "lineup": [
+      "Clay Jars",
+      "Godgodo",
+      "The 7Notes Band",
+      "DJ Joel",
+      "DJ Kenzz",
+      "DJ Usman"
+    ],
+    "price": "Rs 500 women, Rs 1,500 couple, Rs 2,000 men",
+    "ticketUrl": "https://www.district.in/events/countdown-2027-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/countdown-2027-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Goan-style New Year dance by the river in Siolim: three live bands and three DJs from 9:15pm to 6am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/countdown-2027-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/countdown-2027-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/countdown-2027-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "uma-new-year-by-the-sea-1231",
+    "title": "New Year by the Sea",
+    "type": "party",
+    "venueName": "Uma By The Sea, Morjim",
+    "area": "morjim",
+    "lat": 15.6224,
+    "lng": 73.7311,
+    "start": "2026-12-31T17:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [
+      "Xopun",
+      "DJ Darbuka"
+    ],
+    "price": "Rs 3,000 for the 5pm slot, Rs 5,000 from 8pm (cover)",
+    "ticketUrl": "https://www.district.in/events/new-year-by-the-sea-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-year-by-the-sea-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Easygoing Morjim beach New Year: Xopun live from 9pm, DJ Darbuka from 11:30pm to 1am; an earlier 5pm slot costs less.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/new-year-by-the-sea-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/new-year-by-the-sea-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-year-by-the-sea-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "approx": true
+  },
+  {
+    "id": "zorba-coastal-carnival-1231",
+    "title": "Coastal Carnival 2.0: New Year beach party",
+    "type": "party",
+    "venueName": "Zorba Vibes, Ashwem",
+    "area": "ashwem",
+    "lat": 15.6511,
+    "lng": 73.7164,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,500 women, Rs 4,000 men, Rs 5,000 couple (food and drinks included)",
+    "ticketUrl": "https://www.district.in/events/coastal-carnival-20-nye-beach-party-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/coastal-carnival-20-nye-beach-party-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Beach party at Zorba Vibes with a live band, DJ and fire show, 8pm to 1am; food and drinks are included in the ticket.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/coastal-carnival-20-nye-beach-party-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/coastal-carnival-20-nye-beach-party-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/coastal-carnival-20-nye-beach-party-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilton-midnight-royale-1231",
+    "title": "Midnight Royale",
+    "type": "party",
+    "venueName": "Hilton Goa Resort, Candolim",
+    "area": "candolim",
+    "lat": 15.519893,
+    "lng": 73.794009,
+    "start": "2026-12-31T19:00:00+05:30",
+    "end": "2027-01-01T03:30:00+05:30",
+    "lineup": [
+      "VJ Vishwas (host)"
+    ],
+    "price": "Rs 3,999; Rs 7,999 with the after-party",
+    "ticketUrl": "https://www.district.in/events/midnight-royale-the-grand-new-years-eve-celebration-nye-2027-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/midnight-royale-the-grand-new-years-eve-celebration-nye-2027-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Dressy hotel New Year at Hilton's Coco Lounge, 7pm to 3:30am, hosted by VJ Vishwas; the after-party is ticketed apart.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/midnight-royale-the-grand-new-years-eve-celebration-nye-2027-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/midnight-royale-the-grand-new-years-eve-celebration-nye-2027-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/midnight-royale-the-grand-new-years-eve-celebration-nye-2027-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "w-goa-new-year-gala-1231",
+    "title": "New Year Gala Night at W Goa",
+    "type": "party",
+    "venueName": "Rockpool, W Goa",
+    "area": "vagator",
+    "lat": 15.604,
+    "lng": 73.7335,
+    "start": "2026-12-31T20:00:00+05:30",
+    "lineup": [
+      "DJ Cletus",
+      "Rinaldo x ELXR"
+    ],
+    "price": "Rs 29,500",
+    "ticketUrl": "https://www.district.in/events/new-year-gala-night-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-year-gala-night-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Cliff-top gala at W Goa's Rockpool from 8pm: live band, DJ Cletus, beachfront fireworks, and drinks and food included.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/new-year-gala-night-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/new-year-gala-night-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-year-gala-night-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "la-alphonso-bollywood-party-1231",
+    "title": "New Year Bollywood Party 2027",
+    "type": "party",
+    "venueName": "La Alphonso Marina Resort, Morjim",
+    "area": "morjim",
+    "lat": 15.627471,
+    "lng": 73.730718,
+    "start": "2026-12-31T19:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 49,999 table of 4, Rs 59,999 table of 6 (early bird)",
+    "ticketUrl": "https://www.district.in/events/new-year-bollywood-party-2027-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/new-year-bollywood-party-2027-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Family-friendly resort party in Morjim with Bollywood DJ, live band, buffet and kids' area; sold only as whole tables.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/new-year-bollywood-party-2027-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/new-year-bollywood-party-2027-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/new-year-bollywood-party-2027-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "radisson-shine-and-shimmer-1231",
+    "title": "Shine & Shimmer gala dinner",
+    "type": "party",
+    "venueName": "Upper Deck, Radisson Blu Resort, Cavelossim",
+    "area": "cavelossim",
+    "lat": 15.1761,
+    "lng": 73.9467,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T01:00:00+05:30",
+    "lineup": [
+      "Knight and Day",
+      "DJ Prinson"
+    ],
+    "price": "Rs 6,499 adult, Rs 2,799 child (5 to 12)",
+    "ticketUrl": "https://www.district.in/events/shine-shimmer-nye-gala-dinner-dec31-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/shine-shimmer-nye-gala-dinner-dec31-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "South Goa hotel gala with Knight and Day live, DJ Prinson, dinner and midnight fireworks, 8pm to 1am at Cavelossim.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://www.district.in/events/shine-shimmer-nye-gala-dinner-dec31-2026-buy-tickets",
+        "dates": "https://www.district.in/events/shine-shimmer-nye-gala-dinner-dec31-2026-buy-tickets",
+        "price": "https://www.district.in/events/shine-shimmer-nye-gala-dinner-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "unvrs-dj-ganesh-0101",
+    "title": "DJ Ganesh live at UNVRS",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2027-01-01T22:00:00+05:30",
+    "end": "2027-01-02T04:00:00+05:30",
+    "lineup": [
+      "DJ Ganesh"
+    ],
+    "price": "Entry Rs 1,000 women, Rs 2,500 men, Rs 3,000 couple; redeemable cover from Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood and commercial club night on New Year's Day with DJ Ganesh at UNVRS, Vagator, 10pm to 4am.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-ganesh-live-at-unvrs-vagator-weekend-blockbuster-jul12-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "unvrs-dj-sahil-gulati-0103",
+    "title": "DJ Sahil Gulati live at UNVRS",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2027-01-03T22:00:00+05:30",
+    "end": "2027-01-04T04:00:00+05:30",
+    "lineup": [
+      "DJ Sahil Gulati"
+    ],
+    "price": "Entry Rs 1,000 women, Rs 2,500 men, Rs 3,000 couple; redeemable cover from Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood and commercial hits with DJ Sahil Gulati at UNVRS in Vagator, 10pm to 4am on the holiday's last Sunday.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-yogii-live-at-unvrs-club-goa-may22-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-santa-after-dark-1231",
+    "title": "Santa After Dark: Midnight in Paradise",
+    "type": "party",
+    "placeId": "hilltop-vagator",
+    "venueName": "HillTop, Vagator",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-31T20:30:00+05:30",
+    "end": "2027-01-01T00:15:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,299",
+    "sourceUrl": "https://www.district.in/events/santa-after-dark-midnight-in-paradise-goa-2026-dec31-2026-buy-tickets",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Check with HillTop before paying: its own Enter The Void festival is sold for the same night at the same ground.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "price": "https://www.district.in/events/santa-after-dark-midnight-in-paradise-goa-2026-dec31-2026-buy-tickets"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "saltamontes-western-express-highway-1231",
+    "title": "Western Express Highway and Voyager",
+    "type": "gig",
+    "venueName": "Saltamontes, Anjuna",
+    "area": "anjuna",
+    "lat": 15.5777,
+    "lng": 73.751,
+    "start": "2026-12-31T20:00:00+05:30",
+    "lineup": [
+      "Western Express Highway",
+      "Voyager"
+    ],
+    "price": "Rs 1,000",
+    "sourceUrl": "https://allevents.in/goa/western-express-highway-and-voyager-live/3900031304856455",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Rock band in an Anjuna garden bar from 8pm, then Voyager's funk and house from 12:30am; seen only on listing sites.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://allevents.in/goa/western-express-highway-and-voyager-live/3900031304856455",
+        "price": "https://goa2go.in/event/western-express-highway-voyager-live-20261231-465487"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "purple-martini-purple-ball-1231",
+    "title": "The Purple Ball 2027",
+    "type": "party",
+    "placeId": "purple-martini",
+    "venueName": "Purple Martini",
+    "area": "anjuna",
+    "lat": 15.58308,
+    "lng": 73.73748,
+    "start": "2026-12-31T21:00:00+05:30",
+    "end": "2027-01-01T00:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://allevents.in/goa/purple-martini-goa-2027/3900031300242514",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Greek-themed New Year on the Anjuna cliff with DJs, live sax and percussion, 9pm to midnight; seen only on listing sites.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "lalit-rani-ko-he-nur-1231",
+    "title": "Rani Ko-He-Nur: Royale New Year",
+    "type": "party",
+    "venueName": "The LaLiT Golf & Spa Resort, Canacona",
+    "area": "palolem",
+    "lat": 14.991,
+    "lng": 74.0402,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T02:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 10,000",
+    "sourceUrl": "https://allevents.in/goa/rani-ko-he-nur-goas-royale-new-year-2027/3900031277883400",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Kitty Su pop-up at The LaLiT near Palolem, a rare big club-style New Year in the far south; seen only on listing sites.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "location": "https://allevents.in/goa/rani-ko-he-nur-goas-royale-new-year-2027/3900031277883400",
+        "price": "https://goa2go.in/event/rani-ko-he-nur-goa-s-royale-new-year-2027-20261231-e560c6"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "silver-sand-nye-blast-1231",
+    "title": "NYE Blast",
+    "type": "festival",
+    "placeId": "silver-sand-morjim",
+    "venueName": "Silver Sand, Morjim",
+    "area": "ashwem",
+    "lat": 15.63353,
+    "lng": 73.72235,
+    "start": "2026-12-31T22:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 4,999",
+    "sourceUrl": "https://goa2go.in/event/nye-blast-20261231-23a299",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Three-day psychedelic gathering by 3rd Eye Events, listed for Silver Sands in Morjim to 2 January; one listing only.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "price": "https://goa2go.in/event/nye-blast-20261231-23a299"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "salud-innerbloom-opening-0103",
+    "title": "Innerbloom season opening party",
+    "type": "party",
+    "placeId": "salud",
+    "venueName": "Salud",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2027-01-03T21:00:00+05:30",
+    "end": "2027-01-04T06:00:00+05:30",
+    "lineup": [],
+    "price": "From Rs 799",
+    "sourceUrl": "https://www.instagram.com/innerbloomexperience.in/p/Dg45ET4oJMs/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Innerbloom opens its season at Salud, Vagator; the organiser gives the date, a listing the hours, 9pm to 6am. No acts named.",
+    "verified": {
+      "on": "2026-12-17",
+      "sources": {
+        "price": "https://goa2go.in/event/innerbloom-season-opening-party-20270103-3a2faf",
+        "dates": "https://www.instagram.com/innerbloomexperience.in/p/Dg45ET4oJMs/"
+      },
+      "unconfirmed": []
+    }
+  }
+]

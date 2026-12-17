@@ -14,7 +14,7 @@
     "lat": 14.96596,
     "lng": 74.0467,
     "tier": 1,
-    "why": "A long, near-empty river-mouth beach protected for nesting turtles; Goa Tourism announced a Blue Flag for it for 2026-27.",
+    "why": "A long, near-empty river-mouth beach protected for nesting turtles, with an international Blue Flag for the 2026-27 season.",
     "tips": [
       "Do not plan on swimming: guides warn of a strong undertow here all year.",
       "Keep out of the fenced turtle nesting zones; nesting peaks from December to March.",
@@ -62,7 +62,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-01",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/256543728"
       },
@@ -91,7 +91,7 @@
     "tips": [
       "Go in the morning, when it is quietest; you can walk the sand north to Arambol for breakfast.",
       "Take care in the water, above all at low tide: locals advise against swimming here despite the lifeguard.",
-      "Goa Tourism announced a Blue Flag for it for 2026-27, alongside Galgibaga."
+      "It holds an international Blue Flag for the 2026-27 season, alongside Galgibaga in the south."
     ],
     "slots": [
       "breakfast",
@@ -179,7 +179,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/199363593",
         "hours": "https://wanderlog.com/list/geoCategory/1553529/best-sunset-viewpoints-in-goa"
@@ -254,7 +254,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/128594641",
         "price": "https://www.holidify.com/places/goa/agonda-beach-sightseeing-1836.html"
@@ -330,7 +330,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-07",
+      "on": "2026-12-17",
       "sources": {
         "location": "https://www.openstreetmap.org/way/156967124",
         "price": "https://www.holidify.com/places/goa/morjim-beach-sightseeing-1858.html"
