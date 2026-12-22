@@ -1,0 +1,3401 @@
+[
+  {
+    "id": "malaga-hello-sunshine-1226",
+    "title": "Hello Sunshine: Edition 2",
+    "type": "party",
+    "venueName": "Malaga Beach Paradise",
+    "area": "vagator",
+    "lat": 15.59585,
+    "lng": 73.7347,
+    "start": "2026-12-26T04:00:00+05:30",
+    "end": "2026-12-28T12:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/hello-sunshine-malaga-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Three dawn sessions of melodic and Afro house at Malaga in Vagator, 26 to 28 December from 4am; listing site only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "blue-corner-healing-wave-1226",
+    "title": "The Healing Wave 3.0, Benaulim",
+    "type": "other",
+    "placeId": "blue-corner-benaulim",
+    "venueName": "Blue Corner Beach Huts, Benaulim",
+    "area": "benaulim",
+    "lat": 15.25884,
+    "lng": 73.91859,
+    "start": "2026-12-26T07:00:00+05:30",
+    "end": "2026-12-26T09:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 699 cold plunge, Rs 1,800 sound bath, Rs 1,999 both",
+    "ticketUrl": "https://www.district.in/events/the-healing-wave-30-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/the-healing-wave-30-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Morning cold plunge and sound bath on Benaulim beach at Blue Corner, 7 to 9am; book either or both.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/the-healing-wave-30-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/the-healing-wave-30-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "bookworm-saligao-cycling-treasure-hunt-1226",
+    "title": "Cycling treasure hunt around Bookworm Saligao",
+    "type": "other",
+    "venueName": "Vinay & Jean Kalgutkar Community Centre, Saligao",
+    "area": "saligao",
+    "lat": 15.546,
+    "lng": 73.789,
+    "approx": true,
+    "start": "2026-12-26T16:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.bookwormgoa.in/bookworm-library-calendars_december-2026/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Bicycle treasure hunt around the Bookworm library in Saligao for ages 10 and up, 4.30 to 6pm; register with the library.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.bookwormgoa.in/bookworm-library-calendars_december-2026/"
+      },
+      "unconfirmed": [
+        "location",
+        "price"
+      ]
+    },
+    "end": "2026-12-26T18:00:00+05:30"
+  },
+  {
+    "id": "soul-travelling-christmas-socials-1226",
+    "title": "The Christmas Socials in Panjim",
+    "type": "other",
+    "placeId": "soul-travelling",
+    "venueName": "Petisco, opposite the Municipal Garden, Panjim (meeting point)",
+    "area": "panjim",
+    "lat": 15.49947,
+    "lng": 73.82873,
+    "start": "2026-12-26T16:30:00+05:30",
+    "end": "2026-12-26T20:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,799",
+    "ticketUrl": "https://www.soultravelling.in/service-page/the-christmas-socials",
+    "sourceUrl": "https://www.soultravelling.in/service-page/the-christmas-socials",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Sociable walk for strangers: feni cocktails, a clue hunt, homemade wine in an old house and shared cafreal; 4 hours.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/the-christmas-socials",
+        "price": "https://www.soultravelling.in/service-page/the-christmas-socials"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "bookworm-saligao-last-saturday-book-club-1226",
+    "title": "Last Saturday Book Club at Bookworm Saligao",
+    "type": "other",
+    "venueName": "Vinay & Jean Kalgutkar Community Centre, Saligao",
+    "area": "saligao",
+    "lat": 15.546,
+    "lng": 73.789,
+    "approx": true,
+    "start": "2026-12-26T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.bookwormgoa.in/bookworm-library-calendars_december-2026/",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Bookworm's monthly book club for readers of 14 and over at its Saligao library, from 5pm; register with the library.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.bookwormgoa.in/bookworm-library-calendars_december-2026/"
+      },
+      "unconfirmed": [
+        "location",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "de-soul-sante-rayed-room-1226",
+    "title": "Rayed Room (winter edition)",
+    "type": "party",
+    "venueName": "De Soul Santé, Morjim",
+    "area": "morjim",
+    "lat": 15.629,
+    "lng": 73.736,
+    "approx": true,
+    "start": "2026-12-26T17:00:00+05:30",
+    "lineup": [
+      "GARR1SON",
+      "Nana Mom",
+      "Analogue Junkie",
+      "Claire Delune"
+    ],
+    "price": "Rs 699 women, Rs 1,199 men, Rs 1,499 couple",
+    "ticketUrl": "https://www.skillboxes.com/events/rayed-room-winter-edition-sbrcutxl",
+    "sourceUrl": "https://www.skillboxes.com/events/rayed-room-winter-edition-sbrcutxl",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "House and techno at De Soul Santé beach club in Morjim from 5pm; the ticket page also prints 5am, so check before going.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/rayed-room-winter-edition-sbrcutxl",
+        "price": "https://www.skillboxes.com/events/rayed-room-winter-edition-sbrcutxl"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "indian-summer-sand-in-my-shoes-1226",
+    "title": "Sand in My Shoes sundowner",
+    "type": "party",
+    "venueName": "Indian Summer Beach Restro, Baga",
+    "area": "baga",
+    "lat": 15.55233,
+    "lng": 73.75324,
+    "start": "2026-12-26T17:00:00+05:30",
+    "end": "2026-12-26T20:00:00+05:30",
+    "lineup": [],
+    "price": "Free entry; Rs 999 full cover",
+    "ticketUrl": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Sunset DJ session on Baga beach at Indian Summer, 5 to 8pm; entry is free with a pass booked ahead.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+        "dates": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+        "price": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soul-travelling-crib-hopping-1226",
+    "title": "Crib hopping in south Goa",
+    "type": "other",
+    "venueName": "Silva Heritage, Benaulim (meeting point)",
+    "area": "benaulim",
+    "lat": 15.26,
+    "lng": 73.928,
+    "approx": true,
+    "start": "2026-12-26T17:00:00+05:30",
+    "end": "2026-12-26T20:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,299",
+    "ticketUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "sourceUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Tour of Benaulim's Christmas cribs, a water crib among them, then build one together over snacks and tea; 3 hours.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.soultravelling.in/booking-calendar/crib-hopping-experience-in-south-goa",
+        "price": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "gate-no-3-novak-1226",
+    "title": "Novak live at Gate No. 3",
+    "type": "party",
+    "venueName": "Gate No. 3, Vagator",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-26T18:00:00+05:30",
+    "end": "2026-12-27T04:00:00+05:30",
+    "lineup": [
+      "Novak"
+    ],
+    "price": "From Rs 3,500",
+    "ticketUrl": "https://www.district.in/events/novak-live-goa-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/novak-live-goa-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Novak plays a live set at Gate No. 3, part of its run of nightly international headliners.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/novak-live-goa-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/novak-live-goa-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "greenr-murder-mystery-1226",
+    "title": "Murder Mystery: Traitors Night",
+    "type": "other",
+    "venueName": "Greenr Cafe, Assagao",
+    "area": "assagao",
+    "lat": 15.59348,
+    "lng": 73.77598,
+    "start": "2026-12-26T18:00:00+05:30",
+    "end": "2026-12-26T20:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/murder-mystery-traitors-night-greenr-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Two-hour bluffing game at Greenr Cafe in Assagao: everyone gets a secret role, a few are traitors; listing site only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "rickys-soulmate-saturday-1226",
+    "title": "Soulmate Saturday",
+    "type": "party",
+    "venueName": "Ricky's Pool Club by Tito's, Calangute",
+    "area": "calangute",
+    "lat": 15.546,
+    "lng": 73.765,
+    "approx": true,
+    "start": "2026-12-26T18:00:00+05:30",
+    "end": "2026-12-27T01:30:00+05:30",
+    "lineup": [
+      "DJ Blue",
+      "DJ Ayaz"
+    ],
+    "sourceUrl": "https://goatonight.com/events/soulmate-saturday-rickys-pool-club-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Poolside party with two DJs and fire dancers at Ricky's Pool Club in Calangute, 6pm to 1.30am; listing site only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "titos-bolo-bolo-rihya-1226",
+    "title": "Bolo Bolo Bollywood with RIHYA",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-26T18:00:00+05:30",
+    "lineup": [
+      "RIHYA"
+    ],
+    "price": "From Rs 1,000, redeemable on food and drink",
+    "ticketUrl": "https://titosgoa.com/events/cmuccvdbo01mfwjhtx34hj905",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/Df7GcwXNa1V/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood night at Club Tito's with a live act by RIHYA, from 6pm; now on Tito's own events page, cover redeemable.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccvdbo01mfwjhtx34hj905",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "fontainhas-christmas-walk-1226",
+    "title": "Fontainhas Christmas walk",
+    "type": "other",
+    "placeId": "fontainhas",
+    "venueName": "Fontainhas",
+    "area": "panjim",
+    "lat": 15.49666,
+    "lng": 73.83108,
+    "start": "2026-12-26T18:30:00+05:30",
+    "end": "2026-12-26T20:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,000; children Rs 1,000",
+    "ticketUrl": "https://www.district.in/events/fontainhas-christmas-walk-dec19-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/fontainhas-christmas-walk-dec19-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Guided evening walk through the lit-up Latin Quarter of Panjim, 6.30 to 8.30pm; the last date on sale.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/fontainhas-christmas-walk-dec19-2026-buy-tickets",
+        "price": "https://www.district.in/events/fontainhas-christmas-walk-dec19-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "third-chair-drum-social-1226",
+    "title": "TTC Drum Social: Christmas special",
+    "type": "other",
+    "venueName": "The Third Chair, Candolim",
+    "area": "candolim",
+    "lat": 15.52,
+    "lng": 73.766,
+    "approx": true,
+    "start": "2026-12-26T18:30:00+05:30",
+    "end": "2026-12-26T20:30:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/events/ttc-drum-social-christmas-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Christmas drum circle run by Anjuna Drum Circle at The Third Chair in Candolim, 6.30 to 8.30pm; listing site only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "indian-summer-catch-of-the-coast-1226",
+    "title": "Catch of the Coast seafood festival",
+    "type": "other",
+    "venueName": "Indian Summer Beach Restro, Baga",
+    "area": "baga",
+    "lat": 15.55233,
+    "lng": 73.75324,
+    "start": "2026-12-26T19:00:00+05:30",
+    "end": "2026-12-26T23:59:00+05:30",
+    "lineup": [],
+    "price": "Rs 499 cover",
+    "ticketUrl": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Seafood evening on Baga beach: grilled catch, a live barbecue and a band, family-friendly, from 7pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+        "dates": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "mayan-beatcrush-1226",
+    "title": "Beatcrush live at Mayan Beach Club",
+    "type": "gig",
+    "venueName": "Mayan Beach Club, Anjuna",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-26T19:00:00+05:30",
+    "lineup": [
+      "Beatcrush"
+    ],
+    "price": "Rs 799",
+    "ticketUrl": "https://www.skillboxes.com/events/mayan-beach-club-presents-beatcrush-live-sbusslpn",
+    "sourceUrl": "https://www.skillboxes.com/events/mayan-beach-club-presents-beatcrush-live-sbusslpn",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Beatcrush play live at Mayan Beach Club at the sunset point above Anjuna beach, from 7pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/mayan-beach-club-presents-beatcrush-live-sbusslpn",
+        "price": "https://www.skillboxes.com/events/mayan-beach-club-presents-beatcrush-live-sbusslpn"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "beno-aakash-mehta-1226",
+    "title": "Aakash Mehta: End of the Year",
+    "type": "gig",
+    "venueName": "BENO, Benaulim",
+    "area": "benaulim",
+    "lat": 15.2516,
+    "lng": 73.9353,
+    "start": "2026-12-26T20:00:00+05:30",
+    "end": "2026-12-26T21:30:00+05:30",
+    "lineup": [
+      "Aakash Mehta"
+    ],
+    "sourceUrl": "https://allevents.in/goa/aakash-mehta-live-end-of-the-year/3900031292196134",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Stand-up comedian Aakash Mehta in a rare south Goa show, 90 minutes from 8pm; seen only on a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://allevents.in/goa/aakash-mehta-live-end-of-the-year/3900031292196134"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dpedro-perseverance-festival-1226",
+    "title": "Perseverance Festival",
+    "type": "festival",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.65511,
+    "lng": 73.71979,
+    "start": "2026-12-26T20:00:00+05:30",
+    "end": "2026-12-28T10:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,000 a day, Rs 5,500 both nights",
+    "ticketUrl": "https://tickets.partyhunt.com/events/perseverance-festival-26-dec-2026-dpedro-inn-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/perseverance-festival-26-dec-2026-dpedro-inn-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two-night electronic festival at DPedro in Mandrem; both cheaper ticket releases have sold out.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/perseverance-festival-26-dec-2026-dpedro-inn-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/perseverance-festival-26-dec-2026-dpedro-inn-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "placeId": "dpedro-inn"
+  },
+  {
+    "id": "elephant-and-co-paradisco-1226",
+    "title": "ParaDisco",
+    "type": "party",
+    "placeId": "elephant-and-co",
+    "venueName": "Elephant & Co.",
+    "area": "anjuna",
+    "lat": 15.5772045,
+    "lng": 73.7522705,
+    "start": "2026-12-26T20:00:00+05:30",
+    "lineup": [
+      "Kamari",
+      "MusicKlunatic",
+      "Nida",
+      "Sandy Sal 'Aura'"
+    ],
+    "price": "Rs 699",
+    "ticketUrl": "https://www.skillboxes.com/events/paradisco-goa-sbeqtijq",
+    "sourceUrl": "https://www.skillboxes.com/events/paradisco-goa-sbeqtijq",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Disco, funk and house from four selectors at Elephant & Co. in Anjuna, from 8pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/paradisco-goa-sbeqtijq",
+        "price": "https://www.skillboxes.com/events/paradisco-goa-sbeqtijq"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-re-psycle-1226",
+    "title": "Re-Psycle: Psy 30.0",
+    "type": "party",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora, Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2026-12-26T20:00:00+05:30",
+    "end": "2026-12-27T06:00:00+05:30",
+    "lineup": [
+      "Analilia",
+      "Lucy Coco",
+      "Shayyy",
+      "Ballistik",
+      "EKA"
+    ],
+    "price": "Rs 1,000 solo, Rs 1,500 couple",
+    "ticketUrl": "https://tickets.partyhunt.com/events/re-psycle-psy-300-26-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/re-psycle-psy-300-26-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Night that moves from techno through psy-tech to full psytrance, with an LED show, at House of Chapora.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/re-psycle-psy-300-26-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/re-psycle-psy-300-26-dec-2026-house-of-chapora-by-the-bay-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "masaya-off-radar-1226",
+    "title": "Off Radar Experience",
+    "type": "festival",
+    "placeId": "masaya",
+    "venueName": "Masaya",
+    "area": "vagator",
+    "lat": 15.5919233,
+    "lng": 73.7349863,
+    "start": "2026-12-26T20:00:00+05:30",
+    "end": "2026-12-30T14:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,400 a day, Rs 5,310 festival pass, Rs 14,160 backstage",
+    "ticketUrl": "https://www.district.in/events/off-radar-experience-goa-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/off-radar-experience-goa-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Four days and two stages at Masaya beach club: techno, trance and hardgroove on one, house on the other; 50-plus acts.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/off-radar-experience-goa-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/off-radar-experience-goa-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "saltamontes-andrey-igor-duo-1226",
+    "title": "Andrey & Igor Duo live",
+    "type": "gig",
+    "venueName": "Saltamontes Garden Cafe & Bar, Anjuna",
+    "area": "anjuna",
+    "lat": 15.57767,
+    "lng": 73.75098,
+    "start": "2026-12-26T20:00:00+05:30",
+    "end": "2026-12-26T22:00:00+05:30",
+    "lineup": [
+      "Andrey & Igor Duo"
+    ],
+    "price": "Rs 300",
+    "ticketUrl": "https://tickets.partyhunt.com/events/andrey-igor-duo-live-26-dec-2026-saltamontes-garden-cafe-bar-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/andrey-igor-duo-live-26-dec-2026-saltamontes-garden-cafe-bar-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Two-man live set in the garden at Saltamontes, Anjuna, 8 to 10pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/andrey-igor-duo-live-26-dec-2026-saltamontes-garden-cafe-bar-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/andrey-igor-duo-live-26-dec-2026-saltamontes-garden-cafe-bar-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "artistry-chinapa-browncoat-1226",
+    "title": "Nikhil Chinapa + Browncoat at Artistry",
+    "type": "party",
+    "venueName": "Artistry Goa, Vagator",
+    "area": "vagator",
+    "lat": 15.5949,
+    "lng": 73.7512,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T02:00:00+05:30",
+    "lineup": [
+      "Nikhil Chinapa",
+      "Browncoat",
+      "Cosmic Stallion",
+      "DJ Flip Soul"
+    ],
+    "price": "Rs 1,000 early bird, Rs 5,000 backstage",
+    "ticketUrl": "https://www.district.in/events/nikhil-chinapa-browncoat-at-artistry-goa-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/nikhil-chinapa-browncoat-at-artistry-goa-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Nikhil Chinapa, who helped start Indian dance music, shares Artistry with melodic act Browncoat; 9pm to 2am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/nikhil-chinapa-browncoat-at-artistry-goa-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/nikhil-chinapa-browncoat-at-artistry-goa-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "da-luna-vagator-dancefloor-adventures-1226",
+    "title": "Vagator Dancefloor Adventures",
+    "type": "party",
+    "venueName": "Da Luna, Panchayat Road, Vagator",
+    "area": "vagator",
+    "lat": 15.599,
+    "lng": 73.741,
+    "approx": true,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T08:00:00+05:30",
+    "lineup": [
+      "Pantomiman",
+      "Psycatrick",
+      "Daani",
+      "Shastra",
+      "Hersh"
+    ],
+    "price": "Rs 1,000",
+    "ticketUrl": "https://tickets.partyhunt.com/events/vagator-dancefloor-adventures-26-dec-2026-da-luna-club-bar-restaurant-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/vagator-dancefloor-adventures-26-dec-2026-da-luna-club-bar-restaurant-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "All-night tech and psytrance at Da Luna in Vagator, 9pm to 8am, with Looney Moon's Pantomiman from France.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/vagator-dancefloor-adventures-26-dec-2026-da-luna-club-bar-restaurant-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/vagator-dancefloor-adventures-26-dec-2026-da-luna-club-bar-restaurant-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "dynamo-mahaul-1226",
+    "title": "MAHAUL by N'Vevibe (day 2)",
+    "type": "festival",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-26T21:00:00+05:30",
+    "lineup": [
+      "KAS:ST",
+      "Matt Sassari",
+      "Space 92",
+      "Mia Mendi",
+      "Blake Light",
+      "Woodcamp",
+      "Nikka Lorak"
+    ],
+    "price": "Rs 1,000 a day, Rs 1,500 couple; three days Rs 1,500, couple Rs 2,000",
+    "ticketUrl": "https://www.district.in/events/mahaul-by-nvevibe-dec25-2026-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/mahaulofc/reel/DgXMQ9uuUib/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Second night of MAHAUL techno at Dynamo, Vagator. Partyhunt says 9pm to 10am, District says 4pm to 11pm: check the hours first.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://tickets.partyhunt.com/events/mahaul-25-dec-2026-dynamo-buy-tickets",
+        "dates": "https://www.district.in/events/mahaul-by-nvevibe-dec25-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "end": "2026-12-27T10:00:00+05:30"
+  },
+  {
+    "id": "fiturr-christmas-leftovers-1226",
+    "title": "Christmas Leftovers ft. Meraki",
+    "type": "party",
+    "venueName": "Fiturr, Anjuna Beach Road",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T05:00:00+05:30",
+    "lineup": [
+      "Meraki"
+    ],
+    "price": "Rs 1,052 women after 11pm, Rs 1,578 men, Rs 2,104 couple, full cover",
+    "ticketUrl": "https://tickets.partyhunt.com/events/christmas-leftovers-26-dec-2026-fiturr-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/christmas-leftovers-26-dec-2026-fiturr-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Boxing Day club night with Meraki at House of Fiturr, Anjuna, from 9pm; belly dancers, and women drink free.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/christmas-leftovers-26-dec-2026-fiturr-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/christmas-leftovers-26-dec-2026-fiturr-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "gox-dubai-style-yacht-party-1226",
+    "title": "GOX Dubai Style Yacht Party",
+    "type": "party",
+    "venueName": "Fishing Jetty, Ribandar",
+    "area": "panjim",
+    "lat": 15.50581,
+    "lng": 73.86569,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T01:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,000 women, Rs 2,500 men; full cover Rs 3,000 and 4,000",
+    "ticketUrl": "https://tickets.partyhunt.com/events/gox-dubai-style-yacht-party-26-dec-2026-fishing-jetty-ribandar-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/gox-dubai-style-yacht-party-26-dec-2026-fishing-jetty-ribandar-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Four-hour party boat leaving Ribandar jetty at 9pm; some listings wrongly say Morjim.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://tickets.partyhunt.com/events/gox-dubai-style-yacht-party-26-dec-2026-fishing-jetty-ribandar-buy-tickets",
+        "dates": "https://tickets.partyhunt.com/events/gox-dubai-style-yacht-party-26-dec-2026-fishing-jetty-ribandar-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/gox-dubai-style-yacht-party-26-dec-2026-fishing-jetty-ribandar-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "goya-dj-shadow-dubai-1226",
+    "title": "DJ Shadow Dubai at Goya",
+    "type": "party",
+    "venueName": "Goya Night Club, Vagator",
+    "area": "vagator",
+    "lat": 15.5969,
+    "lng": 73.7497,
+    "start": "2026-12-26T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Shadow Dubai"
+    ],
+    "sourceUrl": "https://goatonight.com/events/dj-shadow-dubai-goya-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bollywood remix DJ on the Saturday before New Year; seen through a listing site, hours and price not given.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "nines-dj-yogii-1226",
+    "title": "DJ Yogii at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T04:00:00+05:30",
+    "lineup": [
+      "DJ Yogii"
+    ],
+    "price": "Cover Rs 1,500 women, Rs 4,000 couple, Rs 5,000 men",
+    "ticketUrl": "https://www.district.in/events/dj-yogii-at-the-nines-goa-christmas-weekend-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-yogii-at-the-nines-goa-christmas-weekend-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Christmas-weekend club night with DJ Yogii at the indoor Nines on Ozran Beach Road, 9pm to 4am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "dates": "https://www.district.in/events/dj-yogii-at-the-nines-goa-christmas-weekend-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-yogii-at-the-nines-goa-christmas-weekend-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soho-calangute-bollywood-circus-1226",
+    "title": "Bollywood Circus ft. Aerreo",
+    "type": "party",
+    "placeId": "soho-calangute",
+    "venueName": "Soho Goa",
+    "area": "baga",
+    "lat": 15.5637371,
+    "lng": 73.7518299,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T04:00:00+05:30",
+    "lineup": [
+      "DJ Aerreo"
+    ],
+    "sourceUrl": "https://goatonight.com/events/bollywood-circus-aerreo-soho-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bollywood hits from DJ Aerreo at Soho on the Calangute-Baga road, 9pm to 4am; seen through a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "titlie-house-of-bandana-1226",
+    "title": "House of Bandana ft. Khyber",
+    "type": "party",
+    "placeId": "titlie",
+    "venueName": "Titlie",
+    "area": "vagator",
+    "lat": 15.5957188,
+    "lng": 73.7348082,
+    "start": "2026-12-26T21:00:00+05:30",
+    "end": "2026-12-27T03:00:00+05:30",
+    "lineup": [
+      "Khyber"
+    ],
+    "price": "Cover Rs 1,499 women, Rs 2,499 men, Rs 3,499 couple (early bird)",
+    "ticketUrl": "https://www.district.in/events/house-of-bandana-featuring-khyber-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/house-of-bandana-featuring-khyber-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "House of Bandana night with Khyber at Titlie on the Vagator cliff, 9pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/house-of-bandana-featuring-khyber-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/house-of-bandana-featuring-khyber-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "vagalumme-sharma-ji-ki-mehfil-1226",
+    "title": "Sharma Ji Ki Mehfil",
+    "type": "gig",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-26T21:00:00+05:30",
+    "lineup": [
+      "Sharma Ji Ki Mehfil"
+    ],
+    "sourceUrl": "https://goatonight.com/events/sharma-ji-ki-mehfil-vagalumme-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Sing-along night of Sufi and Bollywood songs at Vagalumme from 9pm; seen through a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://allevents.in/goa/countdown-to-2027-ft-dj-esha-vagalumme-goa/3900031227226038"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "d-dropp-pop-that-cherry-1226",
+    "title": "Pop That Cherry at D-Dropp",
+    "type": "party",
+    "placeId": "d-dropp-hammerzz",
+    "venueName": "D-Dropp Hammerzz",
+    "area": "vagator",
+    "lat": 15.5948221,
+    "lng": 73.7350726,
+    "start": "2026-12-26T22:00:00+05:30",
+    "end": "2026-12-27T03:40:00+05:30",
+    "lineup": [
+      "Tanishq",
+      "Himani",
+      "Tranquill",
+      "Undaman"
+    ],
+    "sourceUrl": "https://goatonight.com/events/pop-that-cherry-at-hammerzz-d-dropp-12-26/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Boxing Day club night with four DJs at D-Dropp on Ozran Beach Road from 10pm; seen on listing sites only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "las-olas-dj-sunny-leone-1226",
+    "title": "DJ Sunny Leone at Las Olas",
+    "type": "party",
+    "placeId": "las-olas",
+    "venueName": "Las Olas",
+    "area": "baga",
+    "lat": 15.55765,
+    "lng": 73.75118,
+    "start": "2026-12-26T22:00:00+05:30",
+    "end": "2026-12-27T04:30:00+05:30",
+    "lineup": [
+      "Sunny Leone"
+    ],
+    "price": "Rs 1,000 women, Rs 5,000 couple, Rs 6,000 men",
+    "ticketUrl": "https://www.district.in/events/dj-sunny-leone-at-las-olas-beach-club-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-sunny-leone-at-las-olas-beach-club-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Actor Sunny Leone plays a Bollywood DJ set at Las Olas in Baga, 10pm to 4:30am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-sunny-leone-at-las-olas-beach-club-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-sunny-leone-at-las-olas-beach-club-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "sag-fatorda-junior-chess-1227",
+    "title": "Prime Engage junior chess championship",
+    "type": "other",
+    "venueName": "Sports Authority of Goa Multipurpose Hall, Fatorda",
+    "area": "margao",
+    "lat": 15.28571,
+    "lng": 73.9618,
+    "start": "2026-12-27T09:00:00+05:30",
+    "end": "2026-12-27T17:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 399 registration",
+    "ticketUrl": "https://www.district.in/events/prime-engage-jr-chess-championship--goa-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/prime-engage-jr-chess-championship--goa-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "One-day chess tournament for under-8s to under-16s at the sports hall in Fatorda, 9am to 5pm; entry by registration.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/prime-engage-jr-chess-championship--goa-buy-tickets",
+        "dates": "https://www.district.in/events/prime-engage-jr-chess-championship--goa-buy-tickets",
+        "price": "https://www.district.in/events/prime-engage-jr-chess-championship--goa-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "museum-of-goa-no-fathers-in-kashmir-1227",
+    "title": "MOG Sundays: No Fathers in Kashmir screening",
+    "type": "other",
+    "placeId": "museum-of-goa",
+    "venueName": "Museum of Goa",
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "start": "2026-12-27T11:30:00+05:30",
+    "end": "2026-12-27T13:00:00+05:30",
+    "lineup": [],
+    "price": "Free; RSVP required",
+    "sourceUrl": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Free late-morning screening of Ashvin Kumar's Kashmir coming-of-age film, closing the museum's December Sunday series.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/",
+        "price": "https://museumofgoa.com/program/film-screening-no-fathers-in-kashmir/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "museum-of-goa-foil-embossing-1227",
+    "title": "Foil embossing workshop for children",
+    "type": "other",
+    "placeId": "museum-of-goa",
+    "venueName": "Children's Art Studio, Museum of Goa",
+    "area": "nerul",
+    "lat": 15.52564,
+    "lng": 73.79531,
+    "start": "2026-12-27T16:00:00+05:30",
+    "end": "2026-12-27T18:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 600; register ahead",
+    "sourceUrl": "https://museumofgoa.com/program/foil-embossing-workshop/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Children of 4 and over press patterns into foil at the Museum of Goa's art studio, 4 to 6pm; places must be booked.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://museumofgoa.com/program/foil-embossing-workshop/",
+        "price": "https://museumofgoa.com/program/foil-embossing-workshop/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soul-travelling-christmas-feast-1227",
+    "title": "Christmas Feast with a Goan family",
+    "type": "other",
+    "venueName": "Sinquerim car park (meeting point)",
+    "area": "sinquerim",
+    "lat": 15.5,
+    "lng": 73.771,
+    "approx": true,
+    "start": "2026-12-27T16:30:00+05:30",
+    "end": "2026-12-27T20:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,540",
+    "ticketUrl": "https://www.soultravelling.in/service-page/christmas-feast",
+    "sourceUrl": "https://www.soultravelling.in/service-page/christmas-feast",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Sunset walk in Aguada village, punch-making, carols and a Goan Christmas dinner in a family home; about 4 hours.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/christmas-feast",
+        "price": "https://www.soultravelling.in/service-page/christmas-feast"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "indian-summer-sand-in-my-shoes-1227",
+    "title": "Sand in My Shoes sundowner",
+    "type": "party",
+    "venueName": "Indian Summer Beach Restro, Baga",
+    "area": "baga",
+    "lat": 15.55233,
+    "lng": 73.75324,
+    "start": "2026-12-27T17:00:00+05:30",
+    "end": "2026-12-27T20:00:00+05:30",
+    "lineup": [],
+    "price": "Free entry; Rs 999 full cover",
+    "ticketUrl": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Sunset DJ session on Baga beach at Indian Summer, 5 to 8pm; entry is free with a pass booked ahead.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+        "dates": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets",
+        "price": "https://www.district.in/events/sand-in-my-shoes-sundowner-dec15-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "soul-travelling-crib-hopping-1227",
+    "title": "Crib hopping in south Goa",
+    "type": "other",
+    "venueName": "Silva Heritage, Benaulim (meeting point)",
+    "area": "benaulim",
+    "lat": 15.26,
+    "lng": 73.928,
+    "approx": true,
+    "start": "2026-12-27T17:00:00+05:30",
+    "end": "2026-12-27T20:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,299",
+    "ticketUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "sourceUrl": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Tour of Benaulim's Christmas cribs, a water crib among them, then build one together over snacks and tea; 3 hours.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa",
+        "price": "https://www.soultravelling.in/service-page/crib-hopping-experience-in-south-goa"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "verre-dj-suketu-1227",
+    "title": "DJ Suketu: The Last Sundowner",
+    "type": "party",
+    "placeId": "verre",
+    "venueName": "Verre",
+    "area": "dona-paula",
+    "lat": 15.47072,
+    "lng": 73.80802,
+    "start": "2026-12-27T17:00:00+05:30",
+    "end": "2026-12-27T23:00:00+05:30",
+    "lineup": [
+      "DJ Suketu"
+    ],
+    "price": "Rs 3,500 women, Rs 4,500 stag, Rs 6,500 couple",
+    "ticketUrl": "https://www.district.in/events/dj-suketu-live-at-verre-the-last-sundowner-dec27-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/dj-suketu-live-at-verre-the-last-sundowner-dec27-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood remix veteran DJ Suketu plays a sunset rooftop party at Verre, Miramar, on the last Sunday of the year.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/dj-suketu-live-at-verre-the-last-sundowner-dec27-2026-buy-tickets",
+        "price": "https://www.district.in/events/dj-suketu-live-at-verre-the-last-sundowner-dec27-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-francis-mercier-1227",
+    "title": "Francis Mercier at Gate No. 3",
+    "type": "party",
+    "venueName": "Gate No. 3, Vagator",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-27T18:00:00+05:30",
+    "end": "2026-12-28T04:00:00+05:30",
+    "lineup": [
+      "Francis Mercier"
+    ],
+    "price": "From Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/francis-mercier-goa-dec27-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/francis-mercier-goa-dec27-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Afro house night at Gate No. 3 headlined by Francis Mercier.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/francis-mercier-goa-dec27-2026-buy-tickets",
+        "price": "https://www.district.in/events/francis-mercier-goa-dec27-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-septom-1227",
+    "title": "SeptOM Festival 2026 (day 1)",
+    "type": "festival",
+    "placeId": "hilltop-vagator",
+    "venueName": "Hilltop",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-27T18:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Anoebis",
+      "Agneton",
+      "Dimension 5",
+      "Green Nuns of the Revolution",
+      "Subcouds",
+      "Shakta",
+      "Alien Project",
+      "Planet 604",
+      "Tuy Tuy",
+      "P.T.S.D."
+    ],
+    "price": "Rs 13,950 to 15,400 festival pass",
+    "ticketUrl": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+    "sourceUrl": "https://www.instagram.com/septomgathering/p/Dclln4DCn2J/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "SeptOM opens three days of psytrance at Hilltop, Vagator; a listing names Shakta, Dimension 5 and Alien Project.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+        "dates": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-bolo-bolo-ruhi-1227",
+    "title": "Bolo Bolo Bollywood with RUHI",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-27T18:00:00+05:30",
+    "lineup": [
+      "RUHI"
+    ],
+    "price": "From Rs 1,000, redeemable on food and drink",
+    "ticketUrl": "https://titosgoa.com/events/cmuccwkz901rhwjhttv9f6ise",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/Df92Wl0NVyL/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood night at Club Tito's with a live act by RUHI, from 6pm; now on Tito's own events page, cover redeemable.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccwkz901rhwjhttv9f6ise",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "echo-hugel-1227",
+    "title": "Hugel India Tour: Goa",
+    "type": "party",
+    "venueName": "Echo, Vagator",
+    "area": "vagator",
+    "lat": 15.59455,
+    "lng": 73.73672,
+    "start": "2026-12-27T19:00:00+05:30",
+    "end": "2026-12-27T23:59:00+05:30",
+    "lineup": [
+      "Hugel"
+    ],
+    "price": "Rs 3,999 to 14,999",
+    "ticketUrl": "https://www.district.in/events/hugel-india-tour-goa-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/hugel-india-tour-goa-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "French Latin and Afro house producer brings his India tour to Echo in Vagator; some VIP tiers have sold out.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/hugel-india-tour-goa-2026-buy-tickets",
+        "dates": "https://www.district.in/events/hugel-india-tour-goa-2026-buy-tickets",
+        "price": "https://www.district.in/events/hugel-india-tour-goa-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "this-is-it-tek-it-easy-1227",
+    "title": "Tek It Easy",
+    "type": "party",
+    "venueName": "This Is It, Arambol",
+    "area": "arambol",
+    "lat": 15.69268,
+    "lng": 73.70073,
+    "start": "2026-12-27T19:00:00+05:30",
+    "end": "2026-12-27T23:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 500",
+    "ticketUrl": "https://tickets.partyhunt.com/events/tek-it-easy-this-is-it-beach-restaurant-bar-27-dec-2026",
+    "sourceUrl": "https://tickets.partyhunt.com/events/tek-it-easy-this-is-it-beach-restaurant-bar-27-dec-2026",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Early Sunday dance session at the This Is It beach bar north of Arambol beach, 7 to 11pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/tek-it-easy-this-is-it-beach-restaurant-bar-27-dec-2026",
+        "price": "https://tickets.partyhunt.com/events/tek-it-easy-this-is-it-beach-restaurant-bar-27-dec-2026"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "z-square-daniel-fernandes-1227",
+    "title": "Do You Know Who I Am? (live taping)",
+    "type": "other",
+    "venueName": "Z Square Banquets, Hotel Ashok Plaza, Panaji",
+    "area": "panjim",
+    "lat": 15.497,
+    "lng": 73.824,
+    "approx": true,
+    "start": "2026-12-27T19:30:00+05:30",
+    "end": "2026-12-27T21:00:00+05:30",
+    "lineup": [
+      "Daniel Fernandes"
+    ],
+    "sourceUrl": "https://allevents.in/goa/do-you-know-who-i-am-live-taping/3900030962605305",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Daniel Fernandes records his stand-up special on family and identity in Panjim; only a listing site shows it so far.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://allevents.in/goa/do-you-know-who-i-am-live-taping/3900030962605305"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "artistry-somad-last-dance-1227",
+    "title": "SoMAD: The Last Dance",
+    "type": "party",
+    "venueName": "Artistry Goa, Vagator",
+    "area": "vagator",
+    "lat": 15.5949,
+    "lng": 73.7512,
+    "start": "2026-12-27T20:00:00+05:30",
+    "end": "2026-12-28T05:00:00+05:30",
+    "lineup": [
+      "Tom Enzy",
+      "Kampai",
+      "Pavnii",
+      "Vidur Grover",
+      "Aditee",
+      "Pearlita",
+      "APCN",
+      "Yaan",
+      "Eljo"
+    ],
+    "price": "Rs 299 to 499",
+    "ticketUrl": "https://www.skillboxes.com/events/somad-last-dance-2026-x-artistry-goa-ft-kampai-pavnii-aditee-pearlita-more-sbjjmivh",
+    "sourceUrl": "https://www.skillboxes.com/events/somad-last-dance-2026-x-artistry-goa-ft-kampai-pavnii-aditee-pearlita-more-sbjjmivh",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Nine DJs over nine hours at Artistry in Vagator, 8pm to 5am, for one of the cheapest tickets of the week.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/somad-last-dance-2026-x-artistry-goa-ft-kampai-pavnii-aditee-pearlita-more-sbjjmivh",
+        "price": "https://www.skillboxes.com/events/somad-last-dance-2026-x-artistry-goa-ft-kampai-pavnii-aditee-pearlita-more-sbjjmivh"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-technologic-1227",
+    "title": "Technologic 35.0",
+    "type": "party",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora, Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2026-12-27T20:00:00+05:30",
+    "end": "2026-12-28T06:00:00+05:30",
+    "lineup": [
+      "Eldritch",
+      "Frost",
+      "Karan Vig",
+      "Mojotraxx",
+      "Swami Araami",
+      "Zeeqar"
+    ],
+    "price": "Rs 1,000 solo, Rs 1,500 couple",
+    "ticketUrl": "https://tickets.partyhunt.com/events/technologic-350-27-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/technologic-350-27-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "35th edition of the dark techno and trance night at House of Chapora, with an LED show.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/technologic-350-27-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/technologic-350-27-dec-2026-house-of-chapora-by-the-bay-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "orion-beach-festival-1227",
+    "title": "Orion Beach Festival",
+    "type": "festival",
+    "placeId": "orion-beach-club",
+    "venueName": "Orion Beach Club",
+    "area": "ashwem",
+    "lat": 15.63884,
+    "lng": 73.72024,
+    "start": "2026-12-27T20:00:00+05:30",
+    "end": "2026-12-30T07:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,000 to 4,500 on MadVibes (day or festival pass); Rs 3,500 a day on Partyhunt",
+    "ticketUrl": "https://tickets.madvibes.in/product/orionbeachcestival/",
+    "sourceUrl": "https://tickets.partyhunt.com/events/orion-beach-festival-27-dec-2026-orion-beach-restaurant-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Three nights of psytrance on the beach at Orion, one stage a night: Goa and full-on, forest and hi-tech, then psycore.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/orion-beach-festival-27-dec-2026-orion-beach-restaurant-buy-tickets",
+        "price": "https://tickets.madvibes.in/product/orionbeachcestival/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "rrov-levi-desert-sunset-1227",
+    "title": "RROV & Levi: Desert Sunset Session",
+    "type": "party",
+    "venueName": "RROV, Vagator",
+    "area": "vagator",
+    "lat": 15.59519,
+    "lng": 73.73631,
+    "start": "2026-12-27T20:00:00+05:30",
+    "end": "2026-12-28T00:00:00+05:30",
+    "lineup": [
+      "RROV",
+      "Levi"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6ab6875b9484ef30cba0da86",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Sunset-into-night set by RROV and Levi at the RROV venue in Vagator from 8pm; one listing, no ticket page yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "saltamontes-joopy-rooster-1227",
+    "title": "Joopy Rooster live",
+    "type": "gig",
+    "venueName": "Saltamontes Garden Cafe & Bar, Anjuna",
+    "area": "anjuna",
+    "lat": 15.57767,
+    "lng": 73.75098,
+    "start": "2026-12-27T20:00:00+05:30",
+    "lineup": [
+      "Joopy Rooster"
+    ],
+    "price": "Rs 499",
+    "ticketUrl": "https://www.skillboxes.com/events/joopy-rooster-live-sbfbwquy",
+    "sourceUrl": "https://www.skillboxes.com/events/joopy-rooster-live-sbfbwquy",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Four-piece guitar band in the garden at Saltamontes, Anjuna, on Sunday night from 8pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/joopy-rooster-live-sbfbwquy",
+        "price": "https://www.skillboxes.com/events/joopy-rooster-live-sbfbwquy"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "dynamo-mahaul-1227",
+    "title": "MAHAUL by N'Vevibe (day 3)",
+    "type": "festival",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-27T21:00:00+05:30",
+    "end": "2026-12-28T10:00:00+05:30",
+    "lineup": [
+      "KAS:ST",
+      "Matt Sassari",
+      "Space 92",
+      "Mia Mendi",
+      "Blake Light",
+      "Woodcamp",
+      "Nikka Lorak"
+    ],
+    "price": "Rs 1,000 a day, Rs 1,500 couple; three days Rs 1,500, couple Rs 2,000",
+    "ticketUrl": "https://www.district.in/events/mahaul-by-nvevibe-dec25-2026-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/mahaulofc/reel/DgXMQ9uuUib/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Last night of MAHAUL techno at Dynamo, Vagator. Partyhunt says 9pm to 10am, District says 4pm to 11pm: check the hours first.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://tickets.partyhunt.com/events/mahaul-25-dec-2026-dynamo-buy-tickets",
+        "dates": "https://www.district.in/events/mahaul-by-nvevibe-dec25-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "fiturr-final-countdown-1227",
+    "title": "The Final Countdown: Chapter 1",
+    "type": "party",
+    "venueName": "Fiturr, Anjuna Beach Road",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-27T21:00:00+05:30",
+    "end": "2026-12-28T05:00:00+05:30",
+    "lineup": [
+      "Atharwave"
+    ],
+    "price": "Rs 1,052 women after 11pm, Rs 1,578 men, Rs 2,104 couple, full cover",
+    "ticketUrl": "https://tickets.partyhunt.com/events/the-final-countdown-chapter-1-27-dec-2026-fiturr-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/the-final-countdown-chapter-1-27-dec-2026-fiturr-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Atharwave opens the year-end run at House of Fiturr, Anjuna, from 9pm; women drink free.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/the-final-countdown-chapter-1-27-dec-2026-fiturr-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/the-final-countdown-chapter-1-27-dec-2026-fiturr-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "goya-ishy-nikunj-1227",
+    "title": "Delhi to Goa: DJ Ishy and DJ Nikunj",
+    "type": "party",
+    "venueName": "Goya Night Club, Vagator",
+    "area": "vagator",
+    "lat": 15.5969,
+    "lng": 73.7497,
+    "start": "2026-12-27T21:00:00+05:30",
+    "end": "2026-12-28T05:00:00+05:30",
+    "lineup": [
+      "DJ Ishy",
+      "DJ Nikunj"
+    ],
+    "price": "Rs 2,000 women, Rs 5,000 men or couple",
+    "ticketUrl": "https://www.district.in/events/delhi-to-goa-dj-ishy-dj-nikunj-dec27-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/delhi-to-goa-dj-ishy-dj-nikunj-dec27-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Two Delhi club DJs play Bollywood and commercial sets at Goya in Vagator, 9pm to 5am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/delhi-to-goa-dj-ishy-dj-nikunj-dec27-2026-buy-tickets",
+        "price": "https://www.district.in/events/delhi-to-goa-dj-ishy-dj-nikunj-dec27-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "nines-mvm-1227",
+    "title": "MVM at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-27T21:00:00+05:30",
+    "end": "2026-12-28T04:00:00+05:30",
+    "lineup": [
+      "MVM"
+    ],
+    "price": "Cover Rs 1,500 women, Rs 4,000 couple, Rs 5,000 men",
+    "ticketUrl": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Sunday club night with MVM at the indoor Nines on Ozran Beach Road, 9pm to 4am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "dates": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "price": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "the-loft-qrave-1227",
+    "title": "QRAVE",
+    "type": "gig",
+    "placeId": "the-loft-anjuna",
+    "venueName": "The Loft at Ānamiva",
+    "area": "assagao",
+    "lat": 15.5854164,
+    "lng": 73.7593635,
+    "start": "2026-12-27T21:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 499",
+    "ticketUrl": "https://www.skillboxes.com/events/qrave-sbngdojj",
+    "sourceUrl": "https://www.skillboxes.com/events/qrave-sbngdojj",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Seven independent acts in one night at The Loft: acoustic sets, live electronics, bass and DJs; first act at 10pm sharp.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/qrave-sbngdojj",
+        "price": "https://www.skillboxes.com/events/qrave-sbngdojj"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titlie-aman-nagpal-1227",
+    "title": "Road to Titlie 2027: Aman Nagpal",
+    "type": "party",
+    "placeId": "titlie",
+    "venueName": "Titlie",
+    "area": "vagator",
+    "lat": 15.5957188,
+    "lng": 73.7348082,
+    "start": "2026-12-27T21:00:00+05:30",
+    "end": "2026-12-28T03:00:00+05:30",
+    "lineup": [
+      "Aman Nagpal"
+    ],
+    "price": "Cover Rs 999 women, Rs 2,499 men, Rs 2,999 couple (early bird)",
+    "ticketUrl": "https://www.district.in/events/road-to-titlie-2027-aman-nagpal-dec27-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-titlie-2027-aman-nagpal-dec27-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Aman Nagpal opens Titlie's run of nights up to New Year on the Vagator cliff, 9pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-titlie-2027-aman-nagpal-dec27-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-titlie-2027-aman-nagpal-dec27-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "vagalumme-big-bolly-bash-1227",
+    "title": "Big Bolly Bash ft. Rahill",
+    "type": "party",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-27T21:00:00+05:30",
+    "lineup": [
+      "Rahill"
+    ],
+    "sourceUrl": "https://goatonight.com/events/big-bolly-bash-rahill-vagalumme-12-27/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bollywood night with Rahill at Vagalumme on the last Sunday of the year, from 9pm; seen through a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "artistry-no-more-sleep-1228",
+    "title": "No More Sleep Festival",
+    "type": "festival",
+    "venueName": "Artistry Goa, Vagator",
+    "area": "vagator",
+    "lat": 15.5949,
+    "lng": 73.7512,
+    "start": "2026-12-28T05:00:00+05:30",
+    "end": "2027-01-01T03:00:00+05:30",
+    "lineup": [
+      "Akshit Shetty",
+      "BEMET",
+      "Bullzeye",
+      "Houdini",
+      "N1RVAAN",
+      "Solina",
+      "Wailey",
+      "Zeeqar"
+    ],
+    "price": "Day pass from Rs 1,499 women, Rs 1,999 men, Rs 2,999 couple; later days cost more",
+    "ticketUrl": "https://tickets.partyhunt.com/events/no-more-sleep-festival-28-dec-2026-artistry-goa-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/no-more-sleep-festival-28-dec-2026-artistry-goa-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Five days of sunrise house and techno sessions at Artistry, Vagator, from 5am on 28 December into New Year's Day.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/no-more-sleep-festival-28-dec-2026-artistry-goa-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/no-more-sleep-festival-28-dec-2026-artistry-goa-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "the-wave-healing-wave-1228",
+    "title": "The Healing Wave 3.0, Palolem",
+    "type": "other",
+    "venueName": "The Wave, Palolem",
+    "area": "palolem",
+    "lat": 15.00897,
+    "lng": 74.02576,
+    "start": "2026-12-28T07:00:00+05:30",
+    "end": "2026-12-28T09:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 699 cold plunge, Rs 1,800 sound bath, Rs 1,999 both",
+    "ticketUrl": "https://www.district.in/events/the-healing-wave-30-goa-dec26-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/the-healing-wave-30-goa-dec26-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Cold plunge and sound bath at The Wave in Palolem, 7 to 9am, with a second session at 4pm the same day.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/the-healing-wave-30-goa-dec26-2026-buy-tickets",
+        "dates": "https://www.district.in/events/the-healing-wave-30-goa-dec26-2026-buy-tickets",
+        "price": "https://www.district.in/events/the-healing-wave-30-goa-dec26-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-septom-1228",
+    "title": "SeptOM Festival 2026 (day 2)",
+    "type": "festival",
+    "placeId": "hilltop-vagator",
+    "venueName": "Hilltop",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-28T10:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Anoebis",
+      "Agneton",
+      "Dimension 5",
+      "Green Nuns of the Revolution",
+      "Subcouds",
+      "Shakta",
+      "Alien Project",
+      "Planet 604",
+      "Tuy Tuy",
+      "P.T.S.D."
+    ],
+    "price": "Rs 13,950 to 15,400 festival pass",
+    "ticketUrl": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+    "sourceUrl": "https://www.instagram.com/septomgathering/p/Dclln4DCn2J/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day two of the SeptOM psytrance festival at Hilltop, Vagator; one pass covers all three days.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+        "dates": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "thalassa-amnesia-1228",
+    "title": "Amnesia: 50 Years World Tour",
+    "type": "party",
+    "placeId": "thalassa-ashwem",
+    "venueName": "Thalassa Beach Boutique Resort, Ashwem",
+    "area": "ashwem",
+    "lat": 15.641657,
+    "lng": 73.719286,
+    "start": "2026-12-28T16:00:00+05:30",
+    "end": "2026-12-29T03:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 1,499 women, Rs 1,999 men, Rs 3,599 couple",
+    "ticketUrl": "https://www.district.in/events/amnesia-50-years-world-tour-dec28-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/amnesia-50-years-world-tour-dec28-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Amnesia takes its 50 Years World Tour to the beach at Thalassa, from 4 pm until 3 am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/amnesia-50-years-world-tour-dec28-2026-buy-tickets",
+        "price": "https://www.district.in/events/amnesia-50-years-world-tour-dec28-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "kripa-iyengar-yoga-winter-academy-1228",
+    "title": "Iyengar Yoga Winter Academy opening",
+    "type": "other",
+    "venueName": "Kripa Foundation Iyengar Yoga Sanctuary, Anjuna",
+    "area": "anjuna",
+    "lat": 15.58732,
+    "lng": 73.74284,
+    "approx": true,
+    "start": "2026-12-28T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://itsgoa.com/whats-on/iyengar-yoga-winter-academy-kripa-anjuna-2026",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Opening evening of a three-week Iyengar yoga programme of workshops and talks that runs to 20 January; listing only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.openstreetmap.org/node/10959930767"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "titos-bolo-bolo-ak47-1228",
+    "title": "Bolo Bolo Bollywood with AK 47",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-28T18:00:00+05:30",
+    "end": "2026-12-29T03:00:00+05:30",
+    "lineup": [
+      "AK 47"
+    ],
+    "price": "From Rs 1,000, redeemable on food and drink",
+    "ticketUrl": "https://titosgoa.com/events/cmuccg85x00ohwjhtkns5621x",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/DgAlcxdNIlo/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Tito's jungle-themed Monday: a Bollywood night with an audio-visual set by AK 47 plus live acts, 6pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccg85x00ohwjhtkns5621x",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-blondish-1228",
+    "title": "BLOND:ISH India Tour 2026 - Goa",
+    "type": "gig",
+    "venueName": "Gate No. 3",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-28T19:15:00+05:30",
+    "lineup": [
+      "BLOND:ISH"
+    ],
+    "sourceUrl": "https://www.instagram.com/nichoexperience/reel/Df9cPtMBxqP/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "BLOND:ISH brings Afro and melodic house to Gate No. 3 in Vagator; gates 6.45pm, music from 7.15pm to 4am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/blondish-goa-dec28-2026-buy-tickets",
+        "price": "https://www.district.in/events/blondish-goa-dec28-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "end": "2026-12-29T04:00:00+05:30",
+    "price": "Rs 2,500",
+    "ticketUrl": "https://www.district.in/events/blondish-goa-dec28-2026-buy-tickets"
+  },
+  {
+    "id": "dpedro-ritual-of-the-void-1228",
+    "title": "Ritual of the Void",
+    "type": "party",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.65511,
+    "lng": 73.71979,
+    "start": "2026-12-28T20:00:00+05:30",
+    "end": "2026-12-30T06:00:00+05:30",
+    "lineup": [
+      "Paranoic"
+    ],
+    "price": "Rs 4,500 phase 2; earlier phases sold out",
+    "ticketUrl": "https://tickets.partyhunt.com/events/ritual-of-the-void-28-aug-2026-dpedro-inn-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/ritual-of-the-void-28-aug-2026-dpedro-inn-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two-night ritual at DPedro centred on a six-hour set by Paranoic; early tickets have sold out.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/ritual-of-the-void-28-aug-2026-dpedro-inn-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/ritual-of-the-void-28-aug-2026-dpedro-inn-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "placeId": "dpedro-inn"
+  },
+  {
+    "id": "dynamo-offweek-india-1228",
+    "title": "Offweek India",
+    "type": "party",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-28T20:00:00+05:30",
+    "end": "2026-12-29T01:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://allevents.in/goa/offweek-india/3900030905315801",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Barcelona's OFFWEEK house and techno series is listed for an India edition at Dynamo; seen only on a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "echo-anuv-jain-1228",
+    "title": "Anuv Jain live: Home Away From Home",
+    "type": "gig",
+    "venueName": "Echo, Vagator",
+    "area": "vagator",
+    "lat": 15.59455,
+    "lng": 73.73672,
+    "start": "2026-12-28T20:00:00+05:30",
+    "end": "2026-12-29T02:00:00+05:30",
+    "lineup": [
+      "Anuv Jain"
+    ],
+    "price": "From Rs 2,000; VIP from Rs 5,000",
+    "ticketUrl": "https://www.district.in/events/home-away-from-home-anuv-jain-live-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/home-away-from-home-anuv-jain-live-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Singer-songwriter Anuv Jain, of Husn and Baarishein, plays an acoustic-led night at Echo; over-18s only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/home-away-from-home-anuv-jain-live-2026-buy-tickets",
+        "dates": "https://www.district.in/events/home-away-from-home-anuv-jain-live-2026-buy-tickets",
+        "price": "https://www.district.in/events/home-away-from-home-anuv-jain-live-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-triptika-1228",
+    "title": "Triptika 2.0",
+    "type": "party",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2026-12-28T20:00:00+05:30",
+    "lineup": [
+      "Kalifish",
+      "Hashashiin",
+      "Botanico",
+      "Astridakin",
+      "Prime Expansion",
+      "Buzuku",
+      "Bastel",
+      "Hariff",
+      "Zameer",
+      "Vrshaba",
+      "Chapora Tripper"
+    ],
+    "price": "Rs 1,000 to 1,700",
+    "ticketUrl": "https://www.skillboxes.com/events/triptika-2-0-sbkjjklb",
+    "sourceUrl": "https://www.skillboxes.com/events/triptika-2-0-sbkjjklb",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two nights of psytrance at House of Chapora, 28 and 29 December, 8pm to 6am, with Kalifish, Hashashiin and Botanico.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/triptika-2-0-sbkjjklb",
+        "price": "https://www.skillboxes.com/events/triptika-2-0-sbkjjklb"
+      },
+      "unconfirmed": []
+    },
+    "end": "2026-12-30T06:00:00+05:30"
+  },
+  {
+    "id": "rrov-joris-voorn-1228",
+    "title": "Joris Voorn at RROV",
+    "type": "party",
+    "venueName": "RROV, Vagator",
+    "area": "vagator",
+    "lat": 15.59519,
+    "lng": 73.73631,
+    "start": "2026-12-28T20:00:00+05:30",
+    "end": "2026-12-29T00:00:00+05:30",
+    "lineup": [
+      "Joris Voorn"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6ab686f99484ef30cba0da5d",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Dutch techno DJ Joris Voorn billed for one night at RROV in Vagator from 8pm; one listing, no ticket page yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "saltamontes-monday-rock-1228",
+    "title": "Monday Rock with Electric Pulse",
+    "type": "gig",
+    "venueName": "Saltamontes Garden Cafe & Bar, Anjuna",
+    "area": "anjuna",
+    "lat": 15.57767,
+    "lng": 73.75098,
+    "start": "2026-12-28T20:00:00+05:30",
+    "lineup": [
+      "Electric Pulse"
+    ],
+    "price": "Rs 499",
+    "ticketUrl": "https://www.skillboxes.com/events/monday-rock-with-electric-pulse-live-sbfebocp",
+    "sourceUrl": "https://www.skillboxes.com/events/monday-rock-with-electric-pulse-live-sbfebocp",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Full-band rock set by Electric Pulse in the garden at Saltamontes, Anjuna, from 8pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/monday-rock-with-electric-pulse-live-sbfebocp",
+        "price": "https://www.skillboxes.com/events/monday-rock-with-electric-pulse-live-sbfebocp"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "goya-aqeel-fiza-ali-1228",
+    "title": "Road to 2027 ft. DJ Aqeel and Fiza Ali",
+    "type": "party",
+    "venueName": "Goya Night Club, Vagator",
+    "area": "vagator",
+    "lat": 15.5969,
+    "lng": 73.7497,
+    "start": "2026-12-28T21:00:00+05:30",
+    "end": "2026-12-29T05:00:00+05:30",
+    "lineup": [
+      "DJ Aqeel",
+      "Fiza Ali"
+    ],
+    "price": "Rs 2,000 women, Rs 5,000 men or couple",
+    "ticketUrl": "https://www.district.in/events/road-to-2027-ft-dj-aqeel-fiza-ali-dec28-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-2027-ft-dj-aqeel-fiza-ali-dec28-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Bollywood remix veteran DJ Aqeel with Fiza Ali at Goya in Vagator, 9pm to 5am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-2027-ft-dj-aqeel-fiza-ali-dec28-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-2027-ft-dj-aqeel-fiza-ali-dec28-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "nines-grand-theft-auto-1228",
+    "title": "Grand Theft Auto ft. DJ Alex at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-28T21:00:00+05:30",
+    "end": "2026-12-29T03:00:00+05:30",
+    "lineup": [
+      "DJ Alex"
+    ],
+    "price": "Cover Rs 1,000 women, Rs 2,000 couple, Rs 3,000 men",
+    "ticketUrl": "https://www.district.in/events/28th-nov-grand-theft-auto-ft-dj-alex-at-the-nines-goa-dec28-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/28th-nov-grand-theft-auto-ft-dj-alex-at-the-nines-goa-dec28-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Monday theme night with DJ Alex at The Nines, Vagator, 9pm to 3am; the cheapest cover there this week.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "dates": "https://www.district.in/events/28th-nov-grand-theft-auto-ft-dj-alex-at-the-nines-goa-dec28-2026-buy-tickets",
+        "price": "https://www.district.in/events/28th-nov-grand-theft-auto-ft-dj-alex-at-the-nines-goa-dec28-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "salud-nomad-village-1228",
+    "title": "Nomad Village",
+    "type": "festival",
+    "venueName": "Salud, Vagator",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2026-12-28T21:00:00+05:30",
+    "end": "2026-12-30T07:00:00+05:30",
+    "lineup": [
+      "ZAFRIR",
+      "PAJI (live)",
+      "Adrian Fyrla",
+      "SUIT&PANDA",
+      "Afronerd"
+    ],
+    "price": "Rs 1,499 a day, Rs 2,499 festival pass (phase 1)",
+    "ticketUrl": "https://tickets.partyhunt.com/events/nomad-village-28-dec-2026-salud-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/nomad-village-28-dec-2026-salud-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Two-night electronic gathering at Salud on Ozran Beach Road, 28 and 29 December, with Zafrir and a live set from Paji.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/nomad-village-28-dec-2026-salud-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/nomad-village-28-dec-2026-salud-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "placeId": "salud"
+  },
+  {
+    "id": "titlie-sartek-1228",
+    "title": "Road to Titlie 2027: Sartek",
+    "type": "party",
+    "placeId": "titlie",
+    "venueName": "Titlie",
+    "area": "vagator",
+    "lat": 15.5957188,
+    "lng": 73.7348082,
+    "start": "2026-12-28T21:00:00+05:30",
+    "end": "2026-12-29T03:00:00+05:30",
+    "lineup": [
+      "Sartek"
+    ],
+    "price": "Cover Rs 999 women, Rs 2,499 men, Rs 2,999 couple (early bird)",
+    "ticketUrl": "https://www.district.in/events/road-to-titlie-2027-sartek-dec28-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-titlie-2027-sartek-dec28-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Delhi house producer Sartek plays Titlie's countdown week on the Vagator cliff, 9pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-titlie-2027-sartek-dec28-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-titlie-2027-sartek-dec28-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "vagalumme-madhouse-monday-1228",
+    "title": "Madhouse Monday ft. Neel Chhabra",
+    "type": "party",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-28T21:00:00+05:30",
+    "lineup": [
+      "Neel Chhabra"
+    ],
+    "sourceUrl": "https://goatonight.com/events/madhouse-monday-ft-neel-chhabra-12-28/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Monday club night with Neel Chhabra at Vagalumme on the Arpora-Baga road from 9pm; seen through a listing site.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "siolim-zagor-1228",
+    "title": "Siolim Zagor",
+    "type": "religious",
+    "venueName": "Zagreshwar shrine, Gude Vaddo, Siolim",
+    "area": "siolim",
+    "lat": 15.62305,
+    "lng": 73.75501,
+    "start": "2026-12-28T22:00:00+05:30",
+    "end": "2026-12-29T06:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.goa.me/event-details/siolim-zagor",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "All-night vigil kept by Siolim's Hindu and Catholic families: torchlit procession, drums, then folk drama till dawn.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.openstreetmap.org/way/1179792445"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "unvrs-trapperx-1228",
+    "title": "TRAPPERX live at UNVRS",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2026-12-28T22:00:00+05:30",
+    "end": "2026-12-29T04:00:00+05:30",
+    "lineup": [
+      "TRAPPERX"
+    ],
+    "sourceUrl": "https://goatonight.com/events/trapperx-live-at-unvrs-goa-12-28/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bass and trap set by TRAPPERX at UNVRS in Vagator, 10pm to 4am; seen on listing sites only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "malaga-sunny-side-up-1229",
+    "title": "Sunny Side Up 2026-2027",
+    "type": "festival",
+    "venueName": "Malaga Beach Paradise",
+    "area": "vagator",
+    "lat": 15.59585,
+    "lng": 73.7347,
+    "start": "2026-12-29T03:00:00+05:30",
+    "end": "2027-01-01T23:59:00+05:30",
+    "lineup": [
+      "Martin Roth"
+    ],
+    "price": "Rs 2,000 to 20,000",
+    "ticketUrl": "https://www.skillboxes.com/events/sunny-side-up-sbvuponx",
+    "sourceUrl": "https://www.skillboxes.com/events/sunny-side-up-sbvuponx",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Four nights at Malaga beach, 29 December to 1 January; sessions from 3am, with Martin Roth named by a listing.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://ravist.in/goa/venue/malaga-beach-paradise",
+        "dates": "https://www.skillboxes.com/events/sunny-side-up-sbvuponx",
+        "price": "https://www.skillboxes.com/events/sunny-side-up-sbvuponx"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-septom-1229",
+    "title": "SeptOM Festival 2026 (day 3)",
+    "type": "festival",
+    "placeId": "hilltop-vagator",
+    "venueName": "Hilltop",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-29T10:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Anoebis",
+      "Agneton",
+      "Dimension 5",
+      "Green Nuns of the Revolution",
+      "Subcouds",
+      "Shakta",
+      "Alien Project",
+      "Planet 604",
+      "Tuy Tuy",
+      "P.T.S.D."
+    ],
+    "price": "Rs 13,950 to 15,400 festival pass",
+    "ticketUrl": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+    "sourceUrl": "https://www.instagram.com/septomgathering/p/Dclln4DCn2J/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Final day of the SeptOM psytrance festival at Hilltop, Vagator.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/",
+        "dates": "https://tickets.madvibes.in/product/septomfestivalhilltopgoa/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "home-festival-1229",
+    "title": "HOME Festival (day 1)",
+    "type": "festival",
+    "venueName": "Vagator Hills",
+    "area": "vagator",
+    "lat": 15.59205,
+    "lng": 73.73878,
+    "approx": true,
+    "start": "2026-12-29T14:00:00+05:30",
+    "end": "2026-12-29T22:00:00+05:30",
+    "lineup": [
+      "Arijit Singh",
+      "Jasleen Royal",
+      "Banjaarey",
+      "Afterall",
+      "Garvit-Priyansh",
+      "Gini",
+      "Jasmin Walia",
+      "Progressive Brothers (PRO BROS)",
+      "Siroyi",
+      "DHYAN",
+      "FELIX",
+      "Nitish Wadhwa",
+      "DJ Sazi",
+      "TECHTRONIX"
+    ],
+    "price": "Day pass from Rs 3,999; both days from Rs 7,499",
+    "ticketUrl": "https://www.district.in/events/home-festival-2026-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/homefestival.in/p/DfEy8kLAMqR/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day one of HOME Festival on the Vagator hills: Arijit Singh tops a Bollywood, pop and DJ bill, 2pm to 10pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/home-festival-2026-buy-tickets",
+        "price": "https://www.district.in/events/home-festival-2026-buy-tickets",
+        "dates": "https://www.district.in/events/home-festival-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "9bar-fallout-festival-1229",
+    "title": "Fallout Festival NYE",
+    "type": "festival",
+    "placeId": "nine-bar",
+    "venueName": "9Bar Noise, Vagator",
+    "area": "vagator",
+    "lat": 15.59685,
+    "lng": 73.73485,
+    "start": "2026-12-29T18:00:00+05:30",
+    "lineup": [
+      "BLOT!",
+      "Almost Human",
+      "Dany Kanway",
+      "Ashroy",
+      "Anna Breathe",
+      "Elektraa",
+      "5AM"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6b230e3bcb0af385be440fe5",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Four nights to 1 January with around 60 mostly Indian house and techno acts; one listing, no ticket link yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    },
+    "end": "2027-01-01T23:59:00+05:30"
+  },
+  {
+    "id": "gate-no-3-korolova-1229",
+    "title": "Korolova at Gate No. 3",
+    "type": "party",
+    "venueName": "Gate No. 3, Vagator",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-29T18:00:00+05:30",
+    "end": "2026-12-30T04:00:00+05:30",
+    "lineup": [
+      "Korolova"
+    ],
+    "price": "From Rs 4,500; two cheaper releases sold out",
+    "ticketUrl": "https://www.district.in/events/korolova-goa-dec29-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/korolova-goa-dec29-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Melodic techno night at Gate No. 3 headlined by Korolova.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/korolova-goa-dec29-2026-buy-tickets",
+        "price": "https://www.district.in/events/korolova-goa-dec29-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-bolo-bolo-curly-m-1229",
+    "title": "Bolo Bolo Bollywood with Curly M",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-29T18:00:00+05:30",
+    "lineup": [
+      "Curly M"
+    ],
+    "price": "From Rs 1,000, redeemable on food and drink",
+    "ticketUrl": "https://titosgoa.com/events/cmuccobii00x7wjhtwyt9k0gm",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/DgCrOkftHRR/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Year-end Bollywood night at Club Tito's in Baga with Curly M on the decks and live performers, from 6pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://titosgoa.com/events/cmuccobii00x7wjhtwyt9k0gm",
+        "price": "https://titosgoa.com/events"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "artistry-ame-1229",
+    "title": "Âme (DJ set) at Artistry",
+    "type": "party",
+    "venueName": "Artistry Goa, Vagator",
+    "area": "vagator",
+    "lat": 15.5949,
+    "lng": 73.7512,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T02:00:00+05:30",
+    "lineup": [
+      "Âme (Kristian Beyer)"
+    ],
+    "sourceUrl": "https://allevents.in/goa/ame-dj-at-artistry-goa/3900031304820824",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Kristian Beyer, the DJ half of Âme and co-founder of Innervisions, plays deep house and techno; one listing site only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://allevents.in/goa/ame-dj-at-artistry-goa/3900031304820824"
+      },
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "dpedro-evp-reality-grid-1229",
+    "title": "EVP Reality Grid",
+    "type": "party",
+    "venueName": "DPedro, Mandrem",
+    "area": "mandrem",
+    "lat": 15.65511,
+    "lng": 73.71979,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T07:00:00+05:30",
+    "lineup": [
+      "EVP",
+      "Reality Grid"
+    ],
+    "price": "Rs 1,467 early bird",
+    "ticketUrl": "https://tickets.partyhunt.com/events/evp-reality-grid-29-dec-2026-dpedro-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/evp-reality-grid-29-dec-2026-dpedro-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "All-night psytrance session by the Pandora collective at DPedro, Mandrem, 9pm to 7am, billed as EVP and Reality Grid.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/evp-reality-grid-29-dec-2026-dpedro-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/evp-reality-grid-29-dec-2026-dpedro-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "placeId": "dpedro-inn"
+  },
+  {
+    "id": "dynamo-spacenaut-open-air-1229",
+    "title": "Spacenaut Open Air",
+    "type": "party",
+    "placeId": "dynamo",
+    "venueName": "Dynamo",
+    "area": "vagator",
+    "lat": 15.5911739,
+    "lng": 73.7341972,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-31T05:00:00+05:30",
+    "lineup": [
+      "Bart Skils",
+      "Nusha"
+    ],
+    "price": "Rs 1,500 a day, Rs 2,500 couple, Rs 5,000 backstage",
+    "ticketUrl": "https://tickets.partyhunt.com/events/spacenaut-open-air-29-dec-2026-dynamo-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/spacenaut-open-air-29-dec-2026-dynamo-buy-tickets",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Two nights of open-air techno on Dynamo's clifftop, 29 and 30 December, from 9pm; Bart Skils is announced for the 30th.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/spacenaut-open-air-29-dec-2026-dynamo-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/spacenaut-open-air-29-dec-2026-dynamo-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "fiturr-festival-afters-1229",
+    "title": "Festival Afters with DJ Ash",
+    "type": "party",
+    "venueName": "Fiturr, Anjuna Beach Road",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T05:00:00+05:30",
+    "lineup": [
+      "DJ Ash"
+    ],
+    "price": "Rs 1,052 women after 11pm, Rs 1,578 men, Rs 2,104 couple, full cover",
+    "ticketUrl": "https://tickets.partyhunt.com/events/festival-afters-29-dec-2026-fiturr-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/festival-afters-29-dec-2026-fiturr-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "After-party for the Vagator festival crowd with DJ Ash at House of Fiturr, Anjuna, from 9pm; women drink free.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/festival-afters-29-dec-2026-fiturr-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/festival-afters-29-dec-2026-fiturr-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "goya-suketu-ash-1229",
+    "title": "Road to 2027 ft. DJ Suketu and DJ Ash",
+    "type": "party",
+    "venueName": "Goya Night Club, Vagator",
+    "area": "vagator",
+    "lat": 15.5969,
+    "lng": 73.7497,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T05:00:00+05:30",
+    "lineup": [
+      "DJ Suketu",
+      "DJ Ash"
+    ],
+    "price": "Rs 2,000 women, Rs 5,000 men or couple",
+    "ticketUrl": "https://www.district.in/events/road-to-2027-ft-dj-suketu-dj-ash-dec29-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-2027-ft-dj-suketu-dj-ash-dec29-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "DJ Suketu, of the Bollywood remix era, with DJ Ash at Goya in Vagator, 9pm to 5am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-2027-ft-dj-suketu-dj-ash-dec29-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-2027-ft-dj-suketu-dj-ash-dec29-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "nines-dj-sukhbir-1229",
+    "title": "DJ Sukhbir at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T04:00:00+05:30",
+    "lineup": [
+      "DJ Sukhbir"
+    ],
+    "price": "Cover Rs 1,000 women, Rs 4,000 couple or men",
+    "ticketUrl": "https://www.district.in/events/29th-dec-dj-sukhbir-at-the-nines-goa-dec29-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/29th-dec-dj-sukhbir-at-the-nines-goa-dec29-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Punjabi and Bollywood club night with DJ Sukhbir at The Nines, Vagator, 9pm to 4am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "dates": "https://www.district.in/events/29th-dec-dj-sukhbir-at-the-nines-goa-dec29-2026-buy-tickets",
+        "price": "https://www.district.in/events/29th-dec-dj-sukhbir-at-the-nines-goa-dec29-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titlie-gulab-gang-1229",
+    "title": "Road to Titlie 2027: Gulab Gang",
+    "type": "party",
+    "placeId": "titlie",
+    "venueName": "Titlie",
+    "area": "vagator",
+    "lat": 15.5957188,
+    "lng": 73.7348082,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T03:00:00+05:30",
+    "lineup": [
+      "Gulab Gang"
+    ],
+    "price": "Cover Rs 1,499 women, Rs 2,999 men, Rs 3,499 couple (early bird)",
+    "ticketUrl": "https://www.district.in/events/road-to-titlie-2027-gulab-gang-dec29-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-titlie-2027-gulab-gang-dec29-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Gulab Gang night in Titlie's countdown week on the Vagator cliff, 9pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-titlie-2027-gulab-gang-dec29-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-titlie-2027-gulab-gang-dec29-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "vagalumme-shadow-dubai-1229",
+    "title": "Shadow Dubai at Vagalumme",
+    "type": "party",
+    "venueName": "Vagalumme Nightclub, Arpora",
+    "area": "arpora",
+    "lat": 15.5689,
+    "lng": 73.7537,
+    "start": "2026-12-29T21:00:00+05:30",
+    "end": "2026-12-30T04:30:00+05:30",
+    "lineup": [
+      "DJ Shadow Dubai"
+    ],
+    "sourceUrl": "https://goatonight.com/events/shadow-dubai-the-countdown-to-nye-begins-12-29/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bollywood remix DJ Shadow Dubai starts the New Year countdown at Vagalumme, 9pm to 4.30am; listing sites only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "d-dropp-afterall-1229",
+    "title": "Afterall live at D-Dropp",
+    "type": "party",
+    "placeId": "d-dropp-hammerzz",
+    "venueName": "D-Dropp Hammerzz",
+    "area": "vagator",
+    "lat": 15.5948221,
+    "lng": 73.7350726,
+    "start": "2026-12-29T22:00:00+05:30",
+    "end": "2026-12-30T03:30:00+05:30",
+    "lineup": [
+      "Afterall"
+    ],
+    "price": "Rs 1,000 women, Rs 4,000 men or couples (full cover)",
+    "ticketUrl": "https://www.district.in/events/afterall-live-at-hammerzz-ddropp-dec29-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/afterall-live-at-hammerzz-ddropp-dec29-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Afterall play a late live set in Vagator after their HOME Festival slot that day, 10pm to 3:30am; over-21s only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/afterall-live-at-hammerzz-ddropp-dec29-2026-buy-tickets",
+        "price": "https://www.district.in/events/afterall-live-at-hammerzz-ddropp-dec29-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "echo-sagar-wali-qawwali-1229",
+    "title": "Sagar Wali Qawwali: Home Away From Home",
+    "type": "gig",
+    "venueName": "Echo, Vagator",
+    "area": "vagator",
+    "lat": 15.59455,
+    "lng": 73.73672,
+    "start": "2026-12-29T22:00:00+05:30",
+    "end": "2026-12-30T04:00:00+05:30",
+    "lineup": [
+      "Sagar Wali Qawwali"
+    ],
+    "price": "From Rs 2,000; VIP from Rs 5,000",
+    "ticketUrl": "https://www.district.in/events/home-away-from-home-sagar-wali-qawwali-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/home-away-from-home-sagar-wali-qawwali-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Qawwali troupe Sagar Wali play the third of Echo's year-end concerts in Vagator, from 10pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/home-away-from-home-sagar-wali-qawwali-2026-buy-tickets",
+        "dates": "https://www.district.in/events/home-away-from-home-sagar-wali-qawwali-2026-buy-tickets",
+        "price": "https://www.district.in/events/home-away-from-home-sagar-wali-qawwali-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "home-festival-1230",
+    "title": "HOME Festival (day 2)",
+    "type": "festival",
+    "venueName": "Vagator Hills",
+    "area": "vagator",
+    "lat": 15.59205,
+    "lng": 73.73878,
+    "approx": true,
+    "start": "2026-12-30T14:00:00+05:30",
+    "end": "2026-12-30T22:00:00+05:30",
+    "lineup": [
+      "Karan Aujla",
+      "DJ Chetas",
+      "KING",
+      "Aarzu Boys ft. Khan & Noor",
+      "Ali Merchant",
+      "Lijo George",
+      "Mali",
+      "MXRCI",
+      "Tech Panda & Kenzani",
+      "W.i.S.H",
+      "AVNEET",
+      "HRX",
+      "Mayur Jumani",
+      "PRFCT x D'ARK",
+      "Rohan Mukati"
+    ],
+    "price": "Day pass from Rs 3,999; both days from Rs 7,499",
+    "ticketUrl": "https://www.district.in/events/home-festival-2026-buy-tickets",
+    "sourceUrl": "https://www.instagram.com/homefestival.in/p/DfEy8kLAMqR/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Day two of HOME Festival in Vagator: Karan Aujla heads a Punjabi, pop and electronic bill, 2pm to 10pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/home-festival-2026-buy-tickets",
+        "price": "https://www.district.in/events/home-festival-2026-buy-tickets",
+        "dates": "https://www.district.in/events/home-festival-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "gate-no-3-omiki-1230",
+    "title": "Omiki at Gate No. 3",
+    "type": "party",
+    "venueName": "Gate No. 3, Vagator",
+    "area": "vagator",
+    "lat": 15.59517,
+    "lng": 73.73627,
+    "start": "2026-12-30T18:00:00+05:30",
+    "end": "2026-12-31T04:00:00+05:30",
+    "lineup": [
+      "Omiki"
+    ],
+    "price": "From Rs 3,500; two cheaper releases sold out",
+    "ticketUrl": "https://www.district.in/events/omiki-goa-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/omiki-goa-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Omiki, known for crossing psytrance with melodic techno, headlines the Gate No. 3 night before New Year.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mochakk-goa-dec19-2026-buy-tickets",
+        "dates": "https://www.district.in/events/omiki-goa-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/omiki-goa-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "hilltop-enter-the-void-1230",
+    "title": "Enter The Void 2027: New Year Gathering",
+    "type": "festival",
+    "placeId": "hilltop-vagator",
+    "venueName": "HillTop",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-30T18:00:00+05:30",
+    "timeTba": true,
+    "end": "2027-01-02T00:00:00+05:30",
+    "lineup": [
+      "Astral Projection",
+      "Alien Project",
+      "Tristan",
+      "Filteria",
+      "Rising Dust",
+      "Outlaw",
+      "Martian Arts",
+      "Shidaru",
+      "Space Matter",
+      "Nitin",
+      "Starling",
+      "Greg Hilight"
+    ],
+    "price": "From Rs 8,999 season pass; group tickets to Rs 39,999",
+    "ticketUrl": "https://tickets.madvibes.in/product/hilltopenterthevoidnye/",
+    "sourceUrl": "https://tickets.madvibes.in/product/hilltopenterthevoidnye/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Hilltop's three-day psytrance gathering over New Year; a listing names Astral Projection, Tristan and Alien Project.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.madvibes.in/product/hilltopenterthevoidnye/",
+        "price": "https://tickets.madvibes.in/product/hilltopenterthevoidnye/"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "titos-bolo-bolo-akhtar-1230",
+    "title": "Bolo Bolo Bollywood with DJ Akhtar",
+    "type": "party",
+    "placeId": "titos-baga",
+    "venueName": "Club Tito's",
+    "area": "baga",
+    "lat": 15.55633,
+    "lng": 73.75311,
+    "start": "2026-12-30T18:00:00+05:30",
+    "lineup": [
+      "DJ Akhtar"
+    ],
+    "price": "From Rs 2,000, redeemable on food and drink; free walk-in for ladies",
+    "ticketUrl": "https://titosgoa.com/events/cmuccq8920133wjhtxuuldnc4",
+    "sourceUrl": "https://www.instagram.com/clubtitosgoaofficial/reel/DgFS6aaNZyx/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Bollywood night at Club Tito's with DJ Akhtar, live acts and guest performers from 6pm; ladies get in free.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "price": "https://titosgoa.com/events",
+        "dates": "https://titosgoa.com/events/cmuccq8920133wjhtxuuldnc4"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "dpedro-jungle-rave-1230",
+    "title": "Jungle Rave (DPedro Festival)",
+    "type": "party",
+    "placeId": "dpedro-inn",
+    "venueName": "Dpedro Inn",
+    "area": "mandrem",
+    "lat": 15.65511,
+    "lng": 73.71979,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2026-12-31T04:00:00+05:30",
+    "lineup": [
+      "Axxolotl",
+      "Bubbleguns",
+      "Buster",
+      "Cosmic Illusion",
+      "Carbon Coat",
+      "Mutaliens",
+      "Astridakini",
+      "PTSD",
+      "Solunara"
+    ],
+    "price": "Rs 999 to 1,000",
+    "ticketUrl": "https://www.skillboxes.com/events/jungle-rave-sbnvlvky",
+    "sourceUrl": "https://www.skillboxes.com/events/jungle-rave-sbnvlvky",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Year-end house, techno and psy night by three collectives at DPedro, Mandrem; sold as Jungle Rave and as DPedro Festival.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/jungle-rave-sbnvlvky",
+        "price": "https://www.skillboxes.com/events/jungle-rave-sbnvlvky"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "house-of-chapora-phoenix-gathering-1230",
+    "title": "Phoenix Gathering",
+    "type": "party",
+    "placeId": "house-of-chapora",
+    "venueName": "House of Chapora, Chapora",
+    "area": "vagator",
+    "lat": 15.608,
+    "lng": 73.73862,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2026-12-31T06:00:00+05:30",
+    "lineup": [
+      "Damru",
+      "Dark Fluid",
+      "Eldritch",
+      "Shayyy",
+      "Rupesh",
+      "EKA"
+    ],
+    "price": "Rs 2,500 solo, Rs 1,500 couple",
+    "ticketUrl": "https://tickets.partyhunt.com/events/phoenix-gathering-30-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/phoenix-gathering-30-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Psytrance night headlined by Damru with LED dancers at House of Chapora.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/phoenix-gathering-30-dec-2026-house-of-chapora-by-the-bay-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/phoenix-gathering-30-dec-2026-house-of-chapora-by-the-bay-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "makani-sundown-sessions-maryana-1230",
+    "title": "Sundown Sessions with DJ Maryana",
+    "type": "party",
+    "venueName": "Makani on the Beach, Anjuna",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2026-12-31T00:00:00+05:30",
+    "lineup": [
+      "DJ Maryana"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6b28eb7faecc2994db928d64",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Beach-side grooves from DJ Maryana at Makani by the Anjuna flea-market ground from 8pm; tables by reservation.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "masaya-craybeach-bay-bee-boom-1230",
+    "title": "Cray'Beach x Bay Bee Boom",
+    "type": "festival",
+    "placeId": "masaya",
+    "venueName": "Masaya",
+    "area": "vagator",
+    "lat": 15.5919233,
+    "lng": 73.7349863,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2027-01-03T23:59:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://ravist.in/goa/event/6b29533baecc2994db9301eb",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Five days, three stages and over a hundred DJs billed at Masaya to 3 January; one listing, no ticket page yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "one8-commune-circus-1230",
+    "title": "Commune Circus at one8 Commune",
+    "type": "party",
+    "venueName": "one8 Commune, Assagao",
+    "area": "assagao",
+    "lat": 15.598,
+    "lng": 73.772,
+    "approx": true,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2026-12-31T01:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 2,000 women, Rs 4,000 men, Rs 5,000 standing couple",
+    "ticketUrl": "https://www.district.in/events/commune-circus-commune-goa-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/commune-circus-commune-goa-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Circus-themed party at one8 Commune in Assagao the night before New Year's Eve, 8pm to 1am; tables cost far more.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/commune-circus-commune-goa-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/commune-circus-commune-goa-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "rrov-goom-gum-1230",
+    "title": "Goom Gum at RROV",
+    "type": "party",
+    "venueName": "RROV, Vagator",
+    "area": "vagator",
+    "lat": 15.59519,
+    "lng": 73.73631,
+    "start": "2026-12-30T20:00:00+05:30",
+    "end": "2026-12-31T00:00:00+05:30",
+    "lineup": [
+      "Goom Gum"
+    ],
+    "sourceUrl": "https://ravist.in/goa/event/6ab686cc9484ef30cba0da40",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Melodic techno duo Goom Gum billed for a sunset set at RROV in Vagator from 8pm; one listing, no ticket page yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "owt-comedy-slam-1230",
+    "title": "Comedy Slam at OWT",
+    "type": "gig",
+    "venueName": "OWT, Siolim",
+    "area": "siolim",
+    "lat": 15.627,
+    "lng": 73.766,
+    "approx": true,
+    "start": "2026-12-30T20:30:00+05:30",
+    "lineup": [
+      "Navin Noronha"
+    ],
+    "sourceUrl": "https://goatonight.com/events/comedy-slam-at-owt-siolim-12-30/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Stand-up night hosted by Navin Noronha by the Chapora river in Siolim, in English, Konkani and Hinglish; listing only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "location",
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "artistry-nucleya-1230",
+    "title": "Nucleya at Artistry",
+    "type": "party",
+    "venueName": "Artistry Goa, Vagator",
+    "area": "vagator",
+    "lat": 15.5949,
+    "lng": 73.7512,
+    "start": "2026-12-30T21:00:00+05:30",
+    "end": "2026-12-31T02:00:00+05:30",
+    "lineup": [
+      "Nucleya"
+    ],
+    "sourceUrl": "https://goatonight.com/events/nucleya-at-artistry-goa-12-30/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Desi-bass star Nucleya billed at Artistry in Vagator, 9pm to 2am; seen on listing sites only, no ticket page read.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "fiturr-festival-afters-1230",
+    "title": "Festival Afters 2.0 with DJ Katt",
+    "type": "party",
+    "venueName": "Fiturr, Anjuna Beach Road",
+    "area": "anjuna",
+    "lat": 15.576,
+    "lng": 73.74,
+    "approx": true,
+    "start": "2026-12-30T21:00:00+05:30",
+    "end": "2026-12-31T05:00:00+05:30",
+    "lineup": [
+      "DJ Katt"
+    ],
+    "price": "Rs 1,052 women after 11pm, Rs 1,578 men, Rs 2,104 couple, full cover",
+    "ticketUrl": "https://tickets.partyhunt.com/events/festival-afters-20-30-dec-2026-fiturr-buy-tickets",
+    "sourceUrl": "https://tickets.partyhunt.com/events/festival-afters-20-30-dec-2026-fiturr-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Second festival after-party at House of Fiturr, Anjuna, with DJ Katt from 9pm; women drink free.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://tickets.partyhunt.com/events/festival-afters-20-30-dec-2026-fiturr-buy-tickets",
+        "price": "https://tickets.partyhunt.com/events/festival-afters-20-30-dec-2026-fiturr-buy-tickets"
+      },
+      "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "nines-dj-ganesh-1230",
+    "title": "DJ Ganesh at The Nines",
+    "type": "party",
+    "venueName": "Nines by The Evren, Vagator",
+    "area": "vagator",
+    "lat": 15.59507,
+    "lng": 73.74226,
+    "start": "2026-12-30T21:00:00+05:30",
+    "end": "2026-12-31T04:00:00+05:30",
+    "lineup": [
+      "DJ Ganesh"
+    ],
+    "price": "Cover Rs 2,000 women, Rs 6,000 couple, Rs 7,000 men",
+    "ticketUrl": "https://www.district.in/events/30th-dec-dj-ganesh-at-the-nines-goa-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/30th-dec-dj-ganesh-at-the-nines-goa-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "DJ Ganesh plays the night before New Year at The Nines, Vagator, 9pm to 4am; covers are at New Year rates.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/mvm-at-the-nines-goa-dec27-2026-buy-tickets",
+        "dates": "https://www.district.in/events/30th-dec-dj-ganesh-at-the-nines-goa-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/30th-dec-dj-ganesh-at-the-nines-goa-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "noah-new-year-weekender-1230",
+    "title": "Noah New Year Weekender (day 1)",
+    "type": "party",
+    "placeId": "noah",
+    "venueName": "Noah",
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "start": "2026-12-30T21:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "First of four New Year nights at Noah in Vagator, from 9pm, with redeemable cover; no acts named yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    },
+    "price": "Rs 3,000 women, Rs 4,000 men, Rs 5,000 couple (full cover)",
+    "ticketUrl": "https://www.district.in/events/noah-new-year-weekender-2026-dec30-2026-buy-tickets"
+  },
+  {
+    "id": "titlie-flipsyd-1230",
+    "title": "Road to Titlie 2027: Flipsyd",
+    "type": "party",
+    "placeId": "titlie",
+    "venueName": "Titlie",
+    "area": "vagator",
+    "lat": 15.5957188,
+    "lng": 73.7348082,
+    "start": "2026-12-30T21:00:00+05:30",
+    "end": "2026-12-31T03:00:00+05:30",
+    "lineup": [
+      "Flipsyd"
+    ],
+    "price": "Rs 999 women, Rs 1,999 men, Rs 2,499 couple (early bird)",
+    "ticketUrl": "https://www.district.in/events/road-to-titlie-2027-featuring-flipsyd-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/road-to-titlie-2027-featuring-flipsyd-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Flipsyd plays the last night before New Year's Eve at Titlie on the Vagator cliff, 9pm to 3am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/road-to-titlie-2027-featuring-flipsyd-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/road-to-titlie-2027-featuring-flipsyd-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "d-dropp-madoc-1230",
+    "title": "Madoc live at D-Dropp Hammerzz",
+    "type": "party",
+    "placeId": "d-dropp-hammerzz",
+    "venueName": "D-Dropp Hammerzz",
+    "area": "vagator",
+    "lat": 15.5948221,
+    "lng": 73.7350726,
+    "start": "2026-12-30T22:00:00+05:30",
+    "end": "2026-12-31T03:30:00+05:30",
+    "lineup": [
+      "Madoc"
+    ],
+    "price": "Rs 1,000 women, Rs 4,000 couple, Rs 5,000 men (full cover)",
+    "ticketUrl": "https://www.district.in/events/madoc-live-at-ddropp-hammerzz-oct22-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/madoc-live-at-ddropp-hammerzz-oct22-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "DJ and producer Madoc plays D-Dropp on Ozran Beach Road the night before New Year's Eve, 10pm to 3.30am.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.district.in/events/madoc-live-at-ddropp-hammerzz-oct22-2026-buy-tickets",
+        "price": "https://www.district.in/events/madoc-live-at-ddropp-hammerzz-oct22-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "echo-divine-gurinder-gill-1230",
+    "title": "Divine & Gurinder Gill: Home Away From Home",
+    "type": "gig",
+    "venueName": "Echo, Vagator",
+    "area": "vagator",
+    "lat": 15.59455,
+    "lng": 73.73672,
+    "start": "2026-12-30T22:00:00+05:30",
+    "end": "2026-12-31T04:00:00+05:30",
+    "lineup": [
+      "DIVINE",
+      "Gurinder Gill"
+    ],
+    "price": "From Rs 2,000; VIP from Rs 5,000",
+    "ticketUrl": "https://www.district.in/events/home-away-from-home-divine-and-gurinder-gill-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/home-away-from-home-divine-and-gurinder-gill-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Mumbai rapper Divine shares the bill with Punjabi star Gurinder Gill, 10pm to 4am; over-18s only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/home-away-from-home-divine-and-gurinder-gill-2026-buy-tickets",
+        "dates": "https://www.district.in/events/home-away-from-home-divine-and-gurinder-gill-2026-buy-tickets",
+        "price": "https://www.district.in/events/home-away-from-home-divine-and-gurinder-gill-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "indian-summer-desi-on-the-beach-1230",
+    "title": "Desi on the Beach",
+    "type": "party",
+    "venueName": "Indian Summer Beach Restro, Baga",
+    "area": "baga",
+    "lat": 15.55233,
+    "lng": 73.75324,
+    "start": "2026-12-30T22:00:00+05:30",
+    "end": "2026-12-31T01:00:00+05:30",
+    "lineup": [],
+    "price": "Limited free entry; Rs 499 full cover",
+    "ticketUrl": "https://www.district.in/events/desi-on-the-beach-dec30-2026-buy-tickets",
+    "sourceUrl": "https://www.district.in/events/desi-on-the-beach-dec30-2026-buy-tickets",
+    "status": "confirmed",
+    "tier": 3,
+    "why": "Late Bollywood party on the sand at Indian Summer, Baga, 10pm to 1am; a few free-entry passes, else a Rs 499 cover.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "location": "https://www.district.in/events/catch-of-the-coast-seafood-festival-dec26-2026-buy-tickets",
+        "dates": "https://www.district.in/events/desi-on-the-beach-dec30-2026-buy-tickets",
+        "price": "https://www.district.in/events/desi-on-the-beach-dec30-2026-buy-tickets"
+      },
+      "unconfirmed": []
+    }
+  },
+  {
+    "id": "las-olas-aerreo-1230",
+    "title": "Aerreo at Las Olas: the night before NYE",
+    "type": "party",
+    "placeId": "las-olas",
+    "venueName": "Las Olas",
+    "area": "baga",
+    "lat": 15.55765,
+    "lng": 73.75118,
+    "start": "2026-12-30T22:00:00+05:30",
+    "end": "2026-12-31T05:00:00+05:30",
+    "lineup": [
+      "DJ Aerreo"
+    ],
+    "sourceUrl": "https://goatonight.com/events/aerreo-at-las-olas-the-night-before-nye-12-30/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Bollywood set by DJ Aerreo at Las Olas off Tito's Lane, 10pm to 5am; seen on listing sites only.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "the-loft-room-303-1230",
+    "title": "Room 303 x The Loft",
+    "type": "party",
+    "placeId": "the-loft-anjuna",
+    "venueName": "The Loft at Anamiva, Anjuna",
+    "area": "assagao",
+    "lat": 15.5854164,
+    "lng": 73.7593635,
+    "start": "2026-12-30T22:00:00+05:30",
+    "lineup": [],
+    "price": "Rs 3,000 to 23,500",
+    "ticketUrl": "https://www.skillboxes.com/events/room-303-x-the-loft-sbpmmjlw",
+    "sourceUrl": "https://www.skillboxes.com/events/room-303-x-the-loft-sbpmmjlw",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "First two-day edition of the acid house and techno party, on 30 and 31 December, across several rooms at The Loft.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.skillboxes.com/events/room-303-x-the-loft-sbpmmjlw",
+        "price": "https://www.skillboxes.com/events/room-303-x-the-loft-sbpmmjlw"
+      },
+      "unconfirmed": []
+    }
+  }
+]

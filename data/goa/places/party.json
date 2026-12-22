@@ -29,43 +29,43 @@
     "hours": {
       "0": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "1": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "2": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "3": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "4": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "5": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ],
       "6": [
         [
-          "12:30",
+          "12:00",
           "23:30"
         ]
       ]
@@ -109,10 +109,10 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.eazydiner.com/goa/elephant-and-co-anjuna-beach-anjuna-683088",
-        "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
+        "hours": "https://www.district.in/dining/goa/elephant-co-1-anjuna",
         "price": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
         "contact": "https://www.district.in/dining/goa/elephant-co-1-anjuna"
       },
@@ -139,7 +139,7 @@
     "tips": [
       "Start with the cocktails, then move to the sound room once the DJ gets going.",
       "The door favours mixed groups; big all-male groups are often turned away.",
-      "Closed on Tuesdays, including 22 and 29 December. Listings have it opening at 7pm or 8pm and closing anywhere from 1am to 3.30am, so check before a late arrival."
+      "Usually closed on Tuesdays, but it posted a guest night for Tuesday 22 December from 9pm, so ring before going on the 29th. Closing time varies from 1am to 3.30am."
     ],
     "slots": [
       "dinner",
@@ -185,7 +185,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://wanderlog.com/place/details/9740568/juna",
         "contact": "https://www.district.in/dining/goa/juna-anjuna",
@@ -311,7 +311,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/4692590591",
         "hours": "https://titosgoa.com/",
@@ -321,7 +321,7 @@
       },
       "unconfirmed": []
     },
-    "bookAheadNote": "New Year's Eve tickets are on its events page now, and it says prices may rise as the night nears; it advises booking ahead for tables and the popular entry types."
+    "bookAheadNote": "New Year's Eve tickets are on its events page, and the cheapest men's ticket has already sold out; it says prices may rise as the night nears and advises booking ahead for tables and the popular entry types."
   },
   {
     "id": "unvrs",
@@ -555,7 +555,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/dynamo-vagator",
         "hours": "https://lbb.in/goa/best-night-clubs-in-goa/",
@@ -680,7 +680,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10821335864",
         "contact": "https://www.district.in/dining/goa/hammerzz-baga",
@@ -1071,7 +1071,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/sinqgoa",
         "contact": "https://www.district.in/dining/sinqgoa",
@@ -2281,7 +2281,7 @@
     "price": 3,
     "priceNote": "About Rs 2,200 for two on food and drink (District); walk-ins may pay a cover.",
     "bookAhead": true,
-    "bookAheadNote": "It is usually full, and only reserved guests skip the cover. New Year's Eve is a ticketed masquerade, 8pm to 3am; the ticket covers entry only, so ring to reserve a table as well.",
+    "bookAheadNote": "It is usually full, and only reserved guests skip the cover. New Year's Eve is a ticketed masquerade, 8pm to 3am; the ticket covers entry only, so ring to reserve a table as well. Carry photo ID that night, and under-12s are not admitted on a pass.",
     "links": {
       "maps": "https://www.google.com/maps/search/?api=1&query=Thalassa%20Siolim%2C%20Siolim%2C%20Goa",
       "phone": "+917447441771",
@@ -2320,7 +2320,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/10966010301",
         "hours": "https://www.district.in/dining/goa/thalassa-siolim",
@@ -3695,7 +3695,7 @@
     "tips": [
       "Start here around 9pm, then move on to Tito's next door. Listings disagree on daytime opening, so count on evenings only.",
       "Weekend covers are higher than weekdays, and stag entry costs the most.",
-      "New Year's Eve is a ticketed party, 6pm to 3am with unlimited drinks and food extra: early-bird Rs 1,500 single women, Rs 3,000 couples, Rs 4,000 single men."
+      "New Year's Eve is ticketed, with unlimited drinks to 3am; its page gives the bar's start as both 6pm and 8pm. Early-bird Rs 1,500 single women, Rs 3,000 couples, Rs 4,000 single men; tables from Rs 20,000."
     ],
     "slots": [
       "dinner",
@@ -3786,7 +3786,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/1321187281",
         "hours": "https://www.district.in/dining/goa/cafe-mambo-baga",
@@ -4281,7 +4281,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://sohogoa.com",
         "contact": "https://sohogoa.com",

@@ -102,7 +102,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/hideaway-vagator",
         "hours": "https://www.district.in/dining/goa/hideaway-vagator",
@@ -216,7 +216,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/bar-outrigger-panaji",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -244,7 +244,7 @@
     "tips": [
       "Order from the Asian small plates; the food is rated as highly as the drinks.",
       "Good for drinking alone; there is a long shared table under a chikoo tree.",
-      "Weekend lunch is in Time Out but not on District, which shows evenings only: call before going for lunch. Closed on Tuesdays."
+      "Lunch is unsettled: Time Out gives it at weekends only, District now shows 12.30 to 4pm on every open day. Call before a weekday lunch. Closed on Tuesdays."
     ],
     "slots": [
       "dinner"
@@ -335,7 +335,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12243907296",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -449,7 +449,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/way/1547174939",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -478,7 +478,7 @@
     "tips": [
       "Go on a Tuesday for the gypsy jazz trio.",
       "Try one of the cocktails built on barrel-aged feni.",
-      "It reopened in October 2026 after a refit, with a new menu from the team behind the Himalayan restaurant Naar. Closed on Wednesdays."
+      "Closed on Wednesdays, so not 23 or 30 December. It promises a long Christmas lunch on three afternoons but has not said which: call to ask."
     ],
     "slots": [
       "dinner"
@@ -488,7 +488,7 @@
       "0": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
           "18:30",
@@ -498,20 +498,20 @@
       "1": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
-          "19:00",
+          "18:30",
           "23:00"
         ]
       ],
       "2": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
-          "19:00",
+          "18:30",
           "23:00"
         ]
       ],
@@ -519,30 +519,30 @@
       "4": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
-          "19:00",
+          "18:30",
           "23:00"
         ]
       ],
       "5": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
-          "19:00",
+          "18:30",
           "23:00"
         ]
       ],
       "6": [
         [
           "12:30",
-          "15:00"
+          "15:30"
         ],
         [
-          "19:00",
+          "18:30",
           "23:00"
         ]
       ]
@@ -586,7 +586,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/for-the-record-vinyl-bar-panaji",
         "hours": "https://www.district.in/dining/goa/for-the-record-vinyl-bar-panaji",
@@ -821,7 +821,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/pablos-assagao",
         "hours": "https://www.district.in/dining/goa/pablos-assagao",
@@ -1578,7 +1578,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/node/12238203263",
         "hours": "https://www.district.in/dining/goa/pisco-by-the-beach-anjuna",
@@ -1787,7 +1787,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://wanderlog.com/place/details/2133529/cazulo-premium-feni",
         "hours": "https://urbanaut.app/spot/luxury-water-experience-at-fazenda-cazulo",
@@ -4897,7 +4897,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.openstreetmap.org/relation/18055283",
         "hours": "https://www.timeout.com/india/bars-and-pubs/best-bars-goa",
@@ -6038,7 +6038,7 @@
       ]
     },
     "verified": {
-      "on": "2026-12-17",
+      "on": "2026-12-22",
       "sources": {
         "location": "https://www.district.in/dining/goa/quinta-cantina-panaji",
         "hours": "https://thenodmag.com/content/quinta-cantina-portuguese-mexican-restaurant-panjim-goa",

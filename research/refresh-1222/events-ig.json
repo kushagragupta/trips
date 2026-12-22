@@ -1,0 +1,680 @@
+[
+  {
+    "id": "goa-collective-bazaar-1225",
+    "title": "The Goa Collective Bazaar: Christmas edition",
+    "type": "market",
+    "placeId": "goa-collective-bazaar",
+    "venueName": "Hilltop",
+    "area": "vagator",
+    "lat": 15.59251,
+    "lng": 73.74235,
+    "start": "2026-12-25T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/thegoacollectivebazaar/p/DhPcXHCpEf-/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Christmas Day edition of the Friday evening market at Hilltop, Vagator, from 5pm; the organiser confirmed it on 22 December.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/thegoacollectivebazaar/p/DhPcXHCpEf-/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "cohiba-cosmo-nights-1223",
+    "title": "Cosmo Nights",
+    "type": "party",
+    "placeId": "cohiba",
+    "venueName": "Cohiba",
+    "area": "sinquerim",
+    "lat": 15.49819,
+    "lng": 73.77571,
+    "start": "2026-12-23T21:00:00+05:30",
+    "lineup": [
+      "Double R",
+      "DJ Richard"
+    ],
+    "sourceUrl": "https://www.instagram.com/cohibagoa/reel/DhPcW_QNNEc/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Cohiba's Wednesday ladies' night in Sinquerim with free cosmos, Double R live and DJ Richard, from 9pm.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cohibagoa/reel/DhPcW_QNNEc/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "cohiba-kissmas-1225",
+    "title": "Kissmas: Christmas party at Cohiba",
+    "type": "party",
+    "placeId": "cohiba",
+    "venueName": "Cohiba",
+    "area": "sinquerim",
+    "lat": 15.49819,
+    "lng": 73.77571,
+    "start": "2026-12-25T21:00:00+05:30",
+    "lineup": [
+      "Double R",
+      "Navin x Macattack",
+      "Melwin",
+      "Nrush",
+      "AK47",
+      "Reonn",
+      "Richard"
+    ],
+    "sourceUrl": "https://www.instagram.com/cohibagoa/reel/DhOBR5vMWPJ/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Christmas night party at Cohiba, the live-music bar in Sinquerim, from 9pm, with Double R live and six DJs.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cohibagoa/reel/DhOBR5vMWPJ/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "thalassa-siolim-royal-greek-masquerade-1231",
+    "title": "NYE 2027: The Royal Greek Masquerade",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Thalassa Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-31T20:00:00+05:30",
+    "end": "2027-01-01T03:00:00+05:30",
+    "lineup": [
+      "Ansick",
+      "MC Aliya",
+      "Savio",
+      "Russel",
+      "Jennox"
+    ],
+    "sourceUrl": "https://www.instagram.com/thalassagreektaverna/p/Dgub9HCNrIZ/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Greek masquerade New Year at Thalassa Siolim, 8pm to 3am. A pass covers entry only, so reserve a table separately.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/thalassagreektaverna/reel/DhPjudmBARG/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "juna-curators-kairavi-1222",
+    "title": "Curators: Kairavi",
+    "type": "party",
+    "placeId": "juna",
+    "venueName": "JUNA",
+    "area": "anjuna",
+    "lat": 15.579827,
+    "lng": 73.75293,
+    "start": "2026-12-22T21:00:00+05:30",
+    "lineup": [
+      "Kairavi"
+    ],
+    "sourceUrl": "https://www.instagram.com/junagoa/p/DhPsE06py66/",
+    "status": "confirmed",
+    "tier": 1,
+    "why": "Berlin-based Kairavi plays house, dub and techno at JUNA from 9pm, courtyard first, then the sound room. Open this Tuesday; book by phone.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/junagoa/p/DhPsE06py66/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "unvrs-girls-night-lil-b-1223",
+    "title": "Wednesday Girls Night with Lil B",
+    "type": "party",
+    "placeId": "unvrs",
+    "venueName": "UNVRS",
+    "area": "vagator",
+    "lat": 15.5905975,
+    "lng": 73.7348364,
+    "start": "2026-12-23T22:00:00+05:30",
+    "lineup": [
+      "DJ Lil B",
+      "Deep",
+      "Karan",
+      "TBoi"
+    ],
+    "sourceUrl": "https://www.instagram.com/unvrsgoa/p/DhM_caRi1-1/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "UNVRS's Wednesday women's night in Vagator with DJ Lil B from 10pm; tables by phone, no entry price posted.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/unvrsgoa/p/DhM_caRi1-1/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "noah-sunset-glow-1223",
+    "title": "The Sunset Glow: Christmas sundowner",
+    "type": "party",
+    "placeId": "noah",
+    "venueName": "Noah",
+    "area": "vagator",
+    "lat": 15.5953185,
+    "lng": 73.7350874,
+    "start": "2026-12-23T17:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/noahgoa_/reel/DhQCO-9z_Zb/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Festive beachside sunset session at Noah in Vagator from 5pm with live performances; the venue names no acts or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/noahgoa_/reel/DhQCO-9z_Zb/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "raeeth-almost-human-1224",
+    "title": "Almost Human in the Iriss Room",
+    "type": "party",
+    "placeId": "raeeth",
+    "venueName": "Iriss Room, Raeeth",
+    "area": "vagator",
+    "lat": 15.59466,
+    "lng": 73.73639,
+    "start": "2026-12-24T21:00:00+05:30",
+    "lineup": [
+      "Skywalkerz",
+      "Cleo",
+      "Rinton",
+      "M.E.L"
+    ],
+    "sourceUrl": "https://www.instagram.com/raeethgoa/p/DhMiJWSMGYE/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Raeeth's weekly Thursday techno night in its Iriss Room, doors 9pm; the venue reposted it without naming Christmas Eve, so check.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soro-hip-hop-christmas-eve-1224",
+    "title": "Hip-hop Christmas Eve at Soro",
+    "type": "party",
+    "placeId": "soro",
+    "venueName": "Soro - The Village Pub",
+    "area": "assagao",
+    "lat": 15.60132623,
+    "lng": 73.76158275,
+    "start": "2026-12-24T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/soro_goa/reel/DhPd2ushYt7/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Soro, the Assagao village pub, says its Christmas Eve night is all hip-hop; no time, acts or price posted yet.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/soro_goa/reel/DhPd2ushYt7/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "soro-11th-anniversary-1226",
+    "title": "Soro 11th anniversary party",
+    "type": "party",
+    "placeId": "soro",
+    "venueName": "Soro - The Village Pub",
+    "area": "assagao",
+    "lat": 15.60132623,
+    "lng": 73.76158275,
+    "start": "2026-12-26T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [],
+    "sourceUrl": "https://www.instagram.com/soro_goa/reel/DhP-y2TTfCX/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Soro marks eleven years with a party it bills only as this Saturday, which from its 22 December post is the 26th; no time given.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {},
+      "unconfirmed": [
+        "dates",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "salud-movin-to-the-sun-1227",
+    "title": "Movin' to the Sun: Hugel afters",
+    "type": "party",
+    "placeId": "salud",
+    "venueName": "Salud",
+    "area": "vagator",
+    "lat": 15.5917807,
+    "lng": 73.7350024,
+    "start": "2026-12-27T21:00:00+05:30",
+    "lineup": [
+      "Fake Tattoos",
+      "Kayvee"
+    ],
+    "sourceUrl": "https://www.instagram.com/aieworld.in/p/DhPfpn-vR5Z/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Afterparty for the Hugel show at Echo, from 9pm to sunrise at Salud with Fake Tattoos and Kayvee; Hugel himself is not billed.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/aieworld.in/p/DhPfpn-vR5Z/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley-christmas-takeover-1224",
+    "title": "The Christmas Takeover at Leopard Valley",
+    "type": "party",
+    "placeId": "leopard-valley",
+    "venueName": "Leopard Valley",
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "start": "2026-12-24T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Suvan",
+      "DJ Shubhamm",
+      "Stephenly"
+    ],
+    "sourceUrl": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Night 1 of four at the jungle club between Agonda and Palolem, with DJ Suvan and two more; start time not posted.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley-christmas-takeover-1225",
+    "title": "The Christmas Takeover at Leopard Valley",
+    "type": "party",
+    "placeId": "leopard-valley",
+    "venueName": "Leopard Valley",
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "start": "2026-12-25T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Shreya"
+    ],
+    "sourceUrl": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Night 2 of four at the jungle club between Agonda and Palolem, with DJ Shreya; start time not posted.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley-christmas-takeover-1226",
+    "title": "The Christmas Takeover at Leopard Valley",
+    "type": "party",
+    "placeId": "leopard-valley",
+    "venueName": "Leopard Valley",
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "start": "2026-12-26T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Project 91"
+    ],
+    "sourceUrl": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Night 3 of four at the jungle club between Agonda and Palolem, with Project 91; start time not posted.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "leopard-valley-christmas-takeover-1227",
+    "title": "The Christmas Takeover at Leopard Valley",
+    "type": "party",
+    "placeId": "leopard-valley",
+    "venueName": "Leopard Valley",
+    "area": "palolem",
+    "lat": 15.03419,
+    "lng": 74.01429,
+    "start": "2026-12-27T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Rikz"
+    ],
+    "sourceUrl": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "Night 4 of four at the jungle club between Agonda and Palolem, with Rikz; start time not posted.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/leopardvalleygoa/p/DhKinXzgJw6/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1224",
+    "title": "Goonjh Festival: Deafox and Sugar4Scars",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-24T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Deafox",
+      "Sugar4Scars"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with Deafox and Sugar4Scars; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1225",
+    "title": "Goonjh Festival: DJ Suketu and Sugar4Scars",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-25T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Suketu",
+      "Sugar4Scars"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with DJ Suketu and Sugar4Scars; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1226",
+    "title": "Goonjh Festival: Whosane and The Karvaan Project",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-26T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Whosane",
+      "The Karvaan Project"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with Whosane and The Karvaan Project; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1227",
+    "title": "Goonjh Festival: DJ Akhtar and The Karvaan Project",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-27T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Akhtar",
+      "The Karvaan Project"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with DJ Akhtar and The Karvaan Project; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1228",
+    "title": "Goonjh Festival: DJ Rhea",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-28T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Rhea"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with DJ Rhea; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1229",
+    "title": "Goonjh Festival: Sachin Chhabra",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-29T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Sachin Chhabra"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with Sachin Chhabra; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-1230",
+    "title": "Goonjh Festival: Sukoon Wali Qawwali",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2026-12-30T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "Sukoon Wali Qawwali"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with Sukoon Wali Qawwali; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-0101",
+    "title": "Goonjh Festival: DJ Gags",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2027-01-01T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Gags"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with DJ Gags; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "genesea-goonjh-0103",
+    "title": "Goonjh Festival: DJ Smitz",
+    "type": "party",
+    "placeId": "thalassa-siolim",
+    "venueName": "Genesea by Thalassa, Siolim",
+    "area": "siolim",
+    "lat": 15.61621,
+    "lng": 73.75551,
+    "start": "2027-01-03T21:00:00+05:30",
+    "timeTba": true,
+    "lineup": [
+      "DJ Smitz"
+    ],
+    "sourceUrl": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/",
+    "status": "confirmed",
+    "tier": 2,
+    "why": "One of 12 Goonjh nights at Thalassa's Siolim venue, with DJ Smitz; the promoter gives no start time or price.",
+    "verified": {
+      "on": "2026-12-22",
+      "sources": {
+        "dates": "https://www.instagram.com/cult17_live/reel/DhFFs8xRCql/"
+      },
+      "unconfirmed": [
+        "price"
+      ]
+    }
+  }
+]
