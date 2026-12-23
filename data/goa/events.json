@@ -1937,6 +1937,82 @@
     }
   },
   {
+    "id": "the-mount-unplugged-1223",
+    "title": "The Mount Unplugged",
+    "type": "gig",
+    "placeId": "the-mount-palolem",
+    "venueName": "The Mount",
+    "area": "palolem",
+    "lat": 15.0128,
+    "lng": 74.02195,
+    "start": "2026-12-23T19:00:00+05:30",
+    "lineup": [],
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Weekly acoustic night on the hilltop at The Mount, Palolem, from 7pm; seen on one listing site only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {},
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
+    "id": "pantheon-open-mic-gaia-1223",
+    "title": "Open Mic Gaia",
+    "type": "gig",
+    "venueName": "Pantheon Bar, Morjim",
+    "area": "morjim",
+    "lat": 15.629,
+    "lng": 73.736,
+    "approx": true,
+    "start": "2026-12-23T19:00:00+05:30",
+    "lineup": [],
+    "price": "Free",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Free open mic at Pantheon Bar in Morjim from 7pm; seen on listing sites only, pin is the village centre.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates",
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "the-cape-live-music-1223",
+    "title": "Live music at The Cape Goa",
+    "type": "gig",
+    "placeId": "the-cape-goa",
+    "venueName": "The Cape Goa",
+    "area": "cabo-de-rama",
+    "lat": 15.09862,
+    "lng": 73.92727,
+    "start": "2026-12-23T19:00:00+05:30",
+    "lineup": [],
+    "price": "Free",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Free live music over dinner on the Cabo de Rama cliff from 7pm; seen on one listing site only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
     "id": "suwaddo-cozy-comedy-nights-1223",
     "title": "Cozy Comedy Nights",
     "type": "gig",
@@ -2972,6 +3048,33 @@
     }
   },
   {
+    "id": "cantine-indienne-jam-night-1224",
+    "title": "Cantine Jam Night",
+    "type": "gig",
+    "venueName": "Cantine Indienne, Palolem-Patnem road",
+    "area": "patnem",
+    "lat": 14.999,
+    "lng": 74.036,
+    "approx": true,
+    "start": "2026-12-24T19:00:00+05:30",
+    "lineup": [],
+    "price": "Free",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Free jam night on the Palolem-Patnem road from 7pm; one listing site only, pin is the village centre.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates",
+        "location"
+      ]
+    }
+  },
+  {
     "id": "shunya-christmas-ecstatic-dance-1224",
     "title": "Christmas Ecstatic Dance and cacao ceremony",
     "type": "party",
@@ -3000,6 +3103,33 @@
         "dates": "https://tickets.partyhunt.com/events/christmas-ecstatic-dance-24-dec-2026-shunyawellness-buy-tickets"
       },
       "unconfirmed": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "juju-bay-jazz-thursday-1224",
+    "title": "Jazz Thursday",
+    "type": "gig",
+    "venueName": "Cafe JuJu Bay, Arambol",
+    "area": "arambol",
+    "lat": 15.688,
+    "lng": 73.706,
+    "approx": true,
+    "start": "2026-12-24T19:30:00+05:30",
+    "lineup": [],
+    "price": "Rs 400",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Weekly jazz night at Cafe JuJu Bay in Arambol from 7.30pm; listing sites only, pin is the village centre.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates",
         "location"
       ]
     }
@@ -4581,6 +4711,32 @@
     }
   },
   {
+    "id": "the-cape-live-music-1225",
+    "title": "Live music at The Cape Goa",
+    "type": "gig",
+    "placeId": "the-cape-goa",
+    "venueName": "The Cape Goa",
+    "area": "cabo-de-rama",
+    "lat": 15.09862,
+    "lng": 73.92727,
+    "start": "2026-12-25T19:00:00+05:30",
+    "lineup": [],
+    "price": "Free",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Free live music over dinner on the Cabo de Rama cliff from 7pm; seen on one listing site only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
+    }
+  },
+  {
     "id": "novotel-dona-sylvia-jingle-and-mingle-1225",
     "title": "Jingle and Mingle Christmas Gala Dinner",
     "type": "other",
@@ -4694,6 +4850,37 @@
     }
   },
   {
+    "id": "third-chair-disha-nupur-1225",
+    "title": "Disha and Nupur live",
+    "type": "gig",
+    "venueName": "The Third Chair, Candolim",
+    "area": "candolim",
+    "lat": 15.52,
+    "lng": 73.766,
+    "approx": true,
+    "start": "2026-12-25T19:30:00+05:30",
+    "end": "2026-12-25T22:30:00+05:30",
+    "lineup": [
+      "Disha",
+      "Nupur"
+    ],
+    "price": "Rs 500",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Two singers with a band at The Third Chair, Candolim, 7.30 to 10.30pm on Christmas night; listing sites only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates",
+        "location"
+      ]
+    }
+  },
+  {
     "id": "ocean-pirates-pirates-xmas-1225",
     "title": "Pirates Xmas",
     "type": "party",
@@ -4779,6 +4966,35 @@
     }
   },
   {
+    "id": "pantheon-laura-santana-trio-1225",
+    "title": "The Laura Santana Trio",
+    "type": "gig",
+    "venueName": "Pantheon Bar, Morjim",
+    "area": "morjim",
+    "lat": 15.629,
+    "lng": 73.736,
+    "approx": true,
+    "start": "2026-12-25T20:00:00+05:30",
+    "lineup": [
+      "The Laura Santana Trio"
+    ],
+    "price": "Free",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Free trio set at Pantheon Bar in Morjim from 8pm on Christmas night; listing sites only, pin is the village centre.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates",
+        "location"
+      ]
+    }
+  },
+  {
     "id": "livramento-hall-christmas-magic-1225",
     "title": "Christmas Magic",
     "type": "party",
@@ -4831,6 +5047,34 @@
         "price": "https://tickets.partyhunt.com/events/christmas-karaoke-with-diksha-25-dec-2026-saltamontes-garden-cafe-bar-buy-tickets"
       },
       "unconfirmed": []
+    }
+  },
+  {
+    "id": "elephant-and-co-tidal-wave-1225",
+    "title": "Retro, Rock and Pop with Tidal Wave",
+    "type": "gig",
+    "placeId": "elephant-and-co",
+    "venueName": "Elephant & Co.",
+    "area": "anjuna",
+    "lat": 15.5772045,
+    "lng": 73.7522705,
+    "start": "2026-12-25T20:30:00+05:30",
+    "lineup": [
+      "Tidal Wave"
+    ],
+    "price": "Rs 1,000",
+    "sourceUrl": "https://goatonight.com/things-to-do-in-goa-at-night/",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "Cover band Tidal Wave plays retro, rock and pop at Elephant & Co., Anjuna, from 8.30pm; listing sites only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goatonight.com/things-to-do-in-goa-at-night/"
+      },
+      "unconfirmed": [
+        "dates"
+      ]
     }
   },
   {
@@ -9364,6 +9608,35 @@
       },
       "unconfirmed": [
         "price"
+      ]
+    }
+  },
+  {
+    "id": "saltamontes-the-elbows-1230",
+    "title": "The Elbows featuring Shantam and Elvis Lobo",
+    "type": "gig",
+    "venueName": "Saltamontes Garden Cafe & Bar, Anjuna",
+    "area": "anjuna",
+    "lat": 15.5777,
+    "lng": 73.751,
+    "start": "2026-12-30T21:00:00+05:30",
+    "lineup": [
+      "The Elbows",
+      "Shantam",
+      "Elvis Lobo"
+    ],
+    "price": "Rs 499",
+    "sourceUrl": "https://goa2go.in/events/music",
+    "status": "rumoured",
+    "tier": 3,
+    "why": "The Elbows with Shantam and Elvis Lobo in the Saltamontes garden, Anjuna, from 9pm; one listing site only.",
+    "verified": {
+      "on": "2026-12-23",
+      "sources": {
+        "price": "https://goa2go.in/events/music"
+      },
+      "unconfirmed": [
+        "dates"
       ]
     }
   },
